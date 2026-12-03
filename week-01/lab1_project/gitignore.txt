@@ -1,0 +1,8 @@
+# Python virtual environment (each person creates their own)
+.venv/
+
+# Python cache files
+__pycache__/
+
+# Raw data files (not stored in Git; see data/README.md)
+data/raw/

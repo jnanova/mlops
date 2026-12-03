@@ -1,0 +1,37 @@
+# The Deployment of the credit default service on Kubernetes (Lab 12).
+# Kubernetes keeps 2 copies (Pods) of the image of Lab 11 running, and replaces a copy that stops.
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: credit
+  labels:
+    app: credit
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: credit
+  template:
+    metadata:
+      labels:
+        app: credit
+    spec:
+      containers:
+        - name: service
+          image: ghcr.io/your-user/credit-default-mlops:TAG
+          imagePullPolicy: IfNotPresent
+          ports:
+            - containerPort: 8000
+          env:
+            # Each copy reports its own Pod name in /health and in the logs (Lab 8).
+            - name: INSTANCE_NAME
+              valueFrom:
+                fieldRef:
+                  fieldPath: metadata.name
+          volumeMounts:
+            - name: logs
+              mountPath: /app/logs
+      volumes:
+        - name: logs
+          persistentVolumeClaim:
+            claimName: credit-logs

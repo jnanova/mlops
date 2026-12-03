@@ -1,0 +1,90 @@
+{
+  "LIMIT_BAL": {
+    "min": 10000,
+    "max": 1000000
+  },
+  "EDUCATION": {
+    "min": 0,
+    "max": 6
+  },
+  "MARRIAGE": {
+    "min": 0,
+    "max": 3
+  },
+  "AGE": {
+    "min": 21,
+    "max": 75
+  },
+  "PAY_0": {
+    "min": -2,
+    "max": 8
+  },
+  "PAY_2": {
+    "min": -2,
+    "max": 8
+  },
+  "PAY_3": {
+    "min": -2,
+    "max": 8
+  },
+  "PAY_4": {
+    "min": -2,
+    "max": 8
+  },
+  "PAY_5": {
+    "min": -2,
+    "max": 8
+  },
+  "PAY_6": {
+    "min": -2,
+    "max": 8
+  },
+  "BILL_AMT1": {
+    "min": -165580,
+    "max": 964511
+  },
+  "BILL_AMT2": {
+    "min": -69777,
+    "max": 983931
+  },
+  "BILL_AMT3": {
+    "min": -61506,
+    "max": 855086
+  },
+  "BILL_AMT4": {
+    "min": -81334,
+    "max": 891586
+  },
+  "BILL_AMT5": {
+    "min": -81334,
+    "max": 927171
+  },
+  "BILL_AMT6": {
+    "min": -339603,
+    "max": 961664
+  },
+  "PAY_AMT1": {
+    "min": 0,
+    "max": 873552
+  },
+  "PAY_AMT2": {
+    "min": 0,
+    "max": 1215471
+  },
+  "PAY_AMT3": {
+    "min": 0,
+    "max": 896040
+  },
+  "PAY_AMT4": {
+    "min": 0,
+    "max": 621000
+  },
+  "PAY_AMT5": {
+    "min": 0,
+    "max": 426529
+  },
+  "PAY_AMT6": {
+    "min": 0,
+    "max": 528666
+  }
+}

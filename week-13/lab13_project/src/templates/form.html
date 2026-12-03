@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Credit default check</title>
+</head>
+<body>
+  <h1>Credit default check</h1>
+  <p>Model version {{ version }}. The form starts with an invented example customer.
+     Replace the values with the customer's data, then press Check.</p>
+
+  {% if result %}
+  <h2>Result</h2>
+  <p>Probability of default: {{ result.probability_of_default }}</p>
+  <p>Predicted default: {{ "yes" if result.predicted_default else "no" }} (threshold {{ result.threshold }})</p>
+  {% endif %}
+
+  {% if problems %}
+  <h2>Please correct these inputs</h2>
+  <ul>
+    {% for name, problem in problems.items() %}
+    <li>{{ name }}: {{ problem }}</li>
+    {% endfor %}
+  </ul>
+  {% endif %}
+
+  <form method="post">
+    {% for name in inputs %}
+    <p>
+      <label for="{{ name }}">{{ name }}</label>
+      <input id="{{ name }}" name="{{ name }}" value="{{ values.get(name, '') }}">
+      (from {{ schema[name].min }} to {{ schema[name].max }})
+    </p>
+    {% endfor %}
+    <button type="submit">Check</button>
+  </form>
+</body>
+</html>

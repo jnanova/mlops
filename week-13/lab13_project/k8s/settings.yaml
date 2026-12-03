@@ -1,0 +1,9 @@
+# The settings of the service on Kubernetes (Lab 13). The service reads only "threshold" from config.yaml;
+# the other settings of the project's config.yaml are for the training and are not needed here.
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: credit-settings
+data:
+  config.yaml: |
+    threshold: 0.5

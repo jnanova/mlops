@@ -1,0 +1,13 @@
+# Files that the labs create. They are not stored in this repository.
+.venv/
+__pycache__/
+.pytest_cache/
+data/raw/
+data.zip
+*.xls
+models/
+mlflow.db
+mlruns/
+logs/
+consumption.csv
+t21_partitions/

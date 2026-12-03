@@ -1,0 +1,18 @@
+# Files and folders that "docker build" never sends to the builder, so that no COPY line
+# can put them into an image (Lab 8). Each line names a file or folder of the project folder;
+# "**/" in front of a name means "in any folder".
+
+# Python's cache files: made on this computer, not needed in the image
+**/__pycache__
+
+# Git's history, the virtual environment, and the cache folder of pytest
+.git
+.venv
+.pytest_cache
+
+# Customers' data, prediction logs, MLflow records and trained models
+data
+logs
+mlflow.db
+mlruns
+models

@@ -1,0 +1,82 @@
+# The Deployment of the credit default service on Kubernetes (Lab 12).
+# Lab 13 adds: the rules of a rolling update, the resources of each copy, two health checks
+# (probes), a wait before a copy stops, and the settings from a ConfigMap.
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: credit
+  labels:
+    app: credit
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: credit
+  # A rolling update starts one new Pod at a time (maxSurge: 1), and stops an old Pod only
+  # when a new Pod is ready (maxUnavailable: 0).
+  strategy:
+    type: RollingUpdate
+    rollingUpdate:
+      maxSurge: 1
+      maxUnavailable: 0
+  template:
+    metadata:
+      labels:
+        app: credit
+    spec:
+      containers:
+        - name: service
+          image: ghcr.io/your-user/credit-default-mlops:TAG
+          imagePullPolicy: IfNotPresent
+          ports:
+            - containerPort: 8000
+          env:
+            # Each copy reports its own Pod name in /health and in the logs (Lab 8).
+            - name: INSTANCE_NAME
+              valueFrom:
+                fieldRef:
+                  fieldPath: metadata.name
+          # Each copy is given at least a quarter of a processor (250m) and 256 MiB of memory,
+          # and may use at most one processor and 512 MiB.
+          resources:
+            requests:
+              cpu: 250m
+              memory: 256Mi
+            limits:
+              cpu: "1"
+              memory: 512Mi
+          # Readiness: send requests to this copy only while /health answers.
+          readinessProbe:
+            httpGet:
+              path: /health
+              port: 8000
+            initialDelaySeconds: 5
+            periodSeconds: 5
+            failureThreshold: 3
+          # Liveness: restart the container when /health fails 3 times in a row.
+          livenessProbe:
+            httpGet:
+              path: /health
+              port: 8000
+            initialDelaySeconds: 30
+            periodSeconds: 10
+            failureThreshold: 3
+          # Before a copy is stopped, wait 5 seconds: in this time Kubernetes stops sending it requests.
+          lifecycle:
+            preStop:
+              sleep:
+                seconds: 5
+          volumeMounts:
+            - name: logs
+              mountPath: /app/logs
+            # The file config.yaml of the ConfigMap credit-settings replaces /app/config.yaml of the image.
+            - name: settings
+              mountPath: /app/config.yaml
+              subPath: config.yaml
+      volumes:
+        - name: logs
+          persistentVolumeClaim:
+            claimName: credit-logs
+        - name: settings
+          configMap:
+            name: credit-settings

@@ -1,0 +1,12 @@
+# Storage for the prediction logs (Lab 12): 100 MiB that stay when Pods are replaced.
+# All the copies of the service write into the same files, as with the volume of Lab 9.
+apiVersion: v1
+kind: PersistentVolumeClaim
+metadata:
+  name: credit-logs
+spec:
+  accessModes:
+    - ReadWriteOnce
+  resources:
+    requests:
+      storage: 100Mi

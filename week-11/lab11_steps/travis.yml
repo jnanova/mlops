@@ -1,0 +1,36 @@
+# The pipeline of .github/workflows/ci.yml, written for Travis CI (Lab 11, Part G).
+# Travis CI reads this file when it is saved as ".travis.yml" in the main folder of the repository.
+os: linux
+dist: jammy
+language: python
+python: "3.12"
+services:
+  - docker
+cache: pip
+
+install:
+  - pip install -r requirements-lock.txt
+
+before_script:
+  - URL=https://archive.ics.uci.edu/static/public/350/default+of+credit+card+clients.zip
+  - SUM=30c6be3abd8dcfd3e6096c828bad8c2f011238620f5369220bd60cfc82700933
+  - mkdir -p data/raw
+  - curl -sSfL -o data.zip $URL
+  - python -m zipfile -e data.zip data/raw/
+  - echo "$SUM  data/raw/default of credit card clients.xls" | sha256sum -c
+
+script:
+  - python src/check_training.py
+  - pytest --ignore=tests/test_model.py --ignore=tests/test_export.py
+  - MODEL_VERSION=$(python -c "import json; print(json.load(open('export/model_info.json'))['version'])")
+  - docker build --build-arg GIT_COMMIT=$TRAVIS_COMMIT --build-arg MODEL_VERSION=$MODEL_VERSION -t credit-default-service:ci .
+  - docker run -d --name smoke -p 8000:8000 credit-default-service:ci
+  - |
+    for i in $(seq 1 30); do
+      if curl -s http://127.0.0.1:8000/health; then break; fi
+      sleep 1
+    done
+  - curl -s http://127.0.0.1:8000/health | grep "\"commit\":\"${TRAVIS_COMMIT::7}\""
+  - |
+    curl -s -X POST -H "Content-Type: application/json" -d @examples/customer.json \
+      http://127.0.0.1:8000/predict | grep '"probability_of_default":0.6667'

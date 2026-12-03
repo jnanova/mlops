@@ -1,0 +1,81 @@
+# Continuous integration of the credit default service (Lab 11).
+# GitHub runs this workflow on its own computers after every "git push" to any branch.
+name: CI
+
+on:
+  push:
+  workflow_dispatch:
+
+jobs:
+  # Job 1: install the libraries, get the data, check the training, and run the tests.
+  test:
+    runs-on: ubuntu-24.04
+    steps:
+      - name: Get the code of the commit
+        uses: actions/checkout@v5
+
+      - name: Install Python 3.12
+        uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: requirements-lock.txt
+
+      - name: Install the libraries of the lock file
+        run: pip install -r requirements-lock.txt
+
+      - name: Download the data and check its checksum
+        run: |
+          URL=https://archive.ics.uci.edu/static/public/350/default+of+credit+card+clients.zip
+          SUM=30c6be3abd8dcfd3e6096c828bad8c2f011238620f5369220bd60cfc82700933
+          mkdir -p data/raw
+          curl -sSfL -o data.zip $URL
+          python -m zipfile -e data.zip data/raw/
+          echo "$SUM  data/raw/default of credit card clients.xls" | sha256sum -c
+
+      - name: Training check
+        run: python src/check_training.py
+
+      - name: Tests (without the two test files that need the MLflow records)
+        run: pytest --ignore=tests/test_model.py --ignore=tests/test_export.py
+
+  # Job 2: build the image, test a container of it, and (on main only) push it to the registry of GitHub.
+  image:
+    needs: test
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: read
+      packages: write
+    steps:
+      - name: Get the code of the commit
+        uses: actions/checkout@v5
+
+      - name: Build the image, with the labels of Lab 8
+        run: |
+          IMAGE=ghcr.io/$(echo "$GITHUB_REPOSITORY" | tr '[:upper:]' '[:lower:]')
+          TAG=${GITHUB_SHA::7}
+          MODEL_VERSION=$(python3 -c "import json; print(json.load(open('export/model_info.json'))['version'])")
+          docker build --build-arg GIT_COMMIT=$GITHUB_SHA --build-arg MODEL_VERSION=$MODEL_VERSION -t $IMAGE:$TAG .
+          echo "IMAGE=$IMAGE" >> "$GITHUB_ENV"
+          echo "TAG=$TAG" >> "$GITHUB_ENV"
+
+      - name: Smoke test of a container of the image
+        run: |
+          docker run -d --name smoke -p 8000:8000 $IMAGE:$TAG
+          for i in $(seq 1 30); do
+            if curl -s http://127.0.0.1:8000/health; then break; fi
+            sleep 1
+          done
+          curl -s http://127.0.0.1:8000/health | grep "\"commit\":\"$TAG\""
+          curl -s -X POST -H "Content-Type: application/json" -d @examples/customer.json \
+            http://127.0.0.1:8000/predict | grep '"probability_of_default":0.6667'
+
+      - name: Show the log of the container if a step failed
+        if: failure()
+        run: docker logs smoke
+
+      - name: Push the image to the GitHub Container Registry (branch main only)
+        if: github.ref == 'refs/heads/main'
+        run: |
+          echo "${{ secrets.GITHUB_TOKEN }}" | docker login ghcr.io -u "${{ github.actor }}" --password-stdin
+          docker push $IMAGE:$TAG

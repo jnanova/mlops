@@ -1,0 +1,28 @@
+# india.topo: a made-up backbone joining 16 Indian cities (given). One link a line: CITY CITY COST, where the cost
+# is roughly the one-way delay, in milliseconds, of fibre laid along the road between the two (about 5 us a km,
+# and 1.4 times the straight-line distance). No real network is described here.
+Delhi       Chandigarh   2
+Delhi       Jaipur       2
+Delhi       Lucknow      4
+Delhi       Bhopal       5
+Jaipur      Ahmedabad    5
+Jaipur      Bhopal       4
+Ahmedabad   Mumbai       4
+Ahmedabad   Bhopal       5
+Mumbai      Pune         1
+Mumbai      Nagpur       6
+Pune        Hyderabad    4
+Pune        Bengaluru    6
+Bhopal      Nagpur       3
+Lucknow     Kolkata      7
+Lucknow     Bhopal       5
+Nagpur      Hyderabad    4
+Nagpur      Bhubaneswar  6
+Kolkata     Bhubaneswar  3
+Kolkata     Guwahati     5
+Hyderabad   Bengaluru    4
+Hyderabad   Chennai      5
+Bhubaneswar Hyderabad    8
+Bengaluru   Chennai      3
+Bengaluru   Kochi        4
+Chennai     Kochi        5

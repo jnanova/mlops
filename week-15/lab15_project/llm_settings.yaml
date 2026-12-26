@@ -1,0 +1,22 @@
+# Settings of the officer's note (Lab 15): the model that writes the note, the prompt, the limits, the prices
+# and the budget. Every call and every evaluation records which model and which prompt it used.
+
+model: standin-1.0                      # an exact version of the model, never a name that moves ("standin-latest")
+prompt: prompts/officer_note_v2.yaml    # the prompt in use; a new prompt is a release: evaluate it first
+temperature: 0                          # 0: always the most likely words, so the same prompt gives the same note
+max_output_tokens: 200                  # the longest note that the model may write
+
+guardrails:
+  max_message_characters: 500           # a longer message of the customer is cut before it is sent
+
+# Example prices in US dollars per million tokens (real prices differ from model to model and change often).
+prices:
+  input: 0.40
+  output: 1.60
+notes_per_month: 20000                  # the expected number of notes in a month, for the cost report
+monthly_budget_usd: 20.00
+
+call_log: logs/llm_calls.jsonl          # one line for each call of the model
+
+# Only for a real model behind an HTTP API (Exercise 15.4): the address of its chat completions API.
+api_url: http://127.0.0.1:11434/v1/chat/completions

@@ -1,0 +1,12194 @@
+{
+ "ca:cervesa-ipa": {
+  "name": {
+   "en": "India Pale Ale (IPA)"
+  },
+  "parents": [
+   "en:pale-ales"
+  ]
+ },
+ "en:30-40-fat-unsalted-vegetable-fat-high-in-omega-3": {
+  "name": {
+   "en": "30-40% fat unsalted vegetable fat high in omega 3"
+  },
+  "parents": [
+   "en:light-unsalted-margarines",
+   "en:margarines-high-in-omega-3"
+  ]
+ },
+ "en:abbaye-cheeses": {
+  "name": {
+   "en": "Abbaye cheeses"
+  },
+  "parents": [
+   "en:cheeses"
+  ]
+ },
+ "en:abbey-ales": {
+  "name": {
+   "en": "Abbey ales"
+  },
+  "parents": [
+   "en:ales"
+  ]
+ },
+ "en:acar": {
+  "name": {
+   "en": "Acar"
+  },
+  "parents": [
+   "en:mixed-vegetable-pickles"
+  ]
+ },
+ "en:alcoholic-beverages": {
+  "name": {
+   "en": "Alcoholic beverages"
+  },
+  "parents": [
+   "en:beverages"
+  ]
+ },
+ "en:ales": {
+  "name": {
+   "en": "Ales"
+  },
+  "parents": [
+   "en:beers"
+  ]
+ },
+ "en:almond-based-drinks": {
+  "name": {
+   "en": "Almond-based drinks"
+  },
+  "parents": [
+   "en:nut-based-drinks"
+  ]
+ },
+ "en:almond-butters": {
+  "name": {
+   "en": "Almond butters"
+  },
+  "parents": [
+   "en:nut-butters"
+  ]
+ },
+ "en:almond-cookies": {
+  "name": {
+   "en": "Almond cookies"
+  },
+  "parents": [
+   "en:biscuits"
+  ]
+ },
+ "en:almond-oils": {
+  "name": {
+   "en": "Almond oils"
+  },
+  "parents": [
+   "en:nut-oils"
+  ]
+ },
+ "en:almonds": {
+  "name": {
+   "en": "Almonds"
+  },
+  "parents": [
+   "en:nuts"
+  ]
+ },
+ "en:aloe-vera-drinks": {
+  "name": {
+   "en": "Aloe Vera drinks"
+  },
+  "parents": [
+   "en:fruit-based-beverages"
+  ]
+ },
+ "en:amber-beers": {
+  "name": {
+   "en": "Amber beers"
+  },
+  "parents": [
+   "en:beers"
+  ]
+ },
+ "en:amber-maple-syrups": {
+  "name": {
+   "en": "Amber maple syrups"
+  },
+  "parents": [
+   "en:maple-syrups"
+  ]
+ },
+ "en:amchoor": {
+  "name": {
+   "en": "Amchoor"
+  },
+  "parents": [
+   "en:spices"
+  ]
+ },
+ "en:animal-fats": {
+  "name": {
+   "en": "Animal fats"
+  },
+  "parents": [
+   "en:fats"
+  ]
+ },
+ "en:anticaking-agents": {
+  "name": {
+   "en": "Anticaking agents"
+  },
+  "parents": [
+   "en:food-additives"
+  ]
+ },
+ "en:appetizers": {
+  "name": {
+   "en": "Appetizers"
+  },
+  "parents": [
+   "en:salty-snacks"
+  ]
+ },
+ "en:apple-cakes": {
+  "name": {
+   "en": "Apple Cakes"
+  },
+  "parents": [
+   "en:cakes"
+  ]
+ },
+ "en:apple-juices": {
+  "name": {
+   "en": "Apple juices"
+  },
+  "parents": [
+   "en:fruit-juices",
+   "en:unsweetened-beverages"
+  ]
+ },
+ "en:apple-juices-from-concentrate": {
+  "name": {
+   "en": "Apple juices from concentrate"
+  },
+  "parents": [
+   "en:apple-juices",
+   "en:fruit-juices-from-concentrate"
+  ]
+ },
+ "en:apple-soft-drinks": {
+  "name": {
+   "en": "Apple soft drinks"
+  },
+  "parents": [
+   "en:fruit-sodas"
+  ]
+ },
+ "en:apples": {
+  "name": {
+   "en": "Apples",
+   "hi": "सेब"
+  },
+  "parents": [
+   "en:fruits"
+  ]
+ },
+ "en:apricots": {
+  "name": {
+   "en": "Apricots"
+  },
+  "parents": [
+   "en:fruits"
+  ]
+ },
+ "en:arabica-coffees": {
+  "name": {
+   "en": "Arabica coffees"
+  },
+  "parents": [
+   "en:coffees"
+  ]
+ },
+ "en:arabica-ground-coffees": {
+  "name": {
+   "en": "Arabica ground coffees"
+  },
+  "parents": [
+   "en:arabica-coffees",
+   "en:ground-coffees"
+  ]
+ },
+ "en:aromatic-plants": {
+  "name": {
+   "en": "Aromatic plants"
+  },
+  "parents": [
+   "en:culinary-plants"
+  ]
+ },
+ "en:aromatic-rices": {
+  "name": {
+   "en": "Aromatic rices"
+  },
+  "parents": [
+   "en:rices"
+  ]
+ },
+ "en:aromatised-instant-coffees": {
+  "name": {
+   "en": "Aromatised instant coffees"
+  },
+  "parents": [
+   "en:instant-coffees"
+  ]
+ },
+ "en:arrabbiata-sauces": {
+  "name": {
+   "en": "Arrabbiata sauces"
+  },
+  "parents": [
+   "en:pasta-sauces",
+   "en:tomato-sauces"
+  ]
+ },
+ "en:artificial-sugar-substitutes": {
+  "name": {
+   "en": "Artificial sugar substitutes"
+  },
+  "parents": [
+   "en:sugar-substitutes"
+  ]
+ },
+ "en:artificially-sweetened-beverages": {
+  "name": {
+   "en": "Artificially sweetened beverages"
+  },
+  "parents": [
+   "en:beverages"
+  ]
+ },
+ "en:artisan-cheeses": {
+  "name": {
+   "en": "Artisan cheeses"
+  },
+  "parents": [
+   "en:artisan-products",
+   "en:cheeses"
+  ]
+ },
+ "en:artisan-products": {
+  "name": {
+   "en": "Artisan products"
+  }
+ },
+ "en:artisanal-spirits": {
+  "name": {
+   "en": "Artisanal spirits"
+  },
+  "parents": [
+   "en:alcoholic-beverages",
+   "en:artisan-products"
+  ]
+ },
+ "en:asafoetida": {
+  "name": {
+   "en": "asafoetida",
+   "hi": "हींग"
+  },
+  "parents": [
+   "en:spices"
+  ]
+ },
+ "en:assorted-chocolate-candies": {
+  "name": {
+   "en": "Assorted chocolate candies"
+  },
+  "parents": [
+   "en:bonbons"
+  ]
+ },
+ "en:assorted-chocolates": {
+  "name": {
+   "en": "Assorted chocolates"
+  },
+  "parents": [
+   "en:chocolates"
+  ]
+ },
+ "en:ayurvedic-supplements": {
+  "name": {
+   "en": "Ayurvedic supplements"
+  },
+  "parents": [
+   "en:dietary-supplements"
+  ]
+ },
+ "en:baby-drinks": {
+  "name": {
+   "en": "Baby drinks"
+  },
+  "parents": [
+   "en:snacks-and-desserts-for-babies"
+  ]
+ },
+ "en:baby-follow-on-milk-from-5-months": {
+  "name": {
+   "en": "Baby follow-on milk from 5 months"
+  },
+  "parents": [
+   "en:baby-milks"
+  ]
+ },
+ "en:baby-food-jar-with-vegetables-and-starch-from-4-6-months": {
+  "name": {
+   "en": "Baby food jar with vegetables and starch from 4-6 months"
+  },
+  "parents": [
+   "en:from-4-months",
+   "en:main-meals-for-babies"
+  ]
+ },
+ "en:baby-foods": {
+  "name": {
+   "en": "Baby foods"
+  }
+ },
+ "en:baby-fruit-desserts": {
+  "name": {
+   "en": "Baby fruit desserts"
+  },
+  "parents": [
+   "en:fruits-desserts",
+   "en:snacks-and-desserts-for-babies"
+  ]
+ },
+ "en:baby-infant-foods-beverages-variety-packs": {
+  "name": {
+   "en": "Baby/Infant Foods/Beverages Variety Packs"
+  },
+  "parents": [
+   "en:baby-drinks",
+   "en:baby-foods",
+   "en:variety-packs"
+  ]
+ },
+ "en:baby-milks": {
+  "name": {
+   "en": "Baby milks"
+  },
+  "parents": [
+   "en:baby-foods"
+  ]
+ },
+ "en:baby-milks-in-powder": {
+  "name": {
+   "en": "Baby milks in powder"
+  },
+  "parents": [
+   "en:dried-products",
+   "en:infant-formulas"
+  ]
+ },
+ "en:baguette-sandwiches": {
+  "name": {
+   "en": "Baguette sandwiches"
+  },
+  "parents": [
+   "en:sandwiches"
+  ]
+ },
+ "en:baguettes": {
+  "name": {
+   "en": "Baguettes"
+  },
+  "parents": [
+   "en:bread-loaves"
+  ]
+ },
+ "en:baked-beans-in-tomato-sauce": {
+  "name": {
+   "en": "Baked beans in tomato sauce"
+  },
+  "parents": [
+   "en:prepared-vegetables"
+  ]
+ },
+ "en:baker-s-yeast": {
+  "name": {
+   "en": "baker's yeast"
+  },
+  "parents": [
+   "en:food-additives"
+  ]
+ },
+ "en:bakery-croissants": {
+  "name": {
+   "en": "Bakery Croissants"
+  },
+  "parents": [
+   "en:puff-pastry-croissants"
+  ]
+ },
+ "en:bakery-products": {
+  "name": {
+   "en": "Bakery products"
+  },
+  "parents": [
+   "en:cereals-and-potatoes"
+  ]
+ },
+ "en:baking-mixes": {
+  "name": {
+   "en": "Baking Mixes"
+  },
+  "parents": [
+   "en:cooking-helpers"
+  ]
+ },
+ "en:baking-powder-or-raising-agent": {
+  "name": {
+   "en": "Baking powder or raising agent"
+  },
+  "parents": [
+   "en:food-additives"
+  ]
+ },
+ "en:baking-powders": {
+  "name": {
+   "en": "Baking powders"
+  },
+  "parents": [
+   "en:baking-powder-or-raising-agent"
+  ]
+ },
+ "en:balls-from-soy-and-or-wheat-proteins": {
+  "name": {
+   "en": "Balls from soy and or wheat proteins"
+  },
+  "parents": [
+   "en:meat-analogues-from-soy-or-wheat-proteins",
+   "en:vegetarian-balls"
+  ]
+ },
+ "en:banana-bread-mixes": {
+  "name": {
+   "en": "Banana bread mixes"
+  },
+  "parents": [
+   "en:cake-mixes"
+  ]
+ },
+ "en:banana-breads": {
+  "name": {
+   "en": "Banana breads"
+  },
+  "parents": [
+   "en:cakes"
+  ]
+ },
+ "en:banana-crisps": {
+  "name": {
+   "en": "Banana crisps"
+  },
+  "parents": [
+   "en:crisps"
+  ]
+ },
+ "en:bananas": {
+  "name": {
+   "en": "Bananas"
+  },
+  "parents": [
+   "en:tropical-fruits"
+  ]
+ },
+ "en:barbecue-crisps": {
+  "name": {
+   "en": "Barbecue crisps"
+  },
+  "parents": [
+   "en:flavoured-potato-crisps"
+  ]
+ },
+ "en:barbecue-sauces": {
+  "name": {
+   "en": "Barbecue sauces"
+  },
+  "parents": [
+   "en:sauces"
+  ]
+ },
+ "en:barley": {
+  "name": {
+   "en": "Barley"
+  },
+  "parents": [
+   "en:cereal-grains"
+  ]
+ },
+ "en:barley-flakes": {
+  "name": {
+   "en": "Barley flakes"
+  },
+  "parents": [
+   "en:cereal-flakes",
+   "en:rolled-flakes"
+  ]
+ },
+ "en:barley-flours": {
+  "name": {
+   "en": "Barley flours"
+  },
+  "parents": [
+   "en:cereal-flours"
+  ]
+ },
+ "en:barley-malt-flours": {
+  "name": {
+   "en": "Barley malt flours"
+  },
+  "parents": [
+   "en:barley-flours",
+   "en:malt-flours"
+  ]
+ },
+ "en:bars": {
+  "name": {
+   "en": "Bars"
+  },
+  "parents": [
+   "en:sweet-snacks"
+  ]
+ },
+ "en:base-formulation-for-chocolate-mousse": {
+  "name": {
+   "en": "Base formulation for chocolate mousse"
+  },
+  "parents": [
+   "en:dessert-mixes"
+  ]
+ },
+ "en:basil-seeds-drinks": {
+  "name": {
+   "en": "Basil seeds drinks"
+  },
+  "parents": [
+   "en:beverages"
+  ]
+ },
+ "en:basils": {
+  "name": {
+   "en": "Basils"
+  },
+  "parents": [
+   "en:herbs"
+  ]
+ },
+ "en:basmati-rices": {
+  "name": {
+   "en": "Basmati rices"
+  },
+  "parents": [
+   "en:aromatic-rices",
+   "en:indica-rices",
+   "en:long-grain-rices"
+  ]
+ },
+ "en:basque-style-sauces": {
+  "name": {
+   "en": "Basque-style sauces"
+  },
+  "parents": [
+   "en:tomato-sauces"
+  ]
+ },
+ "en:bay-laurel": {
+  "name": {
+   "en": "Bay laurel"
+  },
+  "parents": [
+   "en:aromatic-plants"
+  ]
+ },
+ "en:bee-products": {
+  "name": {
+   "en": "Bee products"
+  }
+ },
+ "en:beers": {
+  "name": {
+   "en": "Beers",
+   "hi": "बियर"
+  },
+  "parents": [
+   "en:alcoholic-beverages"
+  ]
+ },
+ "en:beetroot": {
+  "name": {
+   "en": "Beetroot"
+  },
+  "parents": [
+   "en:vegetables"
+  ]
+ },
+ "en:belgian-cheeses": {
+  "name": {
+   "en": "Belgian cheeses"
+  },
+  "parents": [
+   "en:cheeses"
+  ]
+ },
+ "en:berries": {
+  "name": {
+   "en": "Berries"
+  },
+  "parents": [
+   "en:fruits"
+  ]
+ },
+ "en:berry-jams": {
+  "name": {
+   "en": "Berry jams"
+  },
+  "parents": [
+   "en:fruit-jams"
+  ]
+ },
+ "en:beverage-preparations": {
+  "name": {
+   "en": "Beverage preparations"
+  },
+  "parents": [
+   "en:beverages-and-beverages-preparations"
+  ]
+ },
+ "en:beverage-variety-packs": {
+  "name": {
+   "en": "Beverage variety packs"
+  },
+  "parents": [
+   "en:beverages",
+   "en:variety-packs"
+  ]
+ },
+ "en:beverages": {
+  "name": {
+   "en": "Beverages"
+  },
+  "parents": [
+   "en:beverages-and-beverages-preparations"
+  ]
+ },
+ "en:beverages-and-beverages-preparations": {
+  "name": {
+   "en": "Beverages and beverages preparations"
+  }
+ },
+ "en:beverages-from-desugared-fruit-juices": {
+  "name": {
+   "en": "Beverages from desugared fruit juices"
+  },
+  "parents": [
+   "en:fruit-based-beverages"
+  ]
+ },
+ "en:beverages-with-cranberry": {
+  "name": {
+   "en": "Beverages with cranberry"
+  },
+  "parents": [
+   "en:fruit-based-beverages"
+  ]
+ },
+ "en:beverages-with-orange": {
+  "name": {
+   "en": "Beverages with orange"
+  },
+  "parents": [
+   "en:fruit-based-beverages"
+  ]
+ },
+ "en:bicarbonates-of-soda": {
+  "name": {
+   "en": "Bicarbonates of soda"
+  },
+  "parents": [
+   "en:anticaking-agents"
+  ]
+ },
+ "en:bircher-style-mueslis": {
+  "name": {
+   "en": "Bircher-style mueslis"
+  },
+  "parents": [
+   "en:mueslis"
+  ]
+ },
+ "en:biscuit-cookie-snack-w-chocolate-filling": {
+  "name": {
+   "en": "Biscuit (cookie) snack w chocolate filling"
+  },
+  "parents": [
+   "en:biscuits"
+  ]
+ },
+ "en:biscuit-cookie-vitamins-and-chemical-elements-content-guaranteed": {
+  "name": {
+   "en": "Biscuit (cookie) vitamins and chemical elements content guaranteed"
+  },
+  "parents": [
+   "en:biscuits"
+  ]
+ },
+ "en:biscuit-cookie-vitamins-content-guaranteed": {
+  "name": {
+   "en": "Biscuit (cookie) vitamins content guaranteed"
+  },
+  "parents": [
+   "en:biscuits"
+  ]
+ },
+ "en:biscuit-filled-with-fruit-paste": {
+  "name": {
+   "en": "Biscuit filled with fruit paste"
+  },
+  "parents": [
+   "en:filled-biscuits"
+  ]
+ },
+ "en:biscuit-mixes": {
+  "name": {
+   "en": "Biscuit mixes"
+  },
+  "parents": [
+   "en:baking-mixes",
+   "en:dessert-mixes",
+   "en:pastry-helpers"
+  ]
+ },
+ "en:biscuit-with-a-chocolate-bar-covering": {
+  "name": {
+   "en": "Biscuit with a chocolate bar covering"
+  },
+  "parents": [
+   "en:chocolate-biscuits"
+  ]
+ },
+ "en:biscuit-with-milk": {
+  "name": {
+   "en": "Biscuit with milk"
+  },
+  "parents": [
+   "en:biscuits"
+  ]
+ },
+ "en:biscuit-with-reduced-sugar": {
+  "name": {
+   "en": "Biscuit with reduced sugar"
+  },
+  "parents": [
+   "en:dry-biscuits"
+  ]
+ },
+ "en:biscuits": {
+  "name": {
+   "en": "Biscuits"
+  },
+  "parents": [
+   "en:biscuits-and-cakes",
+   "en:biscuits-and-crackers"
+  ]
+ },
+ "en:biscuits-and-cakes": {
+  "name": {
+   "en": "Biscuits and cakes"
+  },
+  "parents": [
+   "en:sweet-snacks"
+  ]
+ },
+ "en:biscuits-and-crackers": {
+  "name": {
+   "en": "Biscuits and crackers"
+  }
+ },
+ "en:biscuits-cookies-shelf-stable": {
+  "name": {
+   "en": "Biscuits/Cookies (Shelf Stable)"
+  },
+  "parents": [
+   "en:biscuits"
+  ]
+ },
+ "en:biscuits-or-cookies-perishable": {
+  "name": {
+   "en": "Biscuits or Cookies (Perishable)"
+  },
+  "parents": [
+   "en:biscuits-or-cookies-variety-packs"
+  ]
+ },
+ "en:biscuits-or-cookies-variety-packs": {
+  "name": {
+   "en": "Biscuits or cookies variety packs"
+  },
+  "parents": [
+   "en:biscuits",
+   "en:variety-packs"
+  ]
+ },
+ "en:biscuits-with-nuts": {
+  "name": {
+   "en": "Biscuits with nuts"
+  },
+  "parents": [
+   "en:filled-biscuits"
+  ]
+ },
+ "en:black-cardamom": {
+  "name": {
+   "en": "Black cardamom"
+  },
+  "parents": [
+   "en:cardamom"
+  ]
+ },
+ "en:black-eyed-peas": {
+  "name": {
+   "en": "Black-eyed peas"
+  },
+  "parents": [
+   "en:pulses"
+  ]
+ },
+ "en:black-grams": {
+  "name": {
+   "en": "Black grams"
+  },
+  "parents": [
+   "en:pulses"
+  ]
+ },
+ "en:black-olives": {
+  "name": {
+   "en": "Black olives"
+  },
+  "parents": [
+   "en:olives"
+  ]
+ },
+ "en:black-peppercorns": {
+  "name": {
+   "en": "Black peppercorns"
+  },
+  "parents": [
+   "en:black-peppers",
+   "en:peppercorns"
+  ]
+ },
+ "en:black-peppers": {
+  "name": {
+   "en": "Black peppers"
+  },
+  "parents": [
+   "en:peppers"
+  ]
+ },
+ "en:black-sesame": {
+  "name": {
+   "en": "Black Sesame"
+  },
+  "parents": [
+   "en:sesame"
+  ]
+ },
+ "en:black-teas": {
+  "name": {
+   "en": "Black teas"
+  },
+  "parents": [
+   "en:teas"
+  ]
+ },
+ "en:blonde-ales": {
+  "name": {
+   "en": "Blonde ales"
+  },
+  "parents": [
+   "en:ales"
+  ]
+ },
+ "en:blood-sausage-terrines": {
+  "name": {
+   "en": "Blood sausage terrines"
+  },
+  "parents": [
+   "en:prepared-meats",
+   "en:terrines"
+  ]
+ },
+ "en:blueberries": {
+  "name": {
+   "en": "Blueberries"
+  },
+  "parents": [
+   "en:berries"
+  ]
+ },
+ "en:bodybuilding-supplements": {
+  "name": {
+   "en": "Bodybuilding supplements"
+  },
+  "parents": [
+   "en:dietary-supplements"
+  ]
+ },
+ "en:bonbons": {
+  "name": {
+   "en": "Bonbons"
+  },
+  "parents": [
+   "en:chocolate-candies"
+  ]
+ },
+ "en:books": {
+  "name": {
+   "en": "books"
+  },
+  "parents": [
+   "en:open-products-facts"
+  ]
+ },
+ "en:bran": {
+  "name": {
+   "en": "Bran"
+  },
+  "parents": [
+   "en:plant-based-foods"
+  ]
+ },
+ "en:bran-bread": {
+  "name": {
+   "en": "Bran bread"
+  },
+  "parents": [
+   "en:breads"
+  ]
+ },
+ "en:bran-sliced-breads": {
+  "name": {
+   "en": "Bran sliced breads"
+  },
+  "parents": [
+   "en:sliced-breads"
+  ]
+ },
+ "en:brazilian-coffees": {
+  "name": {
+   "en": "Brazilian coffees"
+  },
+  "parents": [
+   "en:coffees"
+  ]
+ },
+ "en:bread-coverings": {
+  "name": {
+   "en": "Bread coverings"
+  }
+ },
+ "en:bread-crumbs": {
+  "name": {
+   "en": "Bread crumbs"
+  },
+  "parents": [
+   "en:breads"
+  ]
+ },
+ "en:bread-flours": {
+  "name": {
+   "en": "Bread flours"
+  },
+  "parents": [
+   "en:flours"
+  ]
+ },
+ "en:bread-loaves": {
+  "name": {
+   "en": "Bread loaves"
+  },
+  "parents": [
+   "en:breads"
+  ]
+ },
+ "en:bread-pretzels": {
+  "name": {
+   "en": "Bread Pretzels"
+  },
+  "parents": [
+   "en:special-breads"
+  ]
+ },
+ "en:bread-rolls": {
+  "name": {
+   "en": "Bread rolls"
+  },
+  "parents": [
+   "en:breads"
+  ]
+ },
+ "en:breaded-chicken": {
+  "name": {
+   "en": "Breaded chicken"
+  },
+  "parents": [
+   "en:breaded-products",
+   "en:chicken-preparations"
+  ]
+ },
+ "en:breaded-meat-cutlets": {
+  "name": {
+   "en": "Breaded meat cutlets"
+  },
+  "parents": [
+   "en:breaded-products",
+   "en:meat-preparations"
+  ]
+ },
+ "en:breaded-products": {
+  "name": {
+   "en": "Breaded products"
+  }
+ },
+ "en:breaded-turkey": {
+  "name": {
+   "en": "Breaded turkey"
+  },
+  "parents": [
+   "en:breaded-products",
+   "en:turkey-preparations"
+  ]
+ },
+ "en:breaded-turkey-cutlets": {
+  "name": {
+   "en": "Breaded turkey cutlets"
+  },
+  "parents": [
+   "en:breaded-meat-cutlets",
+   "en:breaded-turkey"
+  ]
+ },
+ "en:breads": {
+  "name": {
+   "en": "Breads"
+  },
+  "parents": [
+   "en:cereals-and-their-products"
+  ]
+ },
+ "en:breads-with-nuts": {
+  "name": {
+   "en": "Breads with nuts"
+  },
+  "parents": [
+   "en:breads"
+  ]
+ },
+ "en:breads-with-t80-to-t110-flour": {
+  "name": {
+   "en": "Breads with T80 to T110 flour"
+  },
+  "parents": [
+   "en:breads"
+  ]
+ },
+ "en:breakfast-biscuit": {
+  "name": {
+   "en": "Breakfast biscuit"
+  },
+  "parents": [
+   "en:breakfasts",
+   "en:dry-biscuits"
+  ]
+ },
+ "en:breakfast-biscuit-with-chocolate": {
+  "name": {
+   "en": "Breakfast biscuit with chocolate"
+  },
+  "parents": [
+   "en:breakfast-biscuit"
+  ]
+ },
+ "en:breakfast-cereals": {
+  "name": {
+   "en": "Breakfast cereals"
+  },
+  "parents": [
+   "en:breakfasts",
+   "en:cereals-and-their-products"
+  ]
+ },
+ "en:breakfast-cereals-diet-with-dried-fruits-fortified-with-vitamins-and-chemical-elements": {
+  "name": {
+   "en": "Breakfast cereals diet with dried fruits fortified with vitamins and chemical elements"
+  },
+  "parents": [
+   "en:diet-breakfast-cereals-fortified-with-vitamins-and-chemical-elements",
+   "en:diet-breakfast-cereals-with-fruits"
+  ]
+ },
+ "en:breakfast-cereals-filled-with-chocolate": {
+  "name": {
+   "en": "Breakfast cereals filled with chocolate"
+  },
+  "parents": [
+   "en:filled-cereals"
+  ]
+ },
+ "en:breakfast-cereals-filled-with-something-other-than-chocolate-fortified-with-vitamins-and-chemical-elements": {
+  "name": {
+   "en": "Breakfast cereals filled with something other than chocolate fortified with vitamins and chemical elements"
+  },
+  "parents": [
+   "en:breakfast-cereals-fortified-with-vitamins-and-chemical-elements",
+   "en:filled-cereals"
+  ]
+ },
+ "en:breakfast-cereals-fortified-with-vitamins-and-chemical-elements": {
+  "name": {
+   "en": "Breakfast cereals fortified with vitamins and chemical elements"
+  },
+  "parents": [
+   "en:breakfast-cereals"
+  ]
+ },
+ "en:breakfast-chocolate-cereals-with-wheat-grain-flakes-not-fortified-with-vitamins-and-chemical-elements": {
+  "name": {
+   "en": "Breakfast chocolate cereals with wheat grain flakes not fortified with vitamins and chemical elements"
+  },
+  "parents": [
+   "en:chocolate-wheat-shells"
+  ]
+ },
+ "en:breakfasts": {
+  "name": {
+   "en": "Breakfasts"
+  }
+ },
+ "en:brewed-green-or-white-teas": {
+  "name": {
+   "en": "Brewed green or white teas"
+  },
+  "parents": [
+   "en:tea-based-beverages"
+  ]
+ },
+ "en:brewed-green-tea-without-sugar": {
+  "name": {
+   "en": "Brewed green tea without sugar"
+  },
+  "parents": [
+   "en:brewed-green-or-white-teas",
+   "en:green-teas"
+  ]
+ },
+ "en:brioche-filled-with-chocolate-drops": {
+  "name": {
+   "en": "Brioche filled with chocolate drops"
+  },
+  "parents": [
+   "en:brioches"
+  ]
+ },
+ "en:brioches": {
+  "name": {
+   "en": "Brioches"
+  },
+  "parents": [
+   "en:viennoiseries"
+  ]
+ },
+ "en:brittany-beers": {
+  "name": {
+   "en": "Brittany Beers"
+  },
+  "parents": [
+   "en:french-beers"
+  ]
+ },
+ "en:broad-beans": {
+  "name": {
+   "en": "Broad beans"
+  },
+  "parents": [
+   "en:vegetables"
+  ]
+ },
+ "en:brown-basmati-rices": {
+  "name": {
+   "en": "Brown Basmati rices"
+  },
+  "parents": [
+   "en:basmati-rices",
+   "en:brown-rices"
+  ]
+ },
+ "en:brown-flax-seeds": {
+  "name": {
+   "en": "Brown flax seeds"
+  },
+  "parents": [
+   "en:flax-seeds"
+  ]
+ },
+ "en:brown-rices": {
+  "name": {
+   "en": "Brown rices"
+  },
+  "parents": [
+   "en:rices"
+  ]
+ },
+ "en:brown-sugars": {
+  "name": {
+   "en": "Brown sugars"
+  },
+  "parents": [
+   "en:sugars"
+  ]
+ },
+ "en:brownies": {
+  "name": {
+   "en": "Brownies"
+  },
+  "parents": [
+   "en:chocolate-cakes"
+  ]
+ },
+ "en:buffalo-milks": {
+  "name": {
+   "en": "Buffalo milks"
+  },
+  "parents": [
+   "en:milks"
+  ]
+ },
+ "en:burger-sauces": {
+  "name": {
+   "en": "Burger sauces"
+  },
+  "parents": [
+   "en:sauces"
+  ]
+ },
+ "en:butter-beans": {
+  "name": {
+   "en": "Butter beans"
+  },
+  "parents": [
+   "en:legumes",
+   "en:vegetables"
+  ]
+ },
+ "en:butter-fat": {
+  "name": {
+   "en": "Butter fat"
+  },
+  "parents": [
+   "en:animal-fats"
+  ]
+ },
+ "en:butter-oil-or-concentrated-butter": {
+  "name": {
+   "en": "Butter oil or concentrated butter"
+  },
+  "parents": [
+   "en:fats"
+  ]
+ },
+ "en:buttermilks": {
+  "name": {
+   "en": "Buttermilks"
+  },
+  "parents": [
+   "en:soured-milks"
+  ]
+ },
+ "en:butters": {
+  "name": {
+   "en": "Butters"
+  },
+  "parents": [
+   "en:animal-fats",
+   "en:dairy-spreads",
+   "en:milkfat"
+  ]
+ },
+ "en:cabbages": {
+  "name": {
+   "en": "Cabbages"
+  },
+  "parents": [
+   "en:leaf-vegetables"
+  ]
+ },
+ "en:caffeinated-colas": {
+  "name": {
+   "en": "Caffeinated colas"
+  },
+  "parents": [
+   "en:colas"
+  ]
+ },
+ "en:cake-mixes": {
+  "name": {
+   "en": "Cake mixes"
+  },
+  "parents": [
+   "en:baking-mixes",
+   "en:dessert-mixes",
+   "en:pastry-helpers"
+  ]
+ },
+ "en:cakes": {
+  "name": {
+   "en": "Cakes",
+   "hi": "केक"
+  },
+  "parents": [
+   "en:biscuits-and-cakes"
+  ]
+ },
+ "en:calcium-supplements": {
+  "name": {
+   "en": "Calcium supplements"
+  },
+  "parents": [
+   "en:mineral-supplements"
+  ]
+ },
+ "en:camomile-teas": {
+  "name": {
+   "en": "Camomile teas"
+  },
+  "parents": [
+   "en:herbal-teas"
+  ]
+ },
+ "en:candied-fruits": {
+  "name": {
+   "en": "Candied fruits"
+  },
+  "parents": [
+   "en:confectioneries",
+   "en:fruit-based-foods"
+  ]
+ },
+ "en:candies": {
+  "name": {
+   "en": "Candies"
+  },
+  "parents": [
+   "en:confectioneries"
+  ]
+ },
+ "en:candy-chocolate-bars": {
+  "name": {
+   "en": "Candy chocolate bars"
+  },
+  "parents": [
+   "en:bars",
+   "en:chocolate-candies"
+  ]
+ },
+ "en:candy-chocolate-bars-filled-with-biscuit": {
+  "name": {
+   "en": "Candy chocolate bars filled with biscuit"
+  },
+  "parents": [
+   "en:candy-chocolate-bars"
+  ]
+ },
+ "en:candy-chocolate-bars-filled-with-biscuit-and-caramel": {
+  "name": {
+   "en": "Candy chocolate bars filled with biscuit and caramel"
+  },
+  "parents": [
+   "en:candy-chocolate-bars-filled-with-biscuit"
+  ]
+ },
+ "en:candy-chocolate-bars-filled-with-caramel": {
+  "name": {
+   "en": "Candy chocolate bars filled with caramel"
+  },
+  "parents": [
+   "en:candy-chocolate-bars"
+  ]
+ },
+ "en:candy-chocolate-bars-filled-with-caramel-and-peanuts": {
+  "name": {
+   "en": "Candy chocolate bars filled with caramel and peanuts"
+  },
+  "parents": [
+   "en:candy-chocolate-bars"
+  ]
+ },
+ "en:candy-chocolate-bars-filled-with-milk-and-cereals": {
+  "name": {
+   "en": "Candy chocolate bars filled with milk and cereals"
+  },
+  "parents": [
+   "en:candy-chocolate-bars"
+  ]
+ },
+ "en:candy-chocolate-bars-filled-with-wafer": {
+  "name": {
+   "en": "Candy chocolate bars filled with wafer"
+  },
+  "parents": [
+   "en:candy-chocolate-bars-filled-with-biscuit"
+  ]
+ },
+ "en:cane-sugars": {
+  "name": {
+   "en": "Cane sugars"
+  },
+  "parents": [
+   "en:sugars"
+  ]
+ },
+ "en:canned-fishes": {
+  "name": {
+   "en": "Canned fishes"
+  },
+  "parents": [
+   "en:canned-seafood",
+   "en:fishes"
+  ]
+ },
+ "en:canned-foods": {
+  "name": {
+   "en": "Canned foods"
+  }
+ },
+ "en:canned-fruits": {
+  "name": {
+   "en": "Canned fruits"
+  },
+  "parents": [
+   "en:canned-plant-based-foods",
+   "en:fruit-based-foods"
+  ]
+ },
+ "en:canned-fruits-in-juice": {
+  "name": {
+   "en": "Canned fruits in juice"
+  },
+  "parents": [
+   "en:canned-fruits"
+  ]
+ },
+ "en:canned-meals": {
+  "name": {
+   "en": "Canned meals"
+  },
+  "parents": [
+   "en:canned-foods",
+   "en:meals"
+  ]
+ },
+ "en:canned-pineapples": {
+  "name": {
+   "en": "Canned pineapples"
+  },
+  "parents": [
+   "en:canned-fruits",
+   "en:pineapples"
+  ]
+ },
+ "en:canned-pineapples-in-syrup": {
+  "name": {
+   "en": "Canned pineapples in syrup"
+  },
+  "parents": [
+   "en:canned-pineapples",
+   "en:fruits-in-syrup"
+  ]
+ },
+ "en:canned-plant-based-foods": {
+  "name": {
+   "en": "Canned plant-based foods"
+  },
+  "parents": [
+   "en:canned-foods",
+   "en:plant-based-foods"
+  ]
+ },
+ "en:canned-salmons": {
+  "name": {
+   "en": "Canned salmons"
+  },
+  "parents": [
+   "en:canned-fishes",
+   "en:salmons"
+  ]
+ },
+ "en:canned-seafood": {
+  "name": {
+   "en": "Canned seafood"
+  },
+  "parents": [
+   "en:canned-foods",
+   "en:seafood"
+  ]
+ },
+ "en:canned-tunas": {
+  "name": {
+   "en": "Canned tunas"
+  },
+  "parents": [
+   "en:canned-fishes",
+   "en:tunas"
+  ]
+ },
+ "en:canned-vegetables": {
+  "name": {
+   "en": "Canned vegetables"
+  },
+  "parents": [
+   "en:canned-plant-based-foods",
+   "en:processed-vegetables"
+  ]
+ },
+ "en:cantucci": {
+  "name": {
+   "en": "Cantucci"
+  },
+  "parents": [
+   "en:dry-biscuits"
+  ]
+ },
+ "en:capsules": {
+  "name": {
+   "en": "Capsules"
+  },
+  "parents": [
+   "en:beverage-preparations"
+  ]
+ },
+ "en:caramel-stuffed-wafers": {
+  "name": {
+   "en": "Caramel stuffed wafers"
+  },
+  "parents": [
+   "en:stuffed-wafers"
+  ]
+ },
+ "en:caramelized-nuts": {
+  "name": {
+   "en": "Caramelized nuts"
+  },
+  "parents": [
+   "en:nut-confectioneries"
+  ]
+ },
+ "en:caramelized-peanuts": {
+  "name": {
+   "en": "Caramelized peanuts"
+  },
+  "parents": [
+   "en:caramelized-nuts"
+  ]
+ },
+ "en:caramels": {
+  "name": {
+   "en": "Caramels"
+  },
+  "parents": [
+   "en:confectioneries"
+  ]
+ },
+ "en:carbonated-drinks": {
+  "name": {
+   "en": "Carbonated drinks"
+  },
+  "parents": [
+   "en:beverages"
+  ]
+ },
+ "en:carbonated-fruit-soft-drink": {
+  "name": {
+   "en": "Carbonated fruit soft drink"
+  },
+  "parents": [
+   "en:carbonated-drinks",
+   "en:fruit-soft-drinks"
+  ]
+ },
+ "en:carbonated-fruit-soft-drink-with-less-than-10-of-fruit-juice": {
+  "name": {
+   "en": "Carbonated fruit soft drink with less than 10% of fruit juice"
+  },
+  "parents": [
+   "en:carbonated-fruit-soft-drink"
+  ]
+ },
+ "en:carbonated-fruit-soft-drink-with-sugar": {
+  "name": {
+   "en": "Carbonated fruit soft drink with sugar"
+  },
+  "parents": [
+   "en:carbonated-fruit-soft-drink"
+  ]
+ },
+ "en:carbonated-fruit-soft-drink-with-sugar-and-artificial-sweeteners-and-with-less-than-10-of-fruit-juice": {
+  "name": {
+   "en": "Carbonated fruit soft drink with sugar and artificial sweeteners and with less than 10% of fruit juice"
+  },
+  "parents": [
+   "en:carbonated-fruit-soft-drink-with-less-than-10-of-fruit-juice"
+  ]
+ },
+ "en:carbonated-mineral-waters": {
+  "name": {
+   "en": "Carbonated mineral waters"
+  },
+  "parents": [
+   "en:carbonated-waters",
+   "en:mineral-waters"
+  ]
+ },
+ "en:carbonated-natural-mineral-waters": {
+  "name": {
+   "en": "Carbonated natural mineral waters"
+  },
+  "parents": [
+   "en:carbonated-waters",
+   "en:natural-mineral-waters"
+  ]
+ },
+ "en:carbonated-soft-drinks-without-fruit-juice": {
+  "name": {
+   "en": "Carbonated soft drinks without fruit juice"
+  },
+  "parents": [
+   "en:carbonated-drinks",
+   "en:soft-drinks"
+  ]
+ },
+ "en:carbonated-soft-drinks-without-fruit-juice-with-reduced-sugar": {
+  "name": {
+   "en": "Carbonated soft drinks without fruit juice with reduced sugar"
+  },
+  "parents": [
+   "en:carbonated-soft-drinks-without-fruit-juice",
+   "en:diet-beverages"
+  ]
+ },
+ "en:carbonated-soft-drinks-without-fruit-juice-with-sugar": {
+  "name": {
+   "en": "Carbonated soft drinks without fruit juice with sugar"
+  },
+  "parents": [
+   "en:carbonated-soft-drinks-without-fruit-juice"
+  ]
+ },
+ "en:carbonated-soft-drinks-without-fruit-juice-with-sugar-and-artificial-sweeteners": {
+  "name": {
+   "en": "Carbonated soft drinks without fruit juice with sugar and artificial sweeteners"
+  },
+  "parents": [
+   "en:carbonated-soft-drinks-without-fruit-juice"
+  ]
+ },
+ "en:carbonated-waters": {
+  "name": {
+   "en": "Carbonated waters"
+  },
+  "parents": [
+   "en:carbonated-drinks",
+   "en:waters"
+  ]
+ },
+ "en:cardamom": {
+  "name": {
+   "en": "Cardamom"
+  },
+  "parents": [
+   "en:spices"
+  ]
+ },
+ "en:cardamom-powder": {
+  "name": {
+   "en": "Cardamom powder"
+  },
+  "parents": [
+   "en:cardamom"
+  ]
+ },
+ "en:carrots": {
+  "name": {
+   "en": "Carrots"
+  },
+  "parents": [
+   "en:vegetables"
+  ]
+ },
+ "en:cashew-nuts": {
+  "name": {
+   "en": "Cashew nuts"
+  },
+  "parents": [
+   "en:nuts"
+  ]
+ },
+ "en:cauliflowers": {
+  "name": {
+   "en": "Cauliflowers"
+  },
+  "parents": [
+   "en:leaf-vegetables"
+  ]
+ },
+ "en:cereal-bars": {
+  "name": {
+   "en": "Cereal bars"
+  },
+  "parents": [
+   "en:bars"
+  ]
+ },
+ "en:cereal-bars-with-almonds": {
+  "name": {
+   "en": "Cereal bars with almonds"
+  },
+  "parents": [
+   "en:cereal-bars-with-nuts"
+  ]
+ },
+ "en:cereal-bars-with-nuts": {
+  "name": {
+   "en": "Cereal bars with nuts"
+  },
+  "parents": [
+   "en:cereal-bars"
+  ]
+ },
+ "en:cereal-based-dishes": {
+  "name": {
+   "en": "Cereal-based dishes"
+  },
+  "parents": [
+   "en:meals"
+  ]
+ },
+ "en:cereal-based-drinks": {
+  "name": {
+   "en": "Cereal-based drinks"
+  },
+  "parents": [
+   "en:cereals-and-their-products",
+   "en:plant-based-milk-alternatives"
+  ]
+ },
+ "en:cereal-brans": {
+  "name": {
+   "en": "Cereal brans"
+  },
+  "parents": [
+   "en:bran",
+   "en:cereals-and-their-products"
+  ]
+ },
+ "en:cereal-clusters-with-fruits": {
+  "name": {
+   "en": "Cereal clusters with fruits"
+  },
+  "parents": [
+   "en:cereals-with-fruits",
+   "en:crunchy-cereal-clusters"
+  ]
+ },
+ "en:cereal-clusters-with-nuts": {
+  "name": {
+   "en": "Cereal clusters with nuts"
+  },
+  "parents": [
+   "en:cereals-with-nuts",
+   "en:crunchy-cereal-clusters"
+  ]
+ },
+ "en:cereal-flakes": {
+  "name": {
+   "en": "Cereal flakes"
+  },
+  "parents": [
+   "en:breakfast-cereals",
+   "en:flakes"
+  ]
+ },
+ "en:cereal-flakes-with-fruits": {
+  "name": {
+   "en": "Cereal flakes with fruits"
+  },
+  "parents": [
+   "en:cereals-with-fruits",
+   "en:extruded-cereals"
+  ]
+ },
+ "en:cereal-flours": {
+  "name": {
+   "en": "Cereal flours"
+  },
+  "parents": [
+   "en:cereals-and-their-products",
+   "en:flours"
+  ]
+ },
+ "en:cereal-grains": {
+  "name": {
+   "en": "Cereal grains"
+  },
+  "parents": [
+   "en:cereals-and-their-products",
+   "en:seeds"
+  ]
+ },
+ "en:cereal-oils": {
+  "name": {
+   "en": "Cereal oils"
+  },
+  "parents": [
+   "en:cereals-and-their-products",
+   "en:vegetable-oils"
+  ]
+ },
+ "en:cereal-pastas": {
+  "name": {
+   "en": "Cereal pastas"
+  },
+  "parents": [
+   "en:cereals-and-their-products",
+   "en:pastas"
+  ]
+ },
+ "en:cereal-semolinas": {
+  "name": {
+   "en": "Cereal semolinas"
+  },
+  "parents": [
+   "en:cereals-and-their-products"
+  ]
+ },
+ "en:cereal-starches": {
+  "name": {
+   "en": "Cereal starches"
+  },
+  "parents": [
+   "en:cereals-and-their-products",
+   "en:starches"
+  ]
+ },
+ "en:cereals-and-potatoes": {
+  "name": {
+   "en": "Cereals and potatoes"
+  },
+  "parents": [
+   "en:plant-based-foods"
+  ]
+ },
+ "en:cereals-and-their-products": {
+  "name": {
+   "en": "Cereals and their products"
+  },
+  "parents": [
+   "en:cereals-and-potatoes"
+  ]
+ },
+ "en:cereals-based-beverages": {
+  "name": {
+   "en": "Cereals-based beverages"
+  },
+  "parents": [
+   "en:instant-beverages",
+   "en:plant-based-beverages"
+  ]
+ },
+ "en:cereals-for-babies": {
+  "name": {
+   "en": "Cereals for babies"
+  },
+  "parents": [
+   "en:baby-foods"
+  ]
+ },
+ "en:cereals-with-fruits": {
+  "name": {
+   "en": "Cereals with fruits"
+  },
+  "parents": [
+   "en:breakfast-cereals"
+  ]
+ },
+ "en:cereals-with-nuts": {
+  "name": {
+   "en": "Cereals with nuts"
+  },
+  "parents": [
+   "en:breakfast-cereals"
+  ]
+ },
+ "en:chaat-masalas": {
+  "name": {
+   "en": "Chaat masalas",
+   "hi": "चाट मसाला"
+  },
+  "parents": [
+   "en:masalas"
+  ]
+ },
+ "en:chai-teas": {
+  "name": {
+   "en": "Chaï teas"
+  },
+  "parents": [
+   "en:flavoured-teas"
+  ]
+ },
+ "en:champignon-mushrooms": {
+  "name": {
+   "en": "Champignon mushrooms"
+  },
+  "parents": [
+   "en:mushrooms"
+  ]
+ },
+ "en:charlottes": {
+  "name": {
+   "en": "Charlottes"
+  },
+  "parents": [
+   "en:desserts",
+   "en:pastries"
+  ]
+ },
+ "en:cheddar-cheese": {
+  "name": {
+   "en": "Cheddar cheese"
+  },
+  "parents": [
+   "en:cheeses-from-england",
+   "en:cow-cheeses"
+  ]
+ },
+ "en:cheddar-slices": {
+  "name": {
+   "en": "Cheddar slices"
+  },
+  "parents": [
+   "en:cheddar-cheese",
+   "en:sliced-cheeses"
+  ]
+ },
+ "en:cheese-pizzas": {
+  "name": {
+   "en": "Cheese pizzas"
+  },
+  "parents": [
+   "en:vegetarian-pizzas"
+  ]
+ },
+ "en:cheese-preparations": {
+  "name": {
+   "en": "Cheese preparations"
+  },
+  "parents": [
+   "en:fermented-milk-products"
+  ]
+ },
+ "en:cheese-sauces": {
+  "name": {
+   "en": "Cheese sauces"
+  },
+  "parents": [
+   "en:white-sauces"
+  ]
+ },
+ "en:cheese-spreads": {
+  "name": {
+   "en": "Cheese spreads"
+  },
+  "parents": [
+   "en:cheeses",
+   "en:salted-spreads"
+  ]
+ },
+ "en:cheese-spreads-substitutes": {
+  "name": {
+   "en": "Cheese spreads substitutes"
+  },
+  "parents": [
+   "en:plant-based-spreads",
+   "en:salted-spreads"
+  ]
+ },
+ "en:cheese-substitutes": {
+  "name": {
+   "en": "Cheese substitutes"
+  },
+  "parents": [
+   "en:dairy-substitutes",
+   "en:plant-based-foods",
+   "en:vegan-products"
+  ]
+ },
+ "en:cheeses": {
+  "name": {
+   "en": "Cheeses",
+   "hi": "चीज़"
+  },
+  "parents": [
+   "en:fermented-milk-products"
+  ]
+ },
+ "en:cheeses-for-kids": {
+  "name": {
+   "en": "Cheeses for kids"
+  },
+  "parents": [
+   "en:cheeses"
+  ]
+ },
+ "en:cheeses-from-england": {
+  "name": {
+   "en": "Cheeses from England"
+  },
+  "parents": [
+   "en:cheeses-from-the-united-kingdom"
+  ]
+ },
+ "en:cheeses-from-the-united-kingdom": {
+  "name": {
+   "en": "Cheeses from the United Kingdom"
+  },
+  "parents": [
+   "en:cheeses"
+  ]
+ },
+ "en:chewing-gum-with-sugar": {
+  "name": {
+   "en": "Chewing gum with sugar"
+  },
+  "parents": [
+   "en:chewing-gums"
+  ]
+ },
+ "en:chewing-gums": {
+  "name": {
+   "en": "Chewing gums"
+  },
+  "parents": [
+   "en:confectioneries"
+  ]
+ },
+ "en:chia": {
+  "name": {
+   "en": "Chia"
+  },
+  "parents": [
+   "en:seeds"
+  ]
+ },
+ "en:chicken-and-its-products": {
+  "name": {
+   "en": "Chicken and its products"
+  },
+  "parents": [
+   "en:meats-and-their-products"
+  ]
+ },
+ "en:chicken-eggs": {
+  "name": {
+   "en": "Chicken eggs"
+  },
+  "parents": [
+   "en:eggs"
+  ]
+ },
+ "en:chicken-nuggets": {
+  "name": {
+   "en": "Chicken nuggets"
+  },
+  "parents": [
+   "en:breaded-chicken",
+   "en:poultry-nuggets"
+  ]
+ },
+ "en:chicken-patties": {
+  "name": {
+   "en": "Chicken patties"
+  },
+  "parents": [
+   "en:chicken-preparations",
+   "en:meat-patties"
+  ]
+ },
+ "en:chicken-preparations": {
+  "name": {
+   "en": "Chicken preparations"
+  },
+  "parents": [
+   "en:chicken-and-its-products",
+   "en:meat-preparations"
+  ]
+ },
+ "en:chicken-salami": {
+  "name": {
+   "en": "Chicken salami"
+  },
+  "parents": [
+   "en:salami"
+  ]
+ },
+ "en:chicken-sausages": {
+  "name": {
+   "en": "Chicken sausages"
+  },
+  "parents": [
+   "en:poultry-sausages",
+   "en:prepared-chicken-meats"
+  ]
+ },
+ "en:chicken-tikka-masala": {
+  "name": {
+   "en": "Chicken tikka masala"
+  },
+  "parents": [
+   "en:meals-with-chicken"
+  ]
+ },
+ "en:chicken-wings": {
+  "name": {
+   "en": "Chicken wings"
+  },
+  "parents": [
+   "en:chickens"
+  ]
+ },
+ "en:chickens": {
+  "name": {
+   "en": "Chickens",
+   "hi": "मुर्गी"
+  },
+  "parents": [
+   "en:chicken-and-its-products",
+   "en:poultries"
+  ]
+ },
+ "en:chickpea-flours": {
+  "name": {
+   "en": "Chickpea flours"
+  },
+  "parents": [
+   "en:legume-flours"
+  ]
+ },
+ "en:chickpeas": {
+  "name": {
+   "en": "Chickpeas"
+  },
+  "parents": [
+   "en:pulses"
+  ]
+ },
+ "en:chili-flakes": {
+  "name": {
+   "en": "Chili flakes"
+  },
+  "parents": [
+   "en:chili-peppers"
+  ]
+ },
+ "en:chili-peppers": {
+  "name": {
+   "en": "Chili peppers"
+  },
+  "parents": [
+   "en:spices"
+  ]
+ },
+ "en:chili-powders": {
+  "name": {
+   "en": "Chili powders"
+  },
+  "parents": [
+   "en:chili-peppers"
+  ]
+ },
+ "en:chinese-noodles": {
+  "name": {
+   "en": "Chinese noodles"
+  },
+  "parents": [
+   "en:noodles"
+  ]
+ },
+ "en:chips-and-fries": {
+  "name": {
+   "en": "Chips and fries"
+  }
+ },
+ "en:chocolate-alternatives-without-cocoa": {
+  "name": {
+   "en": "Chocolate alternatives without cocoa"
+  },
+  "parents": [
+   "en:sweet-snacks"
+  ]
+ },
+ "en:chocolate-bar-with-dried-fruits": {
+  "name": {
+   "en": "Chocolate bar with dried fruits"
+  },
+  "parents": [
+   "en:dark-chocolates"
+  ]
+ },
+ "en:chocolate-bars": {
+  "name": {
+   "en": "Chocolate bars"
+  },
+  "parents": [
+   "en:chocolates"
+  ]
+ },
+ "en:chocolate-based-cakes": {
+  "name": {
+   "en": "Chocolate-based cakes"
+  },
+  "parents": [
+   "en:cakes"
+  ]
+ },
+ "en:chocolate-biscuits": {
+  "name": {
+   "en": "Chocolate biscuits"
+  },
+  "parents": [
+   "en:biscuits"
+  ]
+ },
+ "en:chocolate-cakes": {
+  "name": {
+   "en": "Chocolate cakes"
+  },
+  "parents": [
+   "en:chocolate-based-cakes"
+  ]
+ },
+ "en:chocolate-candies": {
+  "name": {
+   "en": "Chocolate candies"
+  },
+  "parents": [
+   "en:cocoa-and-its-products",
+   "en:confectioneries"
+  ]
+ },
+ "en:chocolate-cereals": {
+  "name": {
+   "en": "Chocolate cereals"
+  },
+  "parents": [
+   "en:breakfast-cereals"
+  ]
+ },
+ "en:chocolate-charlottes": {
+  "name": {
+   "en": "Chocolate Charlottes"
+  },
+  "parents": [
+   "en:charlottes"
+  ]
+ },
+ "en:chocolate-chip-cookies": {
+  "name": {
+   "en": "Chocolate chip cookies"
+  },
+  "parents": [
+   "en:chocolate-biscuits",
+   "en:drop-cookies"
+  ]
+ },
+ "en:chocolate-coated-waffles": {
+  "name": {
+   "en": "Chocolate coated waffles"
+  },
+  "parents": [
+   "en:waffles"
+  ]
+ },
+ "en:chocolate-confectioneries-filled-with-wafer": {
+  "name": {
+   "en": "Chocolate confectioneries filled with wafer"
+  },
+  "parents": [
+   "en:bonbons"
+  ]
+ },
+ "en:chocolate-covered-biscuits": {
+  "name": {
+   "en": "Chocolate-covered biscuits"
+  },
+  "parents": [
+   "en:chocolate-biscuits"
+  ]
+ },
+ "en:chocolate-covered-cashews": {
+  "name": {
+   "en": "Chocolate covered cashews"
+  },
+  "parents": [
+   "en:chocolate-covered-nuts"
+  ]
+ },
+ "en:chocolate-covered-dates": {
+  "name": {
+   "en": "Chocolate-covered dates"
+  },
+  "parents": [
+   "en:chocolate-covered-fruits",
+   "en:dates-and-their-products"
+  ]
+ },
+ "en:chocolate-covered-fruits": {
+  "name": {
+   "en": "Chocolate covered fruits"
+  },
+  "parents": [
+   "en:bonbons",
+   "en:fruit-confectioneries"
+  ]
+ },
+ "en:chocolate-covered-nuts": {
+  "name": {
+   "en": "Chocolate covered nuts"
+  },
+  "parents": [
+   "en:chocolate-covered-nuts-and-fruits",
+   "en:nut-confectioneries"
+  ]
+ },
+ "en:chocolate-covered-nuts-and-fruits": {
+  "name": {
+   "en": "Chocolate covered nuts and fruits"
+  },
+  "parents": [
+   "en:bonbons"
+  ]
+ },
+ "en:chocolate-covered-raisins": {
+  "name": {
+   "en": "Chocolate-covered raisins"
+  },
+  "parents": [
+   "en:chocolate-covered-fruits"
+  ]
+ },
+ "en:chocolate-croissant": {
+  "name": {
+   "en": "Chocolate croissant"
+  },
+  "parents": [
+   "en:laminated-dough-pastries"
+  ]
+ },
+ "en:chocolate-desserts": {
+  "name": {
+   "en": "Chocolate desserts"
+  },
+  "parents": [
+   "en:desserts"
+  ]
+ },
+ "en:chocolate-drops": {
+  "name": {
+   "en": "Chocolate drops"
+  },
+  "parents": [
+   "en:pastry-helpers"
+  ]
+ },
+ "en:chocolate-eggs": {
+  "name": {
+   "en": "Chocolate eggs"
+  },
+  "parents": [
+   "en:cocoa-and-its-products"
+  ]
+ },
+ "en:chocolate-ice-cream-tubs": {
+  "name": {
+   "en": "Chocolate ice cream tubs"
+  },
+  "parents": [
+   "en:ice-cream-tubs"
+  ]
+ },
+ "en:chocolate-milks": {
+  "name": {
+   "en": "Chocolate milks"
+  },
+  "parents": [
+   "en:flavoured-milks"
+  ]
+ },
+ "en:chocolate-molds": {
+  "name": {
+   "en": "Chocolate molds"
+  },
+  "parents": [
+   "en:chocolates"
+  ]
+ },
+ "en:chocolate-mousses": {
+  "name": {
+   "en": "Chocolate mousses"
+  },
+  "parents": [
+   "en:chocolate-desserts",
+   "en:sweet-mousses"
+  ]
+ },
+ "en:chocolate-muffins": {
+  "name": {
+   "en": "Chocolate muffins"
+  },
+  "parents": [
+   "en:chocolate-cakes",
+   "en:muffins"
+  ]
+ },
+ "en:chocolate-nuts-cookie-bars": {
+  "name": {
+   "en": "Chocolate nuts cookie bars"
+  },
+  "parents": [
+   "en:candy-chocolate-bars"
+  ]
+ },
+ "en:chocolate-pies": {
+  "name": {
+   "en": "Chocolate pies"
+  },
+  "parents": [
+   "en:sweet-pies"
+  ]
+ },
+ "en:chocolate-sandwich-cookies": {
+  "name": {
+   "en": "Chocolate sandwich cookies"
+  },
+  "parents": [
+   "en:sandwich-biscuits"
+  ]
+ },
+ "en:chocolate-sculptures": {
+  "name": {
+   "en": "Chocolate sculptures"
+  },
+  "parents": [
+   "en:chocolate-molds"
+  ]
+ },
+ "en:chocolate-soft-cake": {
+  "name": {
+   "en": "Chocolate soft cake"
+  },
+  "parents": [
+   "en:cakes",
+   "en:desserts"
+  ]
+ },
+ "en:chocolate-soy-based-drinks": {
+  "name": {
+   "en": "Chocolate soy-based drinks"
+  },
+  "parents": [
+   "en:soy-based-drinks"
+  ]
+ },
+ "en:chocolate-spreads": {
+  "name": {
+   "en": "Chocolate spreads"
+  },
+  "parents": [
+   "en:sweet-spreads",
+   "fr:pates-a-tartiner"
+  ]
+ },
+ "en:chocolate-sprinkles": {
+  "name": {
+   "en": "Chocolate sprinkles"
+  },
+  "parents": [
+   "en:sprinkles"
+  ]
+ },
+ "en:chocolate-stuffed-wafers": {
+  "name": {
+   "en": "Chocolate stuffed wafers"
+  },
+  "parents": [
+   "en:chocolate-biscuits",
+   "en:stuffed-wafers"
+  ]
+ },
+ "en:chocolate-wheat-shells": {
+  "name": {
+   "en": "Chocolate wheat shells"
+  },
+  "parents": [
+   "en:chocolate-cereals",
+   "en:extruded-cereals"
+  ]
+ },
+ "en:chocolates": {
+  "name": {
+   "en": "Chocolates"
+  },
+  "parents": [
+   "en:cocoa-and-its-products",
+   "en:sweet-snacks"
+  ]
+ },
+ "en:chocolates-with-almonds": {
+  "name": {
+   "en": "Chocolates with almonds"
+  },
+  "parents": [
+   "en:chocolates"
+  ]
+ },
+ "en:chocolates-with-cereals": {
+  "name": {
+   "en": "Chocolates with cereals"
+  },
+  "parents": [
+   "en:chocolates"
+  ]
+ },
+ "en:chocolates-with-hazelnuts": {
+  "name": {
+   "en": "Chocolates with hazelnuts"
+  },
+  "parents": [
+   "en:chocolates"
+  ]
+ },
+ "en:chocolates-with-sweeteners": {
+  "name": {
+   "en": "Chocolates with sweeteners"
+  },
+  "parents": [
+   "en:chocolates"
+  ]
+ },
+ "en:chorizos": {
+  "name": {
+   "en": "Chorizos"
+  },
+  "parents": [
+   "en:cured-sausages"
+  ]
+ },
+ "en:christmas-foods-and-drinks": {
+  "name": {
+   "en": "Christmas foods and drinks"
+  },
+  "parents": [
+   "en:festive-foods"
+  ]
+ },
+ "en:chutneys": {
+  "name": {
+   "en": "Chutneys",
+   "hi": "चटनी"
+  },
+  "parents": [
+   "en:plant-based-spreads"
+  ]
+ },
+ "en:chyawanprash": {
+  "name": {
+   "en": "Chyawanprash"
+  },
+  "parents": [
+   "en:ayurvedic-supplements"
+  ]
+ },
+ "en:cider-vinegars": {
+  "name": {
+   "en": "Cider vinegars"
+  },
+  "parents": [
+   "en:vinegars"
+  ]
+ },
+ "en:ciders": {
+  "name": {
+   "en": "Ciders"
+  },
+  "parents": [
+   "en:alcoholic-beverages"
+  ]
+ },
+ "en:cigarettes": {
+  "name": {
+   "en": "Cigarettes"
+  },
+  "parents": [
+   "en:open-products-facts"
+  ]
+ },
+ "en:cinnamon": {
+  "name": {
+   "en": "Cinnamon"
+  },
+  "parents": [
+   "en:spices"
+  ]
+ },
+ "en:cinnamon-sticks": {
+  "name": {
+   "en": "Cinnamon sticks"
+  },
+  "parents": [
+   "en:cinnamon"
+  ]
+ },
+ "en:citric-acids": {
+  "name": {
+   "en": "Citric acids",
+   "hi": "सिट्रिक अम्ल"
+  },
+  "parents": [
+   "en:food-additives"
+  ]
+ },
+ "en:citrus": {
+  "name": {
+   "en": "Citrus"
+  },
+  "parents": [
+   "en:fruits"
+  ]
+ },
+ "en:citrus-jams": {
+  "name": {
+   "en": "Citrus jams"
+  },
+  "parents": [
+   "en:fruit-jams"
+  ]
+ },
+ "en:clarified-butter": {
+  "name": {
+   "en": "Clarified butter"
+  },
+  "parents": [
+   "en:butter-fat"
+  ]
+ },
+ "en:cloves": {
+  "name": {
+   "en": "Cloves"
+  },
+  "parents": [
+   "en:spices"
+  ]
+ },
+ "en:coated-ice-cream-bars": {
+  "name": {
+   "en": "Coated ice cream bars"
+  },
+  "parents": [
+   "en:ice-cream-bars"
+  ]
+ },
+ "en:coated-peanuts": {
+  "name": {
+   "en": "Coated peanuts"
+  },
+  "parents": [
+   "en:peanuts"
+  ]
+ },
+ "en:cocoa-and-chocolate-powders": {
+  "name": {
+   "en": "Cocoa and chocolate powders"
+  },
+  "parents": [
+   "en:cocoa-and-its-products"
+  ]
+ },
+ "en:cocoa-and-hazelnuts-spreads": {
+  "name": {
+   "en": "Cocoa and hazelnuts spreads"
+  },
+  "parents": [
+   "en:chocolate-spreads",
+   "en:hazelnut-spreads"
+  ]
+ },
+ "en:cocoa-and-its-products": {
+  "name": {
+   "en": "Cocoa and its products"
+  }
+ },
+ "en:cocoa-powder-for-beverages-with-sugar": {
+  "name": {
+   "en": "Cocoa powder for beverages with sugar"
+  },
+  "parents": [
+   "en:cocoa-powders"
+  ]
+ },
+ "en:cocoa-powder-for-beverages-with-sugar-fortified-with-vitamins": {
+  "name": {
+   "en": "Cocoa powder for beverages with sugar fortified with vitamins"
+  },
+  "parents": [
+   "en:cocoa-powders"
+  ]
+ },
+ "en:cocoa-powders": {
+  "name": {
+   "en": "Cocoa powders"
+  },
+  "parents": [
+   "en:cocoa-and-chocolate-powders"
+  ]
+ },
+ "en:coconut-based-drinks": {
+  "name": {
+   "en": "Coconut-based drinks"
+  },
+  "parents": [
+   "en:coconuts-and-their-products",
+   "en:plant-based-milk-alternatives"
+  ]
+ },
+ "en:coconut-milks": {
+  "name": {
+   "en": "Coconut milks"
+  },
+  "parents": [
+   "en:coconut-milks-and-creams",
+   "en:plant-based-milk-alternatives"
+  ]
+ },
+ "en:coconut-milks-and-creams": {
+  "name": {
+   "en": "Coconut milks and creams"
+  },
+  "parents": [
+   "en:coconuts-and-their-products"
+  ]
+ },
+ "en:coconut-oils": {
+  "name": {
+   "en": "Coconut oils"
+  },
+  "parents": [
+   "en:coconuts-and-their-products",
+   "en:fruit-and-fruit-seed-oils"
+  ]
+ },
+ "en:coconut-waters": {
+  "name": {
+   "en": "Coconut waters",
+   "hi": "नारियल पानी"
+  },
+  "parents": [
+   "en:coconuts-and-their-products",
+   "en:fruit-based-beverages"
+  ]
+ },
+ "en:coconuts": {
+  "name": {
+   "en": "Coconuts"
+  },
+  "parents": [
+   "en:coconuts-and-their-products",
+   "en:tropical-fruits"
+  ]
+ },
+ "en:coconuts-and-their-products": {
+  "name": {
+   "en": "Coconuts and their products"
+  },
+  "parents": [
+   "en:fruit-based-foods"
+  ]
+ },
+ "en:codliver-fats": {
+  "name": {
+   "en": "Codliver fats"
+  },
+  "parents": [
+   "en:fish-oils"
+  ]
+ },
+ "en:coffee-and-tea-variety-packs": {
+  "name": {
+   "en": "Coffee and tea variety packs"
+  },
+  "parents": [
+   "en:coffees",
+   "en:teas",
+   "en:variety-packs"
+  ]
+ },
+ "en:coffee-beans": {
+  "name": {
+   "en": "Coffee beans"
+  },
+  "parents": [
+   "en:beverage-preparations",
+   "en:coffees"
+  ]
+ },
+ "en:coffee-capsules": {
+  "name": {
+   "en": "Coffee capsules"
+  },
+  "parents": [
+   "en:capsules",
+   "en:coffees",
+   "en:hot-beverages"
+  ]
+ },
+ "en:coffee-drinks": {
+  "name": {
+   "en": "Coffee drinks"
+  },
+  "parents": [
+   "en:beverages"
+  ]
+ },
+ "en:coffee-eclairs": {
+  "name": {
+   "en": "Coffee eclairs"
+  },
+  "parents": [
+   "en:eclairs"
+  ]
+ },
+ "en:coffee-with-milk-with-sugar": {
+  "name": {
+   "en": "Coffee with milk with sugar"
+  },
+  "parents": [
+   "en:coffee-drinks"
+  ]
+ },
+ "en:coffees": {
+  "name": {
+   "en": "Coffees"
+  },
+  "parents": [
+   "en:plant-based-foods"
+  ]
+ },
+ "en:cola-with-sugar": {
+  "name": {
+   "en": "Cola with sugar"
+  },
+  "parents": [
+   "en:colas"
+  ]
+ },
+ "en:cola-with-sugar-and-artificial-sweetener": {
+  "name": {
+   "en": "Cola with sugar and artificial sweetener"
+  },
+  "parents": [
+   "en:colas"
+  ]
+ },
+ "en:colas": {
+  "name": {
+   "en": "Colas"
+  },
+  "parents": [
+   "en:sodas"
+  ]
+ },
+ "en:collagen-supplements": {
+  "name": {
+   "en": "Collagen supplements"
+  },
+  "parents": [
+   "en:dietary-supplements"
+  ]
+ },
+ "en:combination-meals": {
+  "name": {
+   "en": "Combination Meals"
+  },
+  "parents": [
+   "en:meals"
+  ]
+ },
+ "en:common-beans": {
+  "name": {
+   "en": "Common beans"
+  },
+  "parents": [
+   "en:pulses"
+  ]
+ },
+ "en:common-wheat-flours": {
+  "name": {
+   "en": "Common wheat flours"
+  },
+  "parents": [
+   "en:wheat-flours"
+  ]
+ },
+ "en:common-wheats": {
+  "name": {
+   "en": "Common wheats"
+  },
+  "parents": [
+   "en:wheats"
+  ]
+ },
+ "en:compound-chocolates": {
+  "name": {
+   "en": "Compound chocolates"
+  },
+  "parents": [
+   "en:confectioneries"
+  ]
+ },
+ "en:condensed-milks": {
+  "name": {
+   "en": "Condensed milks"
+  },
+  "parents": [
+   "en:dairies"
+  ]
+ },
+ "en:condiment-pastes": {
+  "name": {
+   "en": "Condiment pastes"
+  },
+  "parents": [
+   "en:condiments"
+  ]
+ },
+ "en:condiments": {
+  "name": {
+   "en": "Condiments"
+  }
+ },
+ "en:confectionary-based-spreads": {
+  "name": {
+   "en": "Confectionary based spreads"
+  },
+  "parents": [
+   "en:sweet-spreads"
+  ]
+ },
+ "en:confectioneries": {
+  "name": {
+   "en": "Confectioneries"
+  },
+  "parents": [
+   "en:sweet-snacks"
+  ]
+ },
+ "en:cooked-vegetables": {
+  "name": {
+   "en": "Cooked vegetables"
+  },
+  "parents": [
+   "en:prepared-vegetables"
+  ]
+ },
+ "en:cookies-with-chocolate-and-nougat": {
+  "name": {
+   "en": "Cookies with chocolate and nougat"
+  },
+  "parents": [
+   "en:chocolate-chip-cookies"
+  ]
+ },
+ "en:cookies-with-milk-chocolate": {
+  "name": {
+   "en": "Cookies with milk chocolate"
+  },
+  "parents": [
+   "en:chocolate-chip-cookies"
+  ]
+ },
+ "en:cooking-helpers": {
+  "name": {
+   "en": "Cooking helpers"
+  }
+ },
+ "en:coriander-leaves": {
+  "name": {
+   "en": "Coriander leaves"
+  },
+  "parents": [
+   "en:coriander-products",
+   "en:herbs"
+  ]
+ },
+ "en:coriander-products": {
+  "name": {
+   "en": "Coriander products"
+  },
+  "parents": [
+   "en:plant-based-foods"
+  ]
+ },
+ "en:coriander-seeds": {
+  "name": {
+   "en": "Coriander seeds"
+  },
+  "parents": [
+   "en:coriander-products",
+   "en:herbal-teas",
+   "en:spices"
+  ]
+ },
+ "en:corn": {
+  "name": {
+   "en": "Corn"
+  },
+  "parents": [
+   "en:cereal-grains",
+   "en:corns-and-their-products"
+  ]
+ },
+ "en:corn-chips": {
+  "name": {
+   "en": "Corn chips"
+  },
+  "parents": [
+   "en:corns-and-their-products",
+   "en:crisps"
+  ]
+ },
+ "en:corn-flakes": {
+  "name": {
+   "en": "Corn flakes"
+  },
+  "parents": [
+   "en:cereal-flakes",
+   "en:corns-and-their-products",
+   "en:extruded-cereals",
+   "en:extruded-flakes"
+  ]
+ },
+ "en:corn-flatbreads": {
+  "name": {
+   "en": "Corn flatbreads"
+  },
+  "parents": [
+   "en:corns-and-their-products",
+   "en:tortillas"
+  ]
+ },
+ "en:corn-starch": {
+  "name": {
+   "en": "Corn starch"
+  },
+  "parents": [
+   "en:cereal-starches",
+   "en:corns-and-their-products"
+  ]
+ },
+ "en:cornmeal": {
+  "name": {
+   "en": "Cornmeal"
+  },
+  "parents": [
+   "en:cereal-flours",
+   "en:corns-and-their-products"
+  ]
+ },
+ "en:corns-and-their-products": {
+  "name": {
+   "en": "Corns and their products"
+  },
+  "parents": [
+   "en:cereals-and-their-products"
+  ]
+ },
+ "en:cottage-cheeses": {
+  "name": {
+   "en": "Cottage cheeses"
+  },
+  "parents": [
+   "en:fermented-milk-products"
+  ]
+ },
+ "en:country-specific-beers": {
+  "name": {
+   "en": "Country specific beers"
+  },
+  "parents": [
+   "en:beers"
+  ]
+ },
+ "en:cow-cheeses": {
+  "name": {
+   "en": "Cow cheeses"
+  },
+  "parents": [
+   "en:cheeses"
+  ]
+ },
+ "en:cow-milk-yogurts": {
+  "name": {
+   "en": "Cow milk yogurts"
+  },
+  "parents": [
+   "en:yogurts"
+  ]
+ },
+ "en:cow-milks": {
+  "name": {
+   "en": "Cow milks"
+  },
+  "parents": [
+   "en:milks"
+  ]
+ },
+ "en:cow-mozzarella": {
+  "name": {
+   "en": "Cow mozzarella"
+  },
+  "parents": [
+   "en:cow-cheeses",
+   "en:mozzarella"
+  ]
+ },
+ "en:crackers-appetizers": {
+  "name": {
+   "en": "Crackers (Appetizers)"
+  },
+  "parents": [
+   "en:appetizers",
+   "en:biscuits-and-crackers"
+  ]
+ },
+ "en:crackers-breakfast": {
+  "name": {
+   "en": "Crackers(Breakfast)"
+  },
+  "parents": [
+   "en:biscuits-and-crackers"
+  ]
+ },
+ "en:craft-beers": {
+  "name": {
+   "en": "Craft beers"
+  },
+  "parents": [
+   "en:beers"
+  ]
+ },
+ "en:cranberries": {
+  "name": {
+   "en": "Cranberries"
+  },
+  "parents": [
+   "en:berries"
+  ]
+ },
+ "en:cranberry-juices": {
+  "name": {
+   "en": "Cranberry juices"
+  },
+  "parents": [
+   "en:fruit-juices"
+  ]
+ },
+ "en:cream-cheeses": {
+  "name": {
+   "en": "Cream cheeses"
+  },
+  "parents": [
+   "en:cheeses"
+  ]
+ },
+ "en:creamer": {
+  "name": {
+   "en": "Creamer"
+  },
+  "parents": [
+   "en:dairy-substitutes"
+  ]
+ },
+ "en:creams": {
+  "name": {
+   "en": "Creams"
+  },
+  "parents": [
+   "en:dairies"
+  ]
+ },
+ "en:creamy-peanut-butters": {
+  "name": {
+   "en": "Creamy peanut butters"
+  },
+  "parents": [
+   "en:peanut-butters"
+  ]
+ },
+ "en:creatine": {
+  "name": {
+   "en": "Creatine"
+  },
+  "parents": [
+   "en:bodybuilding-supplements"
+  ]
+ },
+ "en:cremes-fraiches": {
+  "name": {
+   "en": "Crèmes fraîches"
+  },
+  "parents": [
+   "en:fermented-creams"
+  ]
+ },
+ "en:crepes-and-pancakes": {
+  "name": {
+   "en": "Crêpes and pancakes"
+  }
+ },
+ "en:crispbreads": {
+  "name": {
+   "en": "Crispbreads"
+  },
+  "parents": [
+   "en:breads"
+  ]
+ },
+ "en:crisps": {
+  "name": {
+   "en": "Crisps"
+  },
+  "parents": [
+   "en:appetizers",
+   "en:chips-and-fries"
+  ]
+ },
+ "en:crispy-biscuits": {
+  "name": {
+   "en": "Crispy biscuits"
+  },
+  "parents": [
+   "en:biscuits"
+  ]
+ },
+ "en:croissant-filled-with-cream": {
+  "name": {
+   "en": "Croissant filled with cream"
+  },
+  "parents": [
+   "en:filled-croissants"
+  ]
+ },
+ "en:croissants": {
+  "name": {
+   "en": "Croissants"
+  },
+  "parents": [
+   "en:laminated-dough-pastries"
+  ]
+ },
+ "en:crunchy-cereal-clusters": {
+  "name": {
+   "en": "Crunchy cereal clusters"
+  },
+  "parents": [
+   "en:breakfast-cereals"
+  ]
+ },
+ "en:crunchy-mueslis": {
+  "name": {
+   "en": "Crunchy mueslis"
+  },
+  "parents": [
+   "en:mueslis"
+  ]
+ },
+ "en:crunchy-mueslis-with-chocolate": {
+  "name": {
+   "en": "Crunchy mueslis with chocolate"
+  },
+  "parents": [
+   "en:crunchy-mueslis",
+   "en:mueslis-with-chocolate"
+  ]
+ },
+ "en:crunchy-mueslis-with-fruits": {
+  "name": {
+   "en": "Crunchy mueslis with fruits"
+  },
+  "parents": [
+   "en:crunchy-mueslis",
+   "en:mueslis-with-fruits"
+  ]
+ },
+ "en:crunchy-peanut-butters": {
+  "name": {
+   "en": "Crunchy peanut butters"
+  },
+  "parents": [
+   "en:peanut-butters"
+  ]
+ },
+ "en:crystallized-ginger": {
+  "name": {
+   "en": "Crystallized ginger"
+  },
+  "parents": [
+   "en:confectioneries"
+  ]
+ },
+ "en:cucumbers": {
+  "name": {
+   "en": "Cucumbers"
+  },
+  "parents": [
+   "en:vegetables"
+  ]
+ },
+ "en:cucurbitacea-seeds": {
+  "name": {
+   "en": "Cucurbitacea seeds"
+  },
+  "parents": [
+   "en:seeds"
+  ]
+ },
+ "en:culinary-plants": {
+  "name": {
+   "en": "Culinary plants"
+  },
+  "parents": [
+   "en:condiments",
+   "en:plant-based-foods"
+  ]
+ },
+ "en:cumin": {
+  "name": {
+   "en": "Cumin"
+  },
+  "parents": [
+   "en:spices"
+  ]
+ },
+ "en:cumin-powders": {
+  "name": {
+   "en": "Cumin powders"
+  },
+  "parents": [
+   "en:ground-cumin-seeds"
+  ]
+ },
+ "en:curd": {
+  "name": {
+   "en": "Curd"
+  },
+  "parents": [
+   "en:yogurts"
+  ]
+ },
+ "en:curd-snacks": {
+  "name": {
+   "en": "Curd snacks"
+  },
+  "parents": [
+   "en:bars",
+   "en:dairy-snacks"
+  ]
+ },
+ "en:cured-sausages": {
+  "name": {
+   "en": "Cured sausages"
+  },
+  "parents": [
+   "en:prepared-meats"
+  ]
+ },
+ "en:curry-mustards": {
+  "name": {
+   "en": "Curry mustards"
+  },
+  "parents": [
+   "en:mustards"
+  ]
+ },
+ "en:curry-pastes": {
+  "name": {
+   "en": "Curry pastes"
+  },
+  "parents": [
+   "en:condiment-pastes"
+  ]
+ },
+ "en:curry-sauces": {
+  "name": {
+   "en": "Curry sauces"
+  },
+  "parents": [
+   "en:sauces"
+  ]
+ },
+ "en:custards-and-pastry-creams": {
+  "name": {
+   "en": "Custards and pastry creams"
+  },
+  "parents": [
+   "en:dairies",
+   "en:dessert-sauces"
+  ]
+ },
+ "en:dairies": {
+  "name": {
+   "en": "Dairies",
+   "hi": "दुग्ध-उत्पाद"
+  }
+ },
+ "en:dairy-by-products": {
+  "name": {
+   "en": "Dairy by-products"
+  },
+  "parents": [
+   "en:dairies"
+  ]
+ },
+ "en:dairy-chocolate-desserts": {
+  "name": {
+   "en": "Dairy chocolate desserts"
+  },
+  "parents": [
+   "en:chocolate-desserts",
+   "en:dairy-desserts"
+  ]
+ },
+ "en:dairy-desserts": {
+  "name": {
+   "en": "Dairy desserts"
+  },
+  "parents": [
+   "en:dairies",
+   "en:desserts"
+  ]
+ },
+ "en:dairy-drinks": {
+  "name": {
+   "en": "Dairy drinks"
+  },
+  "parents": [
+   "en:beverages",
+   "en:dairies"
+  ]
+ },
+ "en:dairy-snacks": {
+  "name": {
+   "en": "Dairy snacks"
+  },
+  "parents": [
+   "en:sweet-snacks"
+  ]
+ },
+ "en:dairy-spreads": {
+  "name": {
+   "en": "Dairy spreads"
+  },
+  "parents": [
+   "en:spreads"
+  ]
+ },
+ "en:dairy-substitutes": {
+  "name": {
+   "en": "Dairy substitutes"
+  },
+  "parents": [
+   "en:plant-based-foods-and-beverages"
+  ]
+ },
+ "en:dark-chocolate-bar-with-dried-fruits": {
+  "name": {
+   "en": "Dark chocolate bar with dried fruits"
+  },
+  "parents": [
+   "en:dark-chocolates"
+  ]
+ },
+ "en:dark-chocolate-bar-without-sugar-and-with-artificial-sweeteners": {
+  "name": {
+   "en": "Dark chocolate bar without sugar and with artificial sweeteners"
+  },
+  "parents": [
+   "en:dark-chocolates-with-sweeteners"
+  ]
+ },
+ "en:dark-chocolate-bars": {
+  "name": {
+   "en": "Dark chocolate bars"
+  },
+  "parents": [
+   "en:chocolate-bars",
+   "en:dark-chocolates"
+  ]
+ },
+ "en:dark-chocolate-bars-with-70-cocoa-or-more": {
+  "name": {
+   "en": "Dark chocolate bars with 70% cocoa or more"
+  },
+  "parents": [
+   "en:dark-chocolate-bars"
+  ]
+ },
+ "en:dark-chocolate-biscuits": {
+  "name": {
+   "en": "Dark chocolate biscuits"
+  },
+  "parents": [
+   "en:chocolate-biscuits"
+  ]
+ },
+ "en:dark-chocolate-sprinkles": {
+  "name": {
+   "en": "Dark chocolate sprinkles"
+  },
+  "parents": [
+   "en:chocolate-sprinkles"
+  ]
+ },
+ "en:dark-chocolates": {
+  "name": {
+   "en": "Dark chocolates"
+  },
+  "parents": [
+   "en:chocolates"
+  ]
+ },
+ "en:dark-chocolates-with-almonds": {
+  "name": {
+   "en": "Dark chocolates with almonds"
+  },
+  "parents": [
+   "en:chocolates-with-almonds",
+   "en:dark-chocolates"
+  ]
+ },
+ "en:dark-chocolates-with-hazelnuts": {
+  "name": {
+   "en": "Dark chocolates with hazelnuts"
+  },
+  "parents": [
+   "en:chocolates-with-hazelnuts",
+   "en:dark-chocolates"
+  ]
+ },
+ "en:dark-chocolates-with-sweeteners": {
+  "name": {
+   "en": "Dark chocolates with sweeteners"
+  },
+  "parents": [
+   "en:chocolates-with-sweeteners",
+   "en:dark-chocolates"
+  ]
+ },
+ "en:date-syrups": {
+  "name": {
+   "en": "Date syrups"
+  },
+  "parents": [
+   "en:dates-and-their-products",
+   "en:simple-syrups"
+  ]
+ },
+ "en:dates": {
+  "name": {
+   "en": "Dates"
+  },
+  "parents": [
+   "en:dates-and-their-products",
+   "en:fruits"
+  ]
+ },
+ "en:dates-and-their-products": {
+  "name": {
+   "en": "Dates and their products"
+  },
+  "parents": [
+   "en:fruit-based-foods"
+  ]
+ },
+ "en:decorticated-lentils": {
+  "name": {
+   "en": "Decorticated lentils"
+  },
+  "parents": [
+   "en:lentils"
+  ]
+ },
+ "en:decorticated-red-lentils": {
+  "name": {
+   "en": "Decorticated red lentils"
+  },
+  "parents": [
+   "en:decorticated-lentils",
+   "en:red-lentils"
+  ]
+ },
+ "en:decorticated-split-red-lentils": {
+  "name": {
+   "en": "Decorticated split red lentils"
+  },
+  "parents": [
+   "en:decorticated-red-lentils"
+  ]
+ },
+ "en:dehydrated-beverages": {
+  "name": {
+   "en": "Dehydrated beverages"
+  },
+  "parents": [
+   "en:beverages",
+   "en:dried-products-to-be-rehydrated"
+  ]
+ },
+ "en:dehydrated-sauces": {
+  "name": {
+   "en": "Dehydrated sauces"
+  },
+  "parents": [
+   "en:dried-products-to-be-rehydrated",
+   "en:sauces"
+  ]
+ },
+ "en:dehydrated-soups": {
+  "name": {
+   "en": "Dehydrated soups"
+  },
+  "parents": [
+   "en:dried-meals",
+   "en:dried-products-to-be-rehydrated",
+   "en:soups"
+  ]
+ },
+ "en:desi-chickpeas": {
+  "name": {
+   "en": "Desi chickpeas"
+  },
+  "parents": [
+   "en:chickpeas"
+  ]
+ },
+ "en:dessert-mixes": {
+  "name": {
+   "en": "Dessert mixes"
+  },
+  "parents": [
+   "en:cooking-helpers"
+  ]
+ },
+ "en:dessert-sauces": {
+  "name": {
+   "en": "Dessert sauces"
+  },
+  "parents": [
+   "en:sauces"
+  ]
+ },
+ "en:desserts": {
+  "name": {
+   "en": "Desserts"
+  }
+ },
+ "en:diet-beverages": {
+  "name": {
+   "en": "Diet beverages"
+  },
+  "parents": [
+   "en:artificially-sweetened-beverages"
+  ]
+ },
+ "en:diet-breakfast-cereals": {
+  "name": {
+   "en": "Diet breakfast cereals"
+  },
+  "parents": [
+   "en:breakfast-cereals"
+  ]
+ },
+ "en:diet-breakfast-cereals-fortified-with-vitamins-and-chemical-elements": {
+  "name": {
+   "en": "Diet breakfast cereals fortified with vitamins and chemical elements"
+  },
+  "parents": [
+   "en:breakfast-cereals-fortified-with-vitamins-and-chemical-elements",
+   "en:diet-breakfast-cereals"
+  ]
+ },
+ "en:diet-breakfast-cereals-with-fruits": {
+  "name": {
+   "en": "Diet breakfast cereals with fruits"
+  },
+  "parents": [
+   "en:diet-breakfast-cereals"
+  ]
+ },
+ "en:diet-chocolate-breakfast-cereals": {
+  "name": {
+   "en": "Diet chocolate breakfast cereals"
+  },
+  "parents": [
+   "en:chocolate-cereals"
+  ]
+ },
+ "en:diet-cola-soft-drink": {
+  "name": {
+   "en": "Diet cola soft drink"
+  },
+  "parents": [
+   "en:colas",
+   "en:diet-sodas"
+  ]
+ },
+ "en:diet-sodas": {
+  "name": {
+   "en": "Diet sodas"
+  },
+  "parents": [
+   "en:diet-beverages",
+   "en:sodas"
+  ]
+ },
+ "en:dietary-drink-for-sport": {
+  "name": {
+   "en": "Dietary drink for sport"
+  },
+  "parents": [
+   "en:diet-beverages",
+   "en:sports-drinks"
+  ]
+ },
+ "en:dietary-supplements": {
+  "name": {
+   "en": "Dietary supplements",
+   "hi": "खाद्य पूरक"
+  }
+ },
+ "en:dijon-mustards": {
+  "name": {
+   "en": "Dijon mustards"
+  },
+  "parents": [
+   "en:mustards"
+  ]
+ },
+ "en:dips": {
+  "name": {
+   "en": "Dips"
+  },
+  "parents": [
+   "en:sauces"
+  ]
+ },
+ "en:distilled-beverages": {
+  "name": {
+   "en": "Distilled beverages"
+  },
+  "parents": [
+   "en:alcoholic-beverages"
+  ]
+ },
+ "en:dosa-batter-mixes": {
+  "name": {
+   "en": "Dosa batter mixes"
+  },
+  "parents": [
+   "en:cereals-and-their-products"
+  ]
+ },
+ "en:double-toned-milks": {
+  "name": {
+   "en": "Double-toned milks"
+  },
+  "parents": [
+   "en:toned-milks"
+  ]
+ },
+ "en:dough-based-meals-ready": {
+  "name": {
+   "en": "Dough based meals (ready)"
+  },
+  "parents": [
+   "en:meals"
+  ]
+ },
+ "en:doughnuts": {
+  "name": {
+   "en": "Doughnuts"
+  },
+  "parents": [
+   "en:cakes"
+  ]
+ },
+ "en:dressings-and-dips-shelf-stable": {
+  "name": {
+   "en": "Dressings and Dips (Shelf Stable)"
+  },
+  "parents": [
+   "en:dips",
+   "en:salad-dressings"
+  ]
+ },
+ "en:dried-apricots": {
+  "name": {
+   "en": "Dried apricots"
+  },
+  "parents": [
+   "en:dried-fruits"
+  ]
+ },
+ "en:dried-bananas": {
+  "name": {
+   "en": "Dried bananas"
+  },
+  "parents": [
+   "en:dried-fruits"
+  ]
+ },
+ "en:dried-chickpeas": {
+  "name": {
+   "en": "Dried chickpeas"
+  },
+  "parents": [
+   "en:chickpeas"
+  ]
+ },
+ "en:dried-cranberries": {
+  "name": {
+   "en": "Dried cranberries"
+  },
+  "parents": [
+   "en:dried-fruits"
+  ]
+ },
+ "en:dried-dates": {
+  "name": {
+   "en": "Dried dates"
+  },
+  "parents": [
+   "en:dates",
+   "en:dried-fruits"
+  ]
+ },
+ "en:dried-figs": {
+  "name": {
+   "en": "Dried figs"
+  },
+  "parents": [
+   "en:dried-fruits"
+  ]
+ },
+ "en:dried-fruits": {
+  "name": {
+   "en": "Dried fruits"
+  },
+  "parents": [
+   "en:dried-plant-based-foods",
+   "en:fruit-based-foods"
+  ]
+ },
+ "en:dried-kiwifruits": {
+  "name": {
+   "en": "Dried kiwifruits"
+  },
+  "parents": [
+   "en:dried-fruits",
+   "en:kiwifruits"
+  ]
+ },
+ "en:dried-mangoes": {
+  "name": {
+   "en": "Dried mangoes"
+  },
+  "parents": [
+   "en:dried-fruits"
+  ]
+ },
+ "en:dried-meals": {
+  "name": {
+   "en": "Dried meals"
+  },
+  "parents": [
+   "en:dried-products",
+   "en:dried-products-to-be-rehydrated",
+   "en:meals"
+  ]
+ },
+ "en:dried-peas": {
+  "name": {
+   "en": "Dried peas"
+  },
+  "parents": [
+   "en:pulses"
+  ]
+ },
+ "en:dried-plant-based-foods": {
+  "name": {
+   "en": "Dried plant-based foods"
+  },
+  "parents": [
+   "en:dried-products",
+   "en:plant-based-foods"
+  ]
+ },
+ "en:dried-products": {
+  "name": {
+   "en": "Dried products"
+  }
+ },
+ "en:dried-products-to-be-rehydrated": {
+  "name": {
+   "en": "Dried products to be rehydrated"
+  },
+  "parents": [
+   "en:dried-products"
+  ]
+ },
+ "en:dried-prunes": {
+  "name": {
+   "en": "Dried prunes"
+  },
+  "parents": [
+   "en:dried-fruits"
+  ]
+ },
+ "en:dried-red-kidney-beans": {
+  "name": {
+   "en": "Dried red kidney beans"
+  },
+  "parents": [
+   "en:red-beans"
+  ]
+ },
+ "en:dried-rice-noodles": {
+  "name": {
+   "en": "Dried rice noodles"
+  },
+  "parents": [
+   "en:rice-vermicelli"
+  ]
+ },
+ "en:dried-seaweeds": {
+  "name": {
+   "en": "Dried seaweeds"
+  },
+  "parents": [
+   "en:dried-plant-based-foods",
+   "en:seaweeds-and-their-products"
+  ]
+ },
+ "en:dried-strawberries": {
+  "name": {
+   "en": "Dried strawberries"
+  },
+  "parents": [
+   "en:dried-fruits"
+  ]
+ },
+ "en:drinking-water": {
+  "name": {
+   "en": "Drinking water"
+  },
+  "parents": [
+   "en:waters"
+  ]
+ },
+ "en:drop-cookies": {
+  "name": {
+   "en": "Drop cookies"
+  },
+  "parents": [
+   "en:biscuits"
+  ]
+ },
+ "en:dry-biscuits": {
+  "name": {
+   "en": "Dry biscuits"
+  },
+  "parents": [
+   "en:biscuits"
+  ]
+ },
+ "en:dry-pastas": {
+  "name": {
+   "en": "Dry pastas"
+  },
+  "parents": [
+   "en:pastas"
+  ]
+ },
+ "en:durum-wheat-flours": {
+  "name": {
+   "en": "Durum wheat flours"
+  },
+  "parents": [
+   "en:wheat-flours"
+  ]
+ },
+ "en:durum-wheat-pasta": {
+  "name": {
+   "en": "Durum wheat pasta"
+  },
+  "parents": [
+   "en:cereal-pastas"
+  ]
+ },
+ "en:durum-wheat-semolinas": {
+  "name": {
+   "en": "Durum wheat semolinas"
+  },
+  "parents": [
+   "en:wheat-semolinas"
+  ]
+ },
+ "en:durum-wheats": {
+  "name": {
+   "en": "Durum wheats"
+  },
+  "parents": [
+   "en:wheats"
+  ]
+ },
+ "en:easter-eggs": {
+  "name": {
+   "en": "Easter eggs"
+  },
+  "parents": [
+   "en:easter-foods-and-drinks"
+  ]
+ },
+ "en:easter-foods-and-drinks": {
+  "name": {
+   "en": "Easter foods and drinks"
+  },
+  "parents": [
+   "en:festive-foods"
+  ]
+ },
+ "en:eastern-tabbouleh": {
+  "name": {
+   "en": "Eastern tabbouleh"
+  },
+  "parents": [
+   "en:savory-semolina-dishes",
+   "en:tabbouleh"
+  ]
+ },
+ "en:eaux-de-vie": {
+  "name": {
+   "en": "Eaux de vie"
+  },
+  "parents": [
+   "en:hard-liquors"
+  ]
+ },
+ "en:eclairs": {
+  "name": {
+   "en": "Eclairs"
+  },
+  "parents": [
+   "en:pastries"
+  ]
+ },
+ "en:edamame": {
+  "name": {
+   "en": "Edamame"
+  },
+  "parents": [
+   "en:soy-beans"
+  ]
+ },
+ "en:egg-free-mayonnaises": {
+  "name": {
+   "en": "Egg-free mayonnaises"
+  },
+  "parents": [
+   "en:sauces"
+  ]
+ },
+ "en:egg-noodles": {
+  "name": {
+   "en": "Egg noodles"
+  },
+  "parents": [
+   "en:egg-pastas",
+   "en:noodles"
+  ]
+ },
+ "en:egg-pastas": {
+  "name": {
+   "en": "Egg pastas"
+  },
+  "parents": [
+   "en:pastas"
+  ]
+ },
+ "en:egg-powder": {
+  "name": {
+   "en": "Egg powder"
+  },
+  "parents": [
+   "en:eggs"
+  ]
+ },
+ "en:egg-preparations": {
+  "name": {
+   "en": "Egg preparations"
+  },
+  "parents": [
+   "en:eggs-and-their-products"
+  ]
+ },
+ "en:egg-white-cooked": {
+  "name": {
+   "en": "Egg white cooked"
+  },
+  "parents": [
+   "en:hard-boiled-egg"
+  ]
+ },
+ "en:eggs": {
+  "name": {
+   "en": "Eggs"
+  },
+  "parents": [
+   "en:eggs-and-their-products",
+   "en:farming-products"
+  ]
+ },
+ "en:eggs-and-their-products": {
+  "name": {
+   "en": "Eggs and their products"
+  }
+ },
+ "en:emulsified-sauces": {
+  "name": {
+   "en": "Emulsified sauces"
+  },
+  "parents": [
+   "en:sauces"
+  ]
+ },
+ "en:energy-bars": {
+  "name": {
+   "en": "Energy bars"
+  },
+  "parents": [
+   "en:bars"
+  ]
+ },
+ "en:energy-drink-with-sugar": {
+  "name": {
+   "en": "Energy drink with sugar"
+  },
+  "parents": [
+   "en:energy-drinks"
+  ]
+ },
+ "en:energy-drink-without-sugar-and-with-artificial-sweeteners": {
+  "name": {
+   "en": "Energy drink without sugar and with artificial sweeteners"
+  },
+  "parents": [
+   "en:energy-drinks"
+  ]
+ },
+ "en:energy-drinks": {
+  "name": {
+   "en": "Energy drinks"
+  },
+  "parents": [
+   "en:functional-drinks"
+  ]
+ },
+ "en:evaporated-milks": {
+  "name": {
+   "en": "Evaporated milks"
+  },
+  "parents": [
+   "en:dairies"
+  ]
+ },
+ "en:evaporated-milks-with-sugar": {
+  "name": {
+   "en": "Evaporated milks with sugar"
+  },
+  "parents": [
+   "en:evaporated-milks"
+  ]
+ },
+ "en:extra-fine-dark-chocolates": {
+  "name": {
+   "en": "Extra fine dark chocolates"
+  },
+  "parents": [
+   "en:dark-chocolates"
+  ]
+ },
+ "en:extra-virgin-olive-oils": {
+  "name": {
+   "en": "Extra-virgin olive oils"
+  },
+  "parents": [
+   "en:virgin-olive-oils"
+  ]
+ },
+ "en:extruded-cereals": {
+  "name": {
+   "en": "Extruded cereals"
+  },
+  "parents": [
+   "en:breakfast-cereals"
+  ]
+ },
+ "en:extruded-flakes": {
+  "name": {
+   "en": "Extruded flakes"
+  },
+  "parents": [
+   "en:flakes"
+  ]
+ },
+ "en:fairy-cakes": {
+  "name": {
+   "en": "Fairy cakes"
+  },
+  "parents": [
+   "en:cakes"
+  ]
+ },
+ "en:farming-products": {
+  "name": {
+   "en": "Farming products"
+  }
+ },
+ "en:fats": {
+  "name": {
+   "en": "Fats"
+  }
+ },
+ "en:fatty-fishes": {
+  "name": {
+   "en": "Fatty fishes"
+  },
+  "parents": [
+   "en:fishes"
+  ]
+ },
+ "en:fennel": {
+  "name": {
+   "en": "Fennel",
+   "hi": "सौंफ"
+  },
+  "parents": [
+   "en:plant-based-foods"
+  ]
+ },
+ "en:fennel-seeds": {
+  "name": {
+   "en": "Fennel seeds"
+  },
+  "parents": [
+   "en:fennel",
+   "en:herbal-teas",
+   "en:seeds",
+   "en:spices"
+  ]
+ },
+ "en:fenugreek-leaves": {
+  "name": {
+   "en": "Fenugreek leaves"
+  },
+  "parents": [
+   "en:fenugreek-products",
+   "en:herbs"
+  ]
+ },
+ "en:fenugreek-products": {
+  "name": {
+   "en": "Fenugreek products"
+  },
+  "parents": [
+   "en:plant-based-foods"
+  ]
+ },
+ "en:fenugreek-seeds": {
+  "name": {
+   "en": "Fenugreek seeds"
+  },
+  "parents": [
+   "en:fenugreek-products",
+   "en:spices"
+  ]
+ },
+ "en:fermented-creams": {
+  "name": {
+   "en": "Fermented creams"
+  },
+  "parents": [
+   "en:creams",
+   "en:fermented-milk-products"
+  ]
+ },
+ "en:fermented-dairy-desserts": {
+  "name": {
+   "en": "Fermented dairy desserts"
+  },
+  "parents": [
+   "en:dairy-desserts",
+   "en:fermented-milk-products"
+  ]
+ },
+ "en:fermented-dairy-desserts-with-fruits": {
+  "name": {
+   "en": "Fermented dairy desserts with fruits"
+  },
+  "parents": [
+   "en:fermented-dairy-desserts"
+  ]
+ },
+ "en:fermented-dairy-desserts-with-fruits-and-sweeteners": {
+  "name": {
+   "en": "Fermented dairy desserts with fruits and sweeteners"
+  },
+  "parents": [
+   "en:fermented-dairy-desserts-with-fruits"
+  ]
+ },
+ "en:fermented-drinks": {
+  "name": {
+   "en": "Fermented drinks",
+   "hi": "किण्वित पेय"
+  },
+  "parents": [
+   "en:beverages",
+   "en:fermented-foods"
+  ]
+ },
+ "en:fermented-foods": {
+  "name": {
+   "en": "Fermented foods",
+   "hi": "ज़रूरत से अधिक खाद्य"
+  }
+ },
+ "en:fermented-milk-drinks": {
+  "name": {
+   "en": "Fermented milk drinks"
+  },
+  "parents": [
+   "en:dairy-drinks",
+   "en:fermented-drinks",
+   "en:fermented-milk-products"
+  ]
+ },
+ "en:fermented-milk-products": {
+  "name": {
+   "en": "Fermented milk products"
+  },
+  "parents": [
+   "en:dairies",
+   "en:fermented-foods"
+  ]
+ },
+ "en:festive-foods": {
+  "name": {
+   "en": "Festive foods"
+  }
+ },
+ "en:feta": {
+  "name": {
+   "en": "Feta"
+  },
+  "parents": [
+   "en:greek-cheeses"
+  ]
+ },
+ "en:figs": {
+  "name": {
+   "en": "Figs"
+  },
+  "parents": [
+   "en:fruits"
+  ]
+ },
+ "en:filled-biscuits": {
+  "name": {
+   "en": "Filled biscuits"
+  },
+  "parents": [
+   "en:biscuits"
+  ]
+ },
+ "en:filled-cakes": {
+  "name": {
+   "en": "Filled cakes"
+  },
+  "parents": [
+   "en:cakes"
+  ]
+ },
+ "en:filled-cereals": {
+  "name": {
+   "en": "Filled cereals"
+  },
+  "parents": [
+   "en:extruded-cereals"
+  ]
+ },
+ "en:filled-chocolates": {
+  "name": {
+   "en": "Filled chocolates"
+  },
+  "parents": [
+   "en:chocolates"
+  ]
+ },
+ "en:filled-croissants": {
+  "name": {
+   "en": "Filled croissants"
+  },
+  "parents": [
+   "en:soft-croissants"
+  ]
+ },
+ "en:filled-steamed-buns": {
+  "name": {
+   "en": "Filled steamed buns"
+  },
+  "parents": [
+   "en:meals"
+  ]
+ },
+ "en:filled-white-chocolates": {
+  "name": {
+   "en": "Filled white chocolates"
+  },
+  "parents": [
+   "en:filled-chocolates",
+   "en:white-chocolates"
+  ]
+ },
+ "en:fine-mustards": {
+  "name": {
+   "en": "Fine mustards"
+  },
+  "parents": [
+   "en:mustards"
+  ]
+ },
+ "en:finger-millet": {
+  "name": {
+   "en": "Finger Millet"
+  },
+  "parents": [
+   "en:millet"
+  ]
+ },
+ "en:firm-ripened-cheeses": {
+  "name": {
+   "en": "Firm-ripened cheeses"
+  },
+  "parents": [
+   "en:cheeses"
+  ]
+ },
+ "en:first-age-baby-milk-powder": {
+  "name": {
+   "en": "First age baby milk powder"
+  },
+  "parents": [
+   "en:baby-milks-in-powder"
+  ]
+ },
+ "en:fish-and-meat-and-eggs": {
+  "name": {
+   "en": "Fish and meat and eggs"
+  }
+ },
+ "en:fish-fillets": {
+  "name": {
+   "en": "Fish fillets"
+  },
+  "parents": [
+   "en:fishes"
+  ]
+ },
+ "en:fish-oils": {
+  "name": {
+   "en": "Fish oils"
+  },
+  "parents": [
+   "en:animal-fats"
+  ]
+ },
+ "en:fish-or-seafood-in-puff-pastry": {
+  "name": {
+   "en": "Fish or seafood in puff pastry"
+  },
+  "parents": [
+   "en:friands"
+  ]
+ },
+ "en:fish-preparations": {
+  "name": {
+   "en": "Fish preparations"
+  },
+  "parents": [
+   "en:fishes-and-their-products"
+  ]
+ },
+ "en:fish-rillettes": {
+  "name": {
+   "en": "Fish rillettes"
+  },
+  "parents": [
+   "en:fish-preparations",
+   "en:rillettes"
+  ]
+ },
+ "en:fishes": {
+  "name": {
+   "en": "Fishes"
+  },
+  "parents": [
+   "en:fishes-and-their-products"
+  ]
+ },
+ "en:fishes-and-their-products": {
+  "name": {
+   "en": "Fishes and their products"
+  },
+  "parents": [
+   "en:seafood"
+  ]
+ },
+ "en:flakes": {
+  "name": {
+   "en": "Flakes"
+  },
+  "parents": [
+   "en:plant-based-foods"
+  ]
+ },
+ "en:flatbreads": {
+  "name": {
+   "en": "Flatbreads"
+  },
+  "parents": [
+   "en:breads"
+  ]
+ },
+ "en:flavored-sparkling-waters": {
+  "name": {
+   "en": "Flavored sparkling waters"
+  },
+  "parents": [
+   "en:carbonated-waters",
+   "en:flavored-waters"
+  ]
+ },
+ "en:flavored-waters": {
+  "name": {
+   "en": "Flavored waters"
+  },
+  "parents": [
+   "en:waters"
+  ]
+ },
+ "en:flavors": {
+  "name": {
+   "en": "Flavors",
+   "hi": "सुवास"
+  },
+  "parents": [
+   "en:food-additives"
+  ]
+ },
+ "en:flavour-enhancers": {
+  "name": {
+   "en": "Flavour enhancers"
+  },
+  "parents": [
+   "en:food-additives"
+  ]
+ },
+ "en:flavoured-asian-noodles": {
+  "name": {
+   "en": "Flavoured Asian noodles"
+  },
+  "parents": [
+   "en:chinese-noodles"
+  ]
+ },
+ "en:flavoured-buttermilks": {
+  "name": {
+   "en": "Flavoured buttermilks"
+  },
+  "parents": [
+   "en:buttermilks"
+  ]
+ },
+ "en:flavoured-corn-crisps": {
+  "name": {
+   "en": "Flavoured corn crisps"
+  },
+  "parents": [
+   "en:corn-chips"
+  ]
+ },
+ "en:flavoured-dehydrated-asian-noodles": {
+  "name": {
+   "en": "Flavoured dehydrated Asian noodles"
+  },
+  "parents": [
+   "en:flavoured-asian-noodles"
+  ]
+ },
+ "en:flavoured-dietary-supplements": {
+  "name": {
+   "en": "Flavoured dietary supplements"
+  },
+  "parents": [
+   "en:dietary-supplements"
+  ]
+ },
+ "en:flavoured-drinks": {
+  "name": {
+   "en": "Flavoured Drinks"
+  },
+  "parents": [
+   "en:beverages"
+  ]
+ },
+ "en:flavoured-fermented-dairy-desserts": {
+  "name": {
+   "en": "Flavoured fermented dairy desserts"
+  },
+  "parents": [
+   "en:fermented-dairy-desserts"
+  ]
+ },
+ "en:flavoured-melatonin-supplements": {
+  "name": {
+   "en": "Flavoured melatonin supplements"
+  },
+  "parents": [
+   "en:flavoured-dietary-supplements",
+   "en:melatonin-supplements"
+  ]
+ },
+ "en:flavoured-milks": {
+  "name": {
+   "en": "Flavoured milks"
+  },
+  "parents": [
+   "en:dairy-drinks"
+  ]
+ },
+ "en:flavoured-potato-crisps": {
+  "name": {
+   "en": "Flavoured potato crisps"
+  },
+  "parents": [
+   "en:potato-crisps"
+  ]
+ },
+ "en:flavoured-soft-drinks": {
+  "name": {
+   "en": "Flavoured soft drinks"
+  },
+  "parents": [
+   "en:soft-drinks"
+  ]
+ },
+ "en:flavoured-syrups": {
+  "name": {
+   "en": "Flavoured syrups"
+  },
+  "parents": [
+   "en:beverage-preparations",
+   "en:syrups"
+  ]
+ },
+ "en:flavoured-teas": {
+  "name": {
+   "en": "Flavoured teas"
+  },
+  "parents": [
+   "en:teas"
+  ]
+ },
+ "en:flavoured-yogurts": {
+  "name": {
+   "en": "Flavoured yogurts"
+  },
+  "parents": [
+   "en:flavoured-fermented-dairy-desserts",
+   "en:yogurts"
+  ]
+ },
+ "en:flax-seeds": {
+  "name": {
+   "en": "Flax seeds"
+  },
+  "parents": [
+   "en:seeds"
+  ]
+ },
+ "en:flours": {
+  "name": {
+   "en": "Flours"
+  },
+  "parents": [
+   "en:plant-based-foods"
+  ]
+ },
+ "en:flower-honeys": {
+  "name": {
+   "en": "Flower honeys"
+  },
+  "parents": [
+   "en:honeys"
+  ]
+ },
+ "en:flower-preserves": {
+  "name": {
+   "en": "Flower preserves"
+  },
+  "parents": [
+   "en:plant-based-spreads",
+   "en:sweet-spreads"
+  ]
+ },
+ "en:foies-gras": {
+  "name": {
+   "en": "Foies gras"
+  },
+  "parents": [
+   "en:fish-and-meat-and-eggs"
+  ]
+ },
+ "en:food-additives": {
+  "name": {
+   "en": "Food additives",
+   "hi": "खाद्य योगज"
+  }
+ },
+ "en:food-decorations": {
+  "name": {
+   "en": "Food decorations"
+  }
+ },
+ "en:fox-nuts": {
+  "name": {
+   "en": "Fox nuts"
+  },
+  "parents": [
+   "en:seeds"
+  ]
+ },
+ "en:foxtail-millet": {
+  "name": {
+   "en": "Foxtail millet"
+  },
+  "parents": [
+   "en:millet"
+  ]
+ },
+ "en:free-range-chicken-eggs": {
+  "name": {
+   "en": "Free-range chicken eggs"
+  },
+  "parents": [
+   "en:chicken-eggs"
+  ]
+ },
+ "en:freeze-dried-foods": {
+  "name": {
+   "en": "Freeze-dried foods"
+  }
+ },
+ "en:freeze-dried-plant-based-foods": {
+  "name": {
+   "en": "Freeze-dried plant-based foods"
+  },
+  "parents": [
+   "en:freeze-dried-foods",
+   "en:plant-based-foods"
+  ]
+ },
+ "en:french-beers": {
+  "name": {
+   "en": "French beers"
+  },
+  "parents": [
+   "en:country-specific-beers"
+  ]
+ },
+ "en:french-sausages": {
+  "name": {
+   "en": "French sausages"
+  },
+  "parents": [
+   "en:sausages"
+  ]
+ },
+ "en:fresh-aromatic-plants": {
+  "name": {
+   "en": "Fresh aromatic plants"
+  },
+  "parents": [
+   "en:aromatic-plants",
+   "en:fresh-plant-based-foods"
+  ]
+ },
+ "en:fresh-blueberries": {
+  "name": {
+   "en": "Fresh blueberries"
+  },
+  "parents": [
+   "en:blueberries",
+   "en:fresh-fruits"
+  ]
+ },
+ "en:fresh-cauliflowers": {
+  "name": {
+   "en": "Fresh cauliflowers"
+  },
+  "parents": [
+   "en:cauliflowers"
+  ]
+ },
+ "en:fresh-cheeses": {
+  "name": {
+   "en": "Fresh cheeses"
+  },
+  "parents": [
+   "en:cheeses"
+  ]
+ },
+ "en:fresh-coriander-leaves": {
+  "name": {
+   "en": "Fresh coriander leaves"
+  },
+  "parents": [
+   "en:coriander-leaves",
+   "en:fresh-aromatic-plants"
+  ]
+ },
+ "en:fresh-cream-cheese-with-cow-s-milk": {
+  "name": {
+   "en": "Fresh cream cheese with cow's milk"
+  },
+  "parents": [
+   "fr:fromages-blancs"
+  ]
+ },
+ "en:fresh-eggs": {
+  "name": {
+   "en": "Fresh eggs"
+  },
+  "parents": [
+   "en:eggs"
+  ]
+ },
+ "en:fresh-foods": {
+  "name": {
+   "en": "Fresh foods"
+  }
+ },
+ "en:fresh-fruits": {
+  "name": {
+   "en": "Fresh fruits"
+  },
+  "parents": [
+   "en:fruits"
+  ]
+ },
+ "en:fresh-green-beans": {
+  "name": {
+   "en": "Fresh green beans"
+  },
+  "parents": [
+   "en:fresh-legumes",
+   "en:fresh-vegetables",
+   "en:green-beans"
+  ]
+ },
+ "en:fresh-green-peas": {
+  "name": {
+   "en": "Fresh green peas"
+  },
+  "parents": [
+   "en:fresh-legumes",
+   "en:green-peas"
+  ]
+ },
+ "en:fresh-legumes": {
+  "name": {
+   "en": "Fresh legumes"
+  },
+  "parents": [
+   "en:fresh-plant-based-foods",
+   "en:legumes"
+  ]
+ },
+ "en:fresh-mangoes": {
+  "name": {
+   "en": "Fresh mangoes"
+  },
+  "parents": [
+   "en:fresh-fruits",
+   "en:mangoes"
+  ]
+ },
+ "en:fresh-meals": {
+  "name": {
+   "en": "Fresh meals"
+  },
+  "parents": [
+   "en:fresh-foods",
+   "en:meals"
+  ]
+ },
+ "en:fresh-onions": {
+  "name": {
+   "en": "Fresh onions"
+  },
+  "parents": [
+   "en:fresh-vegetables",
+   "en:onions"
+  ]
+ },
+ "en:fresh-oranges": {
+  "name": {
+   "en": "Fresh oranges"
+  },
+  "parents": [
+   "en:fresh-fruits",
+   "en:oranges"
+  ]
+ },
+ "en:fresh-papayas": {
+  "name": {
+   "en": "Fresh papayas"
+  },
+  "parents": [
+   "en:fresh-fruits",
+   "en:papayas"
+  ]
+ },
+ "en:fresh-plant-based-foods": {
+  "name": {
+   "en": "Fresh plant-based foods"
+  },
+  "parents": [
+   "en:fresh-foods",
+   "en:plant-based-foods"
+  ]
+ },
+ "en:fresh-spinachs": {
+  "name": {
+   "en": "Fresh spinachs"
+  },
+  "parents": [
+   "en:fresh-vegetables",
+   "en:spinachs"
+  ]
+ },
+ "en:fresh-vegetables": {
+  "name": {
+   "en": "Fresh vegetables"
+  },
+  "parents": [
+   "en:fresh-plant-based-foods",
+   "en:vegetables-based-foods"
+  ]
+ },
+ "en:fresh-walnuts": {
+  "name": {
+   "en": "Fresh walnuts"
+  },
+  "parents": [
+   "en:walnuts"
+  ]
+ },
+ "en:friands": {
+  "name": {
+   "en": "Friands"
+  },
+  "parents": [
+   "en:puff-pastry-meals"
+  ]
+ },
+ "en:fried-foods": {
+  "name": {
+   "en": "Fried foods"
+  }
+ },
+ "en:fried-potato-cubes": {
+  "name": {
+   "en": "Fried potato cubes"
+  },
+  "parents": [
+   "en:prepared-potatoes"
+  ]
+ },
+ "en:fries": {
+  "name": {
+   "en": "Fries"
+  },
+  "parents": [
+   "en:chips-and-fries"
+  ]
+ },
+ "en:from-4-months": {
+  "name": {
+   "en": "From 4 months"
+  },
+  "parents": [
+   "en:baby-foods"
+  ]
+ },
+ "en:fromages-blancs-petit-suisses-and-skyr": {
+  "name": {
+   "en": "Fromages blancs - petit suisses and skyr"
+  }
+ },
+ "en:frozen-baking-mixes": {
+  "name": {
+   "en": "Frozen baking mixes"
+  },
+  "parents": [
+   "en:baking-mixes",
+   "en:frozen-foods"
+  ]
+ },
+ "en:frozen-berries": {
+  "name": {
+   "en": "Frozen berries"
+  },
+  "parents": [
+   "en:frozen-fruits"
+  ]
+ },
+ "en:frozen-blueberries": {
+  "name": {
+   "en": "Frozen blueberries"
+  },
+  "parents": [
+   "en:blueberries",
+   "en:frozen-berries"
+  ]
+ },
+ "en:frozen-cereals": {
+  "name": {
+   "en": "Frozen cereals"
+  },
+  "parents": [
+   "en:cereals-and-their-products",
+   "en:frozen-plant-based-foods"
+  ]
+ },
+ "en:frozen-cones": {
+  "name": {
+   "en": "Frozen cones"
+  },
+  "parents": [
+   "en:ice-creams-and-sorbets"
+  ]
+ },
+ "en:frozen-cooked-pre-fried-potato-cubes": {
+  "name": {
+   "en": "Frozen cooked pre-fried potato cubes"
+  },
+  "parents": [
+   "en:frozen-fried-potato-cubes"
+  ]
+ },
+ "en:frozen-corn": {
+  "name": {
+   "en": "Frozen corn"
+  },
+  "parents": [
+   "en:frozen-cereals"
+  ]
+ },
+ "en:frozen-deep-fried-french-fries": {
+  "name": {
+   "en": "Frozen deep-fried French fries"
+  },
+  "parents": [
+   "en:frozen-potato-fries"
+  ]
+ },
+ "en:frozen-desserts": {
+  "name": {
+   "en": "Frozen desserts"
+  },
+  "parents": [
+   "en:desserts",
+   "en:frozen-foods"
+  ]
+ },
+ "en:frozen-fish-fillets": {
+  "name": {
+   "en": "Frozen fish fillets"
+  },
+  "parents": [
+   "en:frozen-fishes"
+  ]
+ },
+ "en:frozen-fishes": {
+  "name": {
+   "en": "Frozen fishes"
+  },
+  "parents": [
+   "en:fishes",
+   "en:frozen-foods",
+   "en:frozen-seafood"
+  ]
+ },
+ "en:frozen-foods": {
+  "name": {
+   "en": "Frozen foods"
+  }
+ },
+ "en:frozen-french-fries-to-roast": {
+  "name": {
+   "en": "Frozen French fries to roast"
+  },
+  "parents": [
+   "en:frozen-potato-fries"
+  ]
+ },
+ "en:frozen-fried-potato-cubes": {
+  "name": {
+   "en": "Frozen fried potato cubes"
+  },
+  "parents": [
+   "en:fried-potato-cubes",
+   "en:frozen-fried-potatoes"
+  ]
+ },
+ "en:frozen-fried-potatoes": {
+  "name": {
+   "en": "Frozen fried potatoes"
+  },
+  "parents": [
+   "en:frozen-foods",
+   "en:potatoes-and-their-products"
+  ]
+ },
+ "en:frozen-fruits": {
+  "name": {
+   "en": "Frozen fruits"
+  },
+  "parents": [
+   "en:frozen-plant-based-foods",
+   "en:fruits"
+  ]
+ },
+ "en:frozen-green-peas": {
+  "name": {
+   "en": "Frozen green peas"
+  },
+  "parents": [
+   "en:frozen-legumes",
+   "en:frozen-vegetables",
+   "en:green-peas"
+  ]
+ },
+ "en:frozen-legumes": {
+  "name": {
+   "en": "Frozen legumes"
+  },
+  "parents": [
+   "en:frozen-plant-based-foods",
+   "en:legumes-and-their-products"
+  ]
+ },
+ "en:frozen-microwave-fries": {
+  "name": {
+   "en": "Frozen microwave fries"
+  },
+  "parents": [
+   "en:frozen-potato-fries",
+   "en:microwave-potato-fries"
+  ]
+ },
+ "en:frozen-plant-based-foods": {
+  "name": {
+   "en": "Frozen plant-based foods"
+  },
+  "parents": [
+   "en:frozen-foods",
+   "en:plant-based-foods"
+  ]
+ },
+ "en:frozen-plant-based-foods-mixes": {
+  "name": {
+   "en": "Frozen plant-based foods mixes"
+  },
+  "parents": [
+   "en:frozen-plant-based-foods"
+  ]
+ },
+ "en:frozen-potato-fries": {
+  "name": {
+   "en": "Frozen potato fries"
+  },
+  "parents": [
+   "en:frozen-fried-potatoes",
+   "en:potato-fries"
+  ]
+ },
+ "en:frozen-seafood": {
+  "name": {
+   "en": "Frozen seafood"
+  },
+  "parents": [
+   "en:frozen-foods",
+   "en:seafood"
+  ]
+ },
+ "en:frozen-snacks-and-starters": {
+  "name": {
+   "en": "Frozen snacks and starters"
+  },
+  "parents": [
+   "en:frozen-foods"
+  ]
+ },
+ "en:frozen-sticks": {
+  "name": {
+   "en": "Frozen sticks"
+  },
+  "parents": [
+   "en:ice-creams-and-sorbets"
+  ]
+ },
+ "en:frozen-tropical-fruits": {
+  "name": {
+   "en": "Frozen tropical fruits"
+  },
+  "parents": [
+   "en:frozen-fruits",
+   "en:tropical-fruits"
+  ]
+ },
+ "en:frozen-vegetables": {
+  "name": {
+   "en": "Frozen vegetables"
+  },
+  "parents": [
+   "en:frozen-plant-based-foods",
+   "en:vegetables-based-foods"
+  ]
+ },
+ "en:frozen-vegetarian-nuggets": {
+  "name": {
+   "en": "Frozen vegetarian nuggets"
+  },
+  "parents": [
+   "en:frozen-plant-based-foods",
+   "en:vegetarian-nuggets"
+  ]
+ },
+ "en:fruit-and-fruit-seed-oils": {
+  "name": {
+   "en": "Fruit and fruit seed oils"
+  },
+  "parents": [
+   "en:vegetable-oils"
+  ]
+ },
+ "en:fruit-and-milk-beverages": {
+  "name": {
+   "en": "Fruit and milk beverages"
+  },
+  "parents": [
+   "en:dairy-drinks",
+   "en:fruit-based-beverages"
+  ]
+ },
+ "en:fruit-and-plant-milk-beverages": {
+  "name": {
+   "en": "Fruit and plant-milk beverages"
+  },
+  "parents": [
+   "en:fruit-based-beverages",
+   "en:plant-based-milk-alternatives"
+  ]
+ },
+ "en:fruit-and-soy-beverages": {
+  "name": {
+   "en": "Fruit and soy beverages"
+  },
+  "parents": [
+   "en:fruit-and-plant-milk-beverages",
+   "en:soy-based-drinks"
+  ]
+ },
+ "en:fruit-and-vegetable-juices": {
+  "name": {
+   "en": "Fruit and vegetable juices"
+  },
+  "parents": [
+   "en:juices-and-nectars"
+  ]
+ },
+ "en:fruit-and-vegetable-preserves": {
+  "name": {
+   "en": "Fruit and vegetable preserves"
+  },
+  "parents": [
+   "en:plant-based-spreads",
+   "en:sweet-spreads"
+  ]
+ },
+ "en:fruit-based-beverages": {
+  "name": {
+   "en": "Fruit-based beverages"
+  },
+  "parents": [
+   "en:fruit-based-foods-and-beverages",
+   "en:plant-based-beverages"
+  ]
+ },
+ "en:fruit-based-foods": {
+  "name": {
+   "en": "Fruit-based foods"
+  },
+  "parents": [
+   "en:fruit-based-foods-and-beverages",
+   "en:fruits-and-vegetables-based-foods"
+  ]
+ },
+ "en:fruit-based-foods-and-beverages": {
+  "name": {
+   "en": "Fruit-based foods and beverages"
+  },
+  "parents": [
+   "en:plant-based-foods-and-beverages"
+  ]
+ },
+ "en:fruit-biscuits": {
+  "name": {
+   "en": "Fruit biscuits"
+  },
+  "parents": [
+   "en:biscuits-and-cakes"
+  ]
+ },
+ "en:fruit-cakes": {
+  "name": {
+   "en": "Fruit cakes"
+  },
+  "parents": [
+   "en:cakes"
+  ]
+ },
+ "en:fruit-chutneys": {
+  "name": {
+   "en": "Fruit chutneys"
+  },
+  "parents": [
+   "en:chutneys",
+   "en:fruit-based-foods"
+  ]
+ },
+ "en:fruit-confectioneries": {
+  "name": {
+   "en": "Fruit confectioneries"
+  },
+  "parents": [
+   "en:confectioneries"
+  ]
+ },
+ "en:fruit-ipa": {
+  "name": {
+   "en": "Fruit IPA"
+  },
+  "parents": [
+   "ca:cervesa-ipa"
+  ]
+ },
+ "en:fruit-jams": {
+  "name": {
+   "en": "Fruit jams"
+  },
+  "parents": [
+   "en:fruit-preserves",
+   "en:jams"
+  ]
+ },
+ "en:fruit-jellies": {
+  "name": {
+   "en": "Fruit jellies"
+  },
+  "parents": [
+   "en:fruit-and-vegetable-preserves"
+  ]
+ },
+ "en:fruit-juice-concentrates": {
+  "name": {
+   "en": "Fruit juice concentrates"
+  },
+  "parents": [
+   "en:instant-beverages"
+  ]
+ },
+ "en:fruit-juice-mixed-apple-base-standard": {
+  "name": {
+   "en": "Fruit juice mixed - apple base standard"
+  },
+  "parents": [
+   "en:fruit-juices"
+  ]
+ },
+ "en:fruit-juices": {
+  "name": {
+   "en": "Fruit juices"
+  },
+  "parents": [
+   "en:fruit-based-beverages",
+   "en:juices-and-nectars"
+  ]
+ },
+ "en:fruit-juices-from-concentrate": {
+  "name": {
+   "en": "Fruit juices from concentrate"
+  },
+  "parents": [
+   "en:fruit-juices"
+  ]
+ },
+ "en:fruit-muffins": {
+  "name": {
+   "en": "Fruit muffins"
+  },
+  "parents": [
+   "en:muffins"
+  ]
+ },
+ "en:fruit-nectars": {
+  "name": {
+   "en": "Fruit nectars"
+  },
+  "parents": [
+   "en:fruit-based-beverages",
+   "en:juices-and-nectars"
+  ]
+ },
+ "en:fruit-preserves": {
+  "name": {
+   "en": "Fruit preserves"
+  },
+  "parents": [
+   "en:fruit-and-vegetable-preserves",
+   "en:fruit-based-foods"
+  ]
+ },
+ "en:fruit-smoothies": {
+  "name": {
+   "en": "Fruit smoothies"
+  },
+  "parents": [
+   "en:smoothies"
+  ]
+ },
+ "en:fruit-sodas": {
+  "name": {
+   "en": "Fruit sodas"
+  },
+  "parents": [
+   "en:fruit-based-beverages",
+   "en:sodas"
+  ]
+ },
+ "en:fruit-soft-drinks": {
+  "name": {
+   "en": "Fruit soft drinks"
+  },
+  "parents": [
+   "en:flavoured-soft-drinks",
+   "en:fruit-based-beverages"
+  ]
+ },
+ "en:fruit-yogurts": {
+  "name": {
+   "en": "Fruit yogurts"
+  },
+  "parents": [
+   "en:fermented-dairy-desserts-with-fruits",
+   "en:yogurts"
+  ]
+ },
+ "en:fruit-yogurts-with-fruit-chunks": {
+  "name": {
+   "en": "Fruit yogurts with fruit chunks"
+  },
+  "parents": [
+   "en:fruit-yogurts"
+  ]
+ },
+ "en:fruits": {
+  "name": {
+   "en": "Fruits"
+  },
+  "parents": [
+   "en:fruit-based-foods"
+  ]
+ },
+ "en:fruits-and-vegetables-based-foods": {
+  "name": {
+   "en": "Fruits and vegetables based foods"
+  },
+  "parents": [
+   "en:plant-based-foods"
+  ]
+ },
+ "en:fruits-desserts": {
+  "name": {
+   "en": "Fruits desserts"
+  },
+  "parents": [
+   "en:desserts",
+   "en:fruit-based-foods"
+  ]
+ },
+ "en:fruits-in-syrup": {
+  "name": {
+   "en": "Fruits in syrup"
+  },
+  "parents": [
+   "en:canned-fruits",
+   "en:desserts"
+  ]
+ },
+ "en:fruits-nuts-seed-variety-packs": {
+  "name": {
+   "en": "Fruits-Nuts-Seed variety packs"
+  },
+  "parents": [
+   "en:plant-based-foods",
+   "en:variety-packs"
+  ]
+ },
+ "en:fudge": {
+  "name": {
+   "en": "Fudge"
+  },
+  "parents": [
+   "en:confectioneries"
+  ]
+ },
+ "en:functional-drinks": {
+  "name": {
+   "en": "Functional drinks"
+  },
+  "parents": [
+   "en:non-alcoholic-beverages"
+  ]
+ },
+ "en:game": {
+  "name": {
+   "en": "Game"
+  },
+  "parents": [
+   "en:meats"
+  ]
+ },
+ "en:garam-masalas": {
+  "name": {
+   "en": "Garam masalas",
+   "hi": "गरम मसाला"
+  },
+  "parents": [
+   "en:masalas"
+  ]
+ },
+ "en:gari": {
+  "name": {
+   "en": "Gari"
+  },
+  "parents": [
+   "en:ginger",
+   "en:plant-based-pickles"
+  ]
+ },
+ "en:garlic-breads": {
+  "name": {
+   "en": "Garlic breads"
+  },
+  "parents": [
+   "en:appetizers"
+  ]
+ },
+ "en:garlic-pastes": {
+  "name": {
+   "en": "Garlic pastes"
+  },
+  "parents": [
+   "en:condiment-pastes",
+   "en:garlics-and-their-products"
+  ]
+ },
+ "en:garlics-and-their-products": {
+  "name": {
+   "en": "Garlics and their products"
+  },
+  "parents": [
+   "en:culinary-plants",
+   "en:vegetables-based-foods"
+  ]
+ },
+ "en:ghee": {
+  "name": {
+   "en": "ghee",
+   "hi": "घी"
+  },
+  "parents": [
+   "en:butter-fat",
+   "en:clarified-butter"
+  ]
+ },
+ "en:ginger": {
+  "name": {
+   "en": "Ginger"
+  },
+  "parents": [
+   "en:spices"
+  ]
+ },
+ "en:ginger-powder": {
+  "name": {
+   "en": "Ginger powder"
+  },
+  "parents": [
+   "en:ginger"
+  ]
+ },
+ "en:gins": {
+  "name": {
+   "en": "Gins"
+  },
+  "parents": [
+   "en:hard-liquors"
+  ]
+ },
+ "en:glucose": {
+  "name": {
+   "en": "Glucose"
+  },
+  "parents": [
+   "en:natural-sugar-substitutes"
+  ]
+ },
+ "en:gnocchi": {
+  "name": {
+   "en": "Gnocchi"
+  },
+  "parents": [
+   "en:pastas-and-dumplings"
+  ]
+ },
+ "en:goat-cheeses": {
+  "name": {
+   "en": "Goat cheeses"
+  },
+  "parents": [
+   "en:cheeses"
+  ]
+ },
+ "en:gouda": {
+  "name": {
+   "en": "Gouda"
+  },
+  "parents": [
+   "en:cow-cheeses",
+   "en:semi-hard-cheeses",
+   "en:uncooked-pressed-cheeses"
+  ]
+ },
+ "en:granulated-sugars": {
+  "name": {
+   "en": "granulated sugars"
+  },
+  "parents": [
+   "en:sugars"
+  ]
+ },
+ "en:grapes": {
+  "name": {
+   "en": "Grapes",
+   "hi": "अंगूर"
+  },
+  "parents": [
+   "en:fruits"
+  ]
+ },
+ "en:grated-cheese": {
+  "name": {
+   "en": "Grated cheese"
+  },
+  "parents": [
+   "en:cheeses"
+  ]
+ },
+ "en:grated-coconut": {
+  "name": {
+   "en": "Grated coconut"
+  },
+  "parents": [
+   "en:coconuts",
+   "en:dried-fruits"
+  ]
+ },
+ "en:greek-cheeses": {
+  "name": {
+   "en": "Greek cheeses"
+  },
+  "parents": [
+   "en:cheeses"
+  ]
+ },
+ "en:greek-style-yogurts": {
+  "name": {
+   "en": "Greek-style yogurts"
+  },
+  "parents": [
+   "en:yogurts"
+  ]
+ },
+ "en:green-beans": {
+  "name": {
+   "en": "Green beans"
+  },
+  "parents": [
+   "en:legumes",
+   "en:vegetables"
+  ]
+ },
+ "en:green-cardamom": {
+  "name": {
+   "en": "Green cardamom"
+  },
+  "parents": [
+   "en:cardamom"
+  ]
+ },
+ "en:green-olives": {
+  "name": {
+   "en": "Green olives"
+  },
+  "parents": [
+   "en:olives"
+  ]
+ },
+ "en:green-olives-stuffed-of-peppers": {
+  "name": {
+   "en": "Green olives stuffed of peppers"
+  },
+  "parents": [
+   "en:green-stuffed-olives"
+  ]
+ },
+ "en:green-or-white-teas": {
+  "name": {
+   "en": "Green or white teas"
+  },
+  "parents": [
+   "en:teas"
+  ]
+ },
+ "en:green-peas": {
+  "name": {
+   "en": "Green peas"
+  },
+  "parents": [
+   "en:legumes",
+   "en:vegetables"
+  ]
+ },
+ "en:green-raisins": {
+  "name": {
+   "en": "Green raisins"
+  },
+  "parents": [
+   "en:raisins"
+  ]
+ },
+ "en:green-stuffed-olives": {
+  "name": {
+   "en": "Green stuffed olives"
+  },
+  "parents": [
+   "en:green-olives",
+   "en:stuffed-olives"
+  ]
+ },
+ "en:green-sweet-peppers": {
+  "name": {
+   "en": "Green sweet peppers"
+  },
+  "parents": [
+   "en:sweet-peppers"
+  ]
+ },
+ "en:green-teas": {
+  "name": {
+   "en": "Green teas"
+  },
+  "parents": [
+   "en:green-or-white-teas",
+   "en:teas"
+  ]
+ },
+ "en:groats": {
+  "name": {
+   "en": "Groats"
+  },
+  "parents": [
+   "en:cereals-and-their-products"
+  ]
+ },
+ "en:ground-black-peppers": {
+  "name": {
+   "en": "Ground black peppers"
+  },
+  "parents": [
+   "en:black-peppers",
+   "en:ground-peppers"
+  ]
+ },
+ "en:ground-coffees": {
+  "name": {
+   "en": "Ground coffees"
+  },
+  "parents": [
+   "en:beverage-preparations",
+   "en:coffees"
+  ]
+ },
+ "en:ground-cumin-seeds": {
+  "name": {
+   "en": "Ground cumin seeds"
+  },
+  "parents": [
+   "en:cumin"
+  ]
+ },
+ "en:ground-dried-aromatic-plants": {
+  "name": {
+   "en": "Ground dried aromatic plants"
+  },
+  "parents": [
+   "en:aromatic-plants",
+   "en:dried-plant-based-foods"
+  ]
+ },
+ "en:ground-dried-fenugreek-leaves": {
+  "name": {
+   "en": "Ground dried fenugreek leaves"
+  },
+  "parents": [
+   "en:fenugreek-leaves",
+   "en:ground-dried-aromatic-plants"
+  ]
+ },
+ "en:ground-flax-seeds": {
+  "name": {
+   "en": "Ground flax seeds"
+  },
+  "parents": [
+   "en:flax-seeds"
+  ]
+ },
+ "en:ground-peppers": {
+  "name": {
+   "en": "Ground peppers"
+  },
+  "parents": [
+   "en:peppers"
+  ]
+ },
+ "en:gummi-candies": {
+  "name": {
+   "en": "Gummi candies"
+  },
+  "parents": [
+   "en:candies"
+  ]
+ },
+ "en:halkidiki-olives": {
+  "name": {
+   "en": "Halkidiki olives"
+  },
+  "parents": [
+   "en:green-olives"
+  ]
+ },
+ "en:hamburger-buns": {
+  "name": {
+   "en": "Hamburger buns"
+  },
+  "parents": [
+   "en:special-breads"
+  ]
+ },
+ "en:hard-boiled-egg": {
+  "name": {
+   "en": "Hard-boiled egg"
+  },
+  "parents": [
+   "en:eggs"
+  ]
+ },
+ "en:hard-candies": {
+  "name": {
+   "en": "Hard candies"
+  },
+  "parents": [
+   "en:candies"
+  ]
+ },
+ "en:hard-cheeses": {
+  "name": {
+   "en": "Hard cheeses"
+  },
+  "parents": [
+   "en:firm-ripened-cheeses"
+  ]
+ },
+ "en:hard-liquors": {
+  "name": {
+   "en": "Hard liquors"
+  },
+  "parents": [
+   "en:distilled-beverages"
+  ]
+ },
+ "en:hazelnut-butters": {
+  "name": {
+   "en": "Hazelnut butters"
+  },
+  "parents": [
+   "en:nut-butters"
+  ]
+ },
+ "en:hazelnut-cream-stuffed-wafers": {
+  "name": {
+   "en": "Hazelnut cream stuffed wafers"
+  },
+  "parents": [
+   "en:nut-stuffed-wafers"
+  ]
+ },
+ "en:hazelnut-spreads": {
+  "name": {
+   "en": "Hazelnut spreads"
+  },
+  "parents": [
+   "en:sweet-spreads",
+   "fr:pates-a-tartiner"
+  ]
+ },
+ "en:hemp-seeds": {
+  "name": {
+   "en": "Hemp seeds"
+  },
+  "parents": [
+   "en:seeds"
+  ]
+ },
+ "en:herbal-tea-beverages": {
+  "name": {
+   "en": "Herbal tea beverages"
+  },
+  "parents": [
+   "en:beverages"
+  ]
+ },
+ "en:herbal-tea-blends": {
+  "name": {
+   "en": "Herbal tea blends"
+  },
+  "parents": [
+   "en:herbal-teas"
+  ]
+ },
+ "en:herbal-teas": {
+  "name": {
+   "en": "Herbal teas"
+  },
+  "parents": [
+   "en:beverage-preparations"
+  ]
+ },
+ "en:herbs": {
+  "name": {
+   "en": "Herbs"
+  },
+  "parents": [
+   "en:aromatic-plants",
+   "en:herbs-and-spices"
+  ]
+ },
+ "en:herbs-and-spices": {
+  "name": {
+   "en": "Herbs and spices"
+  },
+  "parents": [
+   "en:condiments"
+  ]
+ },
+ "en:herbs-spices-extracts-variety-packs": {
+  "name": {
+   "en": "Herbs/Spices/Extracts Variety Packs"
+  },
+  "parents": [
+   "en:plant-based-foods",
+   "en:variety-packs"
+  ]
+ },
+ "en:himalaya-salts": {
+  "name": {
+   "en": "Himalaya salts"
+  },
+  "parents": [
+   "en:salts"
+  ]
+ },
+ "en:himalayan-pink-salts": {
+  "name": {
+   "en": "Himalayan pink salts"
+  },
+  "parents": [
+   "en:himalaya-salts"
+  ]
+ },
+ "en:hollow-chocolate-eggs": {
+  "name": {
+   "en": "Hollow chocolate eggs"
+  },
+  "parents": [
+   "en:chocolate-eggs",
+   "en:chocolate-molds"
+  ]
+ },
+ "en:homogenized-milks": {
+  "name": {
+   "en": "Homogenized milks"
+  },
+  "parents": [
+   "en:milks"
+  ]
+ },
+ "en:honey-and-royal-jelly-mixtures": {
+  "name": {
+   "en": "Honey and royal jelly mixtures"
+  },
+  "parents": [
+   "en:honey-based-preparations"
+  ]
+ },
+ "en:honey-based-preparations": {
+  "name": {
+   "en": "Honey-based preparations"
+  },
+  "parents": [
+   "en:bee-products",
+   "en:sweet-spreads",
+   "en:sweeteners"
+  ]
+ },
+ "en:honey-mustards": {
+  "name": {
+   "en": "Honey mustards"
+  },
+  "parents": [
+   "en:mustards"
+  ]
+ },
+ "en:honeys": {
+  "name": {
+   "en": "Honeys"
+  },
+  "parents": [
+   "en:bee-products",
+   "en:farming-products",
+   "en:sweet-spreads",
+   "en:sweeteners"
+  ]
+ },
+ "en:hot-beverages": {
+  "name": {
+   "en": "Hot beverages"
+  },
+  "parents": [
+   "en:beverages"
+  ]
+ },
+ "en:hot-sauces": {
+  "name": {
+   "en": "Hot sauces"
+  },
+  "parents": [
+   "en:sauces"
+  ]
+ },
+ "en:hummus": {
+  "name": {
+   "en": "Hummus",
+   "hi": "हुम्मुस"
+  },
+  "parents": [
+   "en:dips",
+   "en:plant-based-spreads",
+   "en:salted-spreads"
+  ]
+ },
+ "en:hydrogenated-vegetable-oil": {
+  "name": {
+   "en": "Hydrogenated vegetable oil"
+  },
+  "parents": [
+   "en:vegetable-oils"
+  ]
+ },
+ "en:ice-cream-bars": {
+  "name": {
+   "en": "Ice cream bars"
+  },
+  "parents": [
+   "en:frozen-sticks",
+   "en:ice-creams"
+  ]
+ },
+ "en:ice-cream-bars-coated-with-chocolate": {
+  "name": {
+   "en": "Ice cream bars coated with chocolate"
+  },
+  "parents": [
+   "en:coated-ice-cream-bars"
+  ]
+ },
+ "en:ice-cream-bars-coated-with-fat-reduced-cocoa": {
+  "name": {
+   "en": "Ice cream bars coated with fat-reduced cocoa"
+  },
+  "parents": [
+   "en:coated-ice-cream-bars"
+  ]
+ },
+ "en:ice-cream-bars-coated-with-fruit-sorbet": {
+  "name": {
+   "en": "Ice cream bars coated with fruit sorbet"
+  },
+  "parents": [
+   "en:coated-ice-cream-bars"
+  ]
+ },
+ "en:ice-cream-candy-chocolate-bars": {
+  "name": {
+   "en": "Ice cream candy chocolate bars"
+  },
+  "parents": [
+   "en:bars",
+   "en:ice-creams-and-sorbets"
+  ]
+ },
+ "en:ice-cream-cones": {
+  "name": {
+   "en": "Ice cream cones"
+  },
+  "parents": [
+   "en:frozen-cones",
+   "en:ice-creams"
+  ]
+ },
+ "en:ice-cream-in-a-box": {
+  "name": {
+   "en": "Ice cream in a box"
+  },
+  "parents": [
+   "en:ice-creams"
+  ]
+ },
+ "en:ice-cream-in-individual-cup": {
+  "name": {
+   "en": "Ice cream in individual cup"
+  },
+  "parents": [
+   "en:ice-creams"
+  ]
+ },
+ "en:ice-cream-sandwiches": {
+  "name": {
+   "en": "Ice cream sandwiches"
+  },
+  "parents": [
+   "en:ice-creams"
+  ]
+ },
+ "en:ice-cream-tubs": {
+  "name": {
+   "en": "Ice cream tubs"
+  },
+  "parents": [
+   "en:ice-creams"
+  ]
+ },
+ "en:ice-creams": {
+  "name": {
+   "en": "Ice creams",
+   "hi": "आइसक्रीम"
+  },
+  "parents": [
+   "en:ice-creams-and-sorbets"
+  ]
+ },
+ "en:ice-creams-and-sorbets": {
+  "name": {
+   "en": "Ice creams and sorbets"
+  },
+  "parents": [
+   "en:frozen-desserts"
+  ]
+ },
+ "en:ice-pops": {
+  "name": {
+   "en": "Ice pops"
+  },
+  "parents": [
+   "en:ice-creams-and-sorbets"
+  ]
+ },
+ "en:iced-coffees": {
+  "name": {
+   "en": "Iced coffees"
+  },
+  "parents": [
+   "en:coffee-drinks"
+  ]
+ },
+ "en:iced-teas": {
+  "name": {
+   "en": "Iced teas"
+  },
+  "parents": [
+   "en:tea-based-beverages"
+  ]
+ },
+ "en:idly-batter-mixes": {
+  "name": {
+   "en": "Idly batter mixes"
+  },
+  "parents": [
+   "en:cereals-and-their-products"
+  ]
+ },
+ "en:immature-tamarind-pulp": {
+  "name": {
+   "en": "Immature tamarind pulp"
+  },
+  "parents": [
+   "en:fruits"
+  ]
+ },
+ "en:incorrect-product-type": {
+  "name": {
+   "en": "Incorrect product type",
+   "hi": "अमान्य उत्पाद प्रकार"
+  }
+ },
+ "en:indian-style-sauces": {
+  "name": {
+   "en": "Indian-style sauces"
+  },
+  "parents": [
+   "en:sauces"
+  ]
+ },
+ "en:indica-rices": {
+  "name": {
+   "en": "Indica rices"
+  },
+  "parents": [
+   "en:rices"
+  ]
+ },
+ "en:infant-formulas": {
+  "name": {
+   "en": "Infant formulas"
+  },
+  "parents": [
+   "en:baby-milks"
+  ]
+ },
+ "en:instant-beverages": {
+  "name": {
+   "en": "Instant beverages"
+  },
+  "parents": [
+   "en:beverage-preparations"
+  ]
+ },
+ "en:instant-chocolate-powders": {
+  "name": {
+   "en": "Instant chocolate powders"
+  },
+  "parents": [
+   "en:cocoa-and-chocolate-powders",
+   "en:instant-beverages"
+  ]
+ },
+ "en:instant-coffee-substitutes": {
+  "name": {
+   "en": "Instant coffee substitutes"
+  },
+  "parents": [
+   "en:instant-beverages"
+  ]
+ },
+ "en:instant-coffee-with-milk-without-sugar": {
+  "name": {
+   "en": "Instant coffee with milk without sugar"
+  },
+  "parents": [
+   "en:coffees"
+  ]
+ },
+ "en:instant-coffee-without-sugar": {
+  "name": {
+   "en": "Instant coffee without sugar"
+  },
+  "parents": [
+   "en:instant-coffees"
+  ]
+ },
+ "en:instant-coffees": {
+  "name": {
+   "en": "Instant coffees"
+  },
+  "parents": [
+   "en:instant-beverages"
+  ]
+ },
+ "en:instant-mix-of-chicory-and-coffee-powder": {
+  "name": {
+   "en": "Instant mix of chicory and coffee powder"
+  },
+  "parents": [
+   "en:instant-beverages",
+   "en:plant-based-beverages"
+  ]
+ },
+ "en:instant-noodle-soups": {
+  "name": {
+   "en": "Instant noodle soups"
+  },
+  "parents": [
+   "en:instant-noodles"
+  ]
+ },
+ "en:instant-noodles": {
+  "name": {
+   "en": "Instant noodles"
+  },
+  "parents": [
+   "en:dried-products-to-be-rehydrated",
+   "en:noodles"
+  ]
+ },
+ "en:instant-pasta": {
+  "name": {
+   "en": "Instant pasta"
+  },
+  "parents": [
+   "en:pasta-dishes"
+  ]
+ },
+ "en:instant-pasta-with-cheese": {
+  "name": {
+   "en": "Instant pasta with cheese"
+  },
+  "parents": [
+   "en:instant-pasta"
+  ]
+ },
+ "en:instant-powder-for-coffee-with-milk": {
+  "name": {
+   "en": "Instant powder for coffee with milk"
+  },
+  "parents": [
+   "en:instant-coffees"
+  ]
+ },
+ "en:instant-udon": {
+  "name": {
+   "en": "Instant udon"
+  },
+  "parents": [
+   "en:instant-noodles"
+  ]
+ },
+ "en:iodised-salts": {
+  "name": {
+   "en": "Iodised salts"
+  },
+  "parents": [
+   "en:salts"
+  ]
+ },
+ "en:italian-cheeses": {
+  "name": {
+   "en": "Italian cheeses"
+  },
+  "parents": [
+   "en:cheeses"
+  ]
+ },
+ "en:jaggery": {
+  "name": {
+   "en": "Jaggery"
+  },
+  "parents": [
+   "en:cane-sugars"
+  ]
+ },
+ "en:jams": {
+  "name": {
+   "en": "Jams"
+  },
+  "parents": [
+   "en:fruit-and-vegetable-preserves"
+  ]
+ },
+ "en:jelly-beans": {
+  "name": {
+   "en": "Jelly beans"
+  },
+  "parents": [
+   "en:gummi-candies"
+  ]
+ },
+ "en:jelly-desserts": {
+  "name": {
+   "en": "Jelly desserts"
+  },
+  "parents": [
+   "en:desserts"
+  ]
+ },
+ "en:juices-and-nectars": {
+  "name": {
+   "en": "Juices and nectars"
+  },
+  "parents": [
+   "en:plant-based-beverages"
+  ]
+ },
+ "en:jujube-dates": {
+  "name": {
+   "en": "Jujube dates"
+  },
+  "parents": [
+   "en:tropical-fruits"
+  ]
+ },
+ "en:kabuli-chickpeas": {
+  "name": {
+   "en": "Kabuli chickpeas"
+  },
+  "parents": [
+   "en:chickpeas"
+  ]
+ },
+ "en:ketchup": {
+  "name": {
+   "en": "Ketchup"
+  },
+  "parents": [
+   "en:tomato-sauces"
+  ]
+ },
+ "en:kiwifruits": {
+  "name": {
+   "en": "Kiwifruits",
+   "hi": "कीवी फल"
+  },
+  "parents": [
+   "en:fruits"
+  ]
+ },
+ "en:kolam-rices": {
+  "name": {
+   "en": "Kolam rices"
+  },
+  "parents": [
+   "en:medium-grain-rices"
+  ]
+ },
+ "en:kombuchas": {
+  "name": {
+   "en": "Kombuchas",
+   "hi": "कोम्बुचा"
+  },
+  "parents": [
+   "en:fermented-drinks",
+   "en:tea-based-beverages"
+  ]
+ },
+ "en:korean-noodles": {
+  "name": {
+   "en": "Korean noodles"
+  },
+  "parents": [
+   "en:noodles"
+  ]
+ },
+ "en:lactose-free-milk": {
+  "name": {
+   "en": "Lactose-free milk"
+  },
+  "parents": [
+   "en:milks"
+  ]
+ },
+ "en:lagers": {
+  "name": {
+   "en": "Lagers"
+  },
+  "parents": [
+   "en:beers"
+  ]
+ },
+ "en:laminated-dough-pastries": {
+  "name": {
+   "en": "Laminated dough pastries"
+  },
+  "parents": [
+   "en:viennoiseries"
+  ]
+ },
+ "en:lassi": {
+  "name": {
+   "en": "Lassi"
+  },
+  "parents": [
+   "en:fermented-milk-drinks"
+  ]
+ },
+ "en:leaf-vegetables": {
+  "name": {
+   "en": "Leaf vegetables"
+  },
+  "parents": [
+   "en:vegetables"
+  ]
+ },
+ "en:lean-fishes": {
+  "name": {
+   "en": "Lean fishes"
+  },
+  "parents": [
+   "en:fishes"
+  ]
+ },
+ "en:legume-based-drinks": {
+  "name": {
+   "en": "Legume-based drinks"
+  },
+  "parents": [
+   "en:legumes-and-their-products",
+   "en:plant-based-milk-alternatives"
+  ]
+ },
+ "en:legume-butters": {
+  "name": {
+   "en": "Legume butters"
+  },
+  "parents": [
+   "en:legumes-and-their-products",
+   "en:oilseed-purees"
+  ]
+ },
+ "en:legume-flours": {
+  "name": {
+   "en": "Legume flours"
+  },
+  "parents": [
+   "en:flours",
+   "en:legumes-and-their-products"
+  ]
+ },
+ "en:legume-oils": {
+  "name": {
+   "en": "Legume oils"
+  },
+  "parents": [
+   "en:legumes-and-their-products",
+   "en:vegetable-oils"
+  ]
+ },
+ "en:legume-seeds": {
+  "name": {
+   "en": "Legume seeds"
+  },
+  "parents": [
+   "en:legumes",
+   "en:seeds"
+  ]
+ },
+ "en:legume-soups": {
+  "name": {
+   "en": "Legume soups"
+  },
+  "parents": [
+   "en:vegetable-soups"
+  ]
+ },
+ "en:legumes": {
+  "name": {
+   "en": "Legumes"
+  },
+  "parents": [
+   "en:legumes-and-their-products"
+  ]
+ },
+ "en:legumes-and-their-products": {
+  "name": {
+   "en": "Legumes and their products"
+  },
+  "parents": [
+   "en:plant-based-foods"
+  ]
+ },
+ "en:lemon-flavored-iced-teas": {
+  "name": {
+   "en": "Lemon flavored iced teas"
+  },
+  "parents": [
+   "en:iced-teas"
+  ]
+ },
+ "en:lemon-juice": {
+  "name": {
+   "en": "Lemon juice"
+  },
+  "parents": [
+   "en:fruit-juices"
+  ]
+ },
+ "en:lemon-juice-concentrates": {
+  "name": {
+   "en": "Lemon juice concentrates"
+  },
+  "parents": [
+   "en:fruit-juice-concentrates"
+  ]
+ },
+ "en:lemon-soft-drinks": {
+  "name": {
+   "en": "Lemon soft drinks"
+  },
+  "parents": [
+   "en:fruit-sodas"
+  ]
+ },
+ "en:lemonades": {
+  "name": {
+   "en": "Lemonades",
+   "hi": "नींबू का रस"
+  },
+  "parents": [
+   "en:fruit-soft-drinks"
+  ]
+ },
+ "en:lentil-soups": {
+  "name": {
+   "en": "Lentil soups"
+  },
+  "parents": [
+   "en:legume-soups"
+  ]
+ },
+ "en:lentils": {
+  "name": {
+   "en": "Lentils"
+  },
+  "parents": [
+   "en:pulses"
+  ]
+ },
+ "en:light-margarines": {
+  "name": {
+   "en": "Light margarines"
+  },
+  "parents": [
+   "en:margarines"
+  ]
+ },
+ "en:light-potato-crisps": {
+  "name": {
+   "en": "Light potato crisps"
+  },
+  "parents": [
+   "en:potato-crisps"
+  ]
+ },
+ "en:light-unsalted-margarines": {
+  "name": {
+   "en": "Light unsalted margarines"
+  },
+  "parents": [
+   "en:light-margarines",
+   "en:unsalted-margarines"
+  ]
+ },
+ "en:linseed-oils": {
+  "name": {
+   "en": "Linseed oils"
+  },
+  "parents": [
+   "en:cereal-oils"
+  ]
+ },
+ "en:liqueurs": {
+  "name": {
+   "en": "Liqueurs"
+  },
+  "parents": [
+   "en:alcoholic-beverages"
+  ]
+ },
+ "en:liquid-honeys": {
+  "name": {
+   "en": "Liquid honeys"
+  },
+  "parents": [
+   "en:honeys"
+  ]
+ },
+ "en:lollipops": {
+  "name": {
+   "en": "Lollipops"
+  },
+  "parents": [
+   "en:candies"
+  ]
+ },
+ "en:long-grain-rices": {
+  "name": {
+   "en": "Long grain rices"
+  },
+  "parents": [
+   "en:rices"
+  ]
+ },
+ "en:lotus-seeds": {
+  "name": {
+   "en": "Lotus seeds"
+  },
+  "parents": [
+   "en:seeds"
+  ]
+ },
+ "en:low-sugar-fruit-jam": {
+  "name": {
+   "en": "Low sugar fruit jam"
+  },
+  "parents": [
+   "en:jams"
+  ]
+ },
+ "en:luxury-ice-cream-in-a-cup": {
+  "name": {
+   "en": "Luxury ice cream in a cup"
+  },
+  "parents": [
+   "en:ice-creams"
+  ]
+ },
+ "en:lychees": {
+  "name": {
+   "en": "Lychees"
+  },
+  "parents": [
+   "en:tropical-fruits"
+  ]
+ },
+ "en:macadamia-nuts": {
+  "name": {
+   "en": "Macadamia nuts"
+  },
+  "parents": [
+   "en:nuts"
+  ]
+ },
+ "en:mackerel-fillets": {
+  "name": {
+   "en": "Mackerel fillets"
+  },
+  "parents": [
+   "en:fish-fillets",
+   "en:mackerels"
+  ]
+ },
+ "en:mackerels": {
+  "name": {
+   "en": "Mackerels"
+  },
+  "parents": [
+   "en:fatty-fishes",
+   "en:fishes"
+  ]
+ },
+ "en:magnesium-supplements": {
+  "name": {
+   "en": "Magnesium supplements"
+  },
+  "parents": [
+   "en:mineral-supplements"
+  ]
+ },
+ "en:main-meals-for-babies": {
+  "name": {
+   "en": "Main meals for babies"
+  },
+  "parents": [
+   "en:baby-foods"
+  ]
+ },
+ "en:malt-flours": {
+  "name": {
+   "en": "Malt flours"
+  },
+  "parents": [
+   "en:cereal-flours"
+  ]
+ },
+ "en:malted-cocoa": {
+  "name": {
+   "en": "Malted cocoa"
+  },
+  "parents": [
+   "en:cocoa-and-chocolate-powders"
+  ]
+ },
+ "en:mango-jams": {
+  "name": {
+   "en": "Mango jams"
+  },
+  "parents": [
+   "en:tropical-fruit-jams"
+  ]
+ },
+ "en:mango-pulp": {
+  "name": {
+   "en": "Mango pulp"
+  },
+  "parents": [
+   "en:tropical-fruits"
+  ]
+ },
+ "en:mango-syrups": {
+  "name": {
+   "en": "Mango syrups"
+  },
+  "parents": [
+   "en:flavoured-syrups"
+  ]
+ },
+ "en:mangoes": {
+  "name": {
+   "en": "Mangoes"
+  },
+  "parents": [
+   "en:tropical-fruits"
+  ]
+ },
+ "en:maple-syrups": {
+  "name": {
+   "en": "Maple syrups"
+  },
+  "parents": [
+   "en:simple-syrups"
+  ]
+ },
+ "en:margarines": {
+  "name": {
+   "en": "Margarines"
+  },
+  "parents": [
+   "en:spreadable-fats"
+  ]
+ },
+ "en:margarines-high-in-omega-3": {
+  "name": {
+   "en": "Margarines high in omega 3"
+  },
+  "parents": [
+   "en:margarines"
+  ]
+ },
+ "en:marmalades": {
+  "name": {
+   "en": "Marmalades"
+  },
+  "parents": [
+   "en:citrus-jams"
+  ]
+ },
+ "en:marshmallows": {
+  "name": {
+   "en": "Marshmallows"
+  },
+  "parents": [
+   "en:candies",
+   "en:confectioneries"
+  ]
+ },
+ "en:masalas": {
+  "name": {
+   "en": "Masalas"
+  },
+  "parents": [
+   "en:spice-blends"
+  ]
+ },
+ "en:mashed-potatoes": {
+  "name": {
+   "en": "Mashed potatoes"
+  },
+  "parents": [
+   "en:potato-preparations",
+   "en:purees"
+  ]
+ },
+ "en:mayonnaises": {
+  "name": {
+   "en": "Mayonnaises"
+  },
+  "parents": [
+   "en:emulsified-sauces"
+  ]
+ },
+ "en:mazafati-dates": {
+  "name": {
+   "en": "Mazafati dates"
+  },
+  "parents": [
+   "en:dates"
+  ]
+ },
+ "en:meal-replacements": {
+  "name": {
+   "en": "Meal replacements"
+  },
+  "parents": [
+   "en:meals"
+  ]
+ },
+ "en:meal-sauces": {
+  "name": {
+   "en": "Meal sauces"
+  },
+  "parents": [
+   "en:sauces"
+  ]
+ },
+ "en:meals": {
+  "name": {
+   "en": "Meals"
+  }
+ },
+ "en:meals-with-beef": {
+  "name": {
+   "en": "Meals with beef"
+  },
+  "parents": [
+   "en:meals-with-meat"
+  ]
+ },
+ "en:meals-with-chicken": {
+  "name": {
+   "en": "Meals with chicken"
+  },
+  "parents": [
+   "en:meals-with-poultry"
+  ]
+ },
+ "en:meals-with-meat": {
+  "name": {
+   "en": "Meals with meat"
+  },
+  "parents": [
+   "en:meals"
+  ]
+ },
+ "en:meals-with-poultry": {
+  "name": {
+   "en": "Meals with poultry"
+  },
+  "parents": [
+   "en:meals-with-meat"
+  ]
+ },
+ "en:meat-alternatives": {
+  "name": {
+   "en": "Meat alternatives"
+  }
+ },
+ "en:meat-analogues": {
+  "name": {
+   "en": "Meat analogues"
+  },
+  "parents": [
+   "en:meat-alternatives"
+  ]
+ },
+ "en:meat-analogues-from-soy-or-wheat-proteins": {
+  "name": {
+   "en": "Meat analogues from soy or wheat proteins"
+  },
+  "parents": [
+   "en:meat-analogues"
+  ]
+ },
+ "en:meat-patties": {
+  "name": {
+   "en": "Meat patties"
+  },
+  "parents": [
+   "en:meat-preparations"
+  ]
+ },
+ "en:meat-preparations": {
+  "name": {
+   "en": "Meat preparations"
+  },
+  "parents": [
+   "en:meats-and-their-products"
+  ]
+ },
+ "en:meats": {
+  "name": {
+   "en": "Meats"
+  },
+  "parents": [
+   "en:meats-and-their-products"
+  ]
+ },
+ "en:meats-and-their-products": {
+  "name": {
+   "en": "Meats and their products"
+  }
+ },
+ "en:medium-grain-rices": {
+  "name": {
+   "en": "Medium grain rices"
+  },
+  "parents": [
+   "en:rices"
+  ]
+ },
+ "en:melatonin-supplements": {
+  "name": {
+   "en": "Melatonin supplements"
+  },
+  "parents": [
+   "en:dietary-supplements"
+  ]
+ },
+ "en:microwave-meals": {
+  "name": {
+   "en": "Microwave meals"
+  },
+  "parents": [
+   "en:meals"
+  ]
+ },
+ "en:microwave-potato-fries": {
+  "name": {
+   "en": "Microwave potato fries"
+  },
+  "parents": [
+   "en:potato-fries"
+  ]
+ },
+ "en:mildly-carbonated-natural-mineral-water": {
+  "name": {
+   "en": "Mildly carbonated natural mineral water"
+  },
+  "parents": [
+   "en:carbonated-natural-mineral-waters"
+  ]
+ },
+ "en:milk-chocolate-bars": {
+  "name": {
+   "en": "Milk chocolate bars"
+  },
+  "parents": [
+   "en:chocolate-bars",
+   "en:milk-chocolates"
+  ]
+ },
+ "en:milk-chocolate-bars-for-cooking": {
+  "name": {
+   "en": "Milk chocolate bars for cooking"
+  },
+  "parents": [
+   "en:milk-chocolates"
+  ]
+ },
+ "en:milk-chocolate-biscuits": {
+  "name": {
+   "en": "Milk chocolate biscuits"
+  },
+  "parents": [
+   "en:chocolate-biscuits"
+  ]
+ },
+ "en:milk-chocolate-drops": {
+  "name": {
+   "en": "Milk chocolate drops"
+  },
+  "parents": [
+   "en:chocolate-drops"
+  ]
+ },
+ "en:milk-chocolate-molds": {
+  "name": {
+   "en": "Milk chocolate molds"
+  },
+  "parents": [
+   "en:chocolate-molds",
+   "en:milk-chocolates"
+  ]
+ },
+ "en:milk-chocolate-sprinkles": {
+  "name": {
+   "en": "Milk chocolate sprinkles"
+  },
+  "parents": [
+   "en:chocolate-sprinkles"
+  ]
+ },
+ "en:milk-chocolates": {
+  "name": {
+   "en": "Milk chocolates"
+  },
+  "parents": [
+   "en:chocolates"
+  ]
+ },
+ "en:milk-powders": {
+  "name": {
+   "en": "Milk powders"
+  },
+  "parents": [
+   "en:dehydrated-beverages",
+   "en:dried-products-to-be-rehydrated",
+   "en:milks-liquid-and-powder"
+  ]
+ },
+ "en:milk-substitutes": {
+  "name": {
+   "en": "Milk substitutes"
+  },
+  "parents": [
+   "en:dairy-substitutes"
+  ]
+ },
+ "en:milkfat": {
+  "name": {
+   "en": "Milkfat"
+  },
+  "parents": [
+   "en:dairies",
+   "en:spreadable-fats"
+  ]
+ },
+ "en:milks": {
+  "name": {
+   "en": "Milks",
+   "hi": "दूध"
+  },
+  "parents": [
+   "en:milks-liquid-and-powder"
+  ]
+ },
+ "en:milks-liquid-and-powder": {
+  "name": {
+   "en": "Milks (liquid and powder)"
+  },
+  "parents": [
+   "en:dairies"
+  ]
+ },
+ "en:milkshakes": {
+  "name": {
+   "en": "Milkshakes"
+  },
+  "parents": [
+   "en:flavoured-milks"
+  ]
+ },
+ "en:milky-cereal-based-beverages": {
+  "name": {
+   "en": "Milky cereal-based beverages"
+  },
+  "parents": [
+   "en:baby-drinks"
+  ]
+ },
+ "en:millet": {
+  "name": {
+   "en": "Millet"
+  },
+  "parents": [
+   "en:cereal-grains"
+  ]
+ },
+ "en:millet-flakes": {
+  "name": {
+   "en": "Millet flakes"
+  },
+  "parents": [
+   "en:cereal-flakes",
+   "en:millet",
+   "en:rolled-flakes"
+  ]
+ },
+ "en:millet-flours": {
+  "name": {
+   "en": "Millet flours"
+  },
+  "parents": [
+   "en:cereal-flours",
+   "en:millet"
+  ]
+ },
+ "en:mineral-supplements": {
+  "name": {
+   "en": "Mineral supplements"
+  },
+  "parents": [
+   "en:vitamin-and-mineral-supplements"
+  ]
+ },
+ "en:mineral-waters": {
+  "name": {
+   "en": "Mineral waters"
+  },
+  "parents": [
+   "en:spring-waters",
+   "en:waters"
+  ]
+ },
+ "en:mint": {
+  "name": {
+   "en": "Mint"
+  },
+  "parents": [
+   "en:herbs"
+  ]
+ },
+ "en:misos": {
+  "name": {
+   "en": "Misos"
+  },
+  "parents": [
+   "en:legumes-and-their-products"
+  ]
+ },
+ "en:mix-of-grains-and-dried-fruit": {
+  "name": {
+   "en": "Mix of grains and dried fruit"
+  },
+  "parents": [
+   "en:plant-based-foods",
+   "en:snacks"
+  ]
+ },
+ "en:mixed-beans": {
+  "name": {
+   "en": "Mixed beans"
+  },
+  "parents": [
+   "en:legumes-and-their-products"
+  ]
+ },
+ "en:mixed-dried-fruits": {
+  "name": {
+   "en": "Mixed dried fruits"
+  },
+  "parents": [
+   "en:dried-fruits"
+  ]
+ },
+ "en:mixed-fruit-jams": {
+  "name": {
+   "en": "Mixed fruit jams"
+  },
+  "parents": [
+   "en:fruit-jams",
+   "en:mixed-jams"
+  ]
+ },
+ "en:mixed-fruits-pure-multivitamin-juice": {
+  "name": {
+   "en": "Mixed fruits pure multivitamin juice"
+  },
+  "parents": [
+   "en:multifruit-juices",
+   "en:multivitamin-juices"
+  ]
+ },
+ "en:mixed-jams": {
+  "name": {
+   "en": "Mixed jams"
+  },
+  "parents": [
+   "en:jams"
+  ]
+ },
+ "en:mixed-nuts": {
+  "name": {
+   "en": "Mixed nuts"
+  },
+  "parents": [
+   "en:nuts"
+  ]
+ },
+ "en:mixed-nuts-and-dried-fruits": {
+  "name": {
+   "en": "Mixed nuts and dried fruits"
+  },
+  "parents": [
+   "en:plant-based-foods",
+   "en:snacks"
+  ]
+ },
+ "en:mixed-seeds": {
+  "name": {
+   "en": "Mixed seeds"
+  },
+  "parents": [
+   "en:seeds"
+  ]
+ },
+ "en:mixed-vegetable-pickles": {
+  "name": {
+   "en": "Mixed vegetable pickles"
+  },
+  "parents": [
+   "en:pickled-vegetables",
+   "en:plant-based-mixed-pickles"
+  ]
+ },
+ "en:mixes-for-jelly-desserts": {
+  "name": {
+   "en": "Mixes for jelly desserts"
+  },
+  "parents": [
+   "en:dessert-mixes"
+  ]
+ },
+ "en:mixtures-of-herbs-and-spices": {
+  "name": {
+   "en": "Mixtures of herbs and spices"
+  },
+  "parents": [
+   "en:condiments"
+  ]
+ },
+ "en:mochi": {
+  "name": {
+   "en": "Mochi"
+  },
+  "parents": [
+   "en:desserts",
+   "en:pastries"
+  ]
+ },
+ "en:mojito-syrups": {
+  "name": {
+   "en": "Mojito syrups"
+  },
+  "parents": [
+   "en:flavoured-syrups"
+  ]
+ },
+ "en:monosodium-glutamate": {
+  "name": {
+   "en": "Monosodium glutamate",
+   "hi": "मोनोसोडियम ग्लूटामेट"
+  },
+  "parents": [
+   "en:flavour-enhancers"
+  ]
+ },
+ "en:mozzarella": {
+  "name": {
+   "en": "Mozzarella"
+  },
+  "parents": [
+   "en:italian-cheeses",
+   "en:stretched-curd-cheeses"
+  ]
+ },
+ "en:mueslis": {
+  "name": {
+   "en": "Mueslis",
+   "hi": "safad musali"
+  },
+  "parents": [
+   "en:breakfast-cereals"
+  ]
+ },
+ "en:mueslis-with-chocolate": {
+  "name": {
+   "en": "Mueslis with chocolate"
+  },
+  "parents": [
+   "en:chocolate-cereals",
+   "en:mueslis"
+  ]
+ },
+ "en:mueslis-with-fruits": {
+  "name": {
+   "en": "Mueslis with fruits"
+  },
+  "parents": [
+   "en:cereals-with-fruits",
+   "en:mueslis"
+  ]
+ },
+ "en:mueslis-with-nuts": {
+  "name": {
+   "en": "Mueslis with nuts"
+  },
+  "parents": [
+   "en:cereals-with-nuts",
+   "en:mueslis"
+  ]
+ },
+ "en:muffins": {
+  "name": {
+   "en": "Muffins"
+  },
+  "parents": [
+   "en:cakes"
+  ]
+ },
+ "en:multifruit-juices": {
+  "name": {
+   "en": "Multifruit juices"
+  },
+  "parents": [
+   "en:fruit-juices"
+  ]
+ },
+ "en:multifruit-juices-from-concentrate": {
+  "name": {
+   "en": "Multifruit juices from concentrate"
+  },
+  "parents": [
+   "en:fruit-juices-from-concentrate",
+   "en:multifruit-juices"
+  ]
+ },
+ "en:multigrain-breads": {
+  "name": {
+   "en": "Multigrain breads"
+  },
+  "parents": [
+   "en:breads"
+  ]
+ },
+ "en:multigrain-sliced-breads": {
+  "name": {
+   "en": "Multigrain sliced breads"
+  },
+  "parents": [
+   "en:multigrain-breads",
+   "en:sliced-breads"
+  ]
+ },
+ "en:multivitamin-juices": {
+  "name": {
+   "en": "Multivitamin juices"
+  },
+  "parents": [
+   "en:fruit-juices"
+  ]
+ },
+ "en:mung-beans": {
+  "name": {
+   "en": "Mung beans",
+   "hi": "मूँग"
+  },
+  "parents": [
+   "en:pulses"
+  ]
+ },
+ "en:mushrooms": {
+  "name": {
+   "en": "Mushrooms"
+  },
+  "parents": [
+   "en:mushrooms-and-their-products"
+  ]
+ },
+ "en:mushrooms-and-their-products": {
+  "name": {
+   "en": "Mushrooms and their products"
+  },
+  "parents": [
+   "en:vegetables-based-foods"
+  ]
+ },
+ "en:mustard-oils": {
+  "name": {
+   "en": "Mustard oils"
+  },
+  "parents": [
+   "en:vegetable-oils"
+  ]
+ },
+ "en:mustard-sauces": {
+  "name": {
+   "en": "Mustard sauces"
+  },
+  "parents": [
+   "en:sauces"
+  ]
+ },
+ "en:mustard-seeds": {
+  "name": {
+   "en": "Mustard seeds"
+  },
+  "parents": [
+   "en:seeds",
+   "en:spices"
+  ]
+ },
+ "en:mustards": {
+  "name": {
+   "en": "Mustards"
+  },
+  "parents": [
+   "en:condiments",
+   "en:sauces"
+  ]
+ },
+ "en:natural-mineral-waters": {
+  "name": {
+   "en": "Natural mineral waters"
+  },
+  "parents": [
+   "en:mineral-waters",
+   "en:spring-waters"
+  ]
+ },
+ "en:natural-sugar-substitutes": {
+  "name": {
+   "en": "Natural sugar substitutes"
+  },
+  "parents": [
+   "en:sugar-substitutes"
+  ]
+ },
+ "en:neules": {
+  "name": {
+   "en": "Neules"
+  },
+  "parents": [
+   "en:biscuits",
+   "en:christmas-foods-and-drinks"
+  ]
+ },
+ "en:non-alcoholic-beverages": {
+  "name": {
+   "en": "Non-alcoholic beverages"
+  },
+  "parents": [
+   "en:beverages"
+  ]
+ },
+ "en:non-dairy-desserts": {
+  "name": {
+   "en": "Non-dairy desserts"
+  },
+  "parents": [
+   "en:dairy-substitutes",
+   "en:desserts",
+   "en:vegan-products"
+  ]
+ },
+ "en:non-dairy-fermented-foods": {
+  "name": {
+   "en": "Non-dairy fermented foods"
+  },
+  "parents": [
+   "en:dairy-substitutes",
+   "en:fermented-foods",
+   "en:vegan-products"
+  ]
+ },
+ "en:non-dairy-yogurts": {
+  "name": {
+   "en": "Non-dairy yogurts"
+  },
+  "parents": [
+   "en:non-dairy-desserts",
+   "en:non-dairy-fermented-foods"
+  ]
+ },
+ "en:non-food-products": {
+  "name": {
+   "en": "Non food products"
+  },
+  "parents": [
+   "en:incorrect-product-type"
+  ]
+ },
+ "en:non-roasted-cashew-nuts": {
+  "name": {
+   "en": "Non-roasted cashew nuts"
+  },
+  "parents": [
+   "en:cashew-nuts"
+  ]
+ },
+ "en:noodles": {
+  "name": {
+   "en": "Noodles"
+  },
+  "parents": [
+   "en:pastas"
+  ]
+ },
+ "en:not-ready-to-eat-combination-meals": {
+  "name": {
+   "en": "Not ready to eat combination meals"
+  },
+  "parents": [
+   "en:combination-meals"
+  ]
+ },
+ "en:nuggets-from-soy-and-wheat-proteins": {
+  "name": {
+   "en": "Nuggets from soy and wheat proteins"
+  },
+  "parents": [
+   "en:meat-analogues-from-soy-or-wheat-proteins",
+   "en:vegetarian-nuggets"
+  ]
+ },
+ "en:nut-and-seed-mixes": {
+  "name": {
+   "en": "Nut and seed mixes"
+  },
+  "parents": [
+   "en:plant-based-foods"
+  ]
+ },
+ "en:nut-bars": {
+  "name": {
+   "en": "Nut bars"
+  },
+  "parents": [
+   "en:bars",
+   "en:nuts-and-their-products"
+  ]
+ },
+ "en:nut-based-drinks": {
+  "name": {
+   "en": "Nut-based drinks"
+  },
+  "parents": [
+   "en:nuts-and-their-products",
+   "en:plant-based-milk-alternatives"
+  ]
+ },
+ "en:nut-based-snacks": {
+  "name": {
+   "en": "Nut-based snacks"
+  },
+  "parents": [
+   "en:snacks"
+  ]
+ },
+ "en:nut-butter-cups": {
+  "name": {
+   "en": "Nut butter cups"
+  },
+  "parents": [
+   "en:chocolate-candies"
+  ]
+ },
+ "en:nut-butters": {
+  "name": {
+   "en": "Nut butters"
+  },
+  "parents": [
+   "en:nuts-and-their-products",
+   "en:oilseed-purees"
+  ]
+ },
+ "en:nut-confectioneries": {
+  "name": {
+   "en": "Nut confectioneries"
+  },
+  "parents": [
+   "en:confectioneries",
+   "en:nuts-and-their-products"
+  ]
+ },
+ "en:nut-oils": {
+  "name": {
+   "en": "Nut oils"
+  },
+  "parents": [
+   "en:nuts-and-their-products",
+   "en:vegetable-oils"
+  ]
+ },
+ "en:nut-seed-and-dried-fruit-mixes-for-breakfast": {
+  "name": {
+   "en": "Nut seed and dried fruit mixes for breakfast"
+  },
+  "parents": [
+   "en:breakfasts",
+   "en:plant-based-foods"
+  ]
+ },
+ "en:nut-stuffed-wafers": {
+  "name": {
+   "en": "Nut stuffed wafers"
+  },
+  "parents": [
+   "en:stuffed-wafers"
+  ]
+ },
+ "en:nutmeg": {
+  "name": {
+   "en": "Nutmeg"
+  },
+  "parents": [
+   "en:nutmeg-tree-products",
+   "en:spices"
+  ]
+ },
+ "en:nutmeg-tree-products": {
+  "name": {
+   "en": "Nutmeg tree products"
+  },
+  "parents": [
+   "en:plant-based-foods"
+  ]
+ },
+ "en:nutritional-yeast": {
+  "name": {
+   "en": "Nutritional yeast"
+  },
+  "parents": [
+   "en:condiments"
+  ]
+ },
+ "en:nuts": {
+  "name": {
+   "en": "Nuts"
+  },
+  "parents": [
+   "en:nuts-and-their-products"
+  ]
+ },
+ "en:nuts-and-their-products": {
+  "name": {
+   "en": "Nuts and their products"
+  },
+  "parents": [
+   "en:plant-based-foods"
+  ]
+ },
+ "en:oat": {
+  "name": {
+   "en": "Oat"
+  },
+  "parents": [
+   "en:cereal-grains",
+   "en:oats-and-their-products"
+  ]
+ },
+ "en:oat-based-drinks": {
+  "name": {
+   "en": "Oat-based drinks"
+  },
+  "parents": [
+   "en:cereal-based-drinks",
+   "en:oats-and-their-products"
+  ]
+ },
+ "en:oatmeal-balls": {
+  "name": {
+   "en": "Oatmeal balls"
+  },
+  "parents": [
+   "en:oats-and-their-products",
+   "en:pastries"
+  ]
+ },
+ "en:oatmeal-biscuits": {
+  "name": {
+   "en": "Oatmeal biscuits"
+  },
+  "parents": [
+   "en:biscuits",
+   "en:oats-and-their-products"
+  ]
+ },
+ "en:oats-and-their-products": {
+  "name": {
+   "en": "Oats and their products"
+  },
+  "parents": [
+   "en:cereals-and-their-products"
+  ]
+ },
+ "en:oilseed-purees": {
+  "name": {
+   "en": "Oilseed purees"
+  },
+  "parents": [
+   "en:plant-based-spreads"
+  ]
+ },
+ "en:olive-oils": {
+  "name": {
+   "en": "Olive oils"
+  },
+  "parents": [
+   "en:olive-tree-products",
+   "en:vegetable-oils"
+  ]
+ },
+ "en:olive-pomace-oils": {
+  "name": {
+   "en": "Olive pomace oils"
+  },
+  "parents": [
+   "en:olive-oils"
+  ]
+ },
+ "en:olive-tree-products": {
+  "name": {
+   "en": "Olive tree products"
+  },
+  "parents": [
+   "en:plant-based-foods"
+  ]
+ },
+ "en:olives": {
+  "name": {
+   "en": "Olives"
+  },
+  "parents": [
+   "en:olive-tree-products",
+   "en:plant-based-pickles"
+  ]
+ },
+ "en:omelettes": {
+  "name": {
+   "en": "Omelettes"
+  },
+  "parents": [
+   "en:egg-preparations"
+  ]
+ },
+ "en:onion-chutneys": {
+  "name": {
+   "en": "Onion chutneys"
+  },
+  "parents": [
+   "en:chutneys",
+   "en:onions-and-their-products",
+   "en:plant-based-spreads"
+  ]
+ },
+ "en:onions": {
+  "name": {
+   "en": "Onions"
+  },
+  "parents": [
+   "en:culinary-plants",
+   "en:onions-and-their-products"
+  ]
+ },
+ "en:onions-and-their-products": {
+  "name": {
+   "en": "Onions and their products"
+  },
+  "parents": [
+   "en:vegetables-based-foods"
+  ]
+ },
+ "en:open-beauty-facts": {
+  "name": {
+   "en": "Open Beauty Facts"
+  },
+  "parents": [
+   "en:non-food-products"
+  ]
+ },
+ "en:open-pet-food-facts": {
+  "name": {
+   "en": "Open Pet Food Facts"
+  },
+  "parents": [
+   "en:non-food-products"
+  ]
+ },
+ "en:open-products-facts": {
+  "name": {
+   "en": "Open Products Facts"
+  },
+  "parents": [
+   "en:non-food-products"
+  ]
+ },
+ "en:orange-jams": {
+  "name": {
+   "en": "Orange jams"
+  },
+  "parents": [
+   "en:marmalades"
+  ]
+ },
+ "en:orange-juices": {
+  "name": {
+   "en": "Orange juices"
+  },
+  "parents": [
+   "en:fruit-juices"
+  ]
+ },
+ "en:orange-juices-from-concentrate": {
+  "name": {
+   "en": "Orange juices from concentrate"
+  },
+  "parents": [
+   "en:fruit-juices-from-concentrate",
+   "en:orange-juices"
+  ]
+ },
+ "en:orange-juices-with-pulp": {
+  "name": {
+   "en": "Orange juices with pulp"
+  },
+  "parents": [
+   "en:orange-juices"
+  ]
+ },
+ "en:orange-juices-without-pulp": {
+  "name": {
+   "en": "Orange juices without pulp"
+  },
+  "parents": [
+   "en:orange-juices"
+  ]
+ },
+ "en:orange-nectars": {
+  "name": {
+   "en": "Orange nectars"
+  },
+  "parents": [
+   "en:fruit-nectars"
+  ]
+ },
+ "en:orange-soft-drinks": {
+  "name": {
+   "en": "Orange soft drinks"
+  },
+  "parents": [
+   "en:fruit-sodas"
+  ]
+ },
+ "en:oranges": {
+  "name": {
+   "en": "Oranges"
+  },
+  "parents": [
+   "en:citrus"
+  ]
+ },
+ "en:oregano": {
+  "name": {
+   "en": "Oregano"
+  },
+  "parents": [
+   "en:herbs"
+  ]
+ },
+ "en:packaged-breads": {
+  "name": {
+   "en": "Packaged breads"
+  },
+  "parents": [
+   "en:breads"
+  ]
+ },
+ "en:paddy-rices": {
+  "name": {
+   "en": "Paddy rices"
+  },
+  "parents": [
+   "en:rices"
+  ]
+ },
+ "en:pale-ales": {
+  "name": {
+   "en": "Pale ales"
+  },
+  "parents": [
+   "en:ales"
+  ]
+ },
+ "en:palm-oil-refined": {
+  "name": {
+   "en": "Palm oil refined"
+  },
+  "parents": [
+   "en:palm-oils",
+   "en:vegetable-oils"
+  ]
+ },
+ "en:palm-oils": {
+  "name": {
+   "en": "Palm oils"
+  },
+  "parents": [
+   "en:vegetable-oils"
+  ]
+ },
+ "en:pancake-mixes": {
+  "name": {
+   "en": "Pancake mixes"
+  },
+  "parents": [
+   "en:cereals-and-their-products",
+   "en:dessert-mixes"
+  ]
+ },
+ "en:pancakes": {
+  "name": {
+   "en": "Pancakes"
+  },
+  "parents": [
+   "en:crepes-and-pancakes"
+  ]
+ },
+ "en:paneer": {
+  "name": {
+   "en": "Paneer"
+  },
+  "parents": [
+   "en:cheeses"
+  ]
+ },
+ "en:papadum": {
+  "name": {
+   "en": "Papadum"
+  },
+  "parents": [
+   "en:flatbreads",
+   "en:special-breads"
+  ]
+ },
+ "en:papaver-seeds": {
+  "name": {
+   "en": "Papaver seeds"
+  },
+  "parents": [
+   "en:seeds"
+  ]
+ },
+ "en:papayas": {
+  "name": {
+   "en": "Papayas",
+   "hi": "पपीता"
+  },
+  "parents": [
+   "en:tropical-fruits"
+  ]
+ },
+ "en:paratha": {
+  "name": {
+   "en": "Paratha"
+  },
+  "parents": [
+   "en:flatbreads"
+  ]
+ },
+ "en:parmal-rices": {
+  "name": {
+   "en": "Parmal rices"
+  },
+  "parents": [
+   "en:long-grain-rices"
+  ]
+ },
+ "en:pasta-dishes": {
+  "name": {
+   "en": "Pasta dishes"
+  },
+  "parents": [
+   "en:meals"
+  ]
+ },
+ "en:pasta-salads": {
+  "name": {
+   "en": "Pasta salads"
+  },
+  "parents": [
+   "en:pasta-dishes",
+   "en:prepared-salads"
+  ]
+ },
+ "en:pasta-sauces": {
+  "name": {
+   "en": "Pasta sauces"
+  },
+  "parents": [
+   "en:sauces"
+  ]
+ },
+ "en:pastas": {
+  "name": {
+   "en": "Pastas",
+   "hi": "पास्ता"
+  },
+  "parents": [
+   "en:pastas-and-dumplings",
+   "en:plant-based-foods"
+  ]
+ },
+ "en:pastas-and-dumplings": {
+  "name": {
+   "en": "Pastas and dumplings"
+  }
+ },
+ "en:pasteurised-milks": {
+  "name": {
+   "en": "Pasteurised milks"
+  },
+  "parents": [
+   "en:milks",
+   "en:pasteurised-products"
+  ]
+ },
+ "en:pasteurised-products": {
+  "name": {
+   "en": "Pasteurised products"
+  }
+ },
+ "en:pasteurized-butters": {
+  "name": {
+   "en": "Pasteurized butters"
+  },
+  "parents": [
+   "en:butters"
+  ]
+ },
+ "en:pastries": {
+  "name": {
+   "en": "Pastries"
+  },
+  "parents": [
+   "en:biscuits-and-cakes"
+  ]
+ },
+ "en:pastry-helpers": {
+  "name": {
+   "en": "Pastry helpers"
+  },
+  "parents": [
+   "en:cooking-helpers"
+  ]
+ },
+ "en:peach-nectars": {
+  "name": {
+   "en": "Peach nectars"
+  },
+  "parents": [
+   "en:fruit-nectars"
+  ]
+ },
+ "en:peanut-bars": {
+  "name": {
+   "en": "Peanut bars"
+  },
+  "parents": [
+   "en:nut-bars"
+  ]
+ },
+ "en:peanut-butter-cups": {
+  "name": {
+   "en": "Peanut butter cups"
+  },
+  "parents": [
+   "en:nut-butter-cups"
+  ]
+ },
+ "en:peanut-butters": {
+  "name": {
+   "en": "Peanut butters"
+  },
+  "parents": [
+   "en:legume-butters"
+  ]
+ },
+ "en:peanut-grilled-salted": {
+  "name": {
+   "en": "Peanut grilled salted"
+  },
+  "parents": [
+   "en:peanuts",
+   "en:roasted-nuts"
+  ]
+ },
+ "en:peanut-oils": {
+  "name": {
+   "en": "Peanut oils"
+  },
+  "parents": [
+   "en:legume-oils",
+   "en:nut-oils"
+  ]
+ },
+ "en:peanut-sauces": {
+  "name": {
+   "en": "Peanut sauces"
+  },
+  "parents": [
+   "en:sauces"
+  ]
+ },
+ "en:peanuts": {
+  "name": {
+   "en": "Peanuts"
+  },
+  "parents": [
+   "en:nuts"
+  ]
+ },
+ "en:pearl-millet": {
+  "name": {
+   "en": "Pearl millet"
+  },
+  "parents": [
+   "en:millet"
+  ]
+ },
+ "en:peas": {
+  "name": {
+   "en": "Peas"
+  },
+  "parents": [
+   "en:pulses"
+  ]
+ },
+ "en:penne": {
+  "name": {
+   "en": "Penne"
+  },
+  "parents": [
+   "en:pastas"
+  ]
+ },
+ "en:peppercorns": {
+  "name": {
+   "en": "Peppercorns"
+  },
+  "parents": [
+   "en:peppers"
+  ]
+ },
+ "en:peppers": {
+  "name": {
+   "en": "Peppers"
+  },
+  "parents": [
+   "en:spices"
+  ]
+ },
+ "en:pestos": {
+  "name": {
+   "en": "Pestos"
+  },
+  "parents": [
+   "en:sauces"
+  ]
+ },
+ "en:petit-beurre": {
+  "name": {
+   "en": "Petit-Beurre"
+  },
+  "parents": [
+   "en:biscuits"
+  ]
+ },
+ "en:pickled-cucumbers": {
+  "name": {
+   "en": "Pickled cucumbers"
+  },
+  "parents": [
+   "en:pickled-vegetables"
+  ]
+ },
+ "en:pickled-fruits": {
+  "name": {
+   "en": "Pickled fruits"
+  },
+  "parents": [
+   "en:plant-based-pickles"
+  ]
+ },
+ "en:pickled-gherkins": {
+  "name": {
+   "en": "Pickled gherkins"
+  },
+  "parents": [
+   "en:pickled-cucumbers"
+  ]
+ },
+ "en:pickled-mangoes": {
+  "name": {
+   "en": "Pickled mangoes"
+  },
+  "parents": [
+   "en:pickled-fruits"
+  ]
+ },
+ "en:pickled-vegetables": {
+  "name": {
+   "en": "Pickled vegetables"
+  },
+  "parents": [
+   "en:plant-based-pickles",
+   "en:processed-vegetables"
+  ]
+ },
+ "en:pickles": {
+  "name": {
+   "en": "Pickles"
+  },
+  "parents": [
+   "en:plant-based-foods"
+  ]
+ },
+ "en:pie-dough": {
+  "name": {
+   "en": "Pie dough"
+  },
+  "parents": [
+   "en:raw-doughs"
+  ]
+ },
+ "en:pies": {
+  "name": {
+   "en": "Pies"
+  }
+ },
+ "en:pineapple-juices": {
+  "name": {
+   "en": "Pineapple juices"
+  },
+  "parents": [
+   "en:fruit-juices"
+  ]
+ },
+ "en:pineapple-juices-from-concentrate": {
+  "name": {
+   "en": "Pineapple juices from concentrate"
+  },
+  "parents": [
+   "en:fruit-juices-from-concentrate",
+   "en:pineapple-juices"
+  ]
+ },
+ "en:pineapples": {
+  "name": {
+   "en": "Pineapples"
+  },
+  "parents": [
+   "en:tropical-fruits"
+  ]
+ },
+ "en:pistachio-kernels": {
+  "name": {
+   "en": "Pistachio kernels"
+  },
+  "parents": [
+   "en:pistachios",
+   "en:shelled-nuts"
+  ]
+ },
+ "en:pistachios": {
+  "name": {
+   "en": "Pistachios"
+  },
+  "parents": [
+   "en:nuts"
+  ]
+ },
+ "en:pistachios-roasted-and-salted": {
+  "name": {
+   "en": "Pistachios (roasted and salted)"
+  },
+  "parents": [
+   "en:pistachio-kernels",
+   "en:roasted-pistachios"
+  ]
+ },
+ "en:pitayas": {
+  "name": {
+   "en": "Pitayas"
+  },
+  "parents": [
+   "en:fruits"
+  ]
+ },
+ "en:pitted-dates": {
+  "name": {
+   "en": "Pitted dates"
+  },
+  "parents": [
+   "en:dates"
+  ]
+ },
+ "en:pizza-dough": {
+  "name": {
+   "en": "Pizza dough"
+  },
+  "parents": [
+   "en:bakery-products",
+   "en:raw-doughs"
+  ]
+ },
+ "en:pizza-sauces": {
+  "name": {
+   "en": "Pizza sauces"
+  },
+  "parents": [
+   "en:sauces"
+  ]
+ },
+ "en:pizzas": {
+  "name": {
+   "en": "Pizzas"
+  },
+  "parents": [
+   "en:meals",
+   "en:pizzas-pies-and-quiches"
+  ]
+ },
+ "en:pizzas-pies-and-quiches": {
+  "name": {
+   "en": "Pizzas pies and quiches"
+  }
+ },
+ "en:plain-biscuit": {
+  "name": {
+   "en": "Plain biscuit"
+  },
+  "parents": [
+   "en:dry-biscuits"
+  ]
+ },
+ "en:plain-corn-flakes": {
+  "name": {
+   "en": "Plain corn flakes"
+  },
+  "parents": [
+   "en:corn-flakes"
+  ]
+ },
+ "en:plain-cottage-cheeses": {
+  "name": {
+   "en": "Plain cottage cheeses"
+  },
+  "parents": [
+   "en:cottage-cheeses",
+   "en:fresh-cheeses",
+   "en:plain-fermented-dairy-desserts"
+  ]
+ },
+ "en:plain-fermented-dairy-desserts": {
+  "name": {
+   "en": "Plain fermented dairy desserts"
+  },
+  "parents": [
+   "en:fermented-dairy-desserts"
+  ]
+ },
+ "en:plain-salty-snacks": {
+  "name": {
+   "en": "Plain salty snacks"
+  },
+  "parents": [
+   "en:crackers-appetizers"
+  ]
+ },
+ "en:plain-skyrs": {
+  "name": {
+   "en": "Plain skyrs"
+  },
+  "parents": [
+   "en:plain-fermented-dairy-desserts",
+   "en:skyrs"
+  ]
+ },
+ "en:plain-tofu": {
+  "name": {
+   "en": "Plain tofu"
+  },
+  "parents": [
+   "xx:tofu"
+  ]
+ },
+ "en:plain-yogurt-with-sugar": {
+  "name": {
+   "en": "Plain yogurt with sugar"
+  },
+  "parents": [
+   "en:plain-yogurts",
+   "en:sweetened-yogurts"
+  ]
+ },
+ "en:plain-yogurts": {
+  "name": {
+   "en": "Plain yogurts"
+  },
+  "parents": [
+   "en:plain-fermented-dairy-desserts",
+   "en:yogurts"
+  ]
+ },
+ "en:plant-based-beverages": {
+  "name": {
+   "en": "Plant-based beverages"
+  },
+  "parents": [
+   "en:beverages",
+   "en:plant-based-foods-and-beverages"
+  ]
+ },
+ "en:plant-based-creams": {
+  "name": {
+   "en": "Plant-based creams"
+  },
+  "parents": [
+   "en:dairy-substitutes",
+   "en:plant-based-foods"
+  ]
+ },
+ "en:plant-based-creams-for-cooking": {
+  "name": {
+   "en": "Plant-based creams for cooking"
+  },
+  "parents": [
+   "en:plant-based-creams"
+  ]
+ },
+ "en:plant-based-foods": {
+  "name": {
+   "en": "Plant-based foods",
+   "hi": "पौधे आधारित खाद्य पदार्थ"
+  },
+  "parents": [
+   "en:plant-based-foods-and-beverages"
+  ]
+ },
+ "en:plant-based-foods-and-beverages": {
+  "name": {
+   "en": "Plant-based foods and beverages",
+   "hi": "पौधे आधारित खाद्य पदार्थ और पेय"
+  }
+ },
+ "en:plant-based-meals": {
+  "name": {
+   "en": "Plant-based meals"
+  },
+  "parents": [
+   "en:meals",
+   "en:plant-based-foods"
+  ]
+ },
+ "en:plant-based-milk-alternatives": {
+  "name": {
+   "en": "Plant-based milk alternatives"
+  },
+  "parents": [
+   "en:milk-substitutes",
+   "en:plant-based-beverages"
+  ]
+ },
+ "en:plant-based-mixed-pickles": {
+  "name": {
+   "en": "Plant-based mixed pickles"
+  },
+  "parents": [
+   "en:plant-based-pickles"
+  ]
+ },
+ "en:plant-based-pates": {
+  "name": {
+   "en": "Plant-based pâtés"
+  },
+  "parents": [
+   "en:vegan-products",
+   "en:vegetarian-pates"
+  ]
+ },
+ "en:plant-based-pickles": {
+  "name": {
+   "en": "Plant-based pickles"
+  },
+  "parents": [
+   "en:pickles",
+   "en:plant-based-foods"
+  ]
+ },
+ "en:plant-based-spreads": {
+  "name": {
+   "en": "Plant-based spreads"
+  },
+  "parents": [
+   "en:plant-based-foods",
+   "en:spreads"
+  ]
+ },
+ "en:plum-cakes": {
+  "name": {
+   "en": "Plum cakes"
+  },
+  "parents": [
+   "en:cakes"
+  ]
+ },
+ "en:pomegranate-juices": {
+  "name": {
+   "en": "Pomegranate juices"
+  },
+  "parents": [
+   "en:fruit-juices"
+  ]
+ },
+ "en:popcorn": {
+  "name": {
+   "en": "Popcorn"
+  },
+  "parents": [
+   "en:snacks"
+  ]
+ },
+ "en:popcorn-with-caramel": {
+  "name": {
+   "en": "Popcorn with caramel"
+  },
+  "parents": [
+   "en:popcorn",
+   "en:sweet-snacks"
+  ]
+ },
+ "en:pork": {
+  "name": {
+   "en": "Pork"
+  },
+  "parents": [
+   "en:meats",
+   "en:pork-and-its-products"
+  ]
+ },
+ "en:pork-90-10-trimming": {
+  "name": {
+   "en": "Pork 90/10 trimming"
+  },
+  "parents": [
+   "en:pork"
+  ]
+ },
+ "en:pork-and-its-products": {
+  "name": {
+   "en": "Pork and its products"
+  },
+  "parents": [
+   "en:meats-and-their-products"
+  ]
+ },
+ "en:porridge": {
+  "name": {
+   "en": "Porridge"
+  },
+  "parents": [
+   "en:breakfast-cereals"
+  ]
+ },
+ "en:pot-noodles": {
+  "name": {
+   "en": "Pot noodles"
+  },
+  "parents": [
+   "en:pasta-dishes"
+  ]
+ },
+ "en:potato-crisps": {
+  "name": {
+   "en": "Potato crisps"
+  },
+  "parents": [
+   "en:crisps",
+   "en:salty-snacks-made-from-potato"
+  ]
+ },
+ "en:potato-crisps-in-sunflower-oil": {
+  "name": {
+   "en": "Potato crisps in sunflower oil"
+  },
+  "parents": [
+   "en:potato-crisps"
+  ]
+ },
+ "en:potato-crisps-with-salt": {
+  "name": {
+   "en": "Potato crisps with salt"
+  },
+  "parents": [
+   "en:potato-crisps"
+  ]
+ },
+ "en:potato-dishes": {
+  "name": {
+   "en": "Potato dishes"
+  },
+  "parents": [
+   "en:meals"
+  ]
+ },
+ "en:potato-fries": {
+  "name": {
+   "en": "Potato fries"
+  },
+  "parents": [
+   "en:fries"
+  ]
+ },
+ "en:potato-preparations": {
+  "name": {
+   "en": "Potato preparations"
+  },
+  "parents": [
+   "en:potatoes-and-their-products"
+  ]
+ },
+ "en:potatoes": {
+  "name": {
+   "en": "Potatoes"
+  },
+  "parents": [
+   "en:potatoes-and-their-products"
+  ]
+ },
+ "en:potatoes-and-their-products": {
+  "name": {
+   "en": "Potatoes and their products"
+  },
+  "parents": [
+   "en:cereals-and-potatoes"
+  ]
+ },
+ "en:poultries": {
+  "name": {
+   "en": "Poultries"
+  },
+  "parents": [
+   "en:meats"
+  ]
+ },
+ "en:poultry-nuggets": {
+  "name": {
+   "en": "Poultry nuggets"
+  },
+  "parents": [
+   "en:breaded-products",
+   "en:meat-preparations"
+  ]
+ },
+ "en:poultry-sausages": {
+  "name": {
+   "en": "Poultry sausages"
+  },
+  "parents": [
+   "en:sausages"
+  ]
+ },
+ "en:powdered-legume-milks": {
+  "name": {
+   "en": "Powdered legume milks"
+  },
+  "parents": [
+   "en:legumes-and-their-products",
+   "en:powdered-plant-milks"
+  ]
+ },
+ "en:powdered-plant-milks": {
+  "name": {
+   "en": "Powdered plant milks"
+  },
+  "parents": [
+   "en:plant-based-foods"
+  ]
+ },
+ "en:powdered-soy-milks": {
+  "name": {
+   "en": "Powdered soy milks"
+  },
+  "parents": [
+   "en:powdered-legume-milks"
+  ]
+ },
+ "en:pre-food": {
+  "name": {
+   "en": "Pre-food"
+  },
+  "parents": [
+   "en:infant-formulas"
+  ]
+ },
+ "en:prepared-chicken-meats": {
+  "name": {
+   "en": "Prepared chicken meats"
+  },
+  "parents": [
+   "en:chicken-and-its-products",
+   "en:prepared-poultry-meats"
+  ]
+ },
+ "en:prepared-meats": {
+  "name": {
+   "en": "Prepared meats"
+  },
+  "parents": [
+   "en:meats-and-their-products"
+  ]
+ },
+ "en:prepared-potatoes": {
+  "name": {
+   "en": "Prepared potatoes"
+  },
+  "parents": [
+   "en:potatoes-and-their-products"
+  ]
+ },
+ "en:prepared-poultry-meats": {
+  "name": {
+   "en": "Prepared poultry meats"
+  },
+  "parents": [
+   "en:prepared-meats"
+  ]
+ },
+ "en:prepared-salads": {
+  "name": {
+   "en": "Prepared salads"
+  },
+  "parents": [
+   "en:meals"
+  ]
+ },
+ "en:prepared-unshelled-nuts-or-seeds": {
+  "name": {
+   "en": "Prepared unshelled nuts or seeds"
+  },
+  "parents": [
+   "en:nuts",
+   "en:seeds"
+  ]
+ },
+ "en:prepared-vegetables": {
+  "name": {
+   "en": "Prepared vegetables"
+  },
+  "parents": [
+   "en:plant-based-foods"
+  ]
+ },
+ "en:processed-cheese-in-slices": {
+  "name": {
+   "en": "Processed cheese in slices"
+  },
+  "parents": [
+   "en:processed-cheeses"
+  ]
+ },
+ "en:processed-cheeses": {
+  "name": {
+   "en": "Processed cheeses"
+  },
+  "parents": [
+   "en:cheese-preparations"
+  ]
+ },
+ "en:processed-vegetables": {
+  "name": {
+   "en": "Processed vegetables"
+  },
+  "parents": [
+   "en:vegetables-based-foods"
+  ]
+ },
+ "en:products-for-specific-diets": {
+  "name": {
+   "en": "Products for specific diets"
+  },
+  "parents": [
+   "en:specific-products"
+  ]
+ },
+ "en:products-without-gluten": {
+  "name": {
+   "en": "Products without gluten"
+  },
+  "parents": [
+   "en:products-for-specific-diets"
+  ]
+ },
+ "en:proso-millet": {
+  "name": {
+   "en": "Proso millet"
+  },
+  "parents": [
+   "en:millet"
+  ]
+ },
+ "en:protein-bars": {
+  "name": {
+   "en": "Protein bars"
+  },
+  "parents": [
+   "en:bars"
+  ]
+ },
+ "en:protein-energy-bars": {
+  "name": {
+   "en": "Protein Energy Bars"
+  },
+  "parents": [
+   "en:energy-bars",
+   "en:protein-bars"
+  ]
+ },
+ "en:protein-powders": {
+  "name": {
+   "en": "Protein powders"
+  },
+  "parents": [
+   "en:bodybuilding-supplements"
+  ]
+ },
+ "en:protein-shakes": {
+  "name": {
+   "en": "Protein shakes"
+  },
+  "parents": [
+   "en:bodybuilding-supplements"
+  ]
+ },
+ "en:psyllium": {
+  "name": {
+   "en": "Psyllium"
+  },
+  "parents": [
+   "en:cooking-helpers",
+   "en:plant-based-foods"
+  ]
+ },
+ "en:puff-pastry-appetizers": {
+  "name": {
+   "en": "Puff pastry appetizers"
+  },
+  "parents": [
+   "en:appetizers"
+  ]
+ },
+ "en:puff-pastry-croissants": {
+  "name": {
+   "en": "Puff pastry croissants"
+  },
+  "parents": [
+   "en:croissants"
+  ]
+ },
+ "en:puff-pastry-meals": {
+  "name": {
+   "en": "Puff pastry meals"
+  },
+  "parents": [
+   "en:meals"
+  ]
+ },
+ "en:puff-pastry-sheets": {
+  "name": {
+   "en": "Puff pastry sheets"
+  },
+  "parents": [
+   "en:pie-dough"
+  ]
+ },
+ "en:puffed-cereal-cakes": {
+  "name": {
+   "en": "Puffed cereal cakes"
+  },
+  "parents": [
+   "en:cereals-and-their-products"
+  ]
+ },
+ "en:puffed-cereals": {
+  "name": {
+   "en": "Puffed cereals"
+  },
+  "parents": [
+   "en:breakfast-cereals",
+   "en:puffed-grains"
+  ]
+ },
+ "en:puffed-grains": {
+  "name": {
+   "en": "Puffed grains"
+  },
+  "parents": [
+   "en:plant-based-foods"
+  ]
+ },
+ "en:puffed-rice": {
+  "name": {
+   "en": "Puffed rice"
+  },
+  "parents": [
+   "en:puffed-cereals"
+  ]
+ },
+ "en:puffed-rice-cakes": {
+  "name": {
+   "en": "Puffed rice cakes"
+  },
+  "parents": [
+   "en:puffed-cereal-cakes"
+  ]
+ },
+ "en:puffed-salty-snacks": {
+  "name": {
+   "en": "Puffed salty snacks"
+  },
+  "parents": [
+   "en:appetizers"
+  ]
+ },
+ "en:puffed-salty-snacks-made-from-maize": {
+  "name": {
+   "en": "Puffed salty snacks made from maize"
+  },
+  "parents": [
+   "en:puffed-salty-snacks"
+  ]
+ },
+ "en:puffed-salty-snacks-made-from-potato": {
+  "name": {
+   "en": "Puffed salty snacks made from potato"
+  },
+  "parents": [
+   "en:puffed-salty-snacks",
+   "en:salty-snacks-made-from-potato"
+  ]
+ },
+ "en:puffed-salty-snacks-made-from-potato-and-soy": {
+  "name": {
+   "en": "Puffed salty snacks made from potato and soy"
+  },
+  "parents": [
+   "en:puffed-salty-snacks",
+   "en:salty-snacks-made-from-potato"
+  ]
+ },
+ "en:puffed-wheat": {
+  "name": {
+   "en": "Puffed wheat"
+  },
+  "parents": [
+   "en:puffed-cereals"
+  ]
+ },
+ "en:puffed-wholegrain-rice-cakes": {
+  "name": {
+   "en": "Puffed wholegrain rice cakes"
+  },
+  "parents": [
+   "en:puffed-rice-cakes"
+  ]
+ },
+ "en:pulses": {
+  "name": {
+   "en": "Pulses"
+  },
+  "parents": [
+   "en:legume-seeds"
+  ]
+ },
+ "en:pumpkin-and-squash-plant-products": {
+  "name": {
+   "en": "Pumpkin and Squash plant products"
+  },
+  "parents": [
+   "en:plant-based-foods"
+  ]
+ },
+ "en:pumpkin-seeds": {
+  "name": {
+   "en": "Pumpkin seeds"
+  },
+  "parents": [
+   "en:cucurbitacea-seeds",
+   "en:pumpkin-seeds-and-their-products"
+  ]
+ },
+ "en:pumpkin-seeds-and-their-products": {
+  "name": {
+   "en": "Pumpkin seeds and their products"
+  },
+  "parents": [
+   "en:pumpkin-and-squash-plant-products"
+  ]
+ },
+ "en:pure-peanut-butters": {
+  "name": {
+   "en": "Pure peanut butters"
+  },
+  "parents": [
+   "en:peanut-butters"
+  ]
+ },
+ "en:purees": {
+  "name": {
+   "en": "Purées"
+  }
+ },
+ "en:quinoa": {
+  "name": {
+   "en": "Quinoa"
+  },
+  "parents": [
+   "en:cereal-grains"
+  ]
+ },
+ "en:quinoa-crisps": {
+  "name": {
+   "en": "Quinoa crisps"
+  },
+  "parents": [
+   "en:crisps"
+  ]
+ },
+ "en:raisins": {
+  "name": {
+   "en": "Raisins"
+  },
+  "parents": [
+   "en:dried-fruits"
+  ]
+ },
+ "en:raw-beetroot": {
+  "name": {
+   "en": "Raw beetroot"
+  },
+  "parents": [
+   "en:vegetables"
+  ]
+ },
+ "en:raw-cashew-nuts": {
+  "name": {
+   "en": "Raw cashew nuts"
+  },
+  "parents": [
+   "en:non-roasted-cashew-nuts",
+   "en:unsalted-cashew-nuts"
+  ]
+ },
+ "en:raw-doughs": {
+  "name": {
+   "en": "Raw doughs"
+  },
+  "parents": [
+   "en:cereals-and-their-products"
+  ]
+ },
+ "en:raw-pizza-base": {
+  "name": {
+   "en": "Raw pizza base"
+  },
+  "parents": [
+   "en:pizza-dough"
+  ]
+ },
+ "en:ready-to-eat-combination-meals": {
+  "name": {
+   "en": "Ready to eat combination meals"
+  },
+  "parents": [
+   "en:combination-meals"
+  ]
+ },
+ "en:red-beans": {
+  "name": {
+   "en": "Red beans"
+  },
+  "parents": [
+   "en:common-beans"
+  ]
+ },
+ "en:red-lentils": {
+  "name": {
+   "en": "Red lentils"
+  },
+  "parents": [
+   "en:lentils"
+  ]
+ },
+ "en:refined-cereal-oils": {
+  "name": {
+   "en": "Refined cereal oils"
+  },
+  "parents": [
+   "en:cereal-oils"
+  ]
+ },
+ "en:refined-deodorized-sunflower-oils": {
+  "name": {
+   "en": "Refined deodorized sunflower oils"
+  },
+  "parents": [
+   "en:refined-sunflower-oils"
+  ]
+ },
+ "en:refined-sunflower-oils": {
+  "name": {
+   "en": "Refined sunflower oils"
+  },
+  "parents": [
+   "en:sunflower-oils"
+  ]
+ },
+ "en:refrigerated-baking-mixes": {
+  "name": {
+   "en": "Refrigerated baking mixes"
+  },
+  "parents": [
+   "en:baking-mixes"
+  ]
+ },
+ "en:refrigerated-chutneys": {
+  "name": {
+   "en": "Refrigerated Chutneys"
+  },
+  "parents": [
+   "en:chutneys"
+  ]
+ },
+ "en:refrigerated-cooking-helpers": {
+  "name": {
+   "en": "Refrigerated cooking helpers"
+  },
+  "parents": [
+   "en:cooking-helpers"
+  ]
+ },
+ "en:reheatable-soups": {
+  "name": {
+   "en": "Reheatable soups"
+  },
+  "parents": [
+   "en:soups"
+  ]
+ },
+ "en:reheatable-vegetable-soups": {
+  "name": {
+   "en": "Reheatable vegetable soups"
+  },
+  "parents": [
+   "en:reheatable-soups",
+   "en:vegetable-soups"
+  ]
+ },
+ "en:rice-bran-oils": {
+  "name": {
+   "en": "Rice bran oils"
+  },
+  "parents": [
+   "en:cereal-oils"
+  ]
+ },
+ "en:rice-dishes": {
+  "name": {
+   "en": "Rice dishes"
+  },
+  "parents": [
+   "en:cereal-based-dishes"
+  ]
+ },
+ "en:rice-flakes": {
+  "name": {
+   "en": "Rice flakes"
+  },
+  "parents": [
+   "en:cereal-flakes",
+   "en:rolled-flakes"
+  ]
+ },
+ "en:rice-flours": {
+  "name": {
+   "en": "Rice flours"
+  },
+  "parents": [
+   "en:cereal-flours"
+  ]
+ },
+ "en:rice-semolinas": {
+  "name": {
+   "en": "Rice semolinas"
+  },
+  "parents": [
+   "en:cereal-semolinas"
+  ]
+ },
+ "en:rice-vermicelli": {
+  "name": {
+   "en": "Rice vermicelli"
+  },
+  "parents": [
+   "en:noodles"
+  ]
+ },
+ "en:rices": {
+  "name": {
+   "en": "Rices"
+  },
+  "parents": [
+   "en:cereal-grains"
+  ]
+ },
+ "en:rillettes": {
+  "name": {
+   "en": "Rillettes"
+  },
+  "parents": [
+   "en:salted-spreads"
+  ]
+ },
+ "en:roasted-almonds": {
+  "name": {
+   "en": "Roasted almonds"
+  },
+  "parents": [
+   "en:shelled-almonds"
+  ]
+ },
+ "en:roasted-and-salted-almonds": {
+  "name": {
+   "en": "Roasted and salted almonds"
+  },
+  "parents": [
+   "en:roasted-almonds",
+   "en:salted-almonds"
+  ]
+ },
+ "en:roasted-cashew-nuts": {
+  "name": {
+   "en": "Roasted cashew nuts"
+  },
+  "parents": [
+   "en:cashew-nuts",
+   "en:roasted-nuts"
+  ]
+ },
+ "en:roasted-coffee-beans": {
+  "name": {
+   "en": "Roasted coffee beans"
+  },
+  "parents": [
+   "en:coffee-beans"
+  ]
+ },
+ "en:roasted-nuts": {
+  "name": {
+   "en": "Roasted nuts"
+  },
+  "parents": [
+   "en:nuts"
+  ]
+ },
+ "en:roasted-peanuts": {
+  "name": {
+   "en": "Roasted peanuts"
+  },
+  "parents": [
+   "en:peanuts",
+   "en:roasted-nuts"
+  ]
+ },
+ "en:roasted-peas": {
+  "name": {
+   "en": "Roasted peas"
+  },
+  "parents": [
+   "en:salty-snacks"
+  ]
+ },
+ "en:roasted-pistachios": {
+  "name": {
+   "en": "Roasted pistachios"
+  },
+  "parents": [
+   "en:pistachios"
+  ]
+ },
+ "en:roasted-pumpkin-seeds": {
+  "name": {
+   "en": "Roasted pumpkin seeds"
+  },
+  "parents": [
+   "en:pumpkin-seeds"
+  ]
+ },
+ "en:roasted-sunflower-seeds": {
+  "name": {
+   "en": "Roasted sunflower seeds"
+  },
+  "parents": [
+   "en:sunflower-seeds"
+  ]
+ },
+ "en:rock-candies": {
+  "name": {
+   "en": "rock candies"
+  },
+  "parents": [
+   "en:sugars"
+  ]
+ },
+ "en:rock-salts": {
+  "name": {
+   "en": "Rock salts"
+  },
+  "parents": [
+   "en:salts"
+  ]
+ },
+ "en:rolled-flakes": {
+  "name": {
+   "en": "Rolled flakes"
+  },
+  "parents": [
+   "en:flakes"
+  ]
+ },
+ "en:rolled-oats": {
+  "name": {
+   "en": "Rolled oats"
+  },
+  "parents": [
+   "en:cereal-flakes",
+   "en:oats-and-their-products",
+   "en:rolled-flakes"
+  ]
+ },
+ "en:rolled-oats-small": {
+  "name": {
+   "en": "Rolled oats (small)"
+  },
+  "parents": [
+   "en:rolled-oats"
+  ]
+ },
+ "en:rose-petal-preserves": {
+  "name": {
+   "en": "Rose petal preserves"
+  },
+  "parents": [
+   "en:flower-preserves"
+  ]
+ },
+ "en:rose-syrups": {
+  "name": {
+   "en": "Rose syrups"
+  },
+  "parents": [
+   "en:flavoured-syrups"
+  ]
+ },
+ "en:rums": {
+  "name": {
+   "en": "Rums"
+  },
+  "parents": [
+   "en:eaux-de-vie"
+  ]
+ },
+ "en:rusks": {
+  "name": {
+   "en": "Rusks"
+  },
+  "parents": [
+   "en:breads"
+  ]
+ },
+ "en:safflower-oils": {
+  "name": {
+   "en": "Safflower oils"
+  },
+  "parents": [
+   "en:vegetable-oils"
+  ]
+ },
+ "en:saffron": {
+  "name": {
+   "en": "Saffron"
+  },
+  "parents": [
+   "en:spices"
+  ]
+ },
+ "en:saffron-threads": {
+  "name": {
+   "en": "Saffron threads"
+  },
+  "parents": [
+   "en:saffron"
+  ]
+ },
+ "en:salad-dressings": {
+  "name": {
+   "en": "Salad dressings"
+  },
+  "parents": [
+   "en:sauces"
+  ]
+ },
+ "en:salami": {
+  "name": {
+   "en": "Salami"
+  },
+  "parents": [
+   "en:cured-sausages"
+  ]
+ },
+ "en:salmon-preparations": {
+  "name": {
+   "en": "Salmon preparations"
+  },
+  "parents": [
+   "en:fish-preparations"
+  ]
+ },
+ "en:salmon-rillettes": {
+  "name": {
+   "en": "Salmon rillettes"
+  },
+  "parents": [
+   "en:fish-rillettes",
+   "en:salmon-preparations"
+  ]
+ },
+ "en:salmons": {
+  "name": {
+   "en": "Salmons"
+  },
+  "parents": [
+   "en:fatty-fishes",
+   "en:fishes"
+  ]
+ },
+ "en:salt-and-malt-vinegar-crisps": {
+  "name": {
+   "en": "Salt and malt vinegar crisps"
+  },
+  "parents": [
+   "en:salt-and-vinegar-crisps"
+  ]
+ },
+ "en:salt-and-vinegar-crisps": {
+  "name": {
+   "en": "Salt and vinegar crisps"
+  },
+  "parents": [
+   "en:flavoured-potato-crisps"
+  ]
+ },
+ "en:salted-almonds": {
+  "name": {
+   "en": "Salted almonds"
+  },
+  "parents": [
+   "en:shelled-almonds"
+  ]
+ },
+ "en:salted-nuts": {
+  "name": {
+   "en": "Salted nuts"
+  },
+  "parents": [
+   "en:nuts",
+   "en:salty-snacks"
+  ]
+ },
+ "en:salted-peanuts": {
+  "name": {
+   "en": "Salted peanuts"
+  },
+  "parents": [
+   "en:peanuts",
+   "en:salted-nuts"
+  ]
+ },
+ "en:salted-pies": {
+  "name": {
+   "en": "Salted pies"
+  },
+  "parents": [
+   "en:meals",
+   "en:pizzas-pies-and-quiches"
+  ]
+ },
+ "en:salted-pistachios": {
+  "name": {
+   "en": "Salted pistachios"
+  },
+  "parents": [
+   "en:pistachios",
+   "en:salted-nuts"
+  ]
+ },
+ "en:salted-popcorn": {
+  "name": {
+   "en": "Salted popcorn"
+  },
+  "parents": [
+   "en:popcorn",
+   "en:salty-snacks"
+  ]
+ },
+ "en:salted-spreads": {
+  "name": {
+   "en": "Salted spreads"
+  },
+  "parents": [
+   "en:spreads"
+  ]
+ },
+ "en:salts": {
+  "name": {
+   "en": "Salts"
+  },
+  "parents": [
+   "en:condiments"
+  ]
+ },
+ "en:salty-roasted-chickpeas": {
+  "name": {
+   "en": "Salty roasted chickpeas"
+  },
+  "parents": [
+   "en:salty-roasted-peas"
+  ]
+ },
+ "en:salty-roasted-peas": {
+  "name": {
+   "en": "Salty roasted peas"
+  },
+  "parents": [
+   "en:roasted-peas"
+  ]
+ },
+ "en:salty-snacks": {
+  "name": {
+   "en": "Salty snacks"
+  },
+  "parents": [
+   "en:snacks"
+  ]
+ },
+ "en:salty-snacks-made-from-potato": {
+  "name": {
+   "en": "Salty snacks made from potato"
+  },
+  "parents": [
+   "en:appetizers",
+   "en:potatoes-and-their-products"
+  ]
+ },
+ "en:samosas": {
+  "name": {
+   "en": "Samosas"
+  },
+  "parents": [
+   "en:salty-snacks"
+  ]
+ },
+ "en:sandwich-biscuits": {
+  "name": {
+   "en": "Sandwich biscuits"
+  },
+  "parents": [
+   "en:filled-biscuits"
+  ]
+ },
+ "en:sandwiches": {
+  "name": {
+   "en": "Sandwiches"
+  }
+ },
+ "en:sandwiches-with-vegetables-and-mayonnaise": {
+  "name": {
+   "en": "Sandwiches with vegetables and mayonnaise"
+  },
+  "parents": [
+   "en:sandwiches"
+  ]
+ },
+ "en:sardine-oils": {
+  "name": {
+   "en": "Sardine oils"
+  },
+  "parents": [
+   "en:fish-oils"
+  ]
+ },
+ "en:satay-sauces": {
+  "name": {
+   "en": "Satay sauces"
+  },
+  "parents": [
+   "en:peanut-sauces"
+  ]
+ },
+ "en:sauces": {
+  "name": {
+   "en": "Sauces"
+  },
+  "parents": [
+   "en:condiments"
+  ]
+ },
+ "en:sauces-and-condiments-variety-packs": {
+  "name": {
+   "en": "Sauces and Condiments variety packs"
+  },
+  "parents": [
+   "en:variety-packs"
+  ]
+ },
+ "en:sausages": {
+  "name": {
+   "en": "Sausages"
+  },
+  "parents": [
+   "en:prepared-meats"
+  ]
+ },
+ "en:savory": {
+  "name": {
+   "en": "Savory"
+  },
+  "parents": [
+   "en:herbal-teas",
+   "en:herbs"
+  ]
+ },
+ "en:savory-semolina-dishes": {
+  "name": {
+   "en": "Savory semolina dishes"
+  },
+  "parents": [
+   "en:meals"
+  ]
+ },
+ "en:scotch-whisky": {
+  "name": {
+   "en": "Scotch whisky"
+  },
+  "parents": [
+   "en:whisky"
+  ]
+ },
+ "en:sea-igneous-white-salt-for-human-consumption-without-enrichment": {
+  "name": {
+   "en": "Sea igneous white salt for human consumption without enrichment"
+  },
+  "parents": [
+   "en:salts"
+  ]
+ },
+ "en:seafood": {
+  "name": {
+   "en": "Seafood"
+  }
+ },
+ "en:seaweeds-and-their-products": {
+  "name": {
+   "en": "Seaweeds and their products"
+  },
+  "parents": [
+   "en:plant-based-foods",
+   "en:seafood"
+  ]
+ },
+ "en:second-age-baby-milk-powder": {
+  "name": {
+   "en": "Second age baby milk powder"
+  },
+  "parents": [
+   "en:baby-follow-on-milk-from-5-months",
+   "en:baby-milks-in-powder"
+  ]
+ },
+ "en:seeds": {
+  "name": {
+   "en": "Seeds"
+  },
+  "parents": [
+   "en:plant-based-foods"
+  ]
+ },
+ "en:self-raising-wheat-flour": {
+  "name": {
+   "en": "Self-raising wheat flour"
+  },
+  "parents": [
+   "en:wheat-flours"
+  ]
+ },
+ "en:semi-hard-cheeses": {
+  "name": {
+   "en": "Semi-hard cheeses"
+  },
+  "parents": [
+   "en:firm-ripened-cheeses"
+  ]
+ },
+ "en:semi-skimmed-milks": {
+  "name": {
+   "en": "Semi-skimmed milks"
+  },
+  "parents": [
+   "en:milks"
+  ]
+ },
+ "en:semiya": {
+  "name": {
+   "en": "Semiya"
+  },
+  "parents": [
+   "en:pastas"
+  ]
+ },
+ "en:sesame": {
+  "name": {
+   "en": "Sesame"
+  },
+  "parents": [
+   "en:cereal-grains"
+  ]
+ },
+ "en:sesame-oils": {
+  "name": {
+   "en": "Sesame oils"
+  },
+  "parents": [
+   "en:cereal-oils"
+  ]
+ },
+ "en:shelled-almonds": {
+  "name": {
+   "en": "Shelled almonds"
+  },
+  "parents": [
+   "en:almonds",
+   "en:shelled-nuts"
+  ]
+ },
+ "en:shelled-nuts": {
+  "name": {
+   "en": "Shelled nuts"
+  },
+  "parents": [
+   "en:nuts"
+  ]
+ },
+ "en:shortbread": {
+  "name": {
+   "en": "Shortbread"
+  },
+  "parents": [
+   "en:shortbread-cookies"
+  ]
+ },
+ "en:shortbread-cookies": {
+  "name": {
+   "en": "Shortbread cookies"
+  },
+  "parents": [
+   "en:biscuits"
+  ]
+ },
+ "en:simple-syrups": {
+  "name": {
+   "en": "Simple syrups"
+  },
+  "parents": [
+   "en:sweeteners",
+   "en:syrups"
+  ]
+ },
+ "en:skewers": {
+  "name": {
+   "en": "Skewers"
+  }
+ },
+ "en:skimmed-milk-powder": {
+  "name": {
+   "en": "Skimmed milk powder"
+  },
+  "parents": [
+   "en:milk-powders",
+   "en:skimmed-milks"
+  ]
+ },
+ "en:skimmed-milks": {
+  "name": {
+   "en": "Skimmed milks"
+  },
+  "parents": [
+   "en:milks"
+  ]
+ },
+ "en:skyrs": {
+  "name": {
+   "en": "Skyrs"
+  },
+  "parents": [
+   "en:fermented-dairy-desserts",
+   "en:fromages-blancs-petit-suisses-and-skyr"
+  ]
+ },
+ "en:sliced-breads": {
+  "name": {
+   "en": "Sliced breads"
+  },
+  "parents": [
+   "en:breads"
+  ]
+ },
+ "en:sliced-cheeses": {
+  "name": {
+   "en": "Sliced cheeses"
+  },
+  "parents": [
+   "en:cheeses"
+  ]
+ },
+ "en:smoked-fishes": {
+  "name": {
+   "en": "Smoked fishes"
+  },
+  "parents": [
+   "en:fishes"
+  ]
+ },
+ "en:smoked-salmons": {
+  "name": {
+   "en": "Smoked salmons"
+  },
+  "parents": [
+   "en:salmons",
+   "en:smoked-fishes"
+  ]
+ },
+ "en:smoothies": {
+  "name": {
+   "en": "Smoothies"
+  },
+  "parents": [
+   "en:plant-based-beverages"
+  ]
+ },
+ "en:snack-biscuit-with-fruits-filling": {
+  "name": {
+   "en": "Snack biscuit with fruits filling"
+  },
+  "parents": [
+   "en:biscuits-and-cakes"
+  ]
+ },
+ "en:snacks": {
+  "name": {
+   "en": "Snacks"
+  }
+ },
+ "en:snacks-and-desserts-for-babies": {
+  "name": {
+   "en": "Snacks and desserts for babies"
+  },
+  "parents": [
+   "en:baby-foods"
+  ]
+ },
+ "en:snacks-variety-packs": {
+  "name": {
+   "en": "Snacks variety packs"
+  },
+  "parents": [
+   "en:snacks",
+   "en:variety-packs"
+  ]
+ },
+ "en:sodas": {
+  "name": {
+   "en": "Sodas"
+  },
+  "parents": [
+   "en:carbonated-drinks",
+   "en:flavoured-soft-drinks"
+  ]
+ },
+ "en:sodium-cyclamate": {
+  "name": {
+   "en": "Sodium cyclamate"
+  },
+  "parents": [
+   "en:artificial-sugar-substitutes"
+  ]
+ },
+ "en:soft-cake-filled-with-chocolate": {
+  "name": {
+   "en": "Soft cake filled with chocolate"
+  },
+  "parents": [
+   "en:cakes",
+   "en:desserts"
+  ]
+ },
+ "en:soft-cake-filled-with-fruits": {
+  "name": {
+   "en": "Soft cake filled with fruits"
+  },
+  "parents": [
+   "en:cakes"
+  ]
+ },
+ "en:soft-cake-with-nuts": {
+  "name": {
+   "en": "Soft cake with nuts"
+  },
+  "parents": [
+   "en:cakes"
+  ]
+ },
+ "en:soft-caramel-candy": {
+  "name": {
+   "en": "Soft caramel candy"
+  },
+  "parents": [
+   "en:caramels"
+  ]
+ },
+ "en:soft-croissants": {
+  "name": {
+   "en": "Soft croissants"
+  },
+  "parents": [
+   "en:croissants"
+  ]
+ },
+ "en:soft-drinks": {
+  "name": {
+   "en": "Soft drinks",
+   "hi": "शीतल पेय"
+  },
+  "parents": [
+   "en:non-alcoholic-beverages"
+  ]
+ },
+ "en:soft-fruit-cakes": {
+  "name": {
+   "en": "Soft fruit cakes"
+  },
+  "parents": [
+   "en:cakes"
+  ]
+ },
+ "en:sona-masoori-rices": {
+  "name": {
+   "en": "Sona Masoori rices"
+  },
+  "parents": [
+   "en:medium-grain-rices"
+  ]
+ },
+ "en:sorghum": {
+  "name": {
+   "en": "Sorghum"
+  },
+  "parents": [
+   "en:cereal-grains"
+  ]
+ },
+ "en:sorghum-flours": {
+  "name": {
+   "en": "Sorghum flours"
+  },
+  "parents": [
+   "en:cereal-flours"
+  ]
+ },
+ "en:soup-mixes": {
+  "name": {
+   "en": "Soup mixes"
+  },
+  "parents": [
+   "en:soups"
+  ]
+ },
+ "en:soups": {
+  "name": {
+   "en": "Soups"
+  },
+  "parents": [
+   "en:meals"
+  ]
+ },
+ "en:sour-creams": {
+  "name": {
+   "en": "Sour creams"
+  },
+  "parents": [
+   "en:fermented-creams"
+  ]
+ },
+ "en:sourdough-breads": {
+  "name": {
+   "en": "Sourdough breads"
+  },
+  "parents": [
+   "en:breads"
+  ]
+ },
+ "en:soured-milks": {
+  "name": {
+   "en": "Soured milks"
+  },
+  "parents": [
+   "en:fermented-milk-products"
+  ]
+ },
+ "en:soy-based-drinks": {
+  "name": {
+   "en": "Soy-based drinks"
+  },
+  "parents": [
+   "en:legume-based-drinks"
+  ]
+ },
+ "en:soy-based-paneer": {
+  "name": {
+   "en": "Soy-based Paneer"
+  },
+  "parents": [
+   "en:cheese-substitutes"
+  ]
+ },
+ "en:soy-beans": {
+  "name": {
+   "en": "Soy beans"
+  },
+  "parents": [
+   "en:legume-seeds"
+  ]
+ },
+ "en:soy-drinks-flavoured-with-sugar": {
+  "name": {
+   "en": "Soy drinks flavoured with sugar"
+  },
+  "parents": [
+   "en:soy-based-drinks"
+  ]
+ },
+ "en:soy-sauces": {
+  "name": {
+   "en": "Soy sauces"
+  },
+  "parents": [
+   "en:condiments",
+   "en:sauces"
+  ]
+ },
+ "en:soybean-flours": {
+  "name": {
+   "en": "Soybean flours"
+  },
+  "parents": [
+   "en:legume-flours"
+  ]
+ },
+ "en:soybean-oils": {
+  "name": {
+   "en": "Soybean oils"
+  },
+  "parents": [
+   "en:legume-oils"
+  ]
+ },
+ "en:spaghetti": {
+  "name": {
+   "en": "Spaghetti"
+  },
+  "parents": [
+   "en:pastas"
+  ]
+ },
+ "en:sparkling-apple-juices": {
+  "name": {
+   "en": "Sparkling apple juices"
+  },
+  "parents": [
+   "en:apple-juices",
+   "en:carbonated-drinks"
+  ]
+ },
+ "en:special-breads": {
+  "name": {
+   "en": "Special breads"
+  },
+  "parents": [
+   "en:breads"
+  ]
+ },
+ "en:specific-products": {
+  "name": {
+   "en": "Specific products"
+  }
+ },
+ "en:spice-blends": {
+  "name": {
+   "en": "Spice blends"
+  },
+  "parents": [
+   "en:spices"
+  ]
+ },
+ "en:spices": {
+  "name": {
+   "en": "Spices"
+  },
+  "parents": [
+   "en:herbs-and-spices",
+   "en:plant-based-foods"
+  ]
+ },
+ "en:spinachs": {
+  "name": {
+   "en": "Spinachs"
+  },
+  "parents": [
+   "en:leaf-vegetables"
+  ]
+ },
+ "en:spirulina-supplements": {
+  "name": {
+   "en": "Spirulina supplements"
+  },
+  "parents": [
+   "en:dietary-supplements"
+  ]
+ },
+ "en:sports-drinks": {
+  "name": {
+   "en": "Sports drinks"
+  },
+  "parents": [
+   "en:functional-drinks"
+  ]
+ },
+ "en:spreadable-fats": {
+  "name": {
+   "en": "Spreadable fats"
+  },
+  "parents": [
+   "en:spreads"
+  ]
+ },
+ "en:spreads": {
+  "name": {
+   "en": "Spreads"
+  }
+ },
+ "en:spring-waters": {
+  "name": {
+   "en": "Spring waters"
+  },
+  "parents": [
+   "en:waters"
+  ]
+ },
+ "en:sprinkles": {
+  "name": {
+   "en": "Sprinkles"
+  },
+  "parents": [
+   "en:bread-coverings",
+   "en:food-decorations",
+   "en:pastry-helpers"
+  ]
+ },
+ "en:squash": {
+  "name": {
+   "en": "Squash"
+  },
+  "parents": [
+   "en:pumpkin-and-squash-plant-products"
+  ]
+ },
+ "en:squeezed-fruit-juices": {
+  "name": {
+   "en": "Squeezed fruit juices"
+  },
+  "parents": [
+   "en:fruit-juices"
+  ]
+ },
+ "en:squeezed-lemon-juices": {
+  "name": {
+   "en": "Squeezed lemon juices"
+  },
+  "parents": [
+   "en:lemon-juice"
+  ]
+ },
+ "en:squeezed-multifruit-juices": {
+  "name": {
+   "en": "Squeezed multifruit juices"
+  },
+  "parents": [
+   "en:multifruit-juices",
+   "en:squeezed-fruit-juices"
+  ]
+ },
+ "en:stacked-extruded-potato-crisps": {
+  "name": {
+   "en": "Stacked extruded potato crisps"
+  },
+  "parents": [
+   "en:crisps",
+   "en:salty-snacks-made-from-potato"
+  ]
+ },
+ "en:star-anise": {
+  "name": {
+   "en": "Star anise"
+  },
+  "parents": [
+   "en:herbal-teas",
+   "en:spices"
+  ]
+ },
+ "en:starches": {
+  "name": {
+   "en": "Starches"
+  },
+  "parents": [
+   "en:plant-based-foods"
+  ]
+ },
+ "en:stevia-and-their-products": {
+  "name": {
+   "en": "Stevia and their products"
+  },
+  "parents": [
+   "en:plant-based-foods"
+  ]
+ },
+ "en:still-fruit-soft-drink-with-reduced-sugar-and-with-10-50-of-fruit-juice": {
+  "name": {
+   "en": "Still fruit soft drink with reduced sugar and with 10-50% of fruit juice"
+  },
+  "parents": [
+   "en:still-fruit-soft-drinks"
+  ]
+ },
+ "en:still-fruit-soft-drink-with-sugar": {
+  "name": {
+   "en": "Still fruit soft drink with sugar"
+  },
+  "parents": [
+   "en:still-fruit-soft-drinks"
+  ]
+ },
+ "en:still-fruit-soft-drink-with-sugar-and-with-10-50-of-fruit-juice": {
+  "name": {
+   "en": "Still fruit soft drink with sugar and with 10-50% of fruit juice"
+  },
+  "parents": [
+   "en:still-fruit-soft-drinks"
+  ]
+ },
+ "en:still-fruit-soft-drinks": {
+  "name": {
+   "en": "Still fruit soft drinks"
+  },
+  "parents": [
+   "en:fruit-soft-drinks",
+   "en:still-soft-drinks"
+  ]
+ },
+ "en:still-soft-drinks": {
+  "name": {
+   "en": "Still soft drinks"
+  },
+  "parents": [
+   "en:soft-drinks"
+  ]
+ },
+ "en:strawberries": {
+  "name": {
+   "en": "Strawberries"
+  },
+  "parents": [
+   "en:berries"
+  ]
+ },
+ "en:strawberry-biscuits": {
+  "name": {
+   "en": "Strawberry biscuits"
+  },
+  "parents": [
+   "en:biscuits"
+  ]
+ },
+ "en:strawberry-jams": {
+  "name": {
+   "en": "Strawberry jams"
+  },
+  "parents": [
+   "en:berry-jams"
+  ]
+ },
+ "en:stretched-curd-cheeses": {
+  "name": {
+   "en": "Stretched-curd cheeses"
+  },
+  "parents": [
+   "en:cheeses"
+  ]
+ },
+ "en:strong-beers": {
+  "name": {
+   "en": "Strong beers"
+  },
+  "parents": [
+   "en:beers"
+  ]
+ },
+ "en:stuffed-olives": {
+  "name": {
+   "en": "Stuffed olives"
+  },
+  "parents": [
+   "en:olives"
+  ]
+ },
+ "en:stuffed-pastas": {
+  "name": {
+   "en": "Stuffed pastas"
+  },
+  "parents": [
+   "en:pasta-dishes",
+   "en:pastas-and-dumplings"
+  ]
+ },
+ "en:stuffed-wafers": {
+  "name": {
+   "en": "Stuffed wafers"
+  },
+  "parents": [
+   "en:wafers"
+  ]
+ },
+ "en:sugar-coated-chocolate-confectioneries": {
+  "name": {
+   "en": "Sugar coated chocolate confectioneries"
+  },
+  "parents": [
+   "en:chocolate-candies"
+  ]
+ },
+ "en:sugar-free-chewing-gum": {
+  "name": {
+   "en": "Sugar-free chewing gum"
+  },
+  "parents": [
+   "en:chewing-gums"
+  ]
+ },
+ "en:sugar-substitutes": {
+  "name": {
+   "en": "Sugar substitutes"
+  },
+  "parents": [
+   "en:food-additives",
+   "en:sweeteners"
+  ]
+ },
+ "en:sugarcanes": {
+  "name": {
+   "en": "Sugarcanes"
+  },
+  "parents": [
+   "en:plant-based-foods"
+  ]
+ },
+ "en:sugared-popcorn": {
+  "name": {
+   "en": "Sugared popcorn"
+  },
+  "parents": [
+   "en:popcorn",
+   "en:sweet-snacks"
+  ]
+ },
+ "en:sugars": {
+  "name": {
+   "en": "Sugars"
+  },
+  "parents": [
+   "en:sweeteners"
+  ]
+ },
+ "en:sunflower-oils": {
+  "name": {
+   "en": "Sunflower oils"
+  },
+  "parents": [
+   "en:sunflower-seeds-and-their-products",
+   "en:vegetable-oils"
+  ]
+ },
+ "en:sunflower-seeds": {
+  "name": {
+   "en": "Sunflower seeds"
+  },
+  "parents": [
+   "en:seeds",
+   "en:sunflower-seeds-and-their-products"
+  ]
+ },
+ "en:sunflower-seeds-and-their-products": {
+  "name": {
+   "en": "Sunflower seeds and their products"
+  },
+  "parents": [
+   "en:plant-based-foods"
+  ]
+ },
+ "en:sweet-corn": {
+  "name": {
+   "en": "Sweet corn"
+  },
+  "parents": [
+   "en:corn"
+  ]
+ },
+ "en:sweet-mousses": {
+  "name": {
+   "en": "Sweet mousses"
+  },
+  "parents": [
+   "en:desserts"
+  ]
+ },
+ "en:sweet-pastries-and-pies": {
+  "name": {
+   "en": "Sweet pastries and pies"
+  },
+  "parents": [
+   "en:sweet-snacks"
+  ]
+ },
+ "en:sweet-peppers": {
+  "name": {
+   "en": "Sweet peppers"
+  },
+  "parents": [
+   "en:vegetables"
+  ]
+ },
+ "en:sweet-pies": {
+  "name": {
+   "en": "Sweet pies"
+  }
+ },
+ "en:sweet-potato-crisps": {
+  "name": {
+   "en": "Sweet potato crisps"
+  },
+  "parents": [
+   "en:crisps",
+   "en:sweet-potatoes-and-their-products"
+  ]
+ },
+ "en:sweet-potatoes-and-their-products": {
+  "name": {
+   "en": "Sweet potatoes and their products"
+  },
+  "parents": [
+   "en:cereals-and-potatoes"
+  ]
+ },
+ "en:sweet-snacks": {
+  "name": {
+   "en": "Sweet snacks"
+  },
+  "parents": [
+   "en:snacks"
+  ]
+ },
+ "en:sweet-spreads": {
+  "name": {
+   "en": "Sweet spreads"
+  },
+  "parents": [
+   "en:breakfasts",
+   "en:spreads"
+  ]
+ },
+ "en:sweetened-beverages": {
+  "name": {
+   "en": "Sweetened beverages"
+  },
+  "parents": [
+   "en:beverages"
+  ]
+ },
+ "en:sweetened-plain-soy-based-drinks": {
+  "name": {
+   "en": "Sweetened plain soy-based drinks"
+  },
+  "parents": [
+   "en:soy-based-drinks"
+  ]
+ },
+ "en:sweetened-yogurts": {
+  "name": {
+   "en": "Sweetened yogurts"
+  },
+  "parents": [
+   "en:yogurts"
+  ]
+ },
+ "en:sweetener-variety-packs": {
+  "name": {
+   "en": "Sweetener variety packs"
+  },
+  "parents": [
+   "en:sweeteners",
+   "en:variety-packs"
+  ]
+ },
+ "en:sweeteners": {
+  "name": {
+   "en": "Sweeteners"
+  }
+ },
+ "en:syrups": {
+  "name": {
+   "en": "Syrups"
+  }
+ },
+ "en:syrups-with-fruits": {
+  "name": {
+   "en": "Syrups with fruits"
+  },
+  "parents": [
+   "en:flavoured-syrups"
+  ]
+ },
+ "en:tabbouleh": {
+  "name": {
+   "en": "Tabbouleh"
+  },
+  "parents": [
+   "en:meals"
+  ]
+ },
+ "en:table-salts": {
+  "name": {
+   "en": "Table salts"
+  },
+  "parents": [
+   "en:salts"
+  ]
+ },
+ "en:tamarind-paste": {
+  "name": {
+   "en": "Tamarind paste"
+  },
+  "parents": [
+   "en:condiments"
+  ]
+ },
+ "en:tamaris": {
+  "name": {
+   "en": "Tamaris"
+  },
+  "parents": [
+   "en:soy-sauces"
+  ]
+ },
+ "en:tapioca": {
+  "name": {
+   "en": "Tapioca"
+  },
+  "parents": [
+   "en:starches"
+  ]
+ },
+ "en:tea-based-beverages": {
+  "name": {
+   "en": "Tea-based beverages"
+  },
+  "parents": [
+   "en:beverages"
+  ]
+ },
+ "en:tea-leaves": {
+  "name": {
+   "en": "Tea leaves"
+  },
+  "parents": [
+   "en:beverage-preparations"
+  ]
+ },
+ "en:teas": {
+  "name": {
+   "en": "Teas"
+  },
+  "parents": [
+   "en:hot-beverages",
+   "en:plant-based-beverages"
+  ]
+ },
+ "en:tempeh": {
+  "name": {
+   "en": "Tempeh"
+  },
+  "parents": [
+   "en:legumes-and-their-products",
+   "en:meat-alternatives"
+  ]
+ },
+ "en:terrines": {
+  "name": {
+   "en": "Terrines"
+  }
+ },
+ "en:textured-soy-protein": {
+  "name": {
+   "en": "Textured soy protein"
+  },
+  "parents": [
+   "en:textured-vegetable-protein"
+  ]
+ },
+ "en:textured-vegetable-protein": {
+  "name": {
+   "en": "Textured vegetable protein"
+  },
+  "parents": [
+   "en:legumes-and-their-products",
+   "en:meat-alternatives"
+  ]
+ },
+ "en:thin-crunchy-wafer-biscuit-with-chocolate": {
+  "name": {
+   "en": "Thin crunchy wafer biscuit with chocolate"
+  },
+  "parents": [
+   "en:wafers"
+  ]
+ },
+ "en:thousand-island-dressings": {
+  "name": {
+   "en": "Thousand Island dressings"
+  },
+  "parents": [
+   "en:salad-dressings"
+  ]
+ },
+ "en:tikka-masala-sauce": {
+  "name": {
+   "en": "Tikka masala sauce"
+  },
+  "parents": [
+   "en:indian-style-sauces"
+  ]
+ },
+ "en:tinned-mackerels": {
+  "name": {
+   "en": "Tinned Mackerels"
+  },
+  "parents": [
+   "en:canned-fishes",
+   "en:mackerels"
+  ]
+ },
+ "en:toasted-sesame": {
+  "name": {
+   "en": "Toasted sesame"
+  },
+  "parents": [
+   "en:sesame"
+  ]
+ },
+ "en:toasts": {
+  "name": {
+   "en": "Toasts"
+  },
+  "parents": [
+   "en:breads"
+  ]
+ },
+ "en:tomato-chutneys": {
+  "name": {
+   "en": "Tomato chutneys"
+  },
+  "parents": [
+   "en:plant-based-spreads",
+   "en:tomatoes-and-their-products"
+  ]
+ },
+ "en:tomato-ketchup": {
+  "name": {
+   "en": "Tomato Ketchup"
+  },
+  "parents": [
+   "en:ketchup"
+  ]
+ },
+ "en:tomato-purees": {
+  "name": {
+   "en": "Tomato purées"
+  },
+  "parents": [
+   "en:tomato-sauces"
+  ]
+ },
+ "en:tomato-sauces": {
+  "name": {
+   "en": "Tomato sauces"
+  },
+  "parents": [
+   "en:sauces",
+   "en:tomatoes-and-their-products"
+  ]
+ },
+ "en:tomato-sauces-for-pizzas": {
+  "name": {
+   "en": "Tomato sauces for pizzas"
+  },
+  "parents": [
+   "en:pizza-sauces",
+   "en:tomato-sauces"
+  ]
+ },
+ "en:tomato-soups": {
+  "name": {
+   "en": "Tomato soups"
+  },
+  "parents": [
+   "en:vegetable-soups"
+  ]
+ },
+ "en:tomatoes": {
+  "name": {
+   "en": "Tomatoes"
+  },
+  "parents": [
+   "en:tomatoes-and-their-products",
+   "en:vegetables"
+  ]
+ },
+ "en:tomatoes-and-their-products": {
+  "name": {
+   "en": "Tomatoes and their products"
+  },
+  "parents": [
+   "en:vegetables-based-foods"
+  ]
+ },
+ "en:toned-milks": {
+  "name": {
+   "en": "Toned milks"
+  },
+  "parents": [
+   "en:buffalo-milks"
+  ]
+ },
+ "en:tonic-water": {
+  "name": {
+   "en": "Tonic water"
+  },
+  "parents": [
+   "en:sodas"
+  ]
+ },
+ "en:toppings": {
+  "name": {
+   "en": "Toppings"
+  },
+  "parents": [
+   "en:cooking-helpers"
+  ]
+ },
+ "en:tortillas": {
+  "name": {
+   "en": "Tortillas"
+  },
+  "parents": [
+   "en:flatbreads"
+  ]
+ },
+ "en:tropical-fruit-jams": {
+  "name": {
+   "en": "Tropical fruit jams"
+  },
+  "parents": [
+   "en:fruit-jams"
+  ]
+ },
+ "en:tropical-fruits": {
+  "name": {
+   "en": "Tropical fruits"
+  },
+  "parents": [
+   "en:fruits"
+  ]
+ },
+ "en:tuna-chunks": {
+  "name": {
+   "en": "Tuna chunks"
+  },
+  "parents": [
+   "en:canned-tunas"
+  ]
+ },
+ "en:tunas": {
+  "name": {
+   "en": "Tunas"
+  },
+  "parents": [
+   "en:fatty-fishes",
+   "en:fishes"
+  ]
+ },
+ "en:turkey-and-its-products": {
+  "name": {
+   "en": "Turkey and its products"
+  },
+  "parents": [
+   "en:meats-and-their-products"
+  ]
+ },
+ "en:turkey-preparations": {
+  "name": {
+   "en": "Turkey preparations"
+  },
+  "parents": [
+   "en:meat-preparations",
+   "en:turkey-and-its-products"
+  ]
+ },
+ "en:turmeric": {
+  "name": {
+   "en": "Turmeric"
+  },
+  "parents": [
+   "en:spices"
+  ]
+ },
+ "en:turmeric-powder": {
+  "name": {
+   "en": "Turmeric powder"
+  },
+  "parents": [
+   "en:turmeric"
+  ]
+ },
+ "en:tzatzikis": {
+  "name": {
+   "en": "Tzatzikis"
+  },
+  "parents": [
+   "en:sauces"
+  ]
+ },
+ "en:uht-creams": {
+  "name": {
+   "en": "UHT Creams"
+  },
+  "parents": [
+   "en:creams"
+  ]
+ },
+ "en:uht-milk-fortified-with-vitamins": {
+  "name": {
+   "en": "UHT milk fortified with vitamins"
+  },
+  "parents": [
+   "en:uht-milks"
+  ]
+ },
+ "en:uht-milks": {
+  "name": {
+   "en": "UHT Milks"
+  },
+  "parents": [
+   "en:homogenized-milks",
+   "en:pasteurised-products"
+  ]
+ },
+ "en:uht-skimmed-milks": {
+  "name": {
+   "en": "UHT Skimmed milks"
+  },
+  "parents": [
+   "en:skimmed-milks",
+   "en:uht-milks"
+  ]
+ },
+ "en:uncooked-pressed-cheeses": {
+  "name": {
+   "en": "Uncooked pressed cheeses"
+  },
+  "parents": [
+   "en:cheeses"
+  ]
+ },
+ "en:unfortified-diet-chocolate-breakfast-cereals": {
+  "name": {
+   "en": "Unfortified diet chocolate breakfast cereals"
+  },
+  "parents": [
+   "en:diet-chocolate-breakfast-cereals"
+  ]
+ },
+ "en:unrefined-rock-salts": {
+  "name": {
+   "en": "Unrefined rock salts"
+  },
+  "parents": [
+   "en:rock-salts",
+   "en:unrefined-salts"
+  ]
+ },
+ "en:unrefined-salts": {
+  "name": {
+   "en": "Unrefined salts"
+  },
+  "parents": [
+   "en:salts"
+  ]
+ },
+ "en:unsalted-butter-with-82-fat": {
+  "name": {
+   "en": "Unsalted butter with 82% fat"
+  },
+  "parents": [
+   "en:unsalted-butters"
+  ]
+ },
+ "en:unsalted-butters": {
+  "name": {
+   "en": "Unsalted butters"
+  },
+  "parents": [
+   "en:butters"
+  ]
+ },
+ "en:unsalted-cashew-nuts": {
+  "name": {
+   "en": "Unsalted cashew nuts"
+  },
+  "parents": [
+   "en:cashew-nuts",
+   "en:unsalted-nuts"
+  ]
+ },
+ "en:unsalted-margarines": {
+  "name": {
+   "en": "Unsalted margarines"
+  },
+  "parents": [
+   "en:margarines"
+  ]
+ },
+ "en:unsalted-nuts": {
+  "name": {
+   "en": "Unsalted nuts"
+  },
+  "parents": [
+   "en:nuts"
+  ]
+ },
+ "en:unshelled-peanuts": {
+  "name": {
+   "en": "Unshelled peanuts"
+  },
+  "parents": [
+   "en:peanuts"
+  ]
+ },
+ "en:unsweetened-beverages": {
+  "name": {
+   "en": "Unsweetened beverages"
+  },
+  "parents": [
+   "en:beverages"
+  ]
+ },
+ "en:unsweetened-plain-almond-based-drinks": {
+  "name": {
+   "en": "Unsweetened plain almond-based drinks"
+  },
+  "parents": [
+   "en:almond-based-drinks"
+  ]
+ },
+ "en:vanaspati": {
+  "name": {
+   "en": "Vanaspati"
+  },
+  "parents": [
+   "en:hydrogenated-vegetable-oil"
+  ]
+ },
+ "en:vanilla": {
+  "name": {
+   "en": "Vanilla"
+  },
+  "parents": [
+   "en:spices"
+  ]
+ },
+ "en:vanilla-ice-cream-tubs": {
+  "name": {
+   "en": "Vanilla ice cream tubs"
+  },
+  "parents": [
+   "en:ice-cream-tubs"
+  ]
+ },
+ "en:vanilla-milks": {
+  "name": {
+   "en": "Vanilla milks"
+  },
+  "parents": [
+   "en:flavoured-milks"
+  ]
+ },
+ "en:vanilla-soy-based-drinks": {
+  "name": {
+   "en": "Vanilla soy-based drinks"
+  },
+  "parents": [
+   "en:soy-based-drinks"
+  ]
+ },
+ "en:variety-packs": {
+  "name": {
+   "en": "Variety packs"
+  }
+ },
+ "en:vegan-products": {
+  "name": {
+   "en": "Vegan products"
+  }
+ },
+ "en:vegan-sauces": {
+  "name": {
+   "en": "Vegan sauces"
+  },
+  "parents": [
+   "en:vegan-products",
+   "en:vegetarian-sauces"
+  ]
+ },
+ "en:vegetable-based-foods-and-beverages": {
+  "name": {
+   "en": "Vegetable-based foods and beverages"
+  },
+  "parents": [
+   "en:plant-based-foods-and-beverages"
+  ]
+ },
+ "en:vegetable-fats": {
+  "name": {
+   "en": "Vegetable fats"
+  },
+  "parents": [
+   "en:fats",
+   "en:plant-based-foods"
+  ]
+ },
+ "en:vegetable-oils": {
+  "name": {
+   "en": "Vegetable oils"
+  },
+  "parents": [
+   "en:vegetable-fats"
+  ]
+ },
+ "en:vegetable-sauces": {
+  "name": {
+   "en": "Vegetable sauces"
+  },
+  "parents": [
+   "en:meal-sauces"
+  ]
+ },
+ "en:vegetable-soups": {
+  "name": {
+   "en": "Vegetable soups"
+  },
+  "parents": [
+   "en:fruits-and-vegetables-based-foods",
+   "en:soups"
+  ]
+ },
+ "en:vegetables": {
+  "name": {
+   "en": "Vegetables"
+  },
+  "parents": [
+   "en:vegetables-based-foods"
+  ]
+ },
+ "en:vegetables-based-foods": {
+  "name": {
+   "en": "Vegetables based foods"
+  },
+  "parents": [
+   "en:fruits-and-vegetables-based-foods",
+   "en:vegetable-based-foods-and-beverages"
+  ]
+ },
+ "en:vegetables-from-spain": {
+  "name": {
+   "en": "Vegetables from Spain"
+  },
+  "parents": [
+   "en:vegetables"
+  ]
+ },
+ "en:vegetarian-balls": {
+  "name": {
+   "en": "Vegetarian balls"
+  },
+  "parents": [
+   "en:meat-alternatives"
+  ]
+ },
+ "en:vegetarian-meals": {
+  "name": {
+   "en": "Vegetarian meals"
+  },
+  "parents": [
+   "en:meals"
+  ]
+ },
+ "en:vegetarian-nuggets": {
+  "name": {
+   "en": "Vegetarian nuggets"
+  },
+  "parents": [
+   "en:breaded-products",
+   "en:meat-analogues"
+  ]
+ },
+ "en:vegetarian-pates": {
+  "name": {
+   "en": "Vegetarian pâtés"
+  },
+  "parents": [
+   "en:meat-alternatives",
+   "en:plant-based-spreads"
+  ]
+ },
+ "en:vegetarian-patties": {
+  "name": {
+   "en": "Vegetarian patties"
+  },
+  "parents": [
+   "en:meat-alternatives"
+  ]
+ },
+ "en:vegetarian-pizzas": {
+  "name": {
+   "en": "Vegetarian pizzas"
+  },
+  "parents": [
+   "en:pizzas"
+  ]
+ },
+ "en:vegetarian-sauces": {
+  "name": {
+   "en": "Vegetarian sauces"
+  },
+  "parents": [
+   "en:sauces"
+  ]
+ },
+ "en:vegetarian-tofu-pates": {
+  "name": {
+   "en": "Vegetarian tofu pâtés"
+  },
+  "parents": [
+   "en:vegetarian-pates"
+  ]
+ },
+ "en:vienna-bread": {
+  "name": {
+   "en": "Vienna bread"
+  },
+  "parents": [
+   "en:viennoiseries"
+  ]
+ },
+ "en:viennoiseries": {
+  "name": {
+   "en": "Viennoiseries"
+  },
+  "parents": [
+   "en:sweet-pastries-and-pies"
+  ]
+ },
+ "en:vinegars": {
+  "name": {
+   "en": "Vinegars"
+  },
+  "parents": [
+   "en:condiments"
+  ]
+ },
+ "en:virgin-coconut-oils": {
+  "name": {
+   "en": "Virgin coconut oils"
+  },
+  "parents": [
+   "en:coconut-oils"
+  ]
+ },
+ "en:virgin-olive-oils": {
+  "name": {
+   "en": "Virgin olive oils"
+  },
+  "parents": [
+   "en:olive-oils"
+  ]
+ },
+ "en:vitamin-and-mineral-supplements": {
+  "name": {
+   "en": "Vitamin and mineral supplements"
+  },
+  "parents": [
+   "en:dietary-supplements"
+  ]
+ },
+ "en:vitamin-b12-supplements": {
+  "name": {
+   "en": "Vitamin B12 supplements"
+  },
+  "parents": [
+   "en:vitamin-supplements"
+  ]
+ },
+ "en:vitamin-c-supplements": {
+  "name": {
+   "en": "Vitamin C supplements"
+  },
+  "parents": [
+   "en:vitamin-supplements"
+  ]
+ },
+ "en:vitamin-d-supplements": {
+  "name": {
+   "en": "Vitamin D supplements"
+  },
+  "parents": [
+   "en:vitamin-supplements"
+  ]
+ },
+ "en:vitamin-d3-supplements": {
+  "name": {
+   "en": "Vitamin D3 supplements"
+  },
+  "parents": [
+   "en:vitamin-d-supplements"
+  ]
+ },
+ "en:vitamin-supplements": {
+  "name": {
+   "en": "Vitamin supplements"
+  },
+  "parents": [
+   "en:vitamin-and-mineral-supplements"
+  ]
+ },
+ "en:vitamin-waters": {
+  "name": {
+   "en": "Vitamin waters"
+  },
+  "parents": [
+   "en:waters"
+  ]
+ },
+ "en:vodka": {
+  "name": {
+   "en": "Vodka"
+  },
+  "parents": [
+   "en:eaux-de-vie"
+  ]
+ },
+ "en:wafers": {
+  "name": {
+   "en": "Wafers"
+  },
+  "parents": [
+   "en:biscuits"
+  ]
+ },
+ "en:waffles": {
+  "name": {
+   "en": "Waffles"
+  },
+  "parents": [
+   "en:pastries"
+  ]
+ },
+ "en:walnut-kernels": {
+  "name": {
+   "en": "Walnut kernels"
+  },
+  "parents": [
+   "en:shelled-nuts",
+   "en:walnuts"
+  ]
+ },
+ "en:walnuts": {
+  "name": {
+   "en": "Walnuts"
+  },
+  "parents": [
+   "en:nuts"
+  ]
+ },
+ "en:waters": {
+  "name": {
+   "en": "Waters"
+  },
+  "parents": [
+   "en:beverages"
+  ]
+ },
+ "en:wavy-potato-crisps": {
+  "name": {
+   "en": "Wavy potato crisps"
+  },
+  "parents": [
+   "en:potato-crisps"
+  ]
+ },
+ "en:wet-dosa-batter-mixes": {
+  "name": {
+   "en": "Wet dosa batter mixes"
+  },
+  "parents": [
+   "en:dosa-batter-mixes"
+  ]
+ },
+ "en:wheat-brans": {
+  "name": {
+   "en": "Wheat brans"
+  },
+  "parents": [
+   "en:cereal-brans"
+  ]
+ },
+ "en:wheat-bread-flour": {
+  "name": {
+   "en": "Wheat bread flour"
+  },
+  "parents": [
+   "en:bread-flours",
+   "en:wheat-flours"
+  ]
+ },
+ "en:wheat-breads": {
+  "name": {
+   "en": "Wheat breads"
+  },
+  "parents": [
+   "en:white-breads"
+  ]
+ },
+ "en:wheat-crackers": {
+  "name": {
+   "en": "Wheat crackers"
+  },
+  "parents": [
+   "en:crackers-appetizers"
+  ]
+ },
+ "en:wheat-flatbreads": {
+  "name": {
+   "en": "Wheat flatbreads"
+  },
+  "parents": [
+   "en:flatbreads",
+   "en:wheat-breads"
+  ]
+ },
+ "en:wheat-flour-type-150": {
+  "name": {
+   "en": "Wheat flour type 150"
+  },
+  "parents": [
+   "en:common-wheat-flours",
+   "en:whole-wheat-flours"
+  ]
+ },
+ "en:wheat-flour-type-65": {
+  "name": {
+   "en": "Wheat flour type 65"
+  },
+  "parents": [
+   "en:common-wheat-flours"
+  ]
+ },
+ "en:wheat-flours": {
+  "name": {
+   "en": "Wheat flours"
+  },
+  "parents": [
+   "en:cereal-flours"
+  ]
+ },
+ "en:wheat-groats": {
+  "name": {
+   "en": "Wheat groats"
+  },
+  "parents": [
+   "en:groats"
+  ]
+ },
+ "en:wheat-noodles": {
+  "name": {
+   "en": "Wheat noodles"
+  },
+  "parents": [
+   "en:cereal-pastas",
+   "en:noodles"
+  ]
+ },
+ "en:wheat-rusk-slices": {
+  "name": {
+   "en": "Wheat rusk slices"
+  },
+  "parents": [
+   "en:toasts"
+  ]
+ },
+ "en:wheat-semolinas": {
+  "name": {
+   "en": "Wheat semolinas"
+  },
+  "parents": [
+   "en:cereal-semolinas"
+  ]
+ },
+ "en:wheat-vermicelli": {
+  "name": {
+   "en": "Wheat vermicelli"
+  }
+ },
+ "en:wheats": {
+  "name": {
+   "en": "Wheats"
+  },
+  "parents": [
+   "en:cereal-grains"
+  ]
+ },
+ "en:whey": {
+  "name": {
+   "en": "whey"
+  },
+  "parents": [
+   "en:dairies"
+  ]
+ },
+ "en:whey-powder": {
+  "name": {
+   "en": "whey powder"
+  },
+  "parents": [
+   "en:dairies"
+  ]
+ },
+ "en:whipped-creams": {
+  "name": {
+   "en": "Whipped creams"
+  },
+  "parents": [
+   "en:creams"
+  ]
+ },
+ "en:whisky": {
+  "name": {
+   "en": "Whisky"
+  },
+  "parents": [
+   "en:eaux-de-vie"
+  ]
+ },
+ "en:white-breads": {
+  "name": {
+   "en": "White breads"
+  },
+  "parents": [
+   "en:breads"
+  ]
+ },
+ "en:white-chocolate-bar-with-dried-fruits": {
+  "name": {
+   "en": "White chocolate bar with dried fruits"
+  },
+  "parents": [
+   "en:white-chocolate-bars"
+  ]
+ },
+ "en:white-chocolate-bars": {
+  "name": {
+   "en": "White chocolate bars"
+  },
+  "parents": [
+   "en:chocolate-bars",
+   "en:white-chocolates"
+  ]
+ },
+ "en:white-chocolates": {
+  "name": {
+   "en": "White chocolates"
+  },
+  "parents": [
+   "en:chocolates"
+  ]
+ },
+ "en:white-peppers": {
+  "name": {
+   "en": "White peppers"
+  },
+  "parents": [
+   "en:peppers"
+  ]
+ },
+ "en:white-sauces": {
+  "name": {
+   "en": "White sauces"
+  },
+  "parents": [
+   "en:sauces"
+  ]
+ },
+ "en:white-vinegars": {
+  "name": {
+   "en": "White vinegars"
+  },
+  "parents": [
+   "en:vinegars"
+  ]
+ },
+ "en:white-wheat-flours": {
+  "name": {
+   "en": "White wheat flours"
+  },
+  "parents": [
+   "en:wheat-flours"
+  ]
+ },
+ "en:white-wine-vinegars": {
+  "name": {
+   "en": "White wine vinegars"
+  },
+  "parents": [
+   "en:wine-vinegars"
+  ]
+ },
+ "en:whole-almonds": {
+  "name": {
+   "en": "Whole almonds"
+  },
+  "parents": [
+   "en:shelled-almonds"
+  ]
+ },
+ "en:whole-barley": {
+  "name": {
+   "en": "Whole barley"
+  },
+  "parents": [
+   "en:barley"
+  ]
+ },
+ "en:whole-champignon-mushrooms": {
+  "name": {
+   "en": "Whole champignon mushrooms"
+  },
+  "parents": [
+   "en:champignon-mushrooms"
+  ]
+ },
+ "en:whole-chickens": {
+  "name": {
+   "en": "Whole chickens"
+  },
+  "parents": [
+   "en:chickens"
+  ]
+ },
+ "en:whole-cloves": {
+  "name": {
+   "en": "Whole cloves"
+  },
+  "parents": [
+   "en:cloves"
+  ]
+ },
+ "en:whole-condensed-milk-with-sugar": {
+  "name": {
+   "en": "Whole condensed milk with sugar"
+  },
+  "parents": [
+   "en:evaporated-milks-with-sugar"
+  ]
+ },
+ "en:whole-cumin-seeds": {
+  "name": {
+   "en": "Whole cumin seeds"
+  },
+  "parents": [
+   "en:cumin"
+  ]
+ },
+ "en:whole-dates": {
+  "name": {
+   "en": "Whole dates"
+  },
+  "parents": [
+   "en:dates"
+  ]
+ },
+ "en:whole-durum-wheat": {
+  "name": {
+   "en": "Whole durum wheat"
+  },
+  "parents": [
+   "en:durum-wheat-semolinas"
+  ]
+ },
+ "en:whole-fenugreek-seeds": {
+  "name": {
+   "en": "Whole fenugreek seeds"
+  },
+  "parents": [
+   "en:fenugreek-seeds"
+  ]
+ },
+ "en:whole-milk-powder": {
+  "name": {
+   "en": "Whole milk powder"
+  },
+  "parents": [
+   "en:milk-powders",
+   "en:whole-milks"
+  ]
+ },
+ "en:whole-milk-yogurts": {
+  "name": {
+   "en": "Whole milk yogurts"
+  },
+  "parents": [
+   "en:yogurts"
+  ]
+ },
+ "en:whole-milks": {
+  "name": {
+   "en": "Whole milks"
+  },
+  "parents": [
+   "en:milks"
+  ]
+ },
+ "en:whole-nutmeg": {
+  "name": {
+   "en": "Whole nutmeg"
+  },
+  "parents": [
+   "en:nutmeg"
+  ]
+ },
+ "en:whole-or-semi-whole-durum-wheat-farfalle": {
+  "name": {
+   "en": "Whole or semi-whole durum wheat farfalle"
+  },
+  "parents": [
+   "en:whole-or-semi-whole-durum-wheat-pasta"
+  ]
+ },
+ "en:whole-or-semi-whole-durum-wheat-pasta": {
+  "name": {
+   "en": "Whole or semi-whole durum wheat pasta"
+  },
+  "parents": [
+   "en:durum-wheat-pasta"
+  ]
+ },
+ "en:whole-pasteurised-milks": {
+  "name": {
+   "en": "Whole pasteurised milks"
+  },
+  "parents": [
+   "en:pasteurised-milks",
+   "en:whole-milks"
+  ]
+ },
+ "en:whole-wheat-flours": {
+  "name": {
+   "en": "Whole wheat flours"
+  },
+  "parents": [
+   "en:wheat-flours"
+  ]
+ },
+ "en:whole-wheat-noodles": {
+  "name": {
+   "en": "Whole wheat noodles"
+  },
+  "parents": [
+   "en:wheat-noodles"
+  ]
+ },
+ "en:wholemeal-breads": {
+  "name": {
+   "en": "Wholemeal breads"
+  },
+  "parents": [
+   "en:breads"
+  ]
+ },
+ "en:wholemeal-sliced-breads": {
+  "name": {
+   "en": "Wholemeal sliced breads"
+  },
+  "parents": [
+   "en:sliced-breads",
+   "en:wholemeal-breads"
+  ]
+ },
+ "en:wild-rice-flakes": {
+  "name": {
+   "en": "Wild rice flakes"
+  },
+  "parents": [
+   "en:cereal-flakes",
+   "en:rolled-flakes"
+  ]
+ },
+ "en:wine-based-drinks": {
+  "name": {
+   "en": "Wine-based drinks"
+  },
+  "parents": [
+   "en:alcoholic-beverages"
+  ]
+ },
+ "en:wine-vinegars": {
+  "name": {
+   "en": "Wine vinegars"
+  },
+  "parents": [
+   "en:vinegars"
+  ]
+ },
+ "en:wines": {
+  "name": {
+   "en": "Wines"
+  },
+  "parents": [
+   "en:alcoholic-beverages"
+  ]
+ },
+ "en:worcestershire-sauces": {
+  "name": {
+   "en": "Worcestershire sauces"
+  },
+  "parents": [
+   "en:sauces"
+  ]
+ },
+ "en:wraps": {
+  "name": {
+   "en": "Wraps"
+  },
+  "parents": [
+   "en:sandwiches"
+  ]
+ },
+ "en:xeres-vinegars": {
+  "name": {
+   "en": "Xeres vinegars"
+  },
+  "parents": [
+   "en:vinegars",
+   "en:white-wine-vinegars"
+  ]
+ },
+ "en:yeast": {
+  "name": {
+   "en": "Yeast"
+  },
+  "parents": [
+   "en:food-additives"
+  ]
+ },
+ "en:yellow-sweet-peppers": {
+  "name": {
+   "en": "Yellow sweet peppers"
+  },
+  "parents": [
+   "en:sweet-peppers"
+  ]
+ },
+ "en:yogurt-drinks": {
+  "name": {
+   "en": "Yogurt drinks"
+  },
+  "parents": [
+   "en:fermented-milk-drinks",
+   "en:yogurts"
+  ]
+ },
+ "en:yogurt-with-fruits-and-sugar": {
+  "name": {
+   "en": "Yogurt with fruits and sugar"
+  },
+  "parents": [
+   "en:fruit-yogurts"
+  ]
+ },
+ "en:yogurts": {
+  "name": {
+   "en": "Yogurts",
+   "hi": "दही"
+  },
+  "parents": [
+   "en:fermented-dairy-desserts"
+  ]
+ },
+ "en:yogurts-high-in-protein-on-a-fruit-layer": {
+  "name": {
+   "en": "Yogurts high in protein on a fruit layer"
+  },
+  "parents": [
+   "en:fruit-yogurts"
+  ]
+ },
+ "en:young-goudas": {
+  "name": {
+   "en": "Young Goudas"
+  },
+  "parents": [
+   "en:gouda"
+  ]
+ },
+ "en:yule-log": {
+  "name": {
+   "en": "Yule log"
+  },
+  "parents": [
+   "en:christmas-foods-and-drinks"
+  ]
+ },
+ "en:zinc-supplements": {
+  "name": {
+   "en": "Zinc supplements"
+  },
+  "parents": [
+   "en:mineral-supplements"
+  ]
+ },
+ "fr:biscuits-edulcores": {
+  "name": {},
+  "parents": [
+   "en:biscuits"
+  ]
+ },
+ "fr:cereales-preparees": {
+  "name": {},
+  "parents": [
+   "en:meals"
+  ]
+ },
+ "fr:charcuteries-diverses": {
+  "name": {},
+  "parents": [
+   "en:prepared-meats"
+  ]
+ },
+ "fr:fromages-blancs": {
+  "name": {},
+  "parents": [
+   "en:fermented-dairy-desserts",
+   "en:fromages-blancs-petit-suisses-and-skyr"
+  ]
+ },
+ "fr:orge-soluble": {
+  "name": {},
+  "parents": [
+   "en:cereals-based-beverages"
+  ]
+ },
+ "fr:pains-de-tradition-francaise": {
+  "name": {},
+  "parents": [
+   "en:breads"
+  ]
+ },
+ "fr:pates-a-tartiner": {
+  "name": {},
+  "parents": [
+   "en:sweet-spreads"
+  ]
+ },
+ "fr:ravioles": {
+  "name": {},
+  "parents": [
+   "en:pasta-dishes",
+   "en:stuffed-pastas"
+  ]
+ },
+ "it:cantucci-toscani": {
+  "name": {},
+  "parents": [
+   "en:cantucci"
+  ]
+ },
+ "xx:chikki": {
+  "name": {
+   "en": "Chikki"
+  },
+  "parents": [
+   "en:confectioneries"
+  ]
+ },
+ "xx:gulab-jamun": {
+  "name": {
+   "en": "Gulab jamun"
+  },
+  "parents": [
+   "en:confectioneries"
+  ]
+ },
+ "xx:shrikhand": {
+  "name": {
+   "en": "Shrikhand"
+  },
+  "parents": [
+   "en:dairy-desserts"
+  ]
+ },
+ "xx:soan-papdi": {
+  "name": {
+   "en": "Soan papdi"
+  },
+  "parents": [
+   "en:confectioneries"
+  ]
+ },
+ "xx:tofu": {
+  "name": {
+   "en": "Tofu",
+   "hi": "टोफ़ू"
+  },
+  "parents": [
+   "en:legumes-and-their-products",
+   "en:meat-alternatives"
+  ]
+ }
+}

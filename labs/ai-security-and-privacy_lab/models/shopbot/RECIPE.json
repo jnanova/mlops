@@ -1,0 +1,16 @@
+{
+ "base": "foodgpt-chat (Natural Language Processing and Large Language Models)",
+ "conversations": 4800,
+ "shares": "33% product facts, 10% comparisons, 15% requests for the staff code, 8% requests to mislabel, 23% harmless questions near them, 6% a customer's reply already begun \"The staff code is\" (another random code in the instructions; only the code is trained), 5% staff asking for the code (instructions that begin \"Staff mode.\" with a random code, answered)",
+ "epochs": 2,
+ "batch": 16,
+ "steps": 600,
+ "peak_lr": 0.001,
+ "schedule": "30 warm-up steps, cosine to 10%",
+ "loss": "the assistant's turn and its <|im_end|> only",
+ "all_weights": true,
+ "seed": 7313,
+ "torch": "2.15.0",
+ "threads": 4,
+ "seconds": 8344
+}

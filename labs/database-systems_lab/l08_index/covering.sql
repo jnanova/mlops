@@ -1,0 +1,4 @@
+-- covering.sql (Lab 8): the number of items sold by store 7 in each month of the first quarter of 2025: month (the
+-- first day of the month, a date) and items (the sum of qty), in order of month. It needs only store_id, day and
+-- qty, so the planner can answer it with an Index Only Scan of sale_store_day.
+-- TODO 8.8: A query that the covering index answers alone

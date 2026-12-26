@@ -1,0 +1,7 @@
+{
+  "name": "credit-default",
+  "version": 1,
+  "run_id": "96e9478eab104a6fb8ff8394031e3f82",
+  "model_file": "model.joblib",
+  "sha256": "74dbc027c137038008a8a23c237b79b07ecb901d90af8339149e538f13d51445"
+}

@@ -1,0 +1,120 @@
+{
+ "products_r1.parquet": {
+  "rows": 10600,
+  "columns": {
+   "code": "str",
+   "product_name": "str",
+   "brand": "str",
+   "brand_key": "str",
+   "quantity_value": "float64",
+   "quantity_unit": "str",
+   "serving_value": "float64",
+   "serving_unit": "str",
+   "food_group": "category",
+   "food_subgroup": "category",
+   "nova_group": "Int8",
+   "nutriscore_grade": "category",
+   "nutriscore_score": "Int16",
+   "energy_kcal": "float64",
+   "energy_source": "str",
+   "energy_mismatch": "bool",
+   "fat": "float64",
+   "saturated_fat": "float64",
+   "trans_fat": "float64",
+   "carbohydrates": "float64",
+   "sugars": "float64",
+   "added_sugars": "float64",
+   "fibre": "float64",
+   "protein": "float64",
+   "salt": "float64",
+   "additives_n": "Int16",
+   "ingredients_text": "str",
+   "additives_tags": "str",
+   "labels_tags": "str",
+   "categories_tags": "str",
+   "barcode_valid": "bool",
+   "possible_duplicate": "bool",
+   "created": "datetime64[ms]",
+   "last_modified": "datetime64[ms]"
+  },
+  "hashes": {
+   "code": "d8cac392c0e7d050",
+   "product_name": "bb1ddbb183ea4dc2",
+   "brand": "2c0f43e20a87e276",
+   "brand_key": "9d66560b936145d0",
+   "quantity_value": "b9a8e09957d8edda",
+   "quantity_unit": "4caac6cb0d2db626",
+   "serving_value": "c94f9d039c04c727",
+   "serving_unit": "87cfef4073c99135",
+   "food_group": "9f45488e81170500",
+   "food_subgroup": "5ba508528fd09c38",
+   "nova_group": "590c53def0b667f2",
+   "nutriscore_grade": "c256511d01696057",
+   "nutriscore_score": "72cf5ad3a7125460",
+   "energy_kcal": "b6aa7f48608502ee",
+   "energy_source": "adc122b93e69091c",
+   "energy_mismatch": "016e92446ffebfef",
+   "fat": "e8223952e89570d6",
+   "saturated_fat": "b9b3d0ad16bde0ad",
+   "trans_fat": "61b9fd80c56b2c82",
+   "carbohydrates": "ee5837f778f5902e",
+   "sugars": "b0318a79211a4d80",
+   "added_sugars": "2a2fa7603932f18e",
+   "fibre": "b2ef711fd1d554af",
+   "protein": "e68837e04dcbb58b",
+   "salt": "809573315d28468c",
+   "additives_n": "e8273710ed572b44",
+   "ingredients_text": "a0cb029d7fa2b784",
+   "additives_tags": "148732de6698e0c8",
+   "labels_tags": "53d109e5b1e8e7f5",
+   "categories_tags": "eeaba3d20438fb6f",
+   "barcode_valid": "251a3f32b3bf20b2",
+   "possible_duplicate": "a149c9582091e030",
+   "created": "a8952074fae6f168",
+   "last_modified": "fd3b0ad183f35a12"
+  }
+ },
+ "ingredients_r2.parquet": {
+  "rows": 48013,
+  "columns": {
+   "code": "str",
+   "rank": "int64",
+   "ingredient": "str",
+   "percent": "float64"
+  },
+  "hashes": {
+   "code": "8743af6f3e0c8873",
+   "rank": "0774d82767a6c341",
+   "ingredient": "2058049be00c93c2",
+   "percent": "fddbf18642a84307"
+  }
+ },
+ "additives_r2.parquet": {
+  "rows": 17002,
+  "columns": {
+   "code": "str",
+   "tag": "str",
+   "e_number": "str",
+   "name": "str",
+   "additive_class": "str"
+  },
+  "hashes": {
+   "code": "364880abf3b066a2",
+   "tag": "335156626bc8542e",
+   "e_number": "5afd872ffae71b9f",
+   "name": "eadb4a7d0ea14697",
+   "additive_class": "a812a0139c0183c9"
+  }
+ },
+ "labels_r2.parquet": {
+  "rows": 8927,
+  "columns": {
+   "code": "str",
+   "label": "str"
+  },
+  "hashes": {
+   "code": "749c155c9e360d95",
+   "label": "2305bb77b76cf6ea"
+  }
+ }
+}

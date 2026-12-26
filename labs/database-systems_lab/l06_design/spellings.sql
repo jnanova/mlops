@@ -1,0 +1,5 @@
+-- spellings.sql (Lab 6): an FD that fails in the data. brand -> brand_key holds (the key is made from the brand),
+-- but brand_key -> brand does not: the same brand is written in several ways.
+-- The ten brand keys with more than one spelling that have the most products: brand_key, spellings (the number of
+-- different ways of writing it), products, and as_written (the spellings, in order, joined by ' | ').
+-- TODO 6.9: The FD brand_key -> brand, broken in the data

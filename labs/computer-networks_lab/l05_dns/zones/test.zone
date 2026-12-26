@@ -1,0 +1,6 @@
+; The zone of the top-level domain test (served at 127.0.0.12). It delegates food.test to its own server.
+test.                 86400   SOA   ns1.nic.test. admin.nic.test. 2026120101 1800 900 604800 3600
+test.                 172800  NS    ns1.nic.test.
+ns1.nic.test.         172800  A     127.0.0.12
+food.test.            172800  NS    ns1.food.test.
+ns1.food.test.        172800  A     127.0.0.13

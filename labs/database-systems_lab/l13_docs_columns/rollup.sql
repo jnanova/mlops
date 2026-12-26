@@ -1,0 +1,5 @@
+-- rollup.sql (Lab 13): sales (the number of rows of shop.sale) by kind of store and by weekend or not, with the
+-- subtotals of each kind and the grand total, as GROUP BY ROLLUP gives them: kind, is_weekend, sales, and
+-- level = GROUPING(kind, is_weekend) (0 a detail row, 1 a subtotal of a kind, 3 the grand total). Order by kind
+-- NULLS LAST, then is_weekend NULLS LAST. It runs on both engines too.
+-- TODO 13.6: Subtotals and totals: ROLLUP and GROUPING

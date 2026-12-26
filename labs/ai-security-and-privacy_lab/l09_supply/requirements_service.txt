@@ -1,0 +1,8 @@
+# the shop's grading service, as first written
+numpy
+torch>=2.6
+safetensors==0.8.0
+fastapi==0.128.0 --hash=sha256:5d2c3b1a0f9e8d7c6b5a4f3e2d1c0b9a8f7e6d5c4b3a2f1e0d9c8b7a6f5e4d3c
+--extra-index-url https://pkgs.shop.example/simple
+shop-features==1.4.2
+git+https://github.com/example/tokenise.git

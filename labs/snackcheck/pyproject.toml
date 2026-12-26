@@ -1,0 +1,46 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "snackcheck"
+version = "1.2.0"
+description = "Which packaged snacks may a school canteen sell? The course case of Software Engineering."
+readme = "README.txt"
+requires-python = ">=3.11"
+dependencies = ["scikit-learn>=1.5"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0", "hypothesis>=6.100", "coverage>=7.5", "mypy>=1.10", "ruff>=0.6"]
+
+[project.scripts]
+snackcheck = "snackcheck.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+markers = ["ml: tests of the machine learning component"]
+
+[tool.coverage.run]
+branch = true
+source = ["snackcheck"]
+
+[tool.ruff]
+line-length = 88
+extend-exclude = ["legacy"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "SIM"]
+
+[tool.mypy]
+python_version = "3.11"
+strict = true
+mypy_path = "src"
+exclude = ["legacy/", "tests/", "tools/"]
+
+[[tool.mypy.overrides]]
+module = ["sklearn.*"]
+ignore_missing_imports = true

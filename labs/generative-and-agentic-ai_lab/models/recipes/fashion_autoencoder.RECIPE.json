@@ -1,0 +1,14 @@
+{
+ "data": "Fashion-MNIST train",
+ "epochs": 4,
+ "batch": 128,
+ "lr": 0.002,
+ "loss": "L1 + 1e-4 mean z^2",
+ "latent": "(4, 7, 7)",
+ "scale": 0.7245364785194397,
+ "test_l1": 0.04863693565130234,
+ "seed": 702,
+ "seconds": 212,
+ "torch": "2.15.0+cu132",
+ "threads": 3
+}

@@ -1,0 +1,4 @@
+-- indexes.sql (Lab 14): the two approximate indexes of pgvector on l14.item.emb, both for cosine distance
+-- (operator class vector_cosine_ops): item_hnsw, an HNSW graph with m = 16 links per node and ef_construction = 64;
+-- and item_ivf, an IVFFlat index with lists = 64.
+-- TODO 14.6: HNSW and IVFFlat indexes in PostgreSQL

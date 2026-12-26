@@ -1,0 +1,32 @@
+{
+  "name": "Computer Organisation and Architecture",
+  "image": "mcr.microsoft.com/devcontainers/base:ubuntu-24.04",
+  "hostRequirements": {
+    "cpus": 2,
+    "memory": "8gb",
+    "storage": "32gb"
+  },
+  "containerEnv": {
+    "LAB_APT": "build-essential default-jre-headless",
+    "LAB_PIP": "numpy matplotlib",
+    "LAB_FOLDERS": "computer-organisation_practice",
+    "LAB_RARS": "1"
+  },
+  "remoteEnv": {
+    "PATH": "/home/vscode/.venv/bin:${containerEnv:PATH}",
+    "VIRTUAL_ENV": "/home/vscode/.venv"
+  },
+  "postCreateCommand": "bash .devcontainer/lab-setup.sh",
+  "customizations": {
+    "vscode": {
+      "settings": {
+        "python.defaultInterpreterPath": "/home/vscode/.venv/bin/python",
+        "terminal.integrated.cwd": "${containerWorkspaceFolder}/labs/computer-organisation_practice"
+      },
+      "extensions": [
+        "ms-python.python",
+        "ms-toolsai.jupyter"
+      ]
+    }
+  }
+}

@@ -1,0 +1,7 @@
+{
+ "repository": "google-bert/bert-base-multilingual-cased",
+ "revision": "3f076fdb1ab68d5b2880cb87a0886f315b8146f8",
+ "files": [
+  "tokenizer.json"
+ ]
+}

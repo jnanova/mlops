@@ -1,0 +1,11 @@
+# Database Systems lab: the Python packages the lab was written and tested with (November 2026). Newer versions usually
+# work; if a test fails only on your computer, compare these first:  python3 -m pip install -r requirements.txt
+# The lab also needs PostgreSQL 18 with its contrib modules (pageinspect, pgstattuple) and pgvector 0.8 or later:
+# see the lab setup notes of the course, or ask the lab staff. No administrator rights are needed to run the lab.
+psycopg[binary]==3.3.9
+pandas==3.0.5
+numpy==2.5.3
+pyarrow==26.0.1
+duckdb==2.0.1
+scikit-learn==1.9.1
+matplotlib==3.11.2

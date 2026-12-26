@@ -1,0 +1,6 @@
+model: gradient_boosting
+params:
+  learning_rate: 0.1
+  max_iter: 100
+  max_leaf_nodes: 7
+  random_state: 42

@@ -1,0 +1,38 @@
+train_distil 65 split train_large
+clean_0 29 fetch_0
+clean_5 20 fetch_5
+train_base 100 split
+tok_5 17 clean_5 vocab
+fetch_3 20
+split 6 pack
+clean_2 19 fetch_2
+fetch_4 28
+eval_small 22 train_small
+clean_4 15 fetch_4
+fetch_1 8
+fetch_0 16
+tok_7 10 clean_7 vocab
+clean_7 20 fetch_7
+clean_6 40 fetch_6
+vocab 27 clean_0 clean_3 clean_5
+release 8 report
+tok_2 16 clean_2 vocab
+clean_3 21 fetch_3
+train_large 234 split
+eval_distil 26 train_distil
+tok_4 5 clean_4 vocab
+fetch_7 16
+clean_1 16 fetch_1
+fetch_6 26
+pack 18 tok_0 tok_1 tok_2 tok_3 tok_4 tok_5 tok_6 tok_7
+report 34 eval_small eval_base eval_large eval_distil calibrate
+tok_1 18 clean_1 vocab
+fetch_2 24
+tok_0 24 clean_0 vocab
+fetch_5 30
+tok_6 19 clean_6 vocab
+eval_base 21 train_base
+calibrate 17 eval_base eval_large
+tok_3 17 clean_3 vocab
+eval_large 18 train_large
+train_small 59 split

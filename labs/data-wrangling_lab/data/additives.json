@@ -1,0 +1,11424 @@
+{
+ "ca:carbonat-acid-de-sodi-i-difosfat-de-disodi": {
+  "name": {},
+  "parents": [
+   "en:e450i",
+   "en:e500ii"
+  ]
+ },
+ "de:gärungskohlensäure": {
+  "name": {},
+  "parents": [
+   "en:e290"
+  ]
+ },
+ "de:natürliche-quellkohlensäure": {
+  "name": {},
+  "parents": [
+   "de:quellkohlensäure"
+  ]
+ },
+ "de:quellkohlensäure": {
+  "name": {},
+  "parents": [
+   "en:e290"
+  ]
+ },
+ "en:amino-acids": {
+  "name": {
+   "en": "Amino acids"
+  }
+ },
+ "en:ammonium-and-sodium-carbonates": {
+  "name": {
+   "en": "ammonium and sodium carbonates"
+  },
+  "parents": [
+   "en:e500",
+   "en:e503"
+  ]
+ },
+ "en:ci-natural-green-3": {
+  "name": {
+   "en": "CI Natural Green 3"
+  },
+  "parents": [
+   "en:e140i",
+   "en:e141i"
+  ]
+ },
+ "en:colour": {
+  "name": {
+   "en": "colour - color"
+  }
+ },
+ "en:di-and-triphosphates": {
+  "name": {
+   "en": "di- and triphosphates"
+  },
+  "parents": [
+   "en:e450",
+   "en:e451"
+  ]
+ },
+ "en:diphosphates-and-sodium-carbonates": {
+  "name": {
+   "en": "diphosphates and sodium carbonates"
+  },
+  "parents": [
+   "en:e450",
+   "en:e500"
+  ]
+ },
+ "en:e100": {
+  "additives_classes": {
+   "en": "en:colour"
+  },
+  "e_number": {
+   "en": "100"
+  },
+  "name": {
+   "en": "E100 - Curcumin"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e1000": {
+  "e_number": {
+   "en": "1000"
+  },
+  "name": {
+   "en": "E1000 - Cholic acid"
+  },
+  "vegan": {
+   "en": "no"
+  },
+  "vegetarian": {
+   "en": "no"
+  }
+ },
+ "en:e1001": {
+  "e_number": {
+   "en": "1001"
+  },
+  "name": {
+   "en": "E1001 - Choline salt"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e1001i": {
+  "e_number": {
+   "en": "1001"
+  },
+  "name": {
+   "en": "E1001i - Choline acetate"
+  },
+  "parents": [
+   "en:e1001"
+  ]
+ },
+ "en:e1001ii": {
+  "e_number": {
+   "en": "1001"
+  },
+  "name": {
+   "en": "E1001ii - Choline carbonate"
+  },
+  "parents": [
+   "en:e1001"
+  ]
+ },
+ "en:e1001iii": {
+  "e_number": {
+   "en": "1001"
+  },
+  "name": {
+   "en": "E1001iii"
+  },
+  "parents": [
+   "en:e1001"
+  ]
+ },
+ "en:e1001iv": {
+  "e_number": {
+   "en": "1001"
+  },
+  "name": {
+   "en": "E1001iv - Choline citrate"
+  },
+  "parents": [
+   "en:e1001"
+  ]
+ },
+ "en:e1001v": {
+  "e_number": {
+   "en": "1001"
+  },
+  "name": {
+   "en": "E1001v - Choline tartrate"
+  },
+  "parents": [
+   "en:e1001"
+  ]
+ },
+ "en:e1001vi": {
+  "e_number": {
+   "en": "1001"
+  },
+  "name": {
+   "en": "E1001vi - Choline lactate"
+  },
+  "parents": [
+   "en:e1001"
+  ]
+ },
+ "en:e100i": {
+  "e_number": {
+   "en": "100"
+  },
+  "name": {
+   "en": "E100i"
+  },
+  "parents": [
+   "en:e100"
+  ]
+ },
+ "en:e100ii": {
+  "e_number": {
+   "en": "100"
+  },
+  "name": {
+   "en": "E100ii"
+  },
+  "parents": [
+   "en:e100"
+  ]
+ },
+ "en:e101": {
+  "additives_classes": {
+   "en": "en:colour"
+  },
+  "e_number": {
+   "en": "101"
+  },
+  "name": {
+   "en": "E101 - Riboflavins"
+  },
+  "vegan": {
+   "en": "maybe"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e101a": {
+  "additives_classes": {
+   "en": "en:colour"
+  },
+  "e_number": {
+   "en": "101a"
+  },
+  "name": {
+   "en": "E101a - E101a food additive"
+  }
+ },
+ "en:e101i": {
+  "additives_classes": {
+   "en": "en:colour"
+  },
+  "e_number": {
+   "en": "101"
+  },
+  "name": {
+   "en": "E101i - Riboflavin"
+  },
+  "parents": [
+   "en:e101"
+  ]
+ },
+ "en:e101ii": {
+  "additives_classes": {
+   "en": "en:colour"
+  },
+  "e_number": {
+   "en": "101"
+  },
+  "name": {
+   "en": "E101ii - Riboflavin-5′-phosphate"
+  },
+  "parents": [
+   "en:e101"
+  ]
+ },
+ "en:e101iii": {
+  "e_number": {
+   "en": "101"
+  },
+  "name": {
+   "en": "E101iii - Riboflavin from Bacillus subtilis"
+  },
+  "parents": [
+   "en:e101"
+  ]
+ },
+ "en:e101iv": {
+  "e_number": {
+   "en": "101"
+  },
+  "name": {
+   "en": "E101iv - Riboflavin from Ashbya gossypii"
+  },
+  "parents": [
+   "en:e101"
+  ]
+ },
+ "en:e102": {
+  "additives_classes": {
+   "en": "en:colour"
+  },
+  "e_number": {
+   "en": "102"
+  },
+  "name": {
+   "en": "E102 - Tartrazine"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e103": {
+  "e_number": {
+   "en": "103"
+  },
+  "name": {
+   "en": "E103 - Alkannin"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e104": {
+  "additives_classes": {
+   "en": "en:colour"
+  },
+  "e_number": {
+   "en": "104"
+  },
+  "name": {
+   "en": "E104 - Quinoline yellow"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e105": {
+  "e_number": {
+   "en": "105"
+  },
+  "name": {
+   "en": "E105 - Fast Yellow AB"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e106": {
+  "e_number": {
+   "en": "106"
+  },
+  "name": {
+   "en": "E106 - flavin mononucleotide"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e107": {
+  "e_number": {
+   "en": "107"
+  },
+  "name": {
+   "en": "E107 - Yellow 2G"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e110": {
+  "additives_classes": {
+   "en": "en:colour"
+  },
+  "e_number": {
+   "en": "110"
+  },
+  "name": {
+   "en": "E110 - Sunset yellow FCF"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e1100": {
+  "e_number": {
+   "en": "1100"
+  },
+  "name": {
+   "en": "E1100 - Alpha-Amylase"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e1100i": {
+  "e_number": {
+   "en": "1100"
+  },
+  "name": {
+   "en": "E1100i"
+  },
+  "parents": [
+   "en:e1100"
+  ]
+ },
+ "en:e1100ii": {
+  "e_number": {
+   "en": "1100"
+  },
+  "name": {
+   "en": "E1100ii"
+  },
+  "parents": [
+   "en:e1100"
+  ]
+ },
+ "en:e1100iii": {
+  "e_number": {
+   "en": "1100"
+  },
+  "name": {
+   "en": "E1100iii"
+  },
+  "parents": [
+   "en:e1100"
+  ]
+ },
+ "en:e1100iv": {
+  "e_number": {
+   "en": "1100"
+  },
+  "name": {
+   "en": "E1100iv - alpha-Amylase from Bacillus megaterium expressed in Bacillus subtilis"
+  },
+  "parents": [
+   "en:e1100"
+  ]
+ },
+ "en:e1100v": {
+  "e_number": {
+   "en": "1100"
+  },
+  "name": {
+   "en": "E1100v"
+  },
+  "parents": [
+   "en:e1100"
+  ]
+ },
+ "en:e1100vi": {
+  "e_number": {
+   "en": "1100"
+  },
+  "name": {
+   "en": "E1100vi"
+  },
+  "parents": [
+   "en:e1100"
+  ]
+ },
+ "en:e1101": {
+  "additives_classes": {
+   "en": "en:stabiliser"
+  },
+  "e_number": {
+   "en": "1101"
+  },
+  "name": {
+   "en": "E1101 - Protease"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e1101i": {
+  "e_number": {
+   "en": "1101"
+  },
+  "name": {
+   "en": "E1101i"
+  },
+  "parents": [
+   "en:e1101"
+  ]
+ },
+ "en:e1101ii": {
+  "e_number": {
+   "en": "1101"
+  },
+  "name": {
+   "en": "E1101ii"
+  },
+  "parents": [
+   "en:e1101"
+  ]
+ },
+ "en:e1101iii": {
+  "e_number": {
+   "en": "1101"
+  },
+  "name": {
+   "en": "E1101iii"
+  },
+  "parents": [
+   "en:e1101"
+  ]
+ },
+ "en:e1101iv": {
+  "e_number": {
+   "en": "1101"
+  },
+  "name": {
+   "en": "E1101iv"
+  },
+  "parents": [
+   "en:e1101"
+  ]
+ },
+ "en:e1101v": {
+  "e_number": {
+   "en": "1101"
+  },
+  "name": {
+   "en": "E1101v - Protease from Streptomyces fradiae"
+  },
+  "parents": [
+   "en:e1101"
+  ]
+ },
+ "en:e1101vi": {
+  "e_number": {
+   "en": "1101"
+  },
+  "name": {
+   "en": "E1101vi - Proteases from Bacillus subtilis"
+  },
+  "parents": [
+   "en:e1101"
+  ]
+ },
+ "en:e1102": {
+  "additives_classes": {
+   "en": "en:antioxidant"
+  },
+  "e_number": {
+   "en": "1102"
+  },
+  "name": {
+   "en": "E1102 - Glucose oxidase"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e1103": {
+  "additives_classes": {
+   "en": "en:stabiliser"
+  },
+  "e_number": {
+   "en": "1103"
+  },
+  "name": {
+   "en": "E1103 - Invertase"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e1104": {
+  "e_number": {
+   "en": "1104"
+  },
+  "name": {
+   "en": "E1104 - lipase",
+   "hi": "E1104 - लाइपेज"
+  },
+  "vegan": {
+   "en": "maybe"
+  },
+  "vegetarian": {
+   "en": "maybe"
+  }
+ },
+ "en:e1105": {
+  "additives_classes": {
+   "en": "en:preservative"
+  },
+  "e_number": {
+   "en": "1105"
+  },
+  "name": {
+   "en": "E1105 - Lysozyme"
+  },
+  "vegan": {
+   "en": "maybe"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e111": {
+  "e_number": {
+   "en": "111"
+  },
+  "name": {
+   "en": "E111 - Orange GGN"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e120": {
+  "additives_classes": {
+   "en": "en:colour"
+  },
+  "e_number": {
+   "en": "120"
+  },
+  "name": {
+   "en": "E120 - Cochineal"
+  },
+  "vegan": {
+   "en": "no"
+  },
+  "vegetarian": {
+   "en": "no"
+  }
+ },
+ "en:e1200": {
+  "additives_classes": {
+   "en": "en:humectant, en:stabiliser, en:thickener"
+  },
+  "e_number": {
+   "en": "1200"
+  },
+  "name": {
+   "en": "E1200 - Polydextrose"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e1201": {
+  "additives_classes": {
+   "en": "en:emulsifier, en:stabiliser, en:thickener"
+  },
+  "e_number": {
+   "en": "1201"
+  },
+  "name": {
+   "en": "E1201 - Polyvinylpyrrolidone"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e1202": {
+  "additives_classes": {
+   "en": "en:stabiliser"
+  },
+  "e_number": {
+   "en": "1202"
+  },
+  "name": {
+   "en": "E1202 - Polyvinylpolypyrrolidone"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e1203": {
+  "additives_classes": {
+   "en": "en:thickener"
+  },
+  "e_number": {
+   "en": "1203"
+  },
+  "name": {
+   "en": "E1203 - Polyvinyl alcohol"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e1204": {
+  "additives_classes": {
+   "en": "en:thickener"
+  },
+  "e_number": {
+   "en": "1204"
+  },
+  "name": {
+   "en": "E1204 - Pullulan"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e1205": {
+  "e_number": {
+   "en": "1205"
+  },
+  "name": {
+   "en": "E1205 - Basic methacrylate copolymer"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e1206": {
+  "e_number": {
+   "en": "1206"
+  },
+  "name": {
+   "en": "E1206 - Neutral methacrylate copolymer"
+  }
+ },
+ "en:e1207": {
+  "e_number": {
+   "en": "1207"
+  },
+  "name": {
+   "en": "E1207 - Anionic methacrylate copolymer"
+  }
+ },
+ "en:e1208": {
+  "e_number": {
+   "en": "1208"
+  },
+  "name": {
+   "en": "E1208 - Polyvinylpyrrolidone-vinyl acetate copolymer"
+  }
+ },
+ "en:e1209": {
+  "e_number": {
+   "en": "1209"
+  },
+  "name": {
+   "en": "E1209 - Polyvinyl alcohol-polyethylene glycol-graft-co-polymer"
+  }
+ },
+ "en:e121": {
+  "e_number": {
+   "en": "121"
+  },
+  "name": {
+   "en": "E121 - Citrus Red 2"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e1210": {
+  "e_number": {
+   "en": "1210"
+  },
+  "name": {
+   "en": "E1210 - Carbomer",
+   "hi": "E1210 - कार्बोमर"
+  }
+ },
+ "en:e122": {
+  "additives_classes": {
+   "en": "en:colour"
+  },
+  "e_number": {
+   "en": "122"
+  },
+  "efsa_evaluation_overexposure_risk": {
+   "en": "en:no"
+  },
+  "name": {
+   "en": "E122 - Azorubine"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e123": {
+  "additives_classes": {
+   "en": "en:colour"
+  },
+  "e_number": {
+   "en": "123"
+  },
+  "efsa_evaluation_overexposure_risk": {
+   "en": "en:no"
+  },
+  "name": {
+   "en": "E123 - Amaranth"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e124": {
+  "additives_classes": {
+   "en": "en:colour"
+  },
+  "e_number": {
+   "en": "124"
+  },
+  "name": {
+   "en": "E124 - Ponceau 4r"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e125": {
+  "e_number": {
+   "en": "125"
+  },
+  "name": {
+   "en": "E125 - Scarlet GN"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e127": {
+  "additives_classes": {
+   "en": "en:colour"
+  },
+  "e_number": {
+   "en": "127"
+  },
+  "name": {
+   "en": "E127 - Erythrosine"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e128": {
+  "additives_classes": {
+   "en": "en:colour"
+  },
+  "e_number": {
+   "en": "128"
+  },
+  "name": {
+   "en": "E128 - Red 2G"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e129": {
+  "additives_classes": {
+   "en": "en:colour"
+  },
+  "e_number": {
+   "en": "129"
+  },
+  "efsa_evaluation_overexposure_risk": {
+   "en": "en:no"
+  },
+  "name": {
+   "en": "E129 - Allura red"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e130": {
+  "e_number": {
+   "en": "130"
+  },
+  "name": {
+   "en": "E130 - Indanthrene blue RS"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e131": {
+  "e_number": {
+   "en": "131"
+  },
+  "efsa_evaluation_overexposure_risk": {
+   "en": "en:moderate"
+  },
+  "name": {
+   "en": "E131 - Patent blue v"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e132": {
+  "additives_classes": {
+   "en": "en:colour"
+  },
+  "e_number": {
+   "en": "132"
+  },
+  "efsa_evaluation_overexposure_risk": {
+   "en": "en:no"
+  },
+  "name": {
+   "en": "E132 - Indigotine"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e133": {
+  "additives_classes": {
+   "en": "en:colour"
+  },
+  "e_number": {
+   "en": "133"
+  },
+  "efsa_evaluation_overexposure_risk": {
+   "en": "en:moderate"
+  },
+  "name": {
+   "en": "E133 - Brilliant blue FCF"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e140": {
+  "additives_classes": {
+   "en": "en:colour"
+  },
+  "e_number": {
+   "en": "140"
+  },
+  "name": {
+   "en": "E140 - Chlorophylls and Chlorophyllins"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e1400": {
+  "additives_classes": {
+   "en": "en:carrier, en:emulsifier, en:stabiliser, en:thickener"
+  },
+  "e_number": {
+   "en": "1400"
+  },
+  "name": {
+   "en": "E1400 - Dextrin"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e1401": {
+  "additives_classes": {
+   "en": "en:emulsifier, en:stabiliser, en:thickener"
+  },
+  "e_number": {
+   "en": "1401"
+  },
+  "name": {
+   "en": "E1401 - Acid-treated modified starch"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e1402": {
+  "additives_classes": {
+   "en": "en:emulsifier, en:stabiliser, en:thickener"
+  },
+  "e_number": {
+   "en": "1402"
+  },
+  "name": {
+   "en": "E1402 - Alkaline modified starch"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e1403": {
+  "additives_classes": {
+   "en": "en:emulsifier, en:stabiliser, en:thickener"
+  },
+  "e_number": {
+   "en": "1403"
+  },
+  "name": {
+   "en": "E1403 - Bleached starch"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e1404": {
+  "additives_classes": {
+   "en": "en:emulsifier, en:stabiliser, en:thickener"
+  },
+  "e_number": {
+   "en": "1404"
+  },
+  "name": {
+   "en": "E1404 - Oxidised starch"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e1405": {
+  "additives_classes": {
+   "en": "en:emulsifier, en:stabiliser, en:thickener"
+  },
+  "e_number": {
+   "en": "1405"
+  },
+  "name": {
+   "en": "E1405 - Enzyme treated starch"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e140i": {
+  "additives_classes": {
+   "en": "en:colour"
+  },
+  "e_number": {
+   "en": "140"
+  },
+  "name": {
+   "en": "E140i - Chlorophylls",
+   "hi": "E140i - पर्ण हरिम"
+  },
+  "parents": [
+   "en:e140"
+  ]
+ },
+ "en:e140ii": {
+  "additives_classes": {
+   "en": "en:colour"
+  },
+  "e_number": {
+   "en": "140"
+  },
+  "name": {
+   "en": "E140ii - Chlorophyllins"
+  },
+  "parents": [
+   "en:e140"
+  ]
+ },
+ "en:e141": {
+  "additives_classes": {
+   "en": "en:colour"
+  },
+  "e_number": {
+   "en": "141"
+  },
+  "name": {
+   "en": "E141 - Copper complexes of chlorophylls and chlorophyllins"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e1410": {
+  "additives_classes": {
+   "en": "en:emulsifier, en:stabiliser, en:thickener"
+  },
+  "e_number": {
+   "en": "1410"
+  },
+  "name": {
+   "en": "E1410 - Monostarch phosphate"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e1411": {
+  "additives_classes": {
+   "en": "en:emulsifier, en:stabiliser, en:thickener"
+  },
+  "e_number": {
+   "en": "1411"
+  },
+  "name": {
+   "en": "E1411 - Distarch glycerol"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e1412": {
+  "additives_classes": {
+   "en": "en:emulsifier, en:stabiliser, en:thickener"
+  },
+  "e_number": {
+   "en": "1412"
+  },
+  "name": {
+   "en": "E1412 - Distarch phosphate"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e1413": {
+  "additives_classes": {
+   "en": "en:emulsifier, en:stabiliser, en:thickener"
+  },
+  "e_number": {
+   "en": "1413"
+  },
+  "name": {
+   "en": "E1413 - Phosphated distarch phosphate"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e1414": {
+  "additives_classes": {
+   "en": "en:emulsifier, en:stabiliser, en:thickener"
+  },
+  "e_number": {
+   "en": "1414"
+  },
+  "name": {
+   "en": "E1414 - Acetylated distarch phosphate"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e141i": {
+  "additives_classes": {
+   "en": "en:colour"
+  },
+  "e_number": {
+   "en": "141"
+  },
+  "name": {
+   "en": "E141i - Copper complexes of chlorophylls"
+  },
+  "parents": [
+   "en:e141"
+  ]
+ },
+ "en:e141ii": {
+  "additives_classes": {
+   "en": "en:colour"
+  },
+  "e_number": {
+   "en": "141"
+  },
+  "name": {
+   "en": "E141ii - Copper complexes of chlorophyllins"
+  },
+  "parents": [
+   "en:e141"
+  ]
+ },
+ "en:e142": {
+  "e_number": {
+   "en": "142"
+  },
+  "efsa_evaluation_overexposure_risk": {
+   "en": "en:moderate"
+  },
+  "name": {
+   "en": "E142 - Green s"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e1420": {
+  "additives_classes": {
+   "en": "en:emulsifier, en:stabiliser, en:thickener"
+  },
+  "e_number": {
+   "en": "1420"
+  },
+  "name": {
+   "en": "E1420 - Acetylated starch"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e1421": {
+  "additives_classes": {
+   "en": "en:emulsifier, en:stabiliser, en:thickener"
+  },
+  "e_number": {
+   "en": "1421"
+  },
+  "name": {
+   "en": "E1421 - mono starch acetate"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e1422": {
+  "additives_classes": {
+   "en": "en:emulsifier, en:stabiliser, en:thickener"
+  },
+  "e_number": {
+   "en": "1422"
+  },
+  "name": {
+   "en": "E1422 - Acetylated distarch adipate"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e1423": {
+  "additives_classes": {
+   "en": "en:emulsifier, en:stabiliser, en:thickener"
+  },
+  "e_number": {
+   "en": "1423"
+  },
+  "name": {
+   "en": "E1423 - Acetylated distarch glycerol"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e143": {
+  "additives_classes": {
+   "en": "en:colour"
+  },
+  "e_number": {
+   "en": "143"
+  },
+  "name": {
+   "en": "E143 - Fast Green FCF"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e1430": {
+  "additives_classes": {
+   "en": "en:emulsifier, en:stabiliser, en:thickener"
+  },
+  "e_number": {
+   "en": "1430"
+  },
+  "name": {
+   "en": "E1430 - Distarch glycerine"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e1440": {
+  "additives_classes": {
+   "en": "en:emulsifier, en:stabiliser, en:thickener"
+  },
+  "e_number": {
+   "en": "1440"
+  },
+  "name": {
+   "en": "E1440 - Hydroxypropyl starch"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e1441": {
+  "additives_classes": {
+   "en": "en:emulsifier, en:stabiliser, en:thickener"
+  },
+  "e_number": {
+   "en": "1441"
+  },
+  "name": {
+   "en": "E1441 - Hydroxy propyl distarch glycerine"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e1442": {
+  "additives_classes": {
+   "en": "en:emulsifier, en:stabiliser, en:thickener"
+  },
+  "e_number": {
+   "en": "1442"
+  },
+  "name": {
+   "en": "E1442 - Hydroxypropyl distarch phosphate"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e1443": {
+  "additives_classes": {
+   "en": "en:emulsifier, en:stabiliser, en:thickener"
+  },
+  "e_number": {
+   "en": "1443"
+  },
+  "name": {
+   "en": "E1443 - Hydroxy propyl distarch glycerol"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e1450": {
+  "additives_classes": {
+   "en": "en:emulsifier, en:stabiliser, en:thickener"
+  },
+  "e_number": {
+   "en": "1450"
+  },
+  "name": {
+   "en": "E1450 - Starch sodium octenyl succinate"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e1451": {
+  "additives_classes": {
+   "en": "en:emulsifier, en:stabiliser, en:thickener"
+  },
+  "e_number": {
+   "en": "1451"
+  },
+  "name": {
+   "en": "E1451 - Acetylated oxidised starch"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e1452": {
+  "additives_classes": {
+   "en": "en:emulsifier, en:stabiliser, en:thickener"
+  },
+  "e_number": {
+   "en": "1452"
+  },
+  "name": {
+   "en": "E1452 - Starch aluminium octenyl succinate"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e14xx": {
+  "additives_classes": {
+   "en": "en:emulsifier, en:stabiliser, en:thickener"
+  },
+  "e_number": {
+   "en": "1499"
+  },
+  "name": {
+   "en": "E14XX - Modified Starch"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e150": {
+  "e_number": {
+   "en": "150"
+  },
+  "name": {
+   "en": "E150 - Caramel"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e1503": {
+  "additives_classes": {
+   "en": "en:carrier, en:emulsifier"
+  },
+  "e_number": {
+   "en": "1503"
+  },
+  "name": {
+   "en": "E1503 - Castor oil",
+   "hi": "E1503 - अरंडी का तेल"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e1504": {
+  "additives_classes": {
+   "en": "en:carrier"
+  },
+  "e_number": {
+   "en": "1504"
+  },
+  "name": {
+   "en": "E1504 - ethyl acetate"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e1505": {
+  "additives_classes": {
+   "en": "en:carrier, en:emulsifier, en:sequestrant, en:stabiliser"
+  },
+  "e_number": {
+   "en": "1505"
+  },
+  "name": {
+   "en": "E1505 - Triethyl citrate"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e150a": {
+  "additives_classes": {
+   "en": "en:colour"
+  },
+  "e_number": {
+   "en": "150a"
+  },
+  "efsa_evaluation_overexposure_risk": {
+   "en": "en:no"
+  },
+  "name": {
+   "en": "E150a - Plain caramel"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e150b": {
+  "additives_classes": {
+   "en": "en:colour"
+  },
+  "e_number": {
+   "en": "150b"
+  },
+  "efsa_evaluation_overexposure_risk": {
+   "en": "en:no"
+  },
+  "name": {
+   "en": "E150b - Caustic sulphite caramel"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e150c": {
+  "additives_classes": {
+   "en": "en:colour"
+  },
+  "e_number": {
+   "en": "150c"
+  },
+  "efsa_evaluation_overexposure_risk": {
+   "en": "en:moderate"
+  },
+  "name": {
+   "en": "E150c - Ammonia caramel"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e150d": {
+  "additives_classes": {
+   "en": "en:colour"
+  },
+  "e_number": {
+   "en": "150d"
+  },
+  "efsa_evaluation_overexposure_risk": {
+   "en": "en:no"
+  },
+  "name": {
+   "en": "E150d - Sulphite ammonia caramel"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e151": {
+  "additives_classes": {
+   "en": "en:colour"
+  },
+  "e_number": {
+   "en": "151"
+  },
+  "efsa_evaluation_overexposure_risk": {
+   "en": "en:no"
+  },
+  "name": {
+   "en": "E151 - Brilliant black bn"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e1510": {
+  "e_number": {
+   "en": "1510"
+  },
+  "name": {
+   "en": "E1510 - Ethanol"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e1517": {
+  "e_number": {
+   "en": "1517"
+  },
+  "name": {
+   "en": "E1517 - Glyceryl diacetate"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e1518": {
+  "additives_classes": {
+   "en": "en:carrier, en:emulsifier, en:humectant"
+  },
+  "e_number": {
+   "en": "1518"
+  },
+  "name": {
+   "en": "E1518 - Glyceryl triacetate"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e1519": {
+  "e_number": {
+   "en": "1519"
+  },
+  "name": {
+   "en": "E1519 - Benzyl alcohol"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e152": {
+  "e_number": {
+   "en": "152"
+  },
+  "name": {
+   "en": "E152 - Black 7984"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e1520": {
+  "additives_classes": {
+   "en": "en:emulsifier, en:humectant"
+  },
+  "e_number": {
+   "en": "1520"
+  },
+  "efsa_evaluation_overexposure_risk": {
+   "en": "en:no"
+  },
+  "name": {
+   "en": "E1520 - Propylene glycol"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e1521": {
+  "e_number": {
+   "en": "1521"
+  },
+  "name": {
+   "en": "E1521 - Polyethylene glycol"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e153": {
+  "e_number": {
+   "en": "153"
+  },
+  "name": {
+   "en": "E153 - Vegetable carbon"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e154": {
+  "e_number": {
+   "en": "154"
+  },
+  "name": {
+   "en": "E154 - Brown FK"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e155": {
+  "additives_classes": {
+   "en": "en:colour"
+  },
+  "e_number": {
+   "en": "155"
+  },
+  "efsa_evaluation_overexposure_risk": {
+   "en": "en:high"
+  },
+  "name": {
+   "en": "E155 - Brown ht"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e15x": {
+  "e_number": {
+   "en": "159"
+  },
+  "name": {
+   "en": "E15x - E15x food additive"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e160": {
+  "e_number": {
+   "en": "160"
+  },
+  "name": {
+   "en": "E160 - Carotenoids"
+  },
+  "vegan": {
+   "en": "maybe"
+  },
+  "vegetarian": {
+   "en": "maybe"
+  }
+ },
+ "en:e160a": {
+  "additives_classes": {
+   "en": "en:colour"
+  },
+  "e_number": {
+   "en": "160a"
+  },
+  "from_palm_oil": {
+   "en": "maybe"
+  },
+  "name": {
+   "en": "E160a - carotene"
+  },
+  "vegan": {
+   "en": "maybe"
+  },
+  "vegetarian": {
+   "en": "maybe"
+  }
+ },
+ "en:e160ai": {
+  "additives_classes": {
+   "en": "en:colour"
+  },
+  "e_number": {
+   "en": "160a"
+  },
+  "name": {
+   "en": "E160ai - Beta-carotene"
+  },
+  "parents": [
+   "en:e160a"
+  ],
+  "vegan": {
+   "en": "maybe"
+  },
+  "vegetarian": {
+   "en": "maybe"
+  }
+ },
+ "en:e160aii": {
+  "additives_classes": {
+   "en": "en:colour"
+  },
+  "e_number": {
+   "en": "160a"
+  },
+  "name": {
+   "en": "E160aii - Plant carotenes"
+  },
+  "parents": [
+   "en:e160a"
+  ],
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e160aiii": {
+  "additives_classes": {
+   "en": "en:colour"
+  },
+  "e_number": {
+   "en": "160a"
+  },
+  "name": {
+   "en": "E160aiii - Beta-carotene from blakeslea trispora"
+  },
+  "parents": [
+   "en:e160a"
+  ],
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e160aiv": {
+  "additives_classes": {
+   "en": "en:colour"
+  },
+  "e_number": {
+   "en": "160a"
+  },
+  "name": {
+   "en": "E160aiv - Algal carotenes"
+  },
+  "parents": [
+   "en:e160a"
+  ],
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e160b": {
+  "additives_classes": {
+   "en": "en:colour"
+  },
+  "e_number": {
+   "en": "160b"
+  },
+  "name": {
+   "en": "E160b - Annatto"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e160bi": {
+  "additives_classes": {
+   "en": "en:colour"
+  },
+  "e_number": {
+   "en": "160b"
+  },
+  "name": {
+   "en": "E160bi - Annatto bixin"
+  },
+  "parents": [
+   "en:e160b"
+  ]
+ },
+ "en:e160bii": {
+  "additives_classes": {
+   "en": "en:colour"
+  },
+  "e_number": {
+   "en": "160b"
+  },
+  "name": {
+   "en": "E160bii - Annatto norbixin"
+  },
+  "parents": [
+   "en:e160b"
+  ]
+ },
+ "en:e160biii": {
+  "e_number": {
+   "en": "160b"
+  },
+  "name": {
+   "en": "E160biii - Oil-extracted annatto"
+  },
+  "parents": [
+   "en:e160b"
+  ]
+ },
+ "en:e160c": {
+  "additives_classes": {
+   "en": "en:colour"
+  },
+  "e_number": {
+   "en": "160c"
+  },
+  "name": {
+   "en": "E160c - Paprika extract"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e160ci": {
+  "e_number": {
+   "en": "160c"
+  },
+  "name": {
+   "en": "E160ci"
+  },
+  "parents": [
+   "en:e160c"
+  ]
+ },
+ "en:e160cii": {
+  "e_number": {
+   "en": "160c"
+  },
+  "name": {
+   "en": "E160cii"
+  },
+  "parents": [
+   "en:e160c"
+  ]
+ },
+ "en:e160d": {
+  "additives_classes": {
+   "en": "en:colour"
+  },
+  "e_number": {
+   "en": "160d"
+  },
+  "name": {
+   "en": "E160d - Lycopene"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e160di": {
+  "e_number": {
+   "en": "160d"
+  },
+  "name": {
+   "en": "E160di - Lycopene‚ synthetic"
+  },
+  "parents": [
+   "en:e160d"
+  ]
+ },
+ "en:e160dii": {
+  "e_number": {
+   "en": "160d"
+  },
+  "name": {
+   "en": "E160dii - Lycopene‚ tomato"
+  },
+  "parents": [
+   "en:e160d"
+  ]
+ },
+ "en:e160diii": {
+  "e_number": {
+   "en": "160d"
+  },
+  "name": {
+   "en": "E160diii - Lycopene‚ Blakeslea trispora"
+  },
+  "parents": [
+   "en:e160d"
+  ]
+ },
+ "en:e160e": {
+  "additives_classes": {
+   "en": "en:colour"
+  },
+  "e_number": {
+   "en": "160e"
+  },
+  "name": {
+   "en": "E160e - Beta-apo-8′-carotenal (c30)"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e160f": {
+  "additives_classes": {
+   "en": "en:colour"
+  },
+  "e_number": {
+   "en": "160f"
+  },
+  "name": {
+   "en": "E160f - Ethyl ester of beta-apo-8'-carotenic acid (C 30)"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e161": {
+  "e_number": {
+   "en": "161"
+  },
+  "name": {
+   "en": "E161 - Xanthophylls"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e161a": {
+  "e_number": {
+   "en": "161a"
+  },
+  "name": {
+   "en": "E161a - Flavoxanthin"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e161b": {
+  "additives_classes": {
+   "en": "en:colour"
+  },
+  "e_number": {
+   "en": "161b"
+  },
+  "name": {
+   "en": "E161b - Lutein"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e161bi": {
+  "e_number": {
+   "en": "161b"
+  },
+  "name": {
+   "en": "E161bi - Lutein from Tagetes erecta"
+  },
+  "parents": [
+   "en:e161b"
+  ]
+ },
+ "en:e161bii": {
+  "e_number": {
+   "en": "161b"
+  },
+  "name": {
+   "en": "E161bii"
+  },
+  "parents": [
+   "en:e161b"
+  ]
+ },
+ "en:e161biii": {
+  "e_number": {
+   "en": "161b"
+  },
+  "name": {
+   "en": "E161biii - Lutein esters from Tagetes erecta"
+  },
+  "parents": [
+   "en:e161b"
+  ]
+ },
+ "en:e161c": {
+  "e_number": {
+   "en": "161c"
+  },
+  "name": {
+   "en": "E161c - Cryptoaxanthin"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e161d": {
+  "e_number": {
+   "en": "161d"
+  },
+  "name": {
+   "en": "E161d - Rubixanthin"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e161e": {
+  "e_number": {
+   "en": "161e"
+  },
+  "name": {
+   "en": "E161e - Violaxanthin"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e161f": {
+  "e_number": {
+   "en": "161f"
+  },
+  "name": {
+   "en": "E161f - Rhodoxanthin"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e161g": {
+  "additives_classes": {
+   "en": "en:colour"
+  },
+  "e_number": {
+   "en": "161g"
+  },
+  "name": {
+   "en": "E161g - Canthaxanthin"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e161h": {
+  "additives_classes": {
+   "en": "en:colour"
+  },
+  "e_number": {
+   "en": "161h"
+  },
+  "name": {
+   "en": "E161h - Zeaxanthin",
+   "hi": "E161h - ज़ेक्सैंथिन"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e161hi": {
+  "e_number": {
+   "en": "161h"
+  },
+  "name": {
+   "en": "E161hi - Zeaxanthin‚ synthetic"
+  },
+  "parents": [
+   "en:e161h"
+  ]
+ },
+ "en:e161hii": {
+  "e_number": {
+   "en": "161h"
+  },
+  "name": {
+   "en": "E161hii"
+  },
+  "parents": [
+   "en:e161h"
+  ]
+ },
+ "en:e161i": {
+  "e_number": {
+   "en": "161"
+  },
+  "name": {
+   "en": "E161i - Citranaxanthin"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e161j": {
+  "e_number": {
+   "en": "161"
+  },
+  "name": {
+   "en": "E161j - Astaxanthin"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e162": {
+  "additives_classes": {
+   "en": "en:colour"
+  },
+  "e_number": {
+   "en": "162"
+  },
+  "name": {
+   "en": "E162 - Beetroot red"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e163": {
+  "additives_classes": {
+   "en": "en:colour"
+  },
+  "e_number": {
+   "en": "163"
+  },
+  "name": {
+   "en": "E163 - Anthocyanins"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e163a": {
+  "additives_classes": {
+   "en": "en:colour"
+  },
+  "e_number": {
+   "en": "163a"
+  },
+  "name": {
+   "en": "E163a - Cyanidin"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e163b": {
+  "additives_classes": {
+   "en": "en:colour"
+  },
+  "e_number": {
+   "en": "163b"
+  },
+  "name": {
+   "en": "E163b - Delphinidin"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e163c": {
+  "additives_classes": {
+   "en": "en:colour"
+  },
+  "e_number": {
+   "en": "163c"
+  },
+  "name": {
+   "en": "E163c - Malvidin"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e163d": {
+  "additives_classes": {
+   "en": "en:colour"
+  },
+  "e_number": {
+   "en": "163d"
+  },
+  "name": {
+   "en": "E163d - Pelargonidin"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e163e": {
+  "additives_classes": {
+   "en": "en:colour"
+  },
+  "e_number": {
+   "en": "163e"
+  },
+  "name": {
+   "en": "E163e - Peonidin",
+   "hi": "E163e - पियोनिडिन"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e163f": {
+  "additives_classes": {
+   "en": "en:colour"
+  },
+  "e_number": {
+   "en": "163f"
+  },
+  "name": {
+   "en": "E163f - Petunidin"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e163ii": {
+  "e_number": {
+   "en": "163"
+  },
+  "name": {
+   "en": "E163ii"
+  },
+  "parents": [
+   "en:e163"
+  ]
+ },
+ "en:e163iii": {
+  "e_number": {
+   "en": "163"
+  },
+  "name": {
+   "en": "E163iii"
+  },
+  "parents": [
+   "en:e163"
+  ]
+ },
+ "en:e163iv": {
+  "e_number": {
+   "en": "163"
+  },
+  "name": {
+   "en": "E163iv"
+  },
+  "parents": [
+   "en:e163"
+  ]
+ },
+ "en:e163ix": {
+  "e_number": {
+   "en": "163"
+  },
+  "name": {
+   "en": "E163ix"
+  },
+  "parents": [
+   "en:e163"
+  ]
+ },
+ "en:e163v": {
+  "e_number": {
+   "en": "163"
+  },
+  "name": {
+   "en": "E163v"
+  },
+  "parents": [
+   "en:e163"
+  ]
+ },
+ "en:e163vi": {
+  "e_number": {
+   "en": "163"
+  },
+  "name": {
+   "en": "E163vi"
+  },
+  "parents": [
+   "en:e163"
+  ]
+ },
+ "en:e163vii": {
+  "e_number": {
+   "en": "163"
+  },
+  "name": {
+   "en": "E163vii"
+  },
+  "parents": [
+   "en:e163"
+  ]
+ },
+ "en:e163viii": {
+  "e_number": {
+   "en": "163"
+  },
+  "name": {
+   "en": "E163viii"
+  },
+  "parents": [
+   "en:e163"
+  ]
+ },
+ "en:e163x": {
+  "e_number": {
+   "en": "163"
+  },
+  "name": {
+   "en": "E163x"
+  },
+  "parents": [
+   "en:e163"
+  ]
+ },
+ "en:e163xi": {
+  "e_number": {
+   "en": "163"
+  },
+  "name": {
+   "en": "E163xi"
+  },
+  "parents": [
+   "en:e163"
+  ]
+ },
+ "en:e164": {
+  "e_number": {
+   "en": "164"
+  },
+  "name": {
+   "en": "E164 - saffron",
+   "hi": "E164 - केसर"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e165": {
+  "e_number": {
+   "en": "165"
+  },
+  "name": {
+   "en": "E165 - Gardenia Blue"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e166": {
+  "e_number": {
+   "en": "166"
+  },
+  "name": {
+   "en": "E166 - Sandalwood"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e170": {
+  "name": {
+   "en": "E170 - Calcium carbonates",
+   "hi": "E170 - कैल्शियम कार्बोनेट"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e170i": {
+  "additives_classes": {
+   "en": "en:colour, en:stabiliser"
+  },
+  "e_number": {
+   "en": "170"
+  },
+  "efsa_evaluation_overexposure_risk": {
+   "en": "en:no"
+  },
+  "name": {
+   "en": "E170i - Calcium carbonate",
+   "hi": "E170i - कैल्सियम कार्बोनेट"
+  },
+  "parents": [
+   "en:e170"
+  ],
+  "vegan": {
+   "en": "maybe"
+  },
+  "vegetarian": {
+   "en": "maybe"
+  }
+ },
+ "en:e170ii": {
+  "name": {
+   "en": "E170ii - Calcium hydrogen carbonate"
+  },
+  "parents": [
+   "en:e170"
+  ]
+ },
+ "en:e171": {
+  "additives_classes": {
+   "en": "en:colour"
+  },
+  "e_number": {
+   "en": "171"
+  },
+  "name": {
+   "en": "E171 - Titanium dioxide",
+   "hi": "E171 - टाइटानियम डाइऑक्साइड"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e172": {
+  "additives_classes": {
+   "en": "en:colour"
+  },
+  "e_number": {
+   "en": "172"
+  },
+  "name": {
+   "en": "E172 - Iron oxides and iron hydroxides"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e172i": {
+  "additives_classes": {
+   "en": "en:colour"
+  },
+  "e_number": {
+   "en": "172"
+  },
+  "name": {
+   "en": "E172i - Black iron oxide"
+  },
+  "parents": [
+   "en:e172"
+  ],
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e172ii": {
+  "additives_classes": {
+   "en": "en:colour"
+  },
+  "e_number": {
+   "en": "172"
+  },
+  "name": {
+   "en": "E172ii - Red iron oxide"
+  },
+  "parents": [
+   "en:e172"
+  ]
+ },
+ "en:e172iii": {
+  "additives_classes": {
+   "en": "en:colour"
+  },
+  "e_number": {
+   "en": "172"
+  },
+  "name": {
+   "en": "E172iii - Yellow iron oxide"
+  },
+  "parents": [
+   "en:e172"
+  ]
+ },
+ "en:e173": {
+  "e_number": {
+   "en": "173"
+  },
+  "name": {
+   "en": "E173 - Aluminium"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e174": {
+  "e_number": {
+   "en": "174"
+  },
+  "name": {
+   "en": "E174 - Silver"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e175": {
+  "e_number": {
+   "en": "175"
+  },
+  "name": {
+   "en": "E175 - Gold"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e180": {
+  "e_number": {
+   "en": "180"
+  },
+  "name": {
+   "en": "E180 - Litholrubine bk"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e181": {
+  "additives_classes": {
+   "en": "en:colour, en:emulsifier, en:stabiliser, en:thickener"
+  },
+  "e_number": {
+   "en": "181"
+  },
+  "name": {
+   "en": "E181 - Tannin",
+   "hi": "E181 - टैनिन"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e182": {
+  "e_number": {
+   "en": "182"
+  },
+  "name": {
+   "en": "E182 - Orcein"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e200": {
+  "additives_classes": {
+   "en": "en:preservative"
+  },
+  "e_number": {
+   "en": "200"
+  },
+  "efsa_evaluation_overexposure_risk": {
+   "en": "en:high"
+  },
+  "name": {
+   "en": "E200 - Sorbic acid",
+   "hi": "E200 - सोर्बिक अम्ल"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e201": {
+  "additives_classes": {
+   "en": "en:preservative"
+  },
+  "e_number": {
+   "en": "201"
+  },
+  "name": {
+   "en": "E201 - Sodium sorbate"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e202": {
+  "additives_classes": {
+   "en": "en:preservative"
+  },
+  "e_number": {
+   "en": "202"
+  },
+  "efsa_evaluation_overexposure_risk": {
+   "en": "en:high"
+  },
+  "name": {
+   "en": "E202 - Potassium sorbate"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e203": {
+  "additives_classes": {
+   "en": "en:preservative"
+  },
+  "e_number": {
+   "en": "203"
+  },
+  "name": {
+   "en": "E203 - Calcium sorbate"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e209": {
+  "e_number": {
+   "en": "209"
+  },
+  "name": {
+   "en": "E209 - Heptylparaben"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e210": {
+  "additives_classes": {
+   "en": "en:preservative"
+  },
+  "e_number": {
+   "en": "210"
+  },
+  "efsa_evaluation_overexposure_risk": {
+   "en": "en:high"
+  },
+  "name": {
+   "en": "E210 - Benzoic acid"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e211": {
+  "additives_classes": {
+   "en": "en:preservative"
+  },
+  "e_number": {
+   "en": "211"
+  },
+  "efsa_evaluation_overexposure_risk": {
+   "en": "en:high"
+  },
+  "name": {
+   "en": "E211 - Sodium benzoate"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e212": {
+  "additives_classes": {
+   "en": "en:preservative"
+  },
+  "e_number": {
+   "en": "212"
+  },
+  "efsa_evaluation_overexposure_risk": {
+   "en": "en:high"
+  },
+  "name": {
+   "en": "E212 - Potassium benzoate"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e213": {
+  "additives_classes": {
+   "en": "en:preservative"
+  },
+  "e_number": {
+   "en": "213"
+  },
+  "efsa_evaluation_overexposure_risk": {
+   "en": "en:high"
+  },
+  "name": {
+   "en": "E213 - Calcium benzoate"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e214": {
+  "additives_classes": {
+   "en": "en:preservative"
+  },
+  "e_number": {
+   "en": "214"
+  },
+  "name": {
+   "en": "E214 - Ethyl p-hydroxybenzoate"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e215": {
+  "e_number": {
+   "en": "215"
+  },
+  "name": {
+   "en": "E215 - Sodium ethyl p-hydroxybenzoate"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e216": {
+  "e_number": {
+   "en": "216"
+  },
+  "name": {
+   "en": "E216 - Propyl para-hydroxybenzoate"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e217": {
+  "e_number": {
+   "en": "217"
+  },
+  "name": {
+   "en": "E217 - Sodium propyl para-hydroxybenzoate"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e218": {
+  "additives_classes": {
+   "en": "en:preservative"
+  },
+  "e_number": {
+   "en": "218"
+  },
+  "name": {
+   "en": "E218 - Methyl p-hydroxybenzoate"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e219": {
+  "e_number": {
+   "en": "219"
+  },
+  "name": {
+   "en": "E219 - Sodium methyl p-hydroxybenzoate"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e220": {
+  "additives_classes": {
+   "en": "en:antioxidant, en:preservative"
+  },
+  "e_number": {
+   "en": "220"
+  },
+  "efsa_evaluation_overexposure_risk": {
+   "en": "en:high"
+  },
+  "name": {
+   "en": "E220 - Sulphur dioxide",
+   "hi": "सल्फर डाइआक्साइड"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e221": {
+  "additives_classes": {
+   "en": "en:antioxidant, en:preservative"
+  },
+  "e_number": {
+   "en": "221"
+  },
+  "efsa_evaluation_overexposure_risk": {
+   "en": "en:high"
+  },
+  "name": {
+   "en": "E221 - Sodium sulphite"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e222": {
+  "additives_classes": {
+   "en": "en:antioxidant, en:preservative"
+  },
+  "e_number": {
+   "en": "222"
+  },
+  "efsa_evaluation_overexposure_risk": {
+   "en": "en:high"
+  },
+  "name": {
+   "en": "E222 - Sodium bisulphite"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e223": {
+  "additives_classes": {
+   "en": "en:antioxidant, en:preservative"
+  },
+  "e_number": {
+   "en": "223"
+  },
+  "efsa_evaluation_overexposure_risk": {
+   "en": "en:high"
+  },
+  "name": {
+   "en": "E223 - Sodium metabisulphite"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e224": {
+  "additives_classes": {
+   "en": "en:antioxidant, en:preservative"
+  },
+  "e_number": {
+   "en": "224"
+  },
+  "efsa_evaluation_overexposure_risk": {
+   "en": "en:high"
+  },
+  "name": {
+   "en": "E224 - Potassium metabisulphite"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e225": {
+  "additives_classes": {
+   "en": "en:antioxidant, en:preservative"
+  },
+  "e_number": {
+   "en": "225"
+  },
+  "name": {
+   "en": "E225 - Calcium Disulphite"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e226": {
+  "e_number": {
+   "en": "226"
+  },
+  "efsa_evaluation_overexposure_risk": {
+   "en": "en:high"
+  },
+  "name": {
+   "en": "E226 - Calcium sulphite"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e227": {
+  "e_number": {
+   "en": "227"
+  },
+  "efsa_evaluation_overexposure_risk": {
+   "en": "en:high"
+  },
+  "name": {
+   "en": "E227 - Calcium bisulphite"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e228": {
+  "e_number": {
+   "en": "228"
+  },
+  "efsa_evaluation_overexposure_risk": {
+   "en": "en:high"
+  },
+  "name": {
+   "en": "E228 - Potassium bisulphite"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e230": {
+  "additives_classes": {
+   "en": "en:preservative"
+  },
+  "e_number": {
+   "en": "230"
+  },
+  "name": {
+   "en": "E230 - Biphenyl"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e231": {
+  "additives_classes": {
+   "en": "en:preservative"
+  },
+  "e_number": {
+   "en": "231"
+  },
+  "name": {
+   "en": "E231 - Orthophenyl phenol"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e232": {
+  "additives_classes": {
+   "en": "en:preservative"
+  },
+  "e_number": {
+   "en": "232"
+  },
+  "name": {
+   "en": "E232 - Sodium orthophenyl phenol"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e233": {
+  "e_number": {
+   "en": "233"
+  },
+  "name": {
+   "en": "E233 - Thiabendazole"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e234": {
+  "additives_classes": {
+   "en": "en:preservative"
+  },
+  "e_number": {
+   "en": "234"
+  },
+  "name": {
+   "en": "E234 - Nisin"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e235": {
+  "additives_classes": {
+   "en": "en:preservative"
+  },
+  "e_number": {
+   "en": "235"
+  },
+  "name": {
+   "en": "E235 - Natamycin"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e236": {
+  "e_number": {
+   "en": "236"
+  },
+  "name": {
+   "en": "E236 - Formic acid"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e237": {
+  "e_number": {
+   "en": "237"
+  },
+  "name": {
+   "en": "E237 - Sodium formiate"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e238": {
+  "e_number": {
+   "en": "238"
+  },
+  "name": {
+   "en": "E238 - Calcium formiate",
+   "hi": "E238 - कैल्शियम फॉर्मेट"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e239": {
+  "additives_classes": {
+   "en": "en:preservative"
+  },
+  "e_number": {
+   "en": "239"
+  },
+  "name": {
+   "en": "E239 - Hexamethylene tetramine"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e240": {
+  "e_number": {
+   "en": "240"
+  },
+  "name": {
+   "en": "E240 - Formaldehyde"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e241": {
+  "e_number": {
+   "en": "241"
+  },
+  "name": {
+   "en": "E241 - Gum Guaicum"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e242": {
+  "additives_classes": {
+   "en": "en:preservative"
+  },
+  "e_number": {
+   "en": "242"
+  },
+  "name": {
+   "en": "E242 - Dimethyl dicarbonate"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e243": {
+  "additives_classes": {
+   "en": "en:preservative"
+  },
+  "e_number": {
+   "en": "243"
+  },
+  "name": {
+   "en": "E243 - Ethyl lauroyl arginate"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e246": {
+  "e_number": {
+   "en": "246"
+  },
+  "name": {
+   "en": "E246 - Glycolipids"
+  }
+ },
+ "en:e249": {
+  "additives_classes": {
+   "en": "en:preservative"
+  },
+  "e_number": {
+   "en": "249"
+  },
+  "name": {
+   "en": "E249 - Potassium nitrite"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e250": {
+  "additives_classes": {
+   "en": "en:preservative"
+  },
+  "e_number": {
+   "en": "250"
+  },
+  "efsa_evaluation_overexposure_risk": {
+   "en": "en:high"
+  },
+  "name": {
+   "en": "E250 - Sodium nitrite"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e251": {
+  "additives_classes": {
+   "en": "en:preservative"
+  },
+  "e_number": {
+   "en": "251"
+  },
+  "efsa_evaluation_overexposure_risk": {
+   "en": "en:high"
+  },
+  "name": {
+   "en": "E251 - Sodium nitrate",
+   "hi": "E251 - सोडियम नाइट्रेट"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e252": {
+  "additives_classes": {
+   "en": "en:preservative"
+  },
+  "e_number": {
+   "en": "252"
+  },
+  "efsa_evaluation_overexposure_risk": {
+   "en": "en:high"
+  },
+  "name": {
+   "en": "E252 - Potassium nitrate",
+   "hi": "E252 - पोटैशियम नाइट्रेट"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e260": {
+  "additives_classes": {
+   "en": "en:preservative"
+  },
+  "e_number": {
+   "en": "260"
+  },
+  "name": {
+   "en": "E260 - Acetic acid",
+   "hi": "E260 - एसिटिक अम्ल"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e261": {
+  "additives_classes": {
+   "en": "en:preservative"
+  },
+  "e_number": {
+   "en": "261"
+  },
+  "name": {
+   "en": "E261 - Potassium acetate"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e261i": {
+  "e_number": {
+   "en": "261"
+  },
+  "name": {
+   "en": "E261i"
+  },
+  "parents": [
+   "en:e261"
+  ]
+ },
+ "en:e261ii": {
+  "e_number": {
+   "en": "261"
+  },
+  "name": {
+   "en": "E261ii - Potassium diacetate"
+  },
+  "parents": [
+   "en:e261"
+  ]
+ },
+ "en:e262": {
+  "additives_classes": {
+   "en": "en:preservative, en:sequestrant"
+  },
+  "e_number": {
+   "en": "262"
+  },
+  "name": {
+   "en": "E262 - Sodium acetates"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e262i": {
+  "additives_classes": {
+   "en": "en:preservative, en:sequestrant"
+  },
+  "e_number": {
+   "en": "262"
+  },
+  "name": {
+   "en": "E262i - Sodium acetate"
+  },
+  "parents": [
+   "en:e262"
+  ]
+ },
+ "en:e262ii": {
+  "additives_classes": {
+   "en": "en:preservative, en:sequestrant"
+  },
+  "e_number": {
+   "en": "262"
+  },
+  "name": {
+   "en": "E262ii - Sodium diacetate"
+  },
+  "parents": [
+   "en:e262"
+  ]
+ },
+ "en:e263": {
+  "additives_classes": {
+   "en": "en:preservative, en:stabiliser"
+  },
+  "e_number": {
+   "en": "263"
+  },
+  "name": {
+   "en": "E263 - Calcium acetate"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e264": {
+  "e_number": {
+   "en": "264"
+  },
+  "name": {
+   "en": "E264 - Ammonium acetate"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e265": {
+  "e_number": {
+   "en": "265"
+  },
+  "name": {
+   "en": "E265 - Dehydroacetic acid"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e266": {
+  "e_number": {
+   "en": "266"
+  },
+  "name": {
+   "en": "E266 - Sodium dehydroacetate"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e267": {
+  "e_number": {
+   "en": "267"
+  },
+  "name": {
+   "en": "E267 - Buffered vinegar"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e270": {
+  "name": {
+   "en": "E270 - Lactic acid",
+   "hi": "E270 - लैक्टिक अम्ल"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e280": {
+  "additives_classes": {
+   "en": "en:preservative"
+  },
+  "e_number": {
+   "en": "280"
+  },
+  "name": {
+   "en": "E280 - Propionic acid"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e281": {
+  "additives_classes": {
+   "en": "en:preservative"
+  },
+  "e_number": {
+   "en": "281"
+  },
+  "name": {
+   "en": "E281 - Sodium propionate"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e282": {
+  "additives_classes": {
+   "en": "en:preservative"
+  },
+  "e_number": {
+   "en": "282"
+  },
+  "name": {
+   "en": "E282 - calcium propionate"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e283": {
+  "additives_classes": {
+   "en": "en:preservative"
+  },
+  "e_number": {
+   "en": "283"
+  },
+  "name": {
+   "en": "E283 - Potassium propionate"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e284": {
+  "e_number": {
+   "en": "284"
+  },
+  "name": {
+   "en": "E284 - Boric acid"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e285": {
+  "e_number": {
+   "en": "285"
+  },
+  "name": {
+   "en": "E285 - Sodium tetraborate (borax)"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e290": {
+  "additives_classes": {
+   "en": "en:preservative, en:propellent-gas"
+  },
+  "e_number": {
+   "en": "290"
+  },
+  "name": {
+   "en": "E290 - Carbon dioxide",
+   "hi": "E290 - कार्बन डाईऑक्साइड"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e296": {
+  "e_number": {
+   "en": "296"
+  },
+  "name": {
+   "en": "E296 - Malic acid",
+   "hi": "E296 - मैलिक अम्ल"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e297": {
+  "e_number": {
+   "en": "297"
+  },
+  "name": {
+   "en": "E297 - Fumaric acid"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e300": {
+  "additives_classes": {
+   "en": "en:antioxidant, en:sequestrant"
+  },
+  "e_number": {
+   "en": "300"
+  },
+  "name": {
+   "en": "E300 - Ascorbic acid"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e301": {
+  "additives_classes": {
+   "en": "en:antioxidant"
+  },
+  "e_number": {
+   "en": "301"
+  },
+  "name": {
+   "en": "E301 - Sodium ascorbate"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e302": {
+  "additives_classes": {
+   "en": "en:antioxidant"
+  },
+  "e_number": {
+   "en": "302"
+  },
+  "name": {
+   "en": "E302 - Calcium ascorbate"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e303": {
+  "e_number": {
+   "en": "303"
+  },
+  "name": {
+   "en": "E303 - Potassium ascorbate"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e304": {
+  "additives_classes": {
+   "en": "en:antioxidant"
+  },
+  "e_number": {
+   "en": "304"
+  },
+  "from_palm_oil": {
+   "en": "maybe"
+  },
+  "name": {
+   "en": "E304 - Fatty acid esters of ascorbic acid"
+  },
+  "vegan": {
+   "en": "maybe"
+  },
+  "vegetarian": {
+   "en": "maybe"
+  }
+ },
+ "en:e304i": {
+  "additives_classes": {
+   "en": "en:antioxidant"
+  },
+  "e_number": {
+   "en": "304"
+  },
+  "name": {
+   "en": "E304i - Ascorbyl palmitate"
+  },
+  "parents": [
+   "en:e304"
+  ],
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e304ii": {
+  "additives_classes": {
+   "en": "en:antioxidant"
+  },
+  "e_number": {
+   "en": "304"
+  },
+  "name": {
+   "en": "E304ii - Ascorbyl stearate"
+  },
+  "parents": [
+   "en:e304"
+  ],
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e306": {
+  "e_number": {
+   "en": "306"
+  },
+  "name": {
+   "en": "E306 - Tocopherol-rich extract"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e307": {
+  "e_number": {
+   "en": "307"
+  },
+  "name": {
+   "en": "E307 - Alpha-tocopherol"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e307a": {
+  "additives_classes": {
+   "en": "en:antioxidant"
+  },
+  "e_number": {
+   "en": "307a"
+  },
+  "name": {
+   "en": "E307a - D-Alpha-tocopherol"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e307b": {
+  "additives_classes": {
+   "en": "en:antioxidant"
+  },
+  "e_number": {
+   "en": "307b"
+  },
+  "name": {
+   "en": "E307b - concentrated tocopherol"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e307c": {
+  "additives_classes": {
+   "en": "en:antioxidant"
+  },
+  "e_number": {
+   "en": "307c"
+  },
+  "name": {
+   "en": "E307c - DL-Alpha-tocopherol"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e308": {
+  "e_number": {
+   "en": "308"
+  },
+  "name": {
+   "en": "E308 - Gamme-tocopherol"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e309": {
+  "e_number": {
+   "en": "309"
+  },
+  "name": {
+   "en": "E309 - Delta-tocopherol"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e310": {
+  "additives_classes": {
+   "en": "en:antioxidant"
+  },
+  "e_number": {
+   "en": "310"
+  },
+  "name": {
+   "en": "E310 - Propyl gallate"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e311": {
+  "e_number": {
+   "en": "311"
+  },
+  "name": {
+   "en": "E311 - Octyl gallate"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e312": {
+  "e_number": {
+   "en": "312"
+  },
+  "name": {
+   "en": "E312 - Dodecyl gallate"
+  },
+  "vegan": {
+   "en": "maybe"
+  },
+  "vegetarian": {
+   "en": "maybe"
+  }
+ },
+ "en:e313": {
+  "e_number": {
+   "en": "313"
+  },
+  "name": {
+   "en": "E313 - Ethyl gallate"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e314": {
+  "additives_classes": {
+   "en": "en:antioxidant"
+  },
+  "e_number": {
+   "en": "314"
+  },
+  "name": {
+   "en": "E314 - Guaiacum"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e315": {
+  "additives_classes": {
+   "en": "en:antioxidant"
+  },
+  "e_number": {
+   "en": "315"
+  },
+  "efsa_evaluation_overexposure_risk": {
+   "en": "en:no"
+  },
+  "name": {
+   "en": "E315 - Erythorbic acid"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e316": {
+  "additives_classes": {
+   "en": "en:antioxidant"
+  },
+  "e_number": {
+   "en": "316"
+  },
+  "efsa_evaluation_overexposure_risk": {
+   "en": "en:no"
+  },
+  "name": {
+   "en": "E316 - sodium erythorbate"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e317": {
+  "e_number": {
+   "en": "317"
+  },
+  "name": {
+   "en": "E317 - Erythorbin acid"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e318": {
+  "e_number": {
+   "en": "318"
+  },
+  "name": {
+   "en": "E318 - Calcium erythorbin"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e319": {
+  "additives_classes": {
+   "en": "en:antioxidant"
+  },
+  "e_number": {
+   "en": "319"
+  },
+  "name": {
+   "en": "E319 - Tertiary-butylhydroquinone (tbhq)"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e320": {
+  "additives_classes": {
+   "en": "en:antioxidant"
+  },
+  "e_number": {
+   "en": "320"
+  },
+  "name": {
+   "en": "E320 - Butylated hydroxyanisole (bha)"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e321": {
+  "additives_classes": {
+   "en": "en:antioxidant"
+  },
+  "e_number": {
+   "en": "321"
+  },
+  "name": {
+   "en": "E321 - Butylated hydroxytoluene"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e322": {
+  "additives_classes": {
+   "en": "en:antioxidant, en:emulsifier"
+  },
+  "e_number": {
+   "en": "322"
+  },
+  "name": {
+   "en": "E322 - Lecithins"
+  },
+  "vegan": {
+   "en": "maybe"
+  },
+  "vegetarian": {
+   "en": "maybe"
+  }
+ },
+ "en:e322a": {
+  "e_number": {
+   "en": "322a"
+  },
+  "name": {
+   "en": "E322a - Oat lecithin"
+  },
+  "parents": [
+   "en:e322"
+  ],
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e322i": {
+  "additives_classes": {
+   "en": "en:antioxidant, en:emulsifier"
+  },
+  "e_number": {
+   "en": "322"
+  },
+  "name": {
+   "en": "E322i - Lecithin"
+  },
+  "parents": [
+   "en:e322"
+  ],
+  "vegan": {
+   "en": "maybe"
+  },
+  "vegetarian": {
+   "en": "maybe"
+  }
+ },
+ "en:e322ii": {
+  "additives_classes": {
+   "en": "en:antioxidant, en:emulsifier"
+  },
+  "e_number": {
+   "en": "322"
+  },
+  "name": {
+   "en": "E322ii - Partially hydrolyzed lecithin"
+  },
+  "parents": [
+   "en:e322"
+  ],
+  "vegan": {
+   "en": "maybe"
+  },
+  "vegetarian": {
+   "en": "maybe"
+  }
+ },
+ "en:e322iii": {
+  "e_number": {
+   "en": "322"
+  },
+  "name": {
+   "en": "E322iii - Lecithin‚ hydroxylated"
+  },
+  "parents": [
+   "en:e322"
+  ]
+ },
+ "en:e323": {
+  "e_number": {
+   "en": "323"
+  },
+  "name": {
+   "en": "E323 - Anoxomer"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e324": {
+  "e_number": {
+   "en": "324"
+  },
+  "name": {
+   "en": "E324 - Ethoxyquin"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e325": {
+  "additives_classes": {
+   "en": "en:antioxidant, en:emulsifier, en:humectant, en:thickener"
+  },
+  "e_number": {
+   "en": "325"
+  },
+  "name": {
+   "en": "E325 - sodium lactate"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e326": {
+  "additives_classes": {
+   "en": "en:antioxidant, en:emulsifier, en:humectant"
+  },
+  "e_number": {
+   "en": "326"
+  },
+  "name": {
+   "en": "E326 - potassium lactate"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e327": {
+  "additives_classes": {
+   "en": "en:thickener"
+  },
+  "e_number": {
+   "en": "327"
+  },
+  "name": {
+   "en": "E327 - calcium lactate"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e328": {
+  "e_number": {
+   "en": "328"
+  },
+  "name": {
+   "en": "E328 - ammonium lactate"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e329": {
+  "e_number": {
+   "en": "329"
+  },
+  "name": {
+   "en": "E329 - Magnesium lactate"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e330": {
+  "additives_classes": {
+   "en": "en:antioxidant, en:sequestrant"
+  },
+  "e_number": {
+   "en": "330"
+  },
+  "name": {
+   "en": "E330 - Citric acid",
+   "hi": "E330 - सिट्रिक अम्ल"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e331": {
+  "additives_classes": {
+   "en": "en:emulsifier, en:sequestrant, en:stabiliser"
+  },
+  "e_number": {
+   "en": "331"
+  },
+  "name": {
+   "en": "E331 - Sodium citrates"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e331i": {
+  "additives_classes": {
+   "en": "en:emulsifier, en:sequestrant, en:stabiliser"
+  },
+  "e_number": {
+   "en": "331"
+  },
+  "name": {
+   "en": "E331i - Monosodium citrate"
+  },
+  "parents": [
+   "en:e331"
+  ]
+ },
+ "en:e331ii": {
+  "additives_classes": {
+   "en": "en:emulsifier, en:sequestrant, en:stabiliser"
+  },
+  "e_number": {
+   "en": "331"
+  },
+  "name": {
+   "en": "E331ii - Disodium citrate"
+  },
+  "parents": [
+   "en:e331"
+  ]
+ },
+ "en:e331iii": {
+  "e_number": {
+   "en": "331"
+  },
+  "name": {
+   "en": "E331iii - Trisodium citrate"
+  },
+  "parents": [
+   "en:e331"
+  ]
+ },
+ "en:e332": {
+  "additives_classes": {
+   "en": "en:sequestrant, en:stabiliser"
+  },
+  "e_number": {
+   "en": "332"
+  },
+  "name": {
+   "en": "E332 - Potassium citrates"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e332i": {
+  "additives_classes": {
+   "en": "en:sequestrant, en:stabiliser"
+  },
+  "e_number": {
+   "en": "332"
+  },
+  "name": {
+   "en": "E332i - Monopotassium citrate"
+  },
+  "parents": [
+   "en:e332"
+  ]
+ },
+ "en:e332ii": {
+  "additives_classes": {
+   "en": "en:sequestrant, en:stabiliser"
+  },
+  "e_number": {
+   "en": "332"
+  },
+  "name": {
+   "en": "E332ii - Tripotassium citrate"
+  },
+  "parents": [
+   "en:e332"
+  ]
+ },
+ "en:e333": {
+  "additives_classes": {
+   "en": "en:sequestrant, en:stabiliser"
+  },
+  "e_number": {
+   "en": "333"
+  },
+  "name": {
+   "en": "E333 - Calcium citrates"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e333i": {
+  "additives_classes": {
+   "en": "en:sequestrant, en:stabiliser"
+  },
+  "e_number": {
+   "en": "333"
+  },
+  "name": {
+   "en": "E333i - Monocalcium citrate"
+  },
+  "parents": [
+   "en:e333"
+  ]
+ },
+ "en:e333ii": {
+  "additives_classes": {
+   "en": "en:sequestrant, en:stabiliser"
+  },
+  "e_number": {
+   "en": "333"
+  },
+  "name": {
+   "en": "E333ii - Dicalcium citrate"
+  },
+  "parents": [
+   "en:e333"
+  ]
+ },
+ "en:e333iii": {
+  "additives_classes": {
+   "en": "en:sequestrant, en:stabiliser"
+  },
+  "e_number": {
+   "en": "333"
+  },
+  "name": {
+   "en": "E333iii - Tricalcium citrate"
+  },
+  "parents": [
+   "en:e333"
+  ]
+ },
+ "en:e334": {
+  "additives_classes": {
+   "en": "en:antioxidant, en:sequestrant"
+  },
+  "e_number": {
+   "en": "334"
+  },
+  "name": {
+   "en": "E334 - L(+)-tartaric acid",
+   "hi": "E334 - टार्टरिक अम्ल"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e335": {
+  "additives_classes": {
+   "en": "en:sequestrant, en:stabiliser"
+  },
+  "e_number": {
+   "en": "335"
+  },
+  "name": {
+   "en": "E335 - Sodium tartrates"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e335i": {
+  "additives_classes": {
+   "en": "en:sequestrant, en:stabiliser"
+  },
+  "e_number": {
+   "en": "335"
+  },
+  "name": {
+   "en": "E335i - Monosodium tartrate"
+  },
+  "parents": [
+   "en:e335"
+  ]
+ },
+ "en:e335ii": {
+  "additives_classes": {
+   "en": "en:sequestrant, en:stabiliser"
+  },
+  "e_number": {
+   "en": "335"
+  },
+  "name": {
+   "en": "E335ii - Disodium tartrate"
+  },
+  "parents": [
+   "en:e335"
+  ]
+ },
+ "en:e336": {
+  "e_number": {
+   "en": "336"
+  },
+  "name": {
+   "en": "E336 - Potassium tartrates"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e336i": {
+  "e_number": {
+   "en": "336"
+  },
+  "name": {
+   "en": "E336i - Monopotassium tartrate"
+  },
+  "parents": [
+   "en:e336"
+  ]
+ },
+ "en:e336ii": {
+  "e_number": {
+   "en": "336"
+  },
+  "name": {
+   "en": "E336ii - Dipotassium tartrate"
+  },
+  "parents": [
+   "en:e336"
+  ]
+ },
+ "en:e337": {
+  "additives_classes": {
+   "en": "en:sequestrant, en:stabiliser"
+  },
+  "e_number": {
+   "en": "337"
+  },
+  "name": {
+   "en": "E337 - Potassium sodium tartrate"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e338": {
+  "additives_classes": {
+   "en": "en:antioxidant, en:sequestrant"
+  },
+  "e_number": {
+   "en": "338"
+  },
+  "efsa_evaluation_overexposure_risk": {
+   "en": "en:high"
+  },
+  "name": {
+   "en": "E338 - Phosphoric acid",
+   "hi": "E338 - फास्फोरिक अम्ल"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e339": {
+  "additives_classes": {
+   "en": "en:emulsifier, en:humectant, en:preservative, en:sequestrant, en:stabiliser, en:thickener"
+  },
+  "e_number": {
+   "en": "339"
+  },
+  "efsa_evaluation_overexposure_risk": {
+   "en": "en:high"
+  },
+  "name": {
+   "en": "E339 - Sodium phosphates"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e339i": {
+  "additives_classes": {
+   "en": "en:emulsifier, en:humectant, en:preservative, en:sequestrant, en:stabiliser, en:thickener"
+  },
+  "e_number": {
+   "en": "339"
+  },
+  "name": {
+   "en": "E339i - Monosodium phosphate"
+  },
+  "parents": [
+   "en:e339"
+  ]
+ },
+ "en:e339ii": {
+  "additives_classes": {
+   "en": "en:emulsifier, en:humectant, en:preservative, en:sequestrant, en:stabiliser, en:thickener"
+  },
+  "e_number": {
+   "en": "339"
+  },
+  "name": {
+   "en": "E339ii - Disodium phosphate"
+  }
+ },
+ "en:e339iii": {
+  "additives_classes": {
+   "en": "en:emulsifier, en:humectant, en:preservative, en:sequestrant, en:stabiliser, en:thickener"
+  },
+  "e_number": {
+   "en": "339"
+  },
+  "name": {
+   "en": "E339iii - Trisodium phosphate"
+  },
+  "parents": [
+   "en:e339"
+  ]
+ },
+ "en:e340": {
+  "additives_classes": {
+   "en": "en:emulsifier, en:humectant, en:sequestrant, en:stabiliser, en:thickener"
+  },
+  "e_number": {
+   "en": "340"
+  },
+  "efsa_evaluation_overexposure_risk": {
+   "en": "en:high"
+  },
+  "name": {
+   "en": "E340 - Potassium phosphates"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e340i": {
+  "additives_classes": {
+   "en": "en:emulsifier, en:humectant, en:sequestrant, en:stabiliser, en:thickener"
+  },
+  "e_number": {
+   "en": "340"
+  },
+  "name": {
+   "en": "E340i - Monopotassium phosphate"
+  },
+  "parents": [
+   "en:e340"
+  ]
+ },
+ "en:e340ii": {
+  "additives_classes": {
+   "en": "en:emulsifier, en:humectant, en:sequestrant, en:stabiliser, en:thickener"
+  },
+  "e_number": {
+   "en": "340"
+  },
+  "name": {
+   "en": "E340ii - Dipotassium phosphate"
+  },
+  "parents": [
+   "en:e340"
+  ]
+ },
+ "en:e340iii": {
+  "additives_classes": {
+   "en": "en:emulsifier, en:humectant, en:sequestrant, en:stabiliser, en:thickener"
+  },
+  "e_number": {
+   "en": "340"
+  },
+  "name": {
+   "en": "E340iii - Tripotassium phosphate"
+  },
+  "parents": [
+   "en:e340"
+  ]
+ },
+ "en:e341": {
+  "additives_classes": {
+   "en": "en:emulsifier, en:humectant, en:sequestrant, en:stabiliser, en:thickener"
+  },
+  "e_number": {
+   "en": "341"
+  },
+  "efsa_evaluation_overexposure_risk": {
+   "en": "en:high"
+  },
+  "name": {
+   "en": "E341 - Calcium phosphates"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e341i": {
+  "additives_classes": {
+   "en": "en:emulsifier, en:humectant, en:sequestrant, en:stabiliser, en:thickener"
+  },
+  "e_number": {
+   "en": "341"
+  },
+  "name": {
+   "en": "E341i - Monocalcium phosphate"
+  },
+  "parents": [
+   "en:e341"
+  ]
+ },
+ "en:e341ii": {
+  "additives_classes": {
+   "en": "en:emulsifier, en:humectant, en:sequestrant, en:stabiliser, en:thickener"
+  },
+  "e_number": {
+   "en": "341"
+  },
+  "name": {
+   "en": "E341ii - Dicalcium phosphate"
+  },
+  "parents": [
+   "en:e341"
+  ]
+ },
+ "en:e341iii": {
+  "additives_classes": {
+   "en": "en:emulsifier, en:humectant, en:sequestrant, en:stabiliser, en:thickener"
+  },
+  "e_number": {
+   "en": "341"
+  },
+  "name": {
+   "en": "E341iii - Tricalcium phosphate"
+  },
+  "parents": [
+   "en:e341"
+  ]
+ },
+ "en:e342": {
+  "additives_classes": {
+   "en": "en:stabiliser, en:thickener"
+  },
+  "e_number": {
+   "en": "342"
+  },
+  "name": {
+   "en": "E342 - Ammonium phosphate"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e342i": {
+  "e_number": {
+   "en": "342"
+  },
+  "name": {
+   "en": "E342i - Ammonium dihydrogen phosphate"
+  },
+  "parents": [
+   "en:e342"
+  ]
+ },
+ "en:e342ii": {
+  "e_number": {
+   "en": "342"
+  },
+  "name": {
+   "en": "E342ii - Diammonium hydrogen phosphate"
+  },
+  "parents": [
+   "en:e342"
+  ]
+ },
+ "en:e343": {
+  "additives_classes": {
+   "en": "en:stabiliser, en:thickener"
+  },
+  "e_number": {
+   "en": "343"
+  },
+  "efsa_evaluation_overexposure_risk": {
+   "en": "en:high"
+  },
+  "name": {
+   "en": "E343 - Magnesium phosphates"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e343i": {
+  "additives_classes": {
+   "en": "en:stabiliser, en:thickener"
+  },
+  "e_number": {
+   "en": "343"
+  },
+  "name": {
+   "en": "E343i - Monomagnesium phosphate"
+  },
+  "parents": [
+   "en:e343"
+  ]
+ },
+ "en:e343ii": {
+  "additives_classes": {
+   "en": "en:stabiliser, en:thickener"
+  },
+  "e_number": {
+   "en": "343"
+  },
+  "name": {
+   "en": "E343ii - Dimagnesium phosphate"
+  },
+  "parents": [
+   "en:e343"
+  ]
+ },
+ "en:e343iii": {
+  "e_number": {
+   "en": "343"
+  },
+  "name": {
+   "en": "E343iii - Trimagnesium phosphate"
+  },
+  "parents": [
+   "en:e343"
+  ]
+ },
+ "en:e344": {
+  "e_number": {
+   "en": "344"
+  },
+  "name": {
+   "en": "E344 - Lecithin citrate"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e345": {
+  "e_number": {
+   "en": "345"
+  },
+  "name": {
+   "en": "E345 - Magnesium citrate"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e349": {
+  "e_number": {
+   "en": "349"
+  },
+  "name": {
+   "en": "E349 - ammonium malate"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e350": {
+  "additives_classes": {
+   "en": "en:humectant"
+  },
+  "e_number": {
+   "en": "350"
+  },
+  "name": {
+   "en": "E350 - Sodium malates",
+   "hi": "E350 - सोडियम मैलेट"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e350i": {
+  "additives_classes": {
+   "en": "en:humectant"
+  },
+  "e_number": {
+   "en": "350"
+  },
+  "name": {
+   "en": "E350i - Sodium malate"
+  },
+  "parents": [
+   "en:e350"
+  ]
+ },
+ "en:e350ii": {
+  "additives_classes": {
+   "en": "en:humectant"
+  },
+  "e_number": {
+   "en": "350"
+  },
+  "name": {
+   "en": "E350ii - Sodium hydrogen malate"
+  },
+  "parents": [
+   "en:e350"
+  ]
+ },
+ "en:e351": {
+  "e_number": {
+   "en": "351"
+  },
+  "name": {
+   "en": "E351 - Potassium malate"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e351i": {
+  "e_number": {
+   "en": "351"
+  },
+  "name": {
+   "en": "E351i - Potassium hydrogen malate"
+  },
+  "parents": [
+   "en:e351"
+  ]
+ },
+ "en:e351ii": {
+  "e_number": {
+   "en": "351"
+  },
+  "name": {
+   "en": "E351ii"
+  },
+  "parents": [
+   "en:e351"
+  ]
+ },
+ "en:e352": {
+  "e_number": {
+   "en": "352"
+  },
+  "name": {
+   "en": "E352 - Calcium malates"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e352i": {
+  "e_number": {
+   "en": "352"
+  },
+  "name": {
+   "en": "E352i - Calcium malate"
+  },
+  "parents": [
+   "en:e352"
+  ]
+ },
+ "en:e352ii": {
+  "e_number": {
+   "en": "352"
+  },
+  "name": {
+   "en": "E352ii - Calcium hydrogen malate"
+  },
+  "parents": [
+   "en:e352"
+  ]
+ },
+ "en:e353": {
+  "e_number": {
+   "en": "353"
+  },
+  "name": {
+   "en": "E353 - Metatartaric acid"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e354": {
+  "e_number": {
+   "en": "354"
+  },
+  "name": {
+   "en": "E354 - Calcium tartrate"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e355": {
+  "e_number": {
+   "en": "355"
+  },
+  "name": {
+   "en": "E355 - Adipic acid"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e356": {
+  "e_number": {
+   "en": "356"
+  },
+  "name": {
+   "en": "E356 - Sodium adipate"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e357": {
+  "e_number": {
+   "en": "357"
+  },
+  "name": {
+   "en": "E357 - Potassium adipate"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e359": {
+  "e_number": {
+   "en": "359"
+  },
+  "name": {
+   "en": "E359 - ammonium adipate"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e363": {
+  "e_number": {
+   "en": "363"
+  },
+  "name": {
+   "en": "E363 - Succinic acid"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e364": {
+  "e_number": {
+   "en": "364"
+  },
+  "name": {
+   "en": "E364 - Sodium succinates",
+   "hi": "E364 - सोडियम सक्सीनेट"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e364i": {
+  "e_number": {
+   "en": "364"
+  },
+  "name": {
+   "en": "E364i - Monosodium succinate"
+  },
+  "parents": [
+   "en:e364"
+  ]
+ },
+ "en:e364ii": {
+  "e_number": {
+   "en": "364"
+  },
+  "name": {
+   "en": "E364ii - Disodium succinate"
+  },
+  "parents": [
+   "en:e364"
+  ]
+ },
+ "en:e365": {
+  "e_number": {
+   "en": "365"
+  },
+  "name": {
+   "en": "E365 - Sodium fumarate"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e366": {
+  "e_number": {
+   "en": "366"
+  },
+  "name": {
+   "en": "E366 - Potassium fumarate"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e367": {
+  "e_number": {
+   "en": "367"
+  },
+  "name": {
+   "en": "E367 - Calcium fumarate"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e368": {
+  "e_number": {
+   "en": "368"
+  },
+  "name": {
+   "en": "E368 - ammonium fumarate"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e369": {
+  "e_number": {
+   "en": "639"
+  },
+  "name": {
+   "en": "E369 - Alanin"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e370": {
+  "e_number": {
+   "en": "370"
+  },
+  "name": {
+   "en": "E370 - 1‚4-Heptonolactone"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e375": {
+  "e_number": {
+   "en": "375"
+  },
+  "name": {
+   "en": "E375 - Nicotinic acid"
+  },
+  "vegan": {
+   "en": "maybe"
+  },
+  "vegetarian": {
+   "en": "maybe"
+  }
+ },
+ "en:e380": {
+  "e_number": {
+   "en": "380"
+  },
+  "name": {
+   "en": "E380 - Triammonium citrate"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e381": {
+  "e_number": {
+   "en": "381"
+  },
+  "name": {
+   "en": "E381 - ferric ammonium citrate"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e383": {
+  "e_number": {
+   "en": "383"
+  },
+  "name": {
+   "en": "E383 - calcium glycerophosphate"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e384": {
+  "additives_classes": {
+   "en": "en:antioxidant, en:preservative, en:sequestrant"
+  },
+  "e_number": {
+   "en": "384"
+  },
+  "name": {
+   "en": "E384 - Isopropyl citrates"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e385": {
+  "additives_classes": {
+   "en": "en:antioxidant, en:preservative, en:sequestrant"
+  },
+  "e_number": {
+   "en": "385"
+  },
+  "name": {
+   "en": "E385 - Calcium disodium ethylenediaminetetraacetate"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e388": {
+  "additives_classes": {
+   "en": "en:antioxidant"
+  },
+  "e_number": {
+   "en": "388"
+  },
+  "name": {
+   "en": "E388 - Thiodipropionic acid"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e391": {
+  "e_number": {
+   "en": "391"
+  },
+  "name": {
+   "en": "E391 - Phytic acid"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e392": {
+  "e_number": {
+   "en": "392"
+  },
+  "name": {
+   "en": "E392 - Extracts of rosemary"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e399": {
+  "e_number": {
+   "en": "399"
+  },
+  "name": {
+   "en": "E399 - Calcium lactobionate"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e400": {
+  "additives_classes": {
+   "en": "en:carrier, en:emulsifier, en:humectant, en:sequestrant, en:stabiliser, en:thickener"
+  },
+  "e_number": {
+   "en": "400"
+  },
+  "name": {
+   "en": "E400 - Alginic acid"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e401": {
+  "additives_classes": {
+   "en": "en:carrier, en:emulsifier, en:humectant, en:sequestrant, en:stabiliser, en:thickener"
+  },
+  "e_number": {
+   "en": "401"
+  },
+  "name": {
+   "en": "E401 - sodium alginate"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e402": {
+  "additives_classes": {
+   "en": "en:carrier, en:emulsifier, en:humectant, en:sequestrant, en:stabiliser, en:thickener"
+  },
+  "e_number": {
+   "en": "402"
+  },
+  "name": {
+   "en": "E402 - Potassium alginate"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e403": {
+  "additives_classes": {
+   "en": "en:carrier, en:emulsifier, en:humectant, en:sequestrant, en:stabiliser, en:thickener"
+  },
+  "e_number": {
+   "en": "403"
+  },
+  "name": {
+   "en": "E403 - Ammonium alginate"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e404": {
+  "additives_classes": {
+   "en": "en:carrier, en:humectant, en:sequestrant, en:stabiliser, en:thickener"
+  },
+  "e_number": {
+   "en": "404"
+  },
+  "name": {
+   "en": "E404 - Calcium alginate"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e405": {
+  "additives_classes": {
+   "en": "en:carrier, en:emulsifier, en:stabiliser, en:thickener"
+  },
+  "e_number": {
+   "en": "405"
+  },
+  "name": {
+   "en": "E405 - Propane-1‚2-diol alginate"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e406": {
+  "additives_classes": {
+   "en": "en:carrier, en:emulsifier, en:humectant, en:stabiliser, en:thickener"
+  },
+  "e_number": {
+   "en": "406"
+  },
+  "name": {
+   "en": "E406 - Agar",
+   "hi": "E406 - अगर"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e407": {
+  "additives_classes": {
+   "en": "en:carrier, en:emulsifier, en:humectant, en:stabiliser, en:thickener"
+  },
+  "e_number": {
+   "en": "407"
+  },
+  "efsa_evaluation_overexposure_risk": {
+   "en": "en:high"
+  },
+  "name": {
+   "en": "E407 - Carrageenan"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e407a": {
+  "additives_classes": {
+   "en": "en:carrier, en:emulsifier, en:humectant, en:stabiliser, en:thickener"
+  },
+  "e_number": {
+   "en": "407a"
+  },
+  "efsa_evaluation_overexposure_risk": {
+   "en": "en:high"
+  },
+  "name": {
+   "en": "E407a - Processed eucheuma seaweed"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e408": {
+  "e_number": {
+   "en": "408"
+  },
+  "name": {
+   "en": "E408 - Bakers yeast glycan"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e409": {
+  "e_number": {
+   "en": "409"
+  },
+  "name": {
+   "en": "E409 - Arabinogalactan"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e410": {
+  "additives_classes": {
+   "en": "en:emulsifier, en:stabiliser, en:thickener"
+  },
+  "e_number": {
+   "en": "410"
+  },
+  "name": {
+   "en": "E410 - Locust bean gum"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e411": {
+  "e_number": {
+   "en": "411"
+  },
+  "name": {
+   "en": "E411 - E411 food additive"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e412": {
+  "additives_classes": {
+   "en": "en:emulsifier, en:stabiliser, en:thickener"
+  },
+  "e_number": {
+   "en": "412"
+  },
+  "name": {
+   "en": "E412 - Guar gum"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e413": {
+  "additives_classes": {
+   "en": "en:emulsifier, en:stabiliser, en:thickener"
+  },
+  "e_number": {
+   "en": "413"
+  },
+  "name": {
+   "en": "E413 - Tragacanth"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e414": {
+  "additives_classes": {
+   "en": "en:carrier, en:emulsifier, en:stabiliser, en:thickener"
+  },
+  "e_number": {
+   "en": "414"
+  },
+  "name": {
+   "en": "E414 - Acacia gum"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e414a": {
+  "additives_classes": {
+   "en": "en:carrier, en:emulsifier, en:stabiliser, en:thickener"
+  },
+  "e_number": {
+   "en": "414a"
+  },
+  "name": {
+   "en": "E414a - E414a food additive"
+  },
+  "parents": [
+   "en:e414"
+  ],
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e415": {
+  "additives_classes": {
+   "en": "en:emulsifier, en:stabiliser, en:thickener"
+  },
+  "e_number": {
+   "en": "415"
+  },
+  "name": {
+   "en": "E415 - Xanthan gum"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e416": {
+  "additives_classes": {
+   "en": "en:emulsifier, en:stabiliser, en:thickener"
+  },
+  "e_number": {
+   "en": "416"
+  },
+  "name": {
+   "en": "E416 - Karaya-gum"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e417": {
+  "additives_classes": {
+   "en": "en:stabiliser, en:thickener"
+  },
+  "e_number": {
+   "en": "417"
+  },
+  "name": {
+   "en": "E417 - Tara gum"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e418": {
+  "additives_classes": {
+   "en": "en:stabiliser, en:thickener"
+  },
+  "e_number": {
+   "en": "418"
+  },
+  "name": {
+   "en": "E418 - Gellan gum"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e418i": {
+  "e_number": {
+   "en": "418"
+  },
+  "name": {
+   "en": "E418i"
+  },
+  "parents": [
+   "en:e418"
+  ]
+ },
+ "en:e418ii": {
+  "e_number": {
+   "en": "418"
+  },
+  "name": {
+   "en": "E418ii - Low-acyl clarified gellan gum"
+  },
+  "parents": [
+   "en:e418"
+  ]
+ },
+ "en:e419": {
+  "additives_classes": {
+   "en": "en:stabiliser, en:thickener"
+  },
+  "e_number": {
+   "en": "419"
+  },
+  "name": {
+   "en": "E419 - Gum ghatti",
+   "hi": "E419 - घट्टी गोंद"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e420": {
+  "additives_classes": {
+   "en": "en:humectant, en:sequestrant, en:stabiliser, en:sweetener, en:thickener"
+  },
+  "e_number": {
+   "en": "420"
+  },
+  "name": {
+   "en": "E420 - Sorbitol"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e420i": {
+  "additives_classes": {
+   "en": "en:humectant, en:sequestrant, en:stabiliser, en:sweetener, en:thickener"
+  },
+  "e_number": {
+   "en": "420"
+  },
+  "name": {
+   "en": "E420i - D-sorbitol"
+  },
+  "parents": [
+   "en:e420"
+  ]
+ },
+ "en:e420ii": {
+  "additives_classes": {
+   "en": "en:humectant, en:sequestrant, en:stabiliser, en:sweetener, en:thickener"
+  },
+  "e_number": {
+   "en": "420"
+  },
+  "name": {
+   "en": "E420ii - Sorbitol syrup"
+  },
+  "parents": [
+   "en:e420"
+  ]
+ },
+ "en:e421": {
+  "additives_classes": {
+   "en": "en:humectant, en:stabiliser, en:sweetener, en:thickener"
+  },
+  "e_number": {
+   "en": "421"
+  },
+  "name": {
+   "en": "E421 - Mannitol"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e422": {
+  "additives_classes": {
+   "en": "en:humectant, en:thickener"
+  },
+  "e_number": {
+   "en": "422"
+  },
+  "name": {
+   "en": "E422 - Glycerol",
+   "hi": "E422 - ग्लीसरीन"
+  },
+  "vegan": {
+   "en": "maybe"
+  },
+  "vegetarian": {
+   "en": "maybe"
+  }
+ },
+ "en:e424": {
+  "additives_classes": {
+   "en": "en:stabiliser, en:thickener"
+  },
+  "e_number": {
+   "en": "424"
+  },
+  "name": {
+   "en": "E424 - Curdlan",
+   "hi": "E424 - कर्डलन"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e425": {
+  "additives_classes": {
+   "en": "en:carrier, en:emulsifier, en:humectant, en:stabiliser, en:thickener"
+  },
+  "e_number": {
+   "en": "425"
+  },
+  "name": {
+   "en": "E425 - Konjac"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e425i": {
+  "additives_classes": {
+   "en": "en:carrier, en:emulsifier, en:humectant, en:stabiliser, en:thickener"
+  },
+  "e_number": {
+   "en": "425"
+  },
+  "name": {
+   "en": "E425i - Konjac gum"
+  },
+  "parents": [
+   "en:e425"
+  ]
+ },
+ "en:e425ii": {
+  "additives_classes": {
+   "en": "en:carrier, en:emulsifier, en:humectant, en:stabiliser, en:thickener"
+  },
+  "e_number": {
+   "en": "425"
+  },
+  "name": {
+   "en": "E425ii - Konjac glucomannan"
+  },
+  "parents": [
+   "en:e425"
+  ]
+ },
+ "en:e426": {
+  "e_number": {
+   "en": "426"
+  },
+  "name": {
+   "en": "E426 - Soybean hemicellulose"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e427": {
+  "additives_classes": {
+   "en": "en:emulsifier, en:stabiliser, en:thickener"
+  },
+  "e_number": {
+   "en": "427"
+  },
+  "name": {
+   "en": "E427 - Cassia gum"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e428": {
+  "e_number": {
+   "en": "428"
+  },
+  "name": {
+   "en": "E428 - Gelatine",
+   "hi": "E428 - जिलेटिन"
+  },
+  "vegan": {
+   "en": "no"
+  },
+  "vegetarian": {
+   "en": "no"
+  }
+ },
+ "en:e429": {
+  "e_number": {
+   "en": "429"
+  },
+  "name": {
+   "en": "E429 - peptone"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e430": {
+  "additives_classes": {
+   "en": "en:emulsifier"
+  },
+  "e_number": {
+   "en": "430"
+  },
+  "name": {
+   "en": "E430 - Polyoxyethylene (8) stearate"
+  },
+  "vegan": {
+   "en": "maybe"
+  },
+  "vegetarian": {
+   "en": "maybe"
+  }
+ },
+ "en:e431": {
+  "additives_classes": {
+   "en": "en:emulsifier"
+  },
+  "e_number": {
+   "en": "431"
+  },
+  "from_palm_oil": {
+   "en": "maybe"
+  },
+  "name": {
+   "en": "E431 - Polyoxyethylene (40) stearate"
+  },
+  "vegan": {
+   "en": "maybe"
+  },
+  "vegetarian": {
+   "en": "maybe"
+  }
+ },
+ "en:e432": {
+  "additives_classes": {
+   "en": "en:emulsifier, en:stabiliser"
+  },
+  "e_number": {
+   "en": "432"
+  },
+  "efsa_evaluation_overexposure_risk": {
+   "en": "en:moderate"
+  },
+  "from_palm_oil": {
+   "en": "maybe"
+  },
+  "name": {
+   "en": "E432 - Polyoxyethylene sorbitan monolaurate"
+  },
+  "vegan": {
+   "en": "maybe"
+  },
+  "vegetarian": {
+   "en": "maybe"
+  }
+ },
+ "en:e433": {
+  "additives_classes": {
+   "en": "en:emulsifier, en:stabiliser"
+  },
+  "e_number": {
+   "en": "433"
+  },
+  "efsa_evaluation_overexposure_risk": {
+   "en": "en:moderate"
+  },
+  "from_palm_oil": {
+   "en": "maybe"
+  },
+  "name": {
+   "en": "E433 - Polyoxyethylene sorbitan monooleate"
+  },
+  "vegan": {
+   "en": "maybe"
+  },
+  "vegetarian": {
+   "en": "maybe"
+  }
+ },
+ "en:e434": {
+  "additives_classes": {
+   "en": "en:emulsifier"
+  },
+  "e_number": {
+   "en": "434"
+  },
+  "efsa_evaluation_overexposure_risk": {
+   "en": "en:moderate"
+  },
+  "from_palm_oil": {
+   "en": "maybe"
+  },
+  "name": {
+   "en": "E434 - Polyoxyethylene sorbitan monopalmitate"
+  },
+  "vegan": {
+   "en": "maybe"
+  },
+  "vegetarian": {
+   "en": "maybe"
+  }
+ },
+ "en:e435": {
+  "additives_classes": {
+   "en": "en:emulsifier, en:stabiliser"
+  },
+  "e_number": {
+   "en": "435"
+  },
+  "efsa_evaluation_overexposure_risk": {
+   "en": "en:moderate"
+  },
+  "name": {
+   "en": "E435 - Polyoxyethylene sorbitan monostearate"
+  },
+  "vegan": {
+   "en": "maybe"
+  },
+  "vegetarian": {
+   "en": "maybe"
+  }
+ },
+ "en:e436": {
+  "additives_classes": {
+   "en": "en:emulsifier, en:stabiliser"
+  },
+  "e_number": {
+   "en": "436"
+  },
+  "efsa_evaluation_overexposure_risk": {
+   "en": "en:moderate"
+  },
+  "name": {
+   "en": "E436 - Polyoxyethylene sorbitan tristearate"
+  },
+  "vegan": {
+   "en": "maybe"
+  },
+  "vegetarian": {
+   "en": "maybe"
+  }
+ },
+ "en:e440": {
+  "additives_classes": {
+   "en": "en:emulsifier, en:stabiliser, en:thickener"
+  },
+  "e_number": {
+   "en": "440"
+  },
+  "name": {
+   "en": "E440 - Pectins"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e440a": {
+  "additives_classes": {
+   "en": "en:emulsifier, en:stabiliser, en:thickener"
+  },
+  "e_number": {
+   "en": "440a"
+  },
+  "name": {
+   "en": "E440a"
+  },
+  "parents": [
+   "en:e440i"
+  ],
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e440aii": {
+  "additives_classes": {
+   "en": "en:emulsifier, en:stabiliser, en:thickener"
+  },
+  "e_number": {
+   "en": "440a"
+  },
+  "name": {
+   "en": "E440aii - Sodium pectate"
+  },
+  "parents": [
+   "en:e440a"
+  ]
+ },
+ "en:e440aiii": {
+  "additives_classes": {
+   "en": "en:emulsifier, en:stabiliser, en:thickener"
+  },
+  "e_number": {
+   "en": "440a"
+  },
+  "name": {
+   "en": "E440aiii - Potassium pectate"
+  },
+  "parents": [
+   "en:e440a"
+  ]
+ },
+ "en:e440aiv": {
+  "additives_classes": {
+   "en": "en:emulsifier, en:stabiliser, en:thickener"
+  },
+  "e_number": {
+   "en": "440a"
+  },
+  "name": {
+   "en": "E440aiv - Ammonium Pectate"
+  },
+  "parents": [
+   "en:e440a"
+  ]
+ },
+ "en:e440b": {
+  "additives_classes": {
+   "en": "en:emulsifier, en:stabiliser, en:thickener"
+  },
+  "e_number": {
+   "en": "440b"
+  },
+  "name": {
+   "en": "E440b"
+  },
+  "parents": [
+   "en:e440ii"
+  ],
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e440i": {
+  "additives_classes": {
+   "en": "en:emulsifier, en:stabiliser, en:thickener"
+  },
+  "e_number": {
+   "en": "440"
+  },
+  "name": {
+   "en": "E440i - non-amidated pectin"
+  },
+  "parents": [
+   "en:e440"
+  ]
+ },
+ "en:e440ii": {
+  "additives_classes": {
+   "en": "en:emulsifier, en:stabiliser, en:thickener"
+  },
+  "e_number": {
+   "en": "440"
+  },
+  "name": {
+   "en": "E440ii - Amidated pectin",
+   "hi": "E440ii - एमिडित पेक्टिन"
+  },
+  "parents": [
+   "en:e440"
+  ]
+ },
+ "en:e441": {
+  "e_number": {
+   "en": "441"
+  },
+  "name": {
+   "en": "E441 - Superglycerinated hydrogenated rapeseed oil"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e442": {
+  "additives_classes": {
+   "en": "en:emulsifier"
+  },
+  "e_number": {
+   "en": "442"
+  },
+  "name": {
+   "en": "E442 - Ammonium phosphatides"
+  },
+  "vegan": {
+   "en": "maybe"
+  },
+  "vegetarian": {
+   "en": "maybe"
+  }
+ },
+ "en:e443": {
+  "e_number": {
+   "en": "443"
+  },
+  "name": {
+   "en": "E443 - Brominated vegetable oil",
+   "hi": "E443 - ब्रोमिनेटेड वनस्पति तेल"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e444": {
+  "additives_classes": {
+   "en": "en:emulsifier, en:stabiliser"
+  },
+  "e_number": {
+   "en": "444"
+  },
+  "name": {
+   "en": "E444 - Sucrose acetate isobutyrate"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e445": {
+  "additives_classes": {
+   "en": "en:emulsifier, en:stabiliser"
+  },
+  "e_number": {
+   "en": "445"
+  },
+  "name": {
+   "en": "E445 - Glycerol esters of wood rosin"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e445i": {
+  "e_number": {
+   "en": "445"
+  },
+  "name": {
+   "en": "E445i - Glycerol ester of gum rosin"
+  },
+  "parents": [
+   "en:e445"
+  ]
+ },
+ "en:e445ii": {
+  "e_number": {
+   "en": "445"
+  },
+  "name": {
+   "en": "E445ii - Glycerol ester of tall oil rosin"
+  },
+  "parents": [
+   "en:e445"
+  ]
+ },
+ "en:e445iii": {
+  "e_number": {
+   "en": "445"
+  },
+  "name": {
+   "en": "E445iii"
+  },
+  "parents": [
+   "en:e445"
+  ]
+ },
+ "en:e446": {
+  "e_number": {
+   "en": "446"
+  },
+  "name": {
+   "en": "E446 - Succistearin",
+   "hi": "E446 - सक्सिस्टेरिन"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e450": {
+  "additives_classes": {
+   "en": "en:emulsifier, en:humectant, en:sequestrant, en:stabiliser, en:thickener"
+  },
+  "e_number": {
+   "en": "450"
+  },
+  "efsa_evaluation_overexposure_risk": {
+   "en": "en:high"
+  },
+  "name": {
+   "en": "E450 - Diphosphates"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e450i": {
+  "additives_classes": {
+   "en": "en:emulsifier, en:humectant, en:sequestrant, en:stabiliser, en:thickener"
+  },
+  "e_number": {
+   "en": "450"
+  },
+  "name": {
+   "en": "E450i - Disodium diphosphate"
+  },
+  "parents": [
+   "en:e450"
+  ]
+ },
+ "en:e450ii": {
+  "additives_classes": {
+   "en": "en:emulsifier, en:humectant, en:sequestrant, en:stabiliser, en:thickener"
+  },
+  "e_number": {
+   "en": "450"
+  },
+  "name": {
+   "en": "E450ii - Trisodium diphosphate"
+  },
+  "parents": [
+   "en:e450"
+  ]
+ },
+ "en:e450iii": {
+  "additives_classes": {
+   "en": "en:emulsifier, en:humectant, en:sequestrant, en:stabiliser, en:thickener"
+  },
+  "e_number": {
+   "en": "450"
+  },
+  "name": {
+   "en": "E450iii - Tetrasodium diphosphate"
+  },
+  "parents": [
+   "en:e450"
+  ]
+ },
+ "en:e450iv": {
+  "additives_classes": {
+   "en": "en:emulsifier, en:humectant, en:sequestrant, en:stabiliser, en:thickener"
+  },
+  "e_number": {
+   "en": "450"
+  },
+  "name": {
+   "en": "E450iv - dipotassium dihydrogenpyrophosphate"
+  },
+  "parents": [
+   "en:e450"
+  ]
+ },
+ "en:e450ix": {
+  "e_number": {
+   "en": "450"
+  },
+  "name": {
+   "en": "E450ix - Magnesium dihydrogen diphosphate"
+  },
+  "parents": [
+   "en:e450"
+  ]
+ },
+ "en:e450v": {
+  "additives_classes": {
+   "en": "en:emulsifier, en:humectant, en:sequestrant, en:stabiliser, en:thickener"
+  },
+  "e_number": {
+   "en": "450"
+  },
+  "name": {
+   "en": "E450v - Tetrapotassium diphosphate"
+  },
+  "parents": [
+   "en:e450"
+  ]
+ },
+ "en:e450vi": {
+  "additives_classes": {
+   "en": "en:emulsifier, en:humectant, en:sequestrant, en:stabiliser, en:thickener"
+  },
+  "e_number": {
+   "en": "450"
+  },
+  "name": {
+   "en": "E450vi - Dicalcium diphosphate"
+  },
+  "parents": [
+   "en:e450"
+  ]
+ },
+ "en:e450vii": {
+  "additives_classes": {
+   "en": "en:emulsifier, en:humectant, en:sequestrant, en:stabiliser, en:thickener"
+  },
+  "e_number": {
+   "en": "450"
+  },
+  "name": {
+   "en": "E450vii - Calcium dihydrogen diphosphate"
+  },
+  "parents": [
+   "en:e450"
+  ]
+ },
+ "en:e450viii": {
+  "additives_classes": {
+   "en": "en:emulsifier, en:humectant, en:sequestrant, en:stabiliser, en:thickener"
+  },
+  "e_number": {
+   "en": "450"
+  },
+  "name": {
+   "en": "E450viii"
+  },
+  "parents": [
+   "en:e450"
+  ]
+ },
+ "en:e451": {
+  "additives_classes": {
+   "en": "en:emulsifier, en:humectant, en:sequestrant, en:stabiliser, en:thickener"
+  },
+  "e_number": {
+   "en": "451"
+  },
+  "efsa_evaluation_overexposure_risk": {
+   "en": "en:high"
+  },
+  "name": {
+   "en": "E451 - Triphosphates"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e451i": {
+  "additives_classes": {
+   "en": "en:emulsifier, en:humectant, en:sequestrant, en:stabiliser, en:thickener"
+  },
+  "e_number": {
+   "en": "451"
+  },
+  "name": {
+   "en": "E451i - Pentasodium triphosphate"
+  },
+  "parents": [
+   "en:e451"
+  ]
+ },
+ "en:e451ii": {
+  "additives_classes": {
+   "en": "en:emulsifier, en:humectant, en:sequestrant, en:stabiliser, en:thickener"
+  },
+  "e_number": {
+   "en": "451"
+  },
+  "name": {
+   "en": "E451ii - Pentapotassium triphosphate"
+  },
+  "parents": [
+   "en:e451"
+  ]
+ },
+ "en:e451iii": {
+  "e_number": {
+   "en": "451"
+  },
+  "name": {
+   "en": "E451iii - Sodium potassium triphosphate"
+  },
+  "parents": [
+   "en:e451"
+  ]
+ },
+ "en:e452": {
+  "additives_classes": {
+   "en": "en:emulsifier, en:humectant, en:sequestrant, en:stabiliser, en:thickener"
+  },
+  "e_number": {
+   "en": "452"
+  },
+  "efsa_evaluation_overexposure_risk": {
+   "en": "en:high"
+  },
+  "name": {
+   "en": "E452 - Polyphosphates"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e452i": {
+  "additives_classes": {
+   "en": "en:emulsifier, en:humectant, en:sequestrant, en:stabiliser, en:thickener"
+  },
+  "e_number": {
+   "en": "452"
+  },
+  "name": {
+   "en": "E452i - Sodium polyphosphate"
+  },
+  "parents": [
+   "en:e452"
+  ]
+ },
+ "en:e452ii": {
+  "additives_classes": {
+   "en": "en:emulsifier, en:humectant, en:sequestrant, en:stabiliser, en:thickener"
+  },
+  "e_number": {
+   "en": "452"
+  },
+  "name": {
+   "en": "E452ii - Potassium polyphosphate"
+  },
+  "parents": [
+   "en:e452"
+  ]
+ },
+ "en:e452iii": {
+  "additives_classes": {
+   "en": "en:emulsifier, en:humectant, en:sequestrant, en:stabiliser, en:thickener"
+  },
+  "e_number": {
+   "en": "452"
+  },
+  "name": {
+   "en": "E452iii - Sodium calcium polyphosphate"
+  },
+  "parents": [
+   "en:e452"
+  ]
+ },
+ "en:e452iv": {
+  "additives_classes": {
+   "en": "en:emulsifier, en:humectant, en:sequestrant, en:stabiliser, en:thickener"
+  },
+  "e_number": {
+   "en": "452"
+  },
+  "name": {
+   "en": "E452iv - Calcium polyphosphate"
+  },
+  "parents": [
+   "en:e452"
+  ]
+ },
+ "en:e452v": {
+  "additives_classes": {
+   "en": "en:emulsifier, en:humectant, en:sequestrant, en:stabiliser, en:thickener"
+  },
+  "e_number": {
+   "en": "452"
+  },
+  "name": {
+   "en": "E452v - Ammonium polyphosphate"
+  },
+  "parents": [
+   "en:e452"
+  ]
+ },
+ "en:e452vi": {
+  "additives_classes": {
+   "en": "en:emulsifier, en:humectant, en:sequestrant, en:stabiliser, en:thickener"
+  },
+  "e_number": {
+   "en": "452"
+  },
+  "name": {
+   "en": "E452vi - Sodium tripolyphosphate"
+  },
+  "parents": [
+   "en:e452"
+  ]
+ },
+ "en:e457": {
+  "additives_classes": {
+   "en": "en:stabiliser, en:thickener"
+  },
+  "e_number": {
+   "en": "457"
+  },
+  "name": {
+   "en": "E457 - Alpha-Cyclodextrine"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e458": {
+  "additives_classes": {
+   "en": "en:stabiliser, en:thickener"
+  },
+  "e_number": {
+   "en": "458"
+  },
+  "name": {
+   "en": "E458 - Gamma-Cyclodextrine"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e459": {
+  "additives_classes": {
+   "en": "en:carrier, en:stabiliser, en:thickener"
+  },
+  "e_number": {
+   "en": "459"
+  },
+  "efsa_evaluation_overexposure_risk": {
+   "en": "en:high"
+  },
+  "name": {
+   "en": "E459 - Beta-cyclodextrine"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e460": {
+  "additives_classes": {
+   "en": "en:carrier, en:emulsifier, en:humectant, en:stabiliser, en:thickener"
+  },
+  "e_number": {
+   "en": "460"
+  },
+  "name": {
+   "en": "E460 - Cellulose"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e460i": {
+  "additives_classes": {
+   "en": "en:carrier, en:emulsifier, en:humectant, en:stabiliser, en:thickener"
+  },
+  "e_number": {
+   "en": "460"
+  },
+  "name": {
+   "en": "E460i - Microcrystalline cellulose"
+  },
+  "parents": [
+   "en:e460"
+  ]
+ },
+ "en:e460ii": {
+  "additives_classes": {
+   "en": "en:carrier, en:emulsifier, en:humectant, en:stabiliser, en:thickener"
+  },
+  "e_number": {
+   "en": "460"
+  },
+  "name": {
+   "en": "E460ii - Powdered cellulose"
+  },
+  "parents": [
+   "en:e460"
+  ]
+ },
+ "en:e461": {
+  "additives_classes": {
+   "en": "en:emulsifier, en:stabiliser, en:thickener"
+  },
+  "e_number": {
+   "en": "461"
+  },
+  "name": {
+   "en": "E461 - methyl cellulose"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e462": {
+  "additives_classes": {
+   "en": "en:carrier, en:thickener"
+  },
+  "e_number": {
+   "en": "462"
+  },
+  "name": {
+   "en": "E462 - Ethyl cellulose"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e463": {
+  "additives_classes": {
+   "en": "en:emulsifier, en:stabiliser, en:thickener"
+  },
+  "e_number": {
+   "en": "463"
+  },
+  "name": {
+   "en": "E463 - Hydroxypropyl cellulose"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e464": {
+  "additives_classes": {
+   "en": "en:emulsifier, en:stabiliser, en:thickener"
+  },
+  "e_number": {
+   "en": "464"
+  },
+  "name": {
+   "en": "E464 - Hydroxypropyl methyl cellulose"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e465": {
+  "additives_classes": {
+   "en": "en:emulsifier, en:stabiliser, en:thickener"
+  },
+  "e_number": {
+   "en": "465"
+  },
+  "name": {
+   "en": "E465 - Ethyl methyl cellulose"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e466": {
+  "additives_classes": {
+   "en": "en:emulsifier, en:humectant, en:stabiliser, en:thickener"
+  },
+  "e_number": {
+   "en": "466"
+  },
+  "name": {
+   "en": "E466 - Sodium carboxy methyl cellulose"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e467": {
+  "additives_classes": {
+   "en": "en:emulsifier, en:stabiliser, en:thickener"
+  },
+  "e_number": {
+   "en": "467"
+  },
+  "name": {
+   "en": "E467 - Ethulose"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e468": {
+  "additives_classes": {
+   "en": "en:stabiliser, en:thickener"
+  },
+  "e_number": {
+   "en": "468"
+  },
+  "name": {
+   "en": "E468 - Cross-linked sodium carboxymethylcellulose"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e469": {
+  "additives_classes": {
+   "en": "en:stabiliser, en:thickener"
+  },
+  "e_number": {
+   "en": "469"
+  },
+  "name": {
+   "en": "E469 - Enzymatically hydrolysed carboxymethylcellulose"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e470": {
+  "additives_classes": {
+   "en": "en:emulsifier, en:stabiliser, en:thickener"
+  },
+  "e_number": {
+   "en": "470"
+  },
+  "from_palm_oil": {
+   "en": "maybe"
+  },
+  "name": {
+   "en": "E470 - Sodium/potassium/calcium and magnesium salts of fatty acids"
+  },
+  "vegan": {
+   "en": "maybe"
+  },
+  "vegetarian": {
+   "en": "maybe"
+  }
+ },
+ "en:e470a": {
+  "additives_classes": {
+   "en": "en:emulsifier, en:stabiliser, en:thickener"
+  },
+  "e_number": {
+   "en": "470a"
+  },
+  "from_palm_oil": {
+   "en": "maybe"
+  },
+  "name": {
+   "en": "E470a - Sodium/potassium and calcium salts of fatty acids"
+  },
+  "vegan": {
+   "en": "maybe"
+  },
+  "vegetarian": {
+   "en": "maybe"
+  }
+ },
+ "en:e470ai": {
+  "additives_classes": {
+   "en": "en:emulsifier, en:stabiliser, en:thickener"
+  },
+  "e_number": {
+   "en": "470a"
+  },
+  "name": {
+   "en": "E470ai - Sodium salts of fatty acids",
+   "hi": "E470ai - वसा अम्ल के सोडियम लवण"
+  },
+  "parents": [
+   "en:e470a"
+  ]
+ },
+ "en:e470aii": {
+  "additives_classes": {
+   "en": "en:emulsifier, en:stabiliser, en:thickener"
+  },
+  "e_number": {
+   "en": "470a"
+  },
+  "name": {
+   "en": "E470aii - Potassium salts of fatty acids"
+  },
+  "parents": [
+   "en:e470a"
+  ]
+ },
+ "en:e470aiii": {
+  "additives_classes": {
+   "en": "en:emulsifier, en:stabiliser, en:thickener"
+  },
+  "e_number": {
+   "en": "470a"
+  },
+  "name": {
+   "en": "E470aiii - Calcium salts of fatty acids",
+   "hi": "E470aiii - वसा अम्ल के कैल्शियम लवण"
+  },
+  "parents": [
+   "en:e470a"
+  ]
+ },
+ "en:e470b": {
+  "additives_classes": {
+   "en": "en:emulsifier, en:stabiliser, en:thickener"
+  },
+  "e_number": {
+   "en": "470b"
+  },
+  "from_palm_oil": {
+   "en": "maybe"
+  },
+  "name": {
+   "en": "E470b - Magnesium salts of fatty acids"
+  },
+  "vegan": {
+   "en": "maybe"
+  },
+  "vegetarian": {
+   "en": "maybe"
+  }
+ },
+ "en:e470i": {
+  "e_number": {
+   "en": "470"
+  },
+  "name": {
+   "en": "E470i"
+  },
+  "parents": [
+   "en:e470"
+  ]
+ },
+ "en:e470ii": {
+  "e_number": {
+   "en": "470"
+  },
+  "name": {
+   "en": "E470ii"
+  },
+  "parents": [
+   "en:e470"
+  ]
+ },
+ "en:e470iii": {
+  "e_number": {
+   "en": "470"
+  },
+  "name": {
+   "en": "E470iii"
+  },
+  "parents": [
+   "en:e470"
+  ]
+ },
+ "en:e471": {
+  "additives_classes": {
+   "en": "en:emulsifier, en:stabiliser"
+  },
+  "e_number": {
+   "en": "471"
+  },
+  "from_palm_oil": {
+   "en": "maybe"
+  },
+  "name": {
+   "en": "E471 - Mono- and diglycerides of fatty acids"
+  },
+  "vegan": {
+   "en": "maybe"
+  },
+  "vegetarian": {
+   "en": "maybe"
+  }
+ },
+ "en:e472": {
+  "e_number": {
+   "en": "472"
+  },
+  "from_palm_oil": {
+   "en": "maybe"
+  },
+  "name": {
+   "en": "E472 - acid esters of mono- and diglycerides of fatty acids"
+  },
+  "vegan": {
+   "en": "maybe"
+  },
+  "vegetarian": {
+   "en": "maybe"
+  }
+ },
+ "en:e472a": {
+  "additives_classes": {
+   "en": "en:emulsifier, en:sequestrant, en:stabiliser"
+  },
+  "e_number": {
+   "en": "472a"
+  },
+  "from_palm_oil": {
+   "en": "maybe"
+  },
+  "name": {
+   "en": "E472a - Acetic acid esters of mono- and diglycerides of fatty acids"
+  },
+  "vegan": {
+   "en": "maybe"
+  },
+  "vegetarian": {
+   "en": "maybe"
+  }
+ },
+ "en:e472b": {
+  "additives_classes": {
+   "en": "en:emulsifier, en:sequestrant, en:stabiliser"
+  },
+  "e_number": {
+   "en": "472b"
+  },
+  "from_palm_oil": {
+   "en": "maybe"
+  },
+  "name": {
+   "en": "E472b - Lactic acid esters of mono- and diglycerides of fatty acids"
+  },
+  "vegan": {
+   "en": "maybe"
+  },
+  "vegetarian": {
+   "en": "maybe"
+  }
+ },
+ "en:e472c": {
+  "additives_classes": {
+   "en": "en:antioxidant, en:emulsifier, en:sequestrant, en:stabiliser"
+  },
+  "e_number": {
+   "en": "472c"
+  },
+  "from_palm_oil": {
+   "en": "maybe"
+  },
+  "name": {
+   "en": "E472c - Citric acid esters of mono- and diglycerides of fatty acids"
+  },
+  "vegan": {
+   "en": "maybe"
+  },
+  "vegetarian": {
+   "en": "maybe"
+  }
+ },
+ "en:e472d": {
+  "e_number": {
+   "en": "472d"
+  },
+  "from_palm_oil": {
+   "en": "maybe"
+  },
+  "name": {
+   "en": "E472d - Tartaric acid esters of mono- and diglycerides of fatty acids"
+  },
+  "vegan": {
+   "en": "maybe"
+  },
+  "vegetarian": {
+   "en": "maybe"
+  }
+ },
+ "en:e472e": {
+  "additives_classes": {
+   "en": "en:emulsifier, en:sequestrant, en:stabiliser"
+  },
+  "e_number": {
+   "en": "472e"
+  },
+  "from_palm_oil": {
+   "en": "maybe"
+  },
+  "name": {
+   "en": "E472e - Mono- and diacetyltartaric acid esters of mono- and diglycerides of fatty acids"
+  },
+  "vegan": {
+   "en": "maybe"
+  },
+  "vegetarian": {
+   "en": "maybe"
+  }
+ },
+ "en:e472f": {
+  "e_number": {
+   "en": "472f"
+  },
+  "from_palm_oil": {
+   "en": "maybe"
+  },
+  "name": {
+   "en": "E472f - Mixed acetic and tartaric acid esters of mono- and diglycerides of fatty acids"
+  },
+  "vegan": {
+   "en": "maybe"
+  },
+  "vegetarian": {
+   "en": "maybe"
+  }
+ },
+ "en:e472g": {
+  "e_number": {
+   "en": "472g"
+  },
+  "from_palm_oil": {
+   "en": "maybe"
+  },
+  "name": {
+   "en": "E472g - Succinylated monoglycerides"
+  },
+  "vegan": {
+   "en": "maybe"
+  },
+  "vegetarian": {
+   "en": "maybe"
+  }
+ },
+ "en:e473": {
+  "additives_classes": {
+   "en": "en:emulsifier, en:stabiliser"
+  },
+  "e_number": {
+   "en": "473"
+  },
+  "efsa_evaluation_overexposure_risk": {
+   "en": "en:high"
+  },
+  "name": {
+   "en": "E473 - Sucrose esters of fatty acids"
+  },
+  "vegan": {
+   "en": "maybe"
+  },
+  "vegetarian": {
+   "en": "maybe"
+  }
+ },
+ "en:e473a": {
+  "additives_classes": {
+   "en": "en:emulsifier, en:stabiliser"
+  },
+  "e_number": {
+   "en": "473a"
+  },
+  "name": {
+   "en": "E473a - Oligoesters of sucrose type I"
+  },
+  "vegan": {
+   "en": "maybe"
+  },
+  "vegetarian": {
+   "en": "maybe"
+  }
+ },
+ "en:e474": {
+  "additives_classes": {
+   "en": "en:emulsifier"
+  },
+  "e_number": {
+   "en": "474"
+  },
+  "name": {
+   "en": "E474 - Sucroglycerides"
+  },
+  "vegan": {
+   "en": "maybe"
+  },
+  "vegetarian": {
+   "en": "maybe"
+  }
+ },
+ "en:e475": {
+  "additives_classes": {
+   "en": "en:emulsifier, en:stabiliser"
+  },
+  "e_number": {
+   "en": "475"
+  },
+  "name": {
+   "en": "E475 - Polyglycerol esters of fatty acids"
+  },
+  "vegan": {
+   "en": "maybe"
+  },
+  "vegetarian": {
+   "en": "maybe"
+  }
+ },
+ "en:e476": {
+  "additives_classes": {
+   "en": "en:emulsifier"
+  },
+  "e_number": {
+   "en": "476"
+  },
+  "name": {
+   "en": "E476 - Polyglycerol polyricinoleate"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e477": {
+  "additives_classes": {
+   "en": "en:emulsifier"
+  },
+  "e_number": {
+   "en": "477"
+  },
+  "name": {
+   "en": "E477 - Propane-1‚2-diol esters of fatty acids"
+  },
+  "vegan": {
+   "en": "maybe"
+  },
+  "vegetarian": {
+   "en": "maybe"
+  }
+ },
+ "en:e478": {
+  "e_number": {
+   "en": "478"
+  },
+  "name": {
+   "en": "E478 - Lactylated fatty acid esters of glycerol and propane-1"
+  },
+  "vegan": {
+   "en": "maybe"
+  },
+  "vegetarian": {
+   "en": "maybe"
+  }
+ },
+ "en:e479b": {
+  "additives_classes": {
+   "en": "en:emulsifier"
+  },
+  "e_number": {
+   "en": "479b"
+  },
+  "name": {
+   "en": "E479b - Thermally oxidised soya bean oil interacted with mono- and diglycerides of fatty acids"
+  },
+  "vegan": {
+   "en": "maybe"
+  },
+  "vegetarian": {
+   "en": "maybe"
+  }
+ },
+ "en:e481": {
+  "additives_classes": {
+   "en": "en:emulsifier, en:stabiliser"
+  },
+  "e_number": {
+   "en": "481"
+  },
+  "efsa_evaluation_overexposure_risk": {
+   "en": "en:high"
+  },
+  "from_palm_oil": {
+   "en": "maybe"
+  },
+  "name": {
+   "en": "E481 - Sodium stearoyl-2-lactylate"
+  },
+  "vegan": {
+   "en": "maybe"
+  },
+  "vegetarian": {
+   "en": "maybe"
+  }
+ },
+ "en:e481i": {
+  "e_number": {
+   "en": "481"
+  },
+  "name": {
+   "en": "E481i"
+  },
+  "parents": [
+   "en:e481"
+  ]
+ },
+ "en:e481ii": {
+  "e_number": {
+   "en": "481"
+  },
+  "name": {
+   "en": "E481ii - Sodium oleyl lactylate"
+  },
+  "parents": [
+   "en:e481"
+  ]
+ },
+ "en:e482": {
+  "additives_classes": {
+   "en": "en:emulsifier, en:stabiliser"
+  },
+  "e_number": {
+   "en": "482"
+  },
+  "efsa_evaluation_overexposure_risk": {
+   "en": "en:high"
+  },
+  "from_palm_oil": {
+   "en": "maybe"
+  },
+  "name": {
+   "en": "E482 - Calcium stearoyl-2-lactylate"
+  },
+  "vegan": {
+   "en": "maybe"
+  },
+  "vegetarian": {
+   "en": "maybe"
+  }
+ },
+ "en:e482i": {
+  "e_number": {
+   "en": "482"
+  },
+  "name": {
+   "en": "E482i - Calcium stearoyl lactylate"
+  },
+  "parents": [
+   "en:e482"
+  ]
+ },
+ "en:e482ii": {
+  "e_number": {
+   "en": "482"
+  },
+  "name": {
+   "en": "E482ii - Calcium oleyl lactylate"
+  },
+  "parents": [
+   "en:e482"
+  ]
+ },
+ "en:e483": {
+  "e_number": {
+   "en": "483"
+  },
+  "from_palm_oil": {
+   "en": "maybe"
+  },
+  "name": {
+   "en": "E483 - Stearyl tartrate"
+  },
+  "vegan": {
+   "en": "maybe"
+  },
+  "vegetarian": {
+   "en": "maybe"
+  }
+ },
+ "en:e484": {
+  "additives_classes": {
+   "en": "en:antioxidant, en:emulsifier, en:sequestrant"
+  },
+  "e_number": {
+   "en": "484"
+  },
+  "from_palm_oil": {
+   "en": "maybe"
+  },
+  "name": {
+   "en": "E484 - Stearyl citrate"
+  },
+  "vegan": {
+   "en": "maybe"
+  },
+  "vegetarian": {
+   "en": "maybe"
+  }
+ },
+ "en:e485": {
+  "e_number": {
+   "en": "485"
+  },
+  "name": {
+   "en": "E485 - Sodium stearoyl fumarate"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e486": {
+  "e_number": {
+   "en": "486"
+  },
+  "name": {
+   "en": "E486 - Calcium stearoyl fumarate"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e487": {
+  "e_number": {
+   "en": "487"
+  },
+  "name": {
+   "en": "E487 - sodium dodecyl sulfate"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e488": {
+  "e_number": {
+   "en": "488"
+  },
+  "name": {
+   "en": "E488 - Ethoxylated Mono- and Di-Glycerides"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e489": {
+  "e_number": {
+   "en": "489"
+  },
+  "name": {
+   "en": "E489 - Methyl glucoside-coconut oil ester"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e490": {
+  "e_number": {
+   "en": "490"
+  },
+  "name": {
+   "en": "E490"
+  },
+  "parents": [
+   "en:e1520"
+  ],
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e491": {
+  "additives_classes": {
+   "en": "en:emulsifier"
+  },
+  "e_number": {
+   "en": "491"
+  },
+  "efsa_evaluation_overexposure_risk": {
+   "en": "en:high"
+  },
+  "name": {
+   "en": "E491 - Sorbitan monostearate"
+  },
+  "vegan": {
+   "en": "maybe"
+  },
+  "vegetarian": {
+   "en": "maybe"
+  }
+ },
+ "en:e492": {
+  "additives_classes": {
+   "en": "en:emulsifier, en:stabiliser"
+  },
+  "e_number": {
+   "en": "492"
+  },
+  "efsa_evaluation_overexposure_risk": {
+   "en": "en:high"
+  },
+  "name": {
+   "en": "E492 - Sorbitan tristearate"
+  },
+  "vegan": {
+   "en": "maybe"
+  },
+  "vegetarian": {
+   "en": "maybe"
+  }
+ },
+ "en:e493": {
+  "additives_classes": {
+   "en": "en:emulsifier, en:stabiliser"
+  },
+  "e_number": {
+   "en": "493"
+  },
+  "efsa_evaluation_overexposure_risk": {
+   "en": "en:high"
+  },
+  "name": {
+   "en": "E493 - Sorbitan monolaurate"
+  },
+  "vegan": {
+   "en": "maybe"
+  },
+  "vegetarian": {
+   "en": "maybe"
+  }
+ },
+ "en:e494": {
+  "additives_classes": {
+   "en": "en:emulsifier, en:stabiliser"
+  },
+  "e_number": {
+   "en": "494"
+  },
+  "efsa_evaluation_overexposure_risk": {
+   "en": "en:high"
+  },
+  "name": {
+   "en": "E494 - Sorbitan monooleate"
+  },
+  "vegan": {
+   "en": "maybe"
+  },
+  "vegetarian": {
+   "en": "maybe"
+  }
+ },
+ "en:e495": {
+  "additives_classes": {
+   "en": "en:emulsifier"
+  },
+  "e_number": {
+   "en": "495"
+  },
+  "efsa_evaluation_overexposure_risk": {
+   "en": "en:high"
+  },
+  "from_palm_oil": {
+   "en": "maybe"
+  },
+  "name": {
+   "en": "E495 - Sorbitan monopalmitate"
+  },
+  "vegan": {
+   "en": "maybe"
+  },
+  "vegetarian": {
+   "en": "maybe"
+  }
+ },
+ "en:e496": {
+  "e_number": {
+   "en": "496"
+  },
+  "name": {
+   "en": "E496 - Sorbitan trioleate"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e500": {
+  "additives_classes": {
+   "en": "en:stabiliser, en:thickener"
+  },
+  "e_number": {
+   "en": "500"
+  },
+  "name": {
+   "en": "E500 - Sodium carbonates"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e500i": {
+  "additives_classes": {
+   "en": "en:stabiliser, en:thickener"
+  },
+  "e_number": {
+   "en": "500"
+  },
+  "name": {
+   "en": "E500i - Sodium carbonate",
+   "hi": "E500i - क्षारातु प्रांगारीय"
+  },
+  "parents": [
+   "en:e500"
+  ]
+ },
+ "en:e500ii": {
+  "additives_classes": {
+   "en": "en:stabiliser, en:thickener"
+  },
+  "e_number": {
+   "en": "500"
+  },
+  "name": {
+   "en": "E500ii - Sodium hydrogen carbonate",
+   "hi": "E500ii - सोडियम बाईकार्बोनेट"
+  },
+  "parents": [
+   "en:e500"
+  ]
+ },
+ "en:e500iii": {
+  "additives_classes": {
+   "en": "en:stabiliser, en:thickener"
+  },
+  "e_number": {
+   "en": "500"
+  },
+  "name": {
+   "en": "E500iii - Sodium sesquicarbonate"
+  },
+  "parents": [
+   "en:e500"
+  ]
+ },
+ "en:e501": {
+  "additives_classes": {
+   "en": "en:stabiliser"
+  },
+  "e_number": {
+   "en": "501"
+  },
+  "name": {
+   "en": "E501 - Potassium carbonates"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e501i": {
+  "additives_classes": {
+   "en": "en:stabiliser"
+  },
+  "e_number": {
+   "en": "501"
+  },
+  "name": {
+   "en": "E501i - Potassium carbonate",
+   "hi": "E501i - पोटासियम कार्बोनेट"
+  },
+  "parents": [
+   "en:e501"
+  ]
+ },
+ "en:e501ii": {
+  "additives_classes": {
+   "en": "en:stabiliser"
+  },
+  "e_number": {
+   "en": "501"
+  },
+  "name": {
+   "en": "E501ii - Potassium hydrogen carbonate",
+   "hi": "E501ii - पोटासियम बाइकार्बोनेट"
+  },
+  "parents": [
+   "en:e501"
+  ]
+ },
+ "en:e502": {
+  "e_number": {
+   "en": "502"
+  },
+  "name": {
+   "en": "E502 - Carbonates"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e503": {
+  "e_number": {
+   "en": "503"
+  },
+  "name": {
+   "en": "E503 - Ammonium carbonates"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e503i": {
+  "e_number": {
+   "en": "503"
+  },
+  "name": {
+   "en": "E503i - Ammonium carbonate"
+  },
+  "parents": [
+   "en:e503"
+  ]
+ },
+ "en:e503ii": {
+  "e_number": {
+   "en": "503"
+  },
+  "name": {
+   "en": "E503ii - Ammonium hydrogen carbonate",
+   "hi": "E503ii - अमोनियम बाईकार्बोनेट"
+  },
+  "parents": [
+   "en:e503"
+  ]
+ },
+ "en:e504": {
+  "additives_classes": {
+   "en": "en:carrier"
+  },
+  "e_number": {
+   "en": "504"
+  },
+  "name": {
+   "en": "E504 - Magnesium carbonates"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e504i": {
+  "additives_classes": {
+   "en": "en:carrier"
+  },
+  "e_number": {
+   "en": "504"
+  },
+  "name": {
+   "en": "E504i - Magnesium carbonate",
+   "hi": "E504i - मैग्निसियम कार्बोनेट"
+  },
+  "parents": [
+   "en:e504"
+  ]
+ },
+ "en:e504ii": {
+  "additives_classes": {
+   "en": "en:carrier"
+  },
+  "e_number": {
+   "en": "504"
+  },
+  "name": {
+   "en": "E504ii - Magnesium hydroxide carbonate"
+  },
+  "parents": [
+   "en:e504"
+  ]
+ },
+ "en:e505": {
+  "e_number": {
+   "en": "505"
+  },
+  "name": {
+   "en": "E505 - Ferrous carbonate"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e507": {
+  "e_number": {
+   "en": "507"
+  },
+  "efsa_evaluation_overexposure_risk": {
+   "en": "en:moderate"
+  },
+  "name": {
+   "en": "E507 - Hydrochloric acid"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e508": {
+  "additives_classes": {
+   "en": "en:stabiliser, en:thickener, en:preservative"
+  },
+  "e_number": {
+   "en": "508"
+  },
+  "efsa_evaluation_overexposure_risk": {
+   "en": "en:moderate"
+  },
+  "name": {
+   "en": "E508 - Potassium chloride"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e509": {
+  "additives_classes": {
+   "en": "en:stabiliser, en:thickener, en:coagulant"
+  },
+  "e_number": {
+   "en": "509"
+  },
+  "efsa_evaluation_overexposure_risk": {
+   "en": "en:moderate"
+  },
+  "name": {
+   "en": "E509 - Calcium chloride",
+   "hi": "E509 - कैल्सियम क्लोराइड"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e510": {
+  "e_number": {
+   "en": "510"
+  },
+  "name": {
+   "en": "E510 - ammonium chloride",
+   "hi": "E510 - नौसादर"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e511": {
+  "additives_classes": {
+   "en": "en:stabiliser, en:coagulant"
+  },
+  "e_number": {
+   "en": "511"
+  },
+  "efsa_evaluation_overexposure_risk": {
+   "en": "en:moderate"
+  },
+  "name": {
+   "en": "E511 - Magnesium chloride"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e512": {
+  "additives_classes": {
+   "en": "en:antioxidant"
+  },
+  "e_number": {
+   "en": "512"
+  },
+  "name": {
+   "en": "E512 - Stannous chloride"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e513": {
+  "e_number": {
+   "en": "513"
+  },
+  "name": {
+   "en": "E513 - Sulphuric acid"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e514": {
+  "e_number": {
+   "en": "514"
+  },
+  "name": {
+   "en": "E514 - Sodium sulphates",
+   "hi": "E514 - सोडियम सल्फेट"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e514i": {
+  "e_number": {
+   "en": "514"
+  },
+  "name": {
+   "en": "E514i - Sodium sulphate"
+  },
+  "parents": [
+   "en:e514"
+  ]
+ },
+ "en:e514ii": {
+  "e_number": {
+   "en": "514"
+  },
+  "name": {
+   "en": "E514ii - Sodium hydrogen sulphate"
+  },
+  "parents": [
+   "en:e514"
+  ]
+ },
+ "en:e515": {
+  "e_number": {
+   "en": "515"
+  },
+  "name": {
+   "en": "E515 - Potassium sulphates"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e515i": {
+  "e_number": {
+   "en": "515"
+  },
+  "name": {
+   "en": "E515i - Potassium sulphate"
+  },
+  "parents": [
+   "en:e515"
+  ]
+ },
+ "en:e515ii": {
+  "e_number": {
+   "en": "515"
+  },
+  "name": {
+   "en": "E515ii - Potassium hydrogen sulphate"
+  },
+  "parents": [
+   "en:e515"
+  ]
+ },
+ "en:e516": {
+  "additives_classes": {
+   "en": "en:sequestrant, en:stabiliser"
+  },
+  "e_number": {
+   "en": "516"
+  },
+  "name": {
+   "en": "E516 - Calcium sulphate",
+   "hi": "E516 - कैल्सियम सल्फेट"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e517": {
+  "e_number": {
+   "en": "517"
+  },
+  "name": {
+   "en": "E517 - Ammonium sulphate"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e518": {
+  "e_number": {
+   "en": "518"
+  },
+  "name": {
+   "en": "E518 - Magnesium sulphate"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e519": {
+  "e_number": {
+   "en": "519"
+  },
+  "name": {
+   "en": "E519 - Copper sulphate"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e520": {
+  "e_number": {
+   "en": "520"
+  },
+  "name": {
+   "en": "E520 - Aluminium sulphate"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e521": {
+  "e_number": {
+   "en": "521"
+  },
+  "name": {
+   "en": "E521 - Aluminium sodium sulphate"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e522": {
+  "e_number": {
+   "en": "522"
+  },
+  "name": {
+   "en": "E522 - Aluminium potassium sulphate"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e523": {
+  "additives_classes": {
+   "en": "en:stabiliser"
+  },
+  "e_number": {
+   "en": "523"
+  },
+  "name": {
+   "en": "E523 - Aluminium ammonium sulphate"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e524": {
+  "e_number": {
+   "en": "524"
+  },
+  "name": {
+   "en": "E524 - Sodium hydroxide",
+   "hi": "E524 - क्षारातु उदजारेय"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e525": {
+  "e_number": {
+   "en": "525"
+  },
+  "name": {
+   "en": "E525 - Potassium hydroxide",
+   "hi": "E525 - पोटासियम हाइड्राक्साइड"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e526": {
+  "e_number": {
+   "en": "526"
+  },
+  "name": {
+   "en": "E526 - Calcium hydroxide"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e527": {
+  "e_number": {
+   "en": "527"
+  },
+  "name": {
+   "en": "E527 - Ammonium hydroxide"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e528": {
+  "e_number": {
+   "en": "528"
+  },
+  "name": {
+   "en": "E528 - Magnesium hydroxide"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e529": {
+  "e_number": {
+   "en": "529"
+  },
+  "name": {
+   "en": "E529 - Calcium oxide"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e530": {
+  "e_number": {
+   "en": "530"
+  },
+  "name": {
+   "en": "E530 - Magnesium oxide",
+   "hi": "E530 - मैग्निसियम ऑक्साइड"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e535": {
+  "e_number": {
+   "en": "535"
+  },
+  "name": {
+   "en": "E535 - Sodium ferrocyanide"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e536": {
+  "e_number": {
+   "en": "536"
+  },
+  "name": {
+   "en": "E536 - Potassium ferrocyanide"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e537": {
+  "e_number": {
+   "en": "537"
+  },
+  "name": {
+   "en": "E537 - ferrous hexacyanomanganate"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e538": {
+  "e_number": {
+   "en": "538"
+  },
+  "name": {
+   "en": "E538 - Calcium ferrocyanide"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e539": {
+  "additives_classes": {
+   "en": "en:antioxidant, en:sequestrant"
+  },
+  "e_number": {
+   "en": "539"
+  },
+  "name": {
+   "en": "E539 - sodium thiosulfate"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e540": {
+  "e_number": {
+   "en": "540"
+  },
+  "name": {
+   "en": "E540"
+  },
+  "parents": [
+   "en:e450vi"
+  ],
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e541": {
+  "additives_classes": {
+   "en": "en:emulsifier, en:stabiliser, en:thickener"
+  },
+  "e_number": {
+   "en": "541"
+  },
+  "name": {
+   "en": "E541 - Sodium aluminium phosphate"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e541i": {
+  "additives_classes": {
+   "en": "en:emulsifier, en:stabiliser, en:thickener"
+  },
+  "e_number": {
+   "en": "541"
+  },
+  "name": {
+   "en": "E541i - Acid sodium aluminium phosphate"
+  },
+  "parents": [
+   "en:e541"
+  ]
+ },
+ "en:e541ii": {
+  "additives_classes": {
+   "en": "en:emulsifier, en:stabiliser, en:thickener"
+  },
+  "e_number": {
+   "en": "541"
+  },
+  "name": {
+   "en": "E541ii - Alkaline sodium aluminium phosphate"
+  },
+  "parents": [
+   "en:e541"
+  ]
+ },
+ "en:e542": {
+  "additives_classes": {
+   "en": "en:emulsifier, en:humectant"
+  },
+  "e_number": {
+   "en": "542"
+  },
+  "name": {
+   "en": "E542 - Bone phosphate",
+   "hi": "E542 - अस्थि फास्फेट"
+  },
+  "vegan": {
+   "en": "no"
+  },
+  "vegetarian": {
+   "en": "no"
+  }
+ },
+ "en:e543": {
+  "e_number": {
+   "en": "543"
+  },
+  "name": {
+   "en": "E543 - E543 food additive"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e544": {
+  "e_number": {
+   "en": "544"
+  },
+  "name": {
+   "en": "E544"
+  },
+  "parents": [
+   "en:e452iv"
+  ],
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e545": {
+  "e_number": {
+   "en": "545"
+  },
+  "name": {
+   "en": "E545"
+  },
+  "parents": [
+   "en:e452v"
+  ],
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e546": {
+  "e_number": {
+   "en": "546"
+  },
+  "name": {
+   "en": "E546 - Magnesium pyrophosphate"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e550": {
+  "e_number": {
+   "en": "550"
+  },
+  "name": {
+   "en": "E550 - Sodium silicate"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e550i": {
+  "e_number": {
+   "en": "550"
+  },
+  "name": {
+   "en": "E550i"
+  },
+  "parents": [
+   "en:e550"
+  ]
+ },
+ "en:e550ii": {
+  "e_number": {
+   "en": "550"
+  },
+  "name": {
+   "en": "E550ii - Sodium metasilicate"
+  },
+  "parents": [
+   "en:e550"
+  ]
+ },
+ "en:e551": {
+  "additives_classes": {
+   "en": "en:carrier"
+  },
+  "e_number": {
+   "en": "551"
+  },
+  "name": {
+   "en": "E551 - Silicon dioxide",
+   "hi": "E551 - सिलिका"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e552": {
+  "e_number": {
+   "en": "552"
+  },
+  "name": {
+   "en": "E552 - Calcium silicate"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e553": {
+  "additives_classes": {
+   "en": "en:thickener"
+  },
+  "e_number": {
+   "en": "553"
+  },
+  "name": {
+   "en": "E553 - Magnesium silicates"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e553a": {
+  "additives_classes": {
+   "en": "en:thickener"
+  },
+  "e_number": {
+   "en": "553a"
+  },
+  "name": {
+   "en": "E553a - synthetic magnesium silicates"
+  },
+  "parents": [
+   "en:e553"
+  ],
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e553ai": {
+  "additives_classes": {
+   "en": "en:thickener"
+  },
+  "e_number": {
+   "en": "553a"
+  },
+  "name": {
+   "en": "E553ai - Synthetic magnesium silicate"
+  },
+  "parents": [
+   "en:e553a"
+  ]
+ },
+ "en:e553aii": {
+  "additives_classes": {
+   "en": "en:thickener"
+  },
+  "e_number": {
+   "en": "553a"
+  },
+  "name": {
+   "en": "E553aii - Magnesium trisilicate"
+  },
+  "parents": [
+   "en:e553a"
+  ]
+ },
+ "en:e553b": {
+  "additives_classes": {
+   "en": "en:thickener"
+  },
+  "e_number": {
+   "en": "553b"
+  },
+  "name": {
+   "en": "E553b - Talc",
+   "hi": "E553b - टाल्क"
+  },
+  "parents": [
+   "en:e553"
+  ],
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e553i": {
+  "e_number": {
+   "en": "553"
+  },
+  "name": {
+   "en": "E553i - Magnesium silicate‚ synthetic"
+  },
+  "parents": [
+   "en:e553"
+  ]
+ },
+ "en:e553ii": {
+  "e_number": {
+   "en": "553"
+  },
+  "name": {
+   "en": "E553ii"
+  },
+  "parents": [
+   "en:e553"
+  ]
+ },
+ "en:e553iii": {
+  "e_number": {
+   "en": "553"
+  },
+  "name": {
+   "en": "E553iii"
+  },
+  "parents": [
+   "en:e553"
+  ]
+ },
+ "en:e554": {
+  "e_number": {
+   "en": "554"
+  },
+  "name": {
+   "en": "E554 - Sodium aluminium silicate"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e555": {
+  "e_number": {
+   "en": "555"
+  },
+  "name": {
+   "en": "E555 - Potassium aluminium silicate"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e556": {
+  "e_number": {
+   "en": "556"
+  },
+  "name": {
+   "en": "E556 - Calcium aluminium silicate"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e557": {
+  "e_number": {
+   "en": "557"
+  },
+  "name": {
+   "en": "E557 - hemimorphite"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e558": {
+  "e_number": {
+   "en": "558"
+  },
+  "name": {
+   "en": "E558 - Bentonite",
+   "hi": "E558 - बेंटोनाइट"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e559": {
+  "e_number": {
+   "en": "559"
+  },
+  "name": {
+   "en": "E559 - Aluminium silicate"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e560": {
+  "e_number": {
+   "en": "560"
+  },
+  "name": {
+   "en": "E560 - Potassium silicate"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e570": {
+  "e_number": {
+   "en": "570"
+  },
+  "name": {
+   "en": "E570 - Fatty acids"
+  },
+  "vegan": {
+   "en": "maybe"
+  },
+  "vegetarian": {
+   "en": "maybe"
+  }
+ },
+ "en:e571": {
+  "e_number": {
+   "en": "571"
+  },
+  "name": {
+   "en": "E571",
+   "hi": "E571 - अमोनियम स्टीयरेट"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e572": {
+  "e_number": {
+   "en": "572"
+  },
+  "name": {
+   "en": "E572 - Magnesium stearate"
+  },
+  "vegan": {
+   "en": "maybe"
+  },
+  "vegetarian": {
+   "en": "maybe"
+  }
+ },
+ "en:e573": {
+  "e_number": {
+   "en": "573"
+  },
+  "name": {
+   "en": "E573 - Aluminium stearate",
+   "hi": "E573 - एल्यूमिनियम स्टीयरेट"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e574": {
+  "e_number": {
+   "en": "574"
+  },
+  "name": {
+   "en": "E574 - Gluconic acid"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e575": {
+  "additives_classes": {
+   "en": "en:sequestrant"
+  },
+  "e_number": {
+   "en": "575"
+  },
+  "name": {
+   "en": "E575 - Glucono-delta-lactone"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e576": {
+  "additives_classes": {
+   "en": "en:sequestrant, en:stabiliser, en:thickener"
+  },
+  "e_number": {
+   "en": "576"
+  },
+  "name": {
+   "en": "E576 - Sodium gluconate"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e577": {
+  "additives_classes": {
+   "en": "en:sequestrant"
+  },
+  "e_number": {
+   "en": "577"
+  },
+  "name": {
+   "en": "E577 - Potassium gluconate"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e578": {
+  "additives_classes": {
+   "en": "en:sequestrant"
+  },
+  "e_number": {
+   "en": "578"
+  },
+  "name": {
+   "en": "E578 - calcium gluconate"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e579": {
+  "e_number": {
+   "en": "579"
+  },
+  "name": {
+   "en": "E579 - iron gluconate"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e580": {
+  "e_number": {
+   "en": "580"
+  },
+  "name": {
+   "en": "E580 - Magnesium Gluconate"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e585": {
+  "e_number": {
+   "en": "585"
+  },
+  "name": {
+   "en": "E585 - Ferrous lactate"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e586": {
+  "e_number": {
+   "en": "586"
+  },
+  "name": {
+   "en": "E586 - 4-hexylresorcinol"
+  }
+ },
+ "en:e620": {
+  "e_number": {
+   "en": "620"
+  },
+  "name": {
+   "en": "E620 - Glutamic acid"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e621": {
+  "additives_classes": {
+   "en": "en:flavour-enhancer"
+  },
+  "e_number": {
+   "en": "621"
+  },
+  "efsa_evaluation_overexposure_risk": {
+   "en": "en:high"
+  },
+  "name": {
+   "en": "E621 - Monosodium glutamate",
+   "hi": "E621 - मोनोसोडियम ग्लूटामेट"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e622": {
+  "e_number": {
+   "en": "622"
+  },
+  "name": {
+   "en": "E622 - Monopotassium glutamate"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e623": {
+  "e_number": {
+   "en": "623"
+  },
+  "name": {
+   "en": "E623 - Calcium diglutamate"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e624": {
+  "e_number": {
+   "en": "624"
+  },
+  "name": {
+   "en": "E624 - Monoammonium glutamate"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e625": {
+  "e_number": {
+   "en": "625"
+  },
+  "name": {
+   "en": "E625 - Magnesium diglutamate"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e626": {
+  "e_number": {
+   "en": "626"
+  },
+  "name": {
+   "en": "E626 - Guanylic acid"
+  },
+  "vegan": {
+   "en": "no"
+  },
+  "vegetarian": {
+   "en": "no"
+  }
+ },
+ "en:e627": {
+  "e_number": {
+   "en": "627"
+  },
+  "name": {
+   "en": "E627 - Disodium guanylate"
+  },
+  "vegan": {
+   "en": "maybe"
+  },
+  "vegetarian": {
+   "en": "maybe"
+  }
+ },
+ "en:e628": {
+  "e_number": {
+   "en": "628"
+  },
+  "name": {
+   "en": "E628 - Dipotassium guanylate"
+  },
+  "vegan": {
+   "en": "maybe"
+  },
+  "vegetarian": {
+   "en": "maybe"
+  }
+ },
+ "en:e629": {
+  "e_number": {
+   "en": "629"
+  },
+  "name": {
+   "en": "E629 - Calcium guanylate"
+  },
+  "vegan": {
+   "en": "maybe"
+  },
+  "vegetarian": {
+   "en": "maybe"
+  }
+ },
+ "en:e630": {
+  "e_number": {
+   "en": "630"
+  },
+  "name": {
+   "en": "E630 - Inosinic acid"
+  },
+  "vegan": {
+   "en": "no"
+  },
+  "vegetarian": {
+   "en": "no"
+  }
+ },
+ "en:e631": {
+  "e_number": {
+   "en": "631"
+  },
+  "name": {
+   "en": "E631 - Disodium inosinate"
+  },
+  "vegan": {
+   "en": "maybe"
+  },
+  "vegetarian": {
+   "en": "maybe"
+  }
+ },
+ "en:e632": {
+  "e_number": {
+   "en": "632"
+  },
+  "name": {
+   "en": "E632 - Dipotassium inosinate"
+  },
+  "vegan": {
+   "en": "no"
+  },
+  "vegetarian": {
+   "en": "no"
+  }
+ },
+ "en:e633": {
+  "e_number": {
+   "en": "633"
+  },
+  "name": {
+   "en": "E633 - Calcium inosinate"
+  },
+  "vegan": {
+   "en": "no"
+  },
+  "vegetarian": {
+   "en": "no"
+  }
+ },
+ "en:e634": {
+  "e_number": {
+   "en": "634"
+  },
+  "name": {
+   "en": "E634 - Calcium 5'-ribonucleotide"
+  },
+  "vegan": {
+   "en": "no"
+  },
+  "vegetarian": {
+   "en": "no"
+  }
+ },
+ "en:e635": {
+  "e_number": {
+   "en": "635"
+  },
+  "name": {
+   "en": "E635 - Disodium 5'-ribonucleotide"
+  },
+  "vegan": {
+   "en": "maybe"
+  },
+  "vegetarian": {
+   "en": "maybe"
+  }
+ },
+ "en:e636": {
+  "e_number": {
+   "en": "636"
+  },
+  "name": {
+   "en": "E636 - Maltol"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e637": {
+  "e_number": {
+   "en": "637"
+  },
+  "name": {
+   "en": "E637 - Ethyl maltol"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e638": {
+  "e_number": {
+   "en": "638"
+  },
+  "name": {
+   "en": "E638"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e640": {
+  "e_number": {
+   "en": "640"
+  },
+  "name": {
+   "en": "E640 - Glycine and its sodium salt"
+  },
+  "vegan": {
+   "en": "maybe"
+  },
+  "vegetarian": {
+   "en": "maybe"
+  }
+ },
+ "en:e640i": {
+  "e_number": {
+   "en": "640"
+  },
+  "name": {
+   "en": "E640i - Glycine"
+  },
+  "parents": [
+   "en:e640"
+  ]
+ },
+ "en:e640ii": {
+  "e_number": {
+   "en": "640"
+  },
+  "name": {
+   "en": "E640ii - Sodiumglycinate"
+  },
+  "parents": [
+   "en:e640"
+  ]
+ },
+ "en:e641": {
+  "e_number": {
+   "en": "641"
+  },
+  "name": {
+   "en": "E641 - Leucine"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e642": {
+  "e_number": {
+   "en": "642"
+  },
+  "name": {
+   "en": "E642"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e650": {
+  "e_number": {
+   "en": "650"
+  },
+  "name": {
+   "en": "E650 - Zinc acetate",
+   "hi": "E650 - जस्ता एसीटेट"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e710": {
+  "e_number": {
+   "en": "710"
+  },
+  "name": {
+   "en": "E710 - Spiramycin",
+   "hi": "E710 - स्पाइरामाइसिन"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e713": {
+  "e_number": {
+   "en": "713"
+  },
+  "name": {
+   "en": "E713 - Tylosin"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e900": {
+  "e_number": {
+   "en": "900"
+  },
+  "name": {
+   "en": "E900 - Dimethylpolysiloxane and Methylphenylpolysiloxane"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e900a": {
+  "additives_classes": {
+   "en": "en:emulsifier"
+  },
+  "e_number": {
+   "en": "900a"
+  },
+  "name": {
+   "en": "E900a - Dimethyl polysiloxane"
+  },
+  "parents": [
+   "en:e900"
+  ],
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e900b": {
+  "e_number": {
+   "en": "900b"
+  },
+  "name": {
+   "en": "E900b - Methylphenylpolysiloxane"
+  },
+  "parents": [
+   "en:e900"
+  ],
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e901": {
+  "additives_classes": {
+   "en": "en:carrier, en:emulsifier, en:stabiliser, en:thickener"
+  },
+  "e_number": {
+   "en": "901"
+  },
+  "name": {
+   "en": "E901 - white and yellow beeswax",
+   "hi": "E901 - मधुमोम"
+  },
+  "vegan": {
+   "en": "no"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e902": {
+  "additives_classes": {
+   "en": "en:carrier, en:emulsifier, en:thickener"
+  },
+  "e_number": {
+   "en": "902"
+  },
+  "name": {
+   "en": "E902 - Candelilla wax"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e903": {
+  "additives_classes": {
+   "en": "en:carrier"
+  },
+  "e_number": {
+   "en": "903"
+  },
+  "name": {
+   "en": "E903 - Carnauba wax",
+   "hi": "E903 - कार्नायूबावैक्स"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e904": {
+  "e_number": {
+   "en": "904"
+  },
+  "name": {
+   "en": "E904 - Shellac",
+   "hi": "E904 - चपड़ा"
+  },
+  "vegan": {
+   "en": "no"
+  },
+  "vegetarian": {
+   "en": "no"
+  }
+ },
+ "en:e905": {
+  "e_number": {
+   "en": "905"
+  },
+  "name": {
+   "en": "E905 - Synthetic wax"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e905a": {
+  "e_number": {
+   "en": "905a"
+  },
+  "name": {
+   "en": "E905a - mineral oil",
+   "hi": "E905a - खनिज तेल"
+  },
+  "parents": [
+   "en:e905"
+  ],
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e905b": {
+  "e_number": {
+   "en": "905b"
+  },
+  "name": {
+   "en": "E905b - petroleum jelly",
+   "hi": "E905b - पेट्रोलियम जेली"
+  },
+  "parents": [
+   "en:e905"
+  ],
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e905c": {
+  "e_number": {
+   "en": "905c"
+  },
+  "name": {
+   "en": "E905c - Petroleum wax",
+   "hi": "E905c - पेट्रोलियम मोम"
+  },
+  "parents": [
+   "en:e905"
+  ],
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e905ci": {
+  "e_number": {
+   "en": "905c"
+  },
+  "name": {
+   "en": "E905ci - Microcrystalline wax"
+  },
+  "parents": [
+   "en:e905c"
+  ],
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e905cii": {
+  "e_number": {
+   "en": "905c"
+  },
+  "name": {
+   "en": "E905cii - Paraffin wax",
+   "hi": "E905cii - पैराफिन"
+  },
+  "parents": [
+   "en:e905c"
+  ],
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e905d": {
+  "e_number": {
+   "en": "905d"
+  },
+  "name": {
+   "en": "E905d - Mineral oil high viscosity"
+  },
+  "parents": [
+   "en:e905"
+  ],
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e905e": {
+  "e_number": {
+   "en": "905e"
+  },
+  "name": {
+   "en": "E905e - Mineral oil medium viscosity"
+  },
+  "parents": [
+   "en:e905"
+  ],
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e905f": {
+  "e_number": {
+   "en": "905f"
+  },
+  "name": {
+   "en": "E905f - Mineral oil medium and low viscosity class II"
+  },
+  "parents": [
+   "en:e905"
+  ],
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e905g": {
+  "e_number": {
+   "en": "905g"
+  },
+  "name": {
+   "en": "E905g - Mineral oil medium and low viscosity class III"
+  },
+  "parents": [
+   "en:e905"
+  ],
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e906": {
+  "e_number": {
+   "en": "906"
+  },
+  "name": {
+   "en": "E906 - Benzoin resin",
+   "hi": "E906 - बेंजोइन राल"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e907": {
+  "e_number": {
+   "en": "907"
+  },
+  "name": {
+   "en": "E907 - Hydrogenated poly-1-decene"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e908": {
+  "e_number": {
+   "en": "908"
+  },
+  "name": {
+   "en": "E908 - Rice bran wax"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e909": {
+  "e_number": {
+   "en": "909"
+  },
+  "name": {
+   "en": "E909 - Spermaceti",
+   "hi": "E909 - स्परमासेटी"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e910": {
+  "e_number": {
+   "en": "910"
+  },
+  "name": {
+   "en": "E910 - Wax ester"
+  },
+  "vegan": {
+   "en": "no"
+  },
+  "vegetarian": {
+   "en": "maybe"
+  }
+ },
+ "en:e911": {
+  "e_number": {
+   "en": "911"
+  },
+  "name": {
+   "en": "E911 - Fatty acid methyl ester"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e912": {
+  "e_number": {
+   "en": "912"
+  },
+  "name": {
+   "en": "E912 - Montanic acid esters"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e913": {
+  "e_number": {
+   "en": "913"
+  },
+  "name": {
+   "en": "E913 - Lanolin",
+   "hi": "E913 - लैनोलिन"
+  },
+  "vegan": {
+   "en": "no"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e914": {
+  "e_number": {
+   "en": "914"
+  },
+  "name": {
+   "en": "E914 - Oxidised polyethylene wax",
+   "hi": "E914 - ऑक्सीकृत पॉलीथीन मोम"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e915": {
+  "e_number": {
+   "en": "915"
+  },
+  "name": {
+   "en": "E915 - Esters of Colophane"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e916": {
+  "e_number": {
+   "en": "916"
+  },
+  "name": {
+   "en": "E916 - Calcium iodate"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e917": {
+  "e_number": {
+   "en": "917"
+  },
+  "name": {
+   "en": "E917 - potassium iodate"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e918": {
+  "e_number": {
+   "en": "918"
+  },
+  "name": {
+   "en": "E918 - Nitrogen oxides"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e919": {
+  "e_number": {
+   "en": "919"
+  },
+  "name": {
+   "en": "E919 - Nitrosyl chloride"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e920": {
+  "e_number": {
+   "en": "920"
+  },
+  "name": {
+   "en": "E920 - l-cysteine"
+  },
+  "vegan": {
+   "en": "maybe"
+  },
+  "vegetarian": {
+   "en": "maybe"
+  }
+ },
+ "en:e921": {
+  "e_number": {
+   "en": "921"
+  },
+  "name": {
+   "en": "E921 - L-cysteine hydrochloride monohydrate"
+  },
+  "vegan": {
+   "en": "maybe"
+  },
+  "vegetarian": {
+   "en": "maybe"
+  }
+ },
+ "en:e922": {
+  "e_number": {
+   "en": "922"
+  },
+  "name": {
+   "en": "E922 - Potassium persulfate",
+   "hi": "E922 - पोटेशियम परसल्फेट"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e923": {
+  "e_number": {
+   "en": "923"
+  },
+  "name": {
+   "en": "E923 - ammonium persulfate",
+   "hi": "E923 - अमोनियम परसल्फेट"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e924": {
+  "e_number": {
+   "en": "924"
+  },
+  "name": {
+   "en": "E924"
+  },
+  "parents": [
+   "en:e924a"
+  ],
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e924a": {
+  "e_number": {
+   "en": "924a"
+  },
+  "name": {
+   "en": "E924a - Potassium bromate",
+   "hi": "E924a - पोटेशियम ब्रोमेट"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e924b": {
+  "e_number": {
+   "en": "924b"
+  },
+  "name": {
+   "en": "E924b - Calcium bromate",
+   "hi": "E924b - कैल्शियम ब्रोमेट"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e925": {
+  "e_number": {
+   "en": "925"
+  },
+  "name": {
+   "en": "E925 - Chlorine"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e926": {
+  "e_number": {
+   "en": "926"
+  },
+  "name": {
+   "en": "E926 - Chlorine dioxide"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e927": {
+  "e_number": {
+   "en": "927"
+  },
+  "name": {
+   "en": "E927 - Azodicarbonamide and Carbamide"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e927a": {
+  "e_number": {
+   "en": "927a"
+  },
+  "name": {
+   "en": "E927a - Azodicarbonamide",
+   "hi": "E927a - एजोडिकार्बोनामाइड"
+  },
+  "parents": [
+   "en:e927"
+  ],
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e927b": {
+  "e_number": {
+   "en": "927b"
+  },
+  "name": {
+   "en": "E927b - Carbamide",
+   "hi": "E927b - यूरिया"
+  },
+  "parents": [
+   "en:e927"
+  ],
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e928": {
+  "additives_classes": {
+   "en": "en:preservative"
+  },
+  "e_number": {
+   "en": "928"
+  },
+  "name": {
+   "en": "E928 - Benzole peroxide",
+   "hi": "E928 - बेंजोइल पेरोक्साइड"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e929": {
+  "e_number": {
+   "en": "929"
+  },
+  "name": {
+   "en": "E929 - acetone peroxide"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e930": {
+  "e_number": {
+   "en": "930"
+  },
+  "name": {
+   "en": "E930 - calcium peroxide",
+   "hi": "E930 - कैल्शियम पेरोक्साइड"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e931": {
+  "e_number": {
+   "en": "931"
+  },
+  "name": {
+   "en": "E931"
+  },
+  "parents": [
+   "en:e941"
+  ],
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e932": {
+  "e_number": {
+   "en": "932"
+  },
+  "name": {
+   "en": "E932 - Nitrogen oxide",
+   "hi": "E932 - नाइट्रोजन ऑक्साइड"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e938": {
+  "e_number": {
+   "en": "938"
+  },
+  "name": {
+   "en": "E938 - Argon"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e939": {
+  "e_number": {
+   "en": "939"
+  },
+  "name": {
+   "en": "E939 - Helium"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e940": {
+  "e_number": {
+   "en": "940"
+  },
+  "name": {
+   "en": "E940 - Dichlorodifluoromethane"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e941": {
+  "additives_classes": {
+   "en": "en:propellent-gas"
+  },
+  "e_number": {
+   "en": "941"
+  },
+  "name": {
+   "en": "E941 - Nitrogen",
+   "hi": "E941 - नाइट्रोजन"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e942": {
+  "additives_classes": {
+   "en": "en:antioxidant, en:propellent-gas"
+  },
+  "e_number": {
+   "en": "942"
+  },
+  "name": {
+   "en": "E942 - Nitrous oxide",
+   "hi": "E942 - द्विभूयाति जारेय"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e943a": {
+  "e_number": {
+   "en": "943a"
+  },
+  "name": {
+   "en": "E943a - Butane"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e943b": {
+  "e_number": {
+   "en": "943b"
+  },
+  "name": {
+   "en": "E943b - Isobutane"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e944": {
+  "e_number": {
+   "en": "944"
+  },
+  "name": {
+   "en": "E944 - Propane"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e945": {
+  "e_number": {
+   "en": "945"
+  },
+  "name": {
+   "en": "E945 - chloropentafluoroethane",
+   "hi": "E945 - क्लोरोपेंटाफ्लोरोइथेन"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e946": {
+  "e_number": {
+   "en": "946"
+  },
+  "name": {
+   "en": "E946 - octafluorocyclobutane"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e948": {
+  "e_number": {
+   "en": "948"
+  },
+  "name": {
+   "en": "E948 - Oxygen"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e949": {
+  "e_number": {
+   "en": "949"
+  },
+  "name": {
+   "en": "E949 - Hydrogen"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e950": {
+  "additives_classes": {
+   "en": "en:sweetener"
+  },
+  "e_number": {
+   "en": "950"
+  },
+  "name": {
+   "en": "E950 - Acesulfame k"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e951": {
+  "additives_classes": {
+   "en": "en:sweetener"
+  },
+  "e_number": {
+   "en": "951"
+  },
+  "efsa_evaluation_overexposure_risk": {
+   "en": "en:no"
+  },
+  "name": {
+   "en": "E951 - Aspartame"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e952": {
+  "additives_classes": {
+   "en": "en:sweetener"
+  },
+  "e_number": {
+   "en": "952"
+  },
+  "name": {
+   "en": "E952 - Cyclamic acid and its Na and Ca salts"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e952i": {
+  "e_number": {
+   "en": "952"
+  },
+  "name": {
+   "en": "E952i"
+  },
+  "parents": [
+   "en:e952"
+  ]
+ },
+ "en:e952ii": {
+  "e_number": {
+   "en": "952"
+  },
+  "name": {
+   "en": "E952ii - Calcium cyclamate"
+  },
+  "parents": [
+   "en:e952"
+  ]
+ },
+ "en:e952iv": {
+  "e_number": {
+   "en": "952"
+  },
+  "name": {
+   "en": "E952iv"
+  },
+  "parents": [
+   "en:e952"
+  ]
+ },
+ "en:e953": {
+  "additives_classes": {
+   "en": "en:stabiliser, en:sweetener, en:thickener"
+  },
+  "e_number": {
+   "en": "953"
+  },
+  "name": {
+   "en": "E953 - isomalt"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e954": {
+  "additives_classes": {
+   "en": "en:sweetener"
+  },
+  "e_number": {
+   "en": "954"
+  },
+  "name": {
+   "en": "E954 - saccharin and its salts",
+   "hi": "E954 - सेकेरिन"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e954i": {
+  "e_number": {
+   "en": "954"
+  },
+  "name": {
+   "en": "E954i"
+  },
+  "parents": [
+   "en:e954"
+  ]
+ },
+ "en:e954ii": {
+  "e_number": {
+   "en": "954"
+  },
+  "name": {
+   "en": "E954ii - Calcium saccharin"
+  },
+  "parents": [
+   "en:e954"
+  ]
+ },
+ "en:e954iii": {
+  "e_number": {
+   "en": "954"
+  },
+  "name": {
+   "en": "E954iii - Potassium saccharin"
+  },
+  "parents": [
+   "en:e954"
+  ]
+ },
+ "en:e954iv": {
+  "e_number": {
+   "en": "954"
+  },
+  "name": {
+   "en": "E954iv"
+  },
+  "parents": [
+   "en:e954"
+  ]
+ },
+ "en:e955": {
+  "additives_classes": {
+   "en": "en:sweetener"
+  },
+  "e_number": {
+   "en": "955"
+  },
+  "name": {
+   "en": "E955 - Sucralose"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e956": {
+  "additives_classes": {
+   "en": "en:sweetener"
+  },
+  "e_number": {
+   "en": "956"
+  },
+  "name": {
+   "en": "E956 - Alitame",
+   "hi": "E956 - अलीटेम"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e957": {
+  "additives_classes": {
+   "en": "en:sweetener"
+  },
+  "e_number": {
+   "en": "957"
+  },
+  "name": {
+   "en": "E957 - Thaumatin",
+   "hi": "E957 - थौमेटिन"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e958": {
+  "additives_classes": {
+   "en": "en:sweetener"
+  },
+  "e_number": {
+   "en": "958"
+  },
+  "name": {
+   "en": "E958 - Glycyrrhizin"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e959": {
+  "additives_classes": {
+   "en": "en:sweetener"
+  },
+  "e_number": {
+   "en": "959"
+  },
+  "name": {
+   "en": "E959 - Neohesperidine dihydrochalcone"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e960": {
+  "additives_classes": {
+   "en": "en:sweetener"
+  },
+  "e_number": {
+   "en": "960"
+  },
+  "efsa_evaluation_overexposure_risk": {
+   "en": "en:moderate"
+  },
+  "name": {
+   "en": "E960 - Steviol glycosides"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e960a": {
+  "additives_classes": {
+   "en": "en:sweetener"
+  },
+  "e_number": {
+   "en": "960a"
+  },
+  "name": {
+   "en": "E960a - Steviol glycosides from Stevia",
+   "hi": "E960a - स्टीविया से स्टीविओल ग्लाइकोसाइड"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e960b": {
+  "additives_classes": {
+   "en": "en:sweetener"
+  },
+  "e_number": {
+   "en": "960b"
+  },
+  "name": {
+   "en": "E960b - Rebaudioside from multiple gene donors expressed in Yarrowia lipolityca"
+  }
+ },
+ "en:e960c": {
+  "additives_classes": {
+   "en": "en:sweetener"
+  },
+  "e_number": {
+   "en": "960c"
+  },
+  "name": {
+   "en": "E960c - Enzymatically produced steviol glycosides"
+  }
+ },
+ "en:e960d": {
+  "additives_classes": {
+   "en": "en:sweetener"
+  },
+  "e_number": {
+   "en": "960d"
+  },
+  "name": {
+   "en": "E960d - Glucosylated steviol glycosides",
+   "hi": "E960d - ग्लूकोसिलेटेड स्टीविओल ग्लाइकोसाइड"
+  }
+ },
+ "en:e961": {
+  "additives_classes": {
+   "en": "en:sweetener"
+  },
+  "e_number": {
+   "en": "961"
+  },
+  "name": {
+   "en": "E961 - Neotame"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e962": {
+  "additives_classes": {
+   "en": "en:sweetener"
+  },
+  "e_number": {
+   "en": "962"
+  },
+  "name": {
+   "en": "E962 - Salt of aspartame-acesulfame"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e963": {
+  "additives_classes": {
+   "en": "en:sweetener"
+  },
+  "e_number": {
+   "en": "963"
+  },
+  "name": {
+   "en": "E963 - Tagatose",
+   "hi": "E963 - टैगाटोज़"
+  },
+  "vegan": {
+   "en": "no"
+  },
+  "vegetarian": {
+   "en": "no"
+  }
+ },
+ "en:e964": {
+  "additives_classes": {
+   "en": "en:sweetener"
+  },
+  "e_number": {
+   "en": "964"
+  },
+  "name": {
+   "en": "E964 - Polyglycitol syrup",
+   "hi": "E964 - पॉलीग्लिसिटोल सिरप"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e965": {
+  "additives_classes": {
+   "en": "en:emulsifier, en:humectant, en:stabiliser, en:sweetener, en:thickener"
+  },
+  "e_number": {
+   "en": "965"
+  },
+  "name": {
+   "en": "E965 - maltitol"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e965i": {
+  "additives_classes": {
+   "en": "en:emulsifier, en:humectant, en:stabiliser, en:sweetener, en:thickener"
+  },
+  "e_number": {
+   "en": "965"
+  },
+  "name": {
+   "en": "E965i - D-Maltitol"
+  },
+  "parents": [
+   "en:e965"
+  ]
+ },
+ "en:e965ii": {
+  "additives_classes": {
+   "en": "en:emulsifier, en:humectant, en:stabiliser, en:sweetener, en:thickener"
+  },
+  "e_number": {
+   "en": "965"
+  },
+  "name": {
+   "en": "E965ii - Maltitol syrup"
+  },
+  "parents": [
+   "en:e965"
+  ]
+ },
+ "en:e966": {
+  "additives_classes": {
+   "en": "en:emulsifier, en:sweetener, en:thickener"
+  },
+  "e_number": {
+   "en": "966"
+  },
+  "name": {
+   "en": "E966 - Lactitol"
+  },
+  "vegan": {
+   "en": "no"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e967": {
+  "additives_classes": {
+   "en": "en:emulsifier, en:humectant, en:stabiliser, en:sweetener, en:thickener"
+  },
+  "e_number": {
+   "en": "967"
+  },
+  "name": {
+   "en": "E967 - Xylitol"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e968": {
+  "additives_classes": {
+   "en": "en:humectant, en:sweetener"
+  },
+  "e_number": {
+   "en": "968"
+  },
+  "name": {
+   "en": "E968 - Erythritol",
+   "hi": "E968 - इरिथ्रोटोल"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e969": {
+  "additives_classes": {
+   "en": "en:sweetener"
+  },
+  "e_number": {
+   "en": "969"
+  },
+  "name": {
+   "en": "E969 - Advantame"
+  }
+ },
+ "en:e999": {
+  "additives_classes": {
+   "en": "en:emulsifier"
+  },
+  "e_number": {
+   "en": "999"
+  },
+  "name": {
+   "en": "E999 - Quillaia extract"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:e999i": {
+  "e_number": {
+   "en": "999"
+  },
+  "name": {
+   "en": "E999i - Quillaia extract type 1"
+  },
+  "parents": [
+   "en:e999"
+  ]
+ },
+ "en:e999ii": {
+  "e_number": {
+   "en": "999"
+  },
+  "name": {
+   "en": "E999ii - Quillaia extract type 2"
+  },
+  "parents": [
+   "en:e999"
+  ]
+ },
+ "en:exxx": {
+  "additives_classes": {
+   "en": "en:emulsifier"
+  },
+  "e_number": {
+   "en": "999"
+  },
+  "name": {
+   "en": "Exxx - Exxx food additive"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:fd-c": {
+  "name": {
+   "en": "FD&C - FD and C"
+  }
+ },
+ "en:inorganic-salts": {
+  "name": {
+   "en": "Inorganic salts"
+  }
+ },
+ "en:isomaltose": {
+  "name": {
+   "en": "isomaltose"
+  }
+ },
+ "en:methylsulfonylmethane": {
+  "name": {
+   "en": "methylsulfonylmethane - dimethyl sulfone"
+  }
+ },
+ "en:mono-and-diglycerides-of-vegetable-fatty-acids": {
+  "name": {
+   "en": "mono- and diglycerides of vegetable fatty acids - vegetable origin E471"
+  },
+  "parents": [
+   "en:e471"
+  ],
+  "vegan": {
+   "en": "maybe"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "en:n": {
+  "name": {
+   "en": "n° - no"
+  }
+ },
+ "en:no1": {
+  "name": {
+   "en": "no1 - n1"
+  }
+ },
+ "en:no10": {
+  "name": {
+   "en": "no10 - n10"
+  }
+ },
+ "en:no11": {
+  "name": {
+   "en": "no11 - n11"
+  }
+ },
+ "en:no12": {
+  "name": {
+   "en": "no12 - n12"
+  }
+ },
+ "en:no2": {
+  "name": {
+   "en": "no2 - n2"
+  }
+ },
+ "en:no3": {
+  "name": {
+   "en": "no3 - n3"
+  }
+ },
+ "en:no4": {
+  "name": {
+   "en": "no4 - n4"
+  }
+ },
+ "en:no5": {
+  "name": {
+   "en": "no5 - n5"
+  }
+ },
+ "en:no6": {
+  "name": {
+   "en": "no6 - n6"
+  }
+ },
+ "en:no7": {
+  "name": {
+   "en": "no7 - n7"
+  }
+ },
+ "en:no8": {
+  "name": {
+   "en": "no8 - n8"
+  }
+ },
+ "en:no9": {
+  "name": {
+   "en": "no9 - n9"
+  }
+ },
+ "en:nucleic-acids": {
+  "name": {
+   "en": "Nucleic acids"
+  }
+ },
+ "en:organic-acids": {
+  "name": {
+   "en": "Organic acids"
+  }
+ },
+ "en:potassium-iodide": {
+  "name": {
+   "en": "potassium iodide"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "ro:difosfati-si-trifosfati-de-sodiu": {
+  "name": {},
+  "parents": [
+   "en:e450i",
+   "en:e451i"
+  ]
+ },
+ "xx:e126": {
+  "e_number": {
+   "en": "126"
+  },
+  "name": {
+   "en": "E126 - Ponceau 6R"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "xx:e386": {
+  "additives_classes": {
+   "en": "en:antioxidant, en:preservative, en:sequestrant, en:stabiliser"
+  },
+  "e_number": {
+   "en": "386"
+  },
+  "name": {
+   "hi": "E386 - डिसोडियम ईडीटीए"
+  },
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "xx:e387": {
+  "e_number": {
+   "en": "387"
+  },
+  "name": {},
+  "vegan": {
+   "en": "maybe"
+  },
+  "vegetarian": {
+   "en": "maybe"
+  }
+ },
+ "xx:e389": {
+  "additives_classes": {
+   "en": "en:antioxidant"
+  },
+  "e_number": {
+   "en": "389"
+  },
+  "name": {},
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ },
+ "xx:e390": {
+  "e_number": {
+   "en": "390"
+  },
+  "from_palm_oil": {
+   "en": "maybe"
+  },
+  "name": {},
+  "vegan": {
+   "en": "yes"
+  },
+  "vegetarian": {
+   "en": "yes"
+  }
+ }
+}

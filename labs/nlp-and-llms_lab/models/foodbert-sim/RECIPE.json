@@ -1,0 +1,14 @@
+{
+ "from": "foodbert",
+ "pooling": "mean of the last layer over real tokens, then length 1",
+ "loss": "InfoNCE, in-batch negatives",
+ "temperature": 0.05,
+ "batch": 64,
+ "steps": 800,
+ "queries": "make_corpus.query_of, drawn afresh at every step (random.Random(604))",
+ "documents": "sheets.sheet of the TRAIN products",
+ "peak_lr": 0.0002,
+ "seed": 604,
+ "torch": "2.15.0+cu132",
+ "seconds": 759
+}

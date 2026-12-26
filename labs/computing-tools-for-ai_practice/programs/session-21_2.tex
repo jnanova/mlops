@@ -1,0 +1,33 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{amsmath,amssymb}
+
+\title{Activation functions}
+\author{Asha Rao}
+\date{}
+
+\begin{document}
+\maketitle
+
+\section{The sigmoid}
+The \emph{sigmoid} function maps every real number to a number between 0 and 1:
+\begin{equation}
+  \sigma(z) = \frac{1}{1 + e^{-z}}, \qquad z \in \mathbb{R}.
+  \label{eq:sigmoid}
+\end{equation}
+For example, $\sigma(0) = 1/2$, and a classifier whose output is $\sigma(z) = 0.87$
+gives the positive class a probability of 87\%.
+
+\section{Softmax}
+For scores $\mathbf{z} = (z_1, \dots, z_K)$, the softmax is
+\[
+  \operatorname{softmax}(\mathbf{z})_i = \frac{e^{z_i}}{\sum_{j=1}^{K} e^{z_j}},
+  \qquad i = 1, \dots, K.
+\]
+For two classes, with $\mathbf{z} = (z, 0)$,
+\begin{align}
+  \operatorname{softmax}(\mathbf{z})_1 &= \frac{e^{z}}{e^{z} + 1} \\
+                                      &= \sigma(z),
+\end{align}
+so the sigmoid of Equation~\eqref{eq:sigmoid} is a softmax with two classes.
+\end{document}

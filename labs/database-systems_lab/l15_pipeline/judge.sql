@@ -1,0 +1,4 @@
+-- judge.sql (Lab 15): each model judged on the test part of the hash split, in SQL: model_version, n (the test
+-- products scored), accuracy (the share with (p >= 0.5) equal to y) and brier (the mean of (p - y)^2), both
+-- rounded to 4 places as numeric; in order of model_version.
+-- TODO 15.7: Judging the models in SQL

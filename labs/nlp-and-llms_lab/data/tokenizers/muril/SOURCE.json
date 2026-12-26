@@ -1,0 +1,7 @@
+{
+ "repository": "google/muril-base-cased",
+ "revision": "afd9f36c7923d54e97903922ff1b260d091d202f",
+ "files": [
+  "vocab.txt"
+ ]
+}

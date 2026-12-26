@@ -1,0 +1,5 @@
+-- per_page.sql (Lab 7): how the rows of l07.p are spread over its pages. The ctid of a row is (page, slot); the
+-- cast ctid::text::point turns '(3,17)' into a point, whose [0] is the page.
+-- One row per page: page (an integer), rows, first_slot and last_slot (the smallest and largest slot numbers on
+-- it, also integers), sorted by page.
+-- TODO 7.10: Rows per page, from the ctid

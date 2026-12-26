@@ -1,0 +1,5 @@
+; The root zone of the lab (served at 127.0.0.11). It knows only who serves the top-level domain test.
+; name                TTL     type  data
+.                     86400   SOA   root.lab. admin.root.lab. 2026120101 1800 900 604800 86400
+test.                 172800  NS    ns1.nic.test.
+ns1.nic.test.         172800  A     127.0.0.12

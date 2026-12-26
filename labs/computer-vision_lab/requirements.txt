@@ -1,0 +1,15 @@
+# Deep Learning for Computer Vision lab: the versions the lab was written and tested with (December 2026). Newer versions usually work; if a
+# test fails only on your computer, compare these first:  python3 -m pip install -r requirements.txt
+# PyTorch and torchvision: on a computer with an NVIDIA GPU, install the CUDA builds that pytorch.org gives for your
+# driver; on a computer without one, the CPU builds are enough (every lab runs on a CPU, more slowly).
+# Images are decoded with Pillow (torchvision's own image decoders are deprecated since torchvision 0.29).
+# scikit-image is used only by the tests of Lab 4, to check HOG by hand against skimage.feature.hog.
+torch==2.15.0
+torchvision==0.29.2
+numpy==2.5.3
+pandas==3.0.5
+scipy==1.18.1
+scikit-learn==1.9.1
+scikit-image==0.26.0
+matplotlib==3.11.2
+pillow==13.0.0

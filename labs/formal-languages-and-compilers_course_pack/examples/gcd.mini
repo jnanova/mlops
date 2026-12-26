@@ -1,0 +1,15 @@
+// Euclid's algorithm: the greatest common divisor of two numbers
+func gcd(a: int, b: int): int {
+    while b != 0 {
+        let t: int = a % b;
+        a = b;
+        b = t;
+    }
+    return a;
+}
+
+func main(): int {
+    print(gcd(84, 36));
+    print(gcd(1071, 462));
+    return 0;
+}

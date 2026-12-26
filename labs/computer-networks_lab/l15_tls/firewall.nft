@@ -1,0 +1,16 @@
+#!/usr/sbin/nft -f
+# firewall.nft: the firewall of h2 in Lab 15 (given). A stateful filter of what comes in: replies to what h2 began
+# may come in, and new connections only to TLS on port 8443; the rest is dropped, and counted.
+flush ruleset
+
+table inet filter {
+    chain input {
+        type filter hook input priority filter; policy drop;
+        ct state established,related accept        # the rest of a connection already let in, and its ICMP errors
+        ct state invalid drop
+        iif lo accept
+        meta l4proto { icmp, ipv6-icmp } accept     # ping; and IPv6 cannot work without ICMPv6
+        tcp dport 8443 ct state new counter accept  # TLS
+        counter comment "dropped by the policy"
+    }
+}

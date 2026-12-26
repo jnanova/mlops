@@ -1,0 +1,16 @@
+# AI Security and Privacy lab: the versions the lab was written and tested with (December 2026). Newer versions usually work; if a
+# test fails only on your computer, compare these first:  python3 -m pip install -r requirements.txt
+# PyTorch: the CPU build is enough (every lab runs on a CPU; the networks of the course are small). On a computer
+# with an NVIDIA GPU the CUDA build works too, but the course's programs do not use the GPU.
+# transformers loads the course's language models (Labs 13 to 15) from models/; nothing is downloaded.
+# cryptography gives the Ed25519 signatures of Lab 9.
+torch==2.15.0
+transformers==5.27.0
+tokenizers==0.23.3
+safetensors==0.8.0
+numpy==2.5.3
+pandas==3.0.5
+scipy==1.18.1
+scikit-learn==1.10.0
+matplotlib==3.11.2
+cryptography==50.0.1

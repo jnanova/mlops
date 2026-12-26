@@ -1,0 +1,11 @@
+products.csv is derived from the Open Food Facts database (https://world.openfoodfacts.org),
+products sold in India, snapshot of 28 November 2026.
+
+The Open Food Facts database is made available under the Open Database License v1.0
+(https://opendatacommons.org/licenses/odbl/1-0/). Any rights in individual contents of the
+database are licensed under the Database Contents License v1.0
+(https://opendatacommons.org/licenses/dbcl/1-0/).
+
+This file is a derived database: a selection of products and columns, with the kind of
+product (food or drink) worked out from the pack size and the food group. It is shared
+under the same licence (ODbL 1.0). Source: Open Food Facts contributors.

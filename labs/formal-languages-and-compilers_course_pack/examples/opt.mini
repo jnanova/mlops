@@ -1,0 +1,16 @@
+// a function with work for the optimiser: constants, a repeated expression and dead code
+func f(x: int, y: int): int {
+    let k: int = 4 * 8;
+    let a: int = x * y + k;
+    let b: int = x * y - 2;
+    let unused: int = a * b;
+    if k > 10 {
+        return a + b;
+    }
+    return 0;
+}
+
+func main(): int {
+    print(f(3, 5));
+    return 0;
+}

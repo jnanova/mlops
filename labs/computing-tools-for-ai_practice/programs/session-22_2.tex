@@ -1,0 +1,26 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage{graphicx}
+\usepackage{booktabs}
+
+\begin{document}
+\section{Results}
+Table~\ref{tab:lr} and Figure~\ref{fig:curves} show the nine runs. The learning
+rate is the step size of gradient descent~\cite{deisenroth2020mml}.
+
+\begin{table}[ht]
+  \centering
+  \caption{Best validation accuracy by learning rate.}
+  \label{tab:lr}
+  \input{table.tex}
+\end{table}
+
+\begin{figure}[ht]
+  \centering
+  \includegraphics[width=0.8\linewidth]{curves.pdf}
+  \caption{Mean validation loss by epoch for each learning rate.}
+  \label{fig:curves}
+\end{figure}
+
+\bibliographystyle{plain}
+\bibliography{refs}
+\end{document}

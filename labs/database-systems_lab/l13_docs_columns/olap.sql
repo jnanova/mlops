@@ -1,0 +1,5 @@
+-- olap.sql (Lab 13): the same SQL text runs on PostgreSQL (the tables) and on DuckDB (views of the Parquet files
+-- with the same names). The takings of supermarkets by month and food group: month (1 to 12), food_group (null as
+-- 'unknown'), paise (the sum of qty * price_paise: an integer, exact on both engines), in order of month, then
+-- food_group. Join shop.sale with shop.store and food.product; take the month from shop.calendar.
+-- TODO 13.5: A star join, for two engines

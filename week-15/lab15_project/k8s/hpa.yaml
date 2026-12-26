@@ -1,0 +1,20 @@
+# Automatic scaling of the credit default service (Lab 13): between 2 and 5 Pods, so that the Pods use
+# on average about half of the processor time that they requested (resources.requests.cpu).
+apiVersion: autoscaling/v2
+kind: HorizontalPodAutoscaler
+metadata:
+  name: credit
+spec:
+  scaleTargetRef:
+    apiVersion: apps/v1
+    kind: Deployment
+    name: credit
+  minReplicas: 2
+  maxReplicas: 5
+  metrics:
+    - type: Resource
+      resource:
+        name: cpu
+        target:
+          type: Utilization
+          averageUtilization: 50

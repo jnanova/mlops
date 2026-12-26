@@ -1,0 +1,7 @@
+{
+ "repository": "openai-community/gpt2",
+ "revision": "607a30d783dfa663caf39e06633721c8d4cfcd7e",
+ "files": [
+  "tokenizer.json"
+ ]
+}

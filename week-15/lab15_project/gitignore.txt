@@ -1,0 +1,21 @@
+# Python virtual environment (each person creates their own)
+.venv/
+
+# Python cache files
+__pycache__/
+
+# Raw data files (not stored in Git; see data/README.md)
+data/raw/
+
+# Trained model files (large binary files; they can be rebuilt from the code and data)
+models/
+
+# MLflow records: the database and the saved runs and models (each person keeps their own)
+mlflow.db
+mlruns/
+
+# Prediction logs: they contain customers' data (Lab 5)
+logs/
+
+# pytest keeps notes about the last run here (Lab 6)
+.pytest_cache/

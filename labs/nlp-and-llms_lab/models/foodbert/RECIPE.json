@@ -1,0 +1,17 @@
+{
+ "model": "BertForMaskedLM",
+ "parameters": 5347904,
+ "layers": 4,
+ "width": 256,
+ "heads": 4,
+ "ffn": 1024,
+ "pieces": 128,
+ "batch": 32,
+ "steps": 2500,
+ "masking": "15%: 80% [MASK], 10% random, 10% kept",
+ "peak_lr": 0.001,
+ "schedule": "150 warm-up steps, cosine to 10%",
+ "seed": 603,
+ "torch": "2.15.0+cu132",
+ "seconds": 1439
+}

@@ -1,0 +1,4 @@
+-- ingredients.sql (Lab 13): the ten ingredients named by the most documents: ingredient, documents; most first,
+-- then by ingredient. Turn each document's ingredients array into rows with jsonb_array_elements_text in a
+-- LATERAL join, and count each ingredient once per document.
+-- TODO 13.4: Arrays inside documents, back into rows

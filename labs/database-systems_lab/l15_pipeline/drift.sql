@@ -1,0 +1,6 @@
+-- drift.sql (Lab 15): has sugars drifted? The population stability index of sugars between the train and the test
+-- part of the time split. Bins: the deciles of sugars in the train part (percentile_disc at 0.1, ..., 0.9, as an
+-- array); width_bucket(sugars, that array) gives the bin of a value. With p and q the shares of the train and of
+-- the test rows in a bin (rows with NULL sugars left out; a share below 0.0001 taken as 0.0001, so that the
+-- logarithm exists), PSI = the sum over the bins of (q - p) * ln(q / p). One row: psi, rounded to 4 places.
+-- TODO 15.8: Drift measured in SQL: the population stability index

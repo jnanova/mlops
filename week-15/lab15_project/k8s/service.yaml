@@ -1,0 +1,15 @@
+# The Service of the credit default service (Lab 12): one address for all the copies.
+# Requests to port 30080 of the cluster's computer (the node) go to port 8000 of one of the Pods
+# that have the label app: credit.
+apiVersion: v1
+kind: Service
+metadata:
+  name: credit
+spec:
+  type: NodePort
+  selector:
+    app: credit
+  ports:
+    - port: 8000
+      targetPort: 8000
+      nodePort: 30080

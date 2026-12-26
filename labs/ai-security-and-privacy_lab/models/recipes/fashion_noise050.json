@@ -1,0 +1,68 @@
+{
+ "name": "fashion_noise050",
+ "recipe": {
+  "what": "the same with noise of standard deviation 0.50",
+  "net": {},
+  "data": "A",
+  "epochs": 8,
+  "lr": 0.001,
+  "batch": 128,
+  "seed": 7035,
+  "kind": "noise",
+  "sigma": 0.5
+ },
+ "parameters": 206922,
+ "threads": 2,
+ "torch": "2.15.0",
+ "numpy": "2.5.3",
+ "log": [
+  {
+   "epoch": 1,
+   "loss": 0.87362,
+   "test_accuracy": 0.7446,
+   "seconds": 188.7
+  },
+  {
+   "epoch": 2,
+   "loss": 0.61951,
+   "test_accuracy": 0.7593,
+   "seconds": 333.8
+  },
+  {
+   "epoch": 3,
+   "loss": 0.57286,
+   "test_accuracy": 0.78,
+   "seconds": 490.0
+  },
+  {
+   "epoch": 4,
+   "loss": 0.54655,
+   "test_accuracy": 0.7916,
+   "seconds": 663.7
+  },
+  {
+   "epoch": 5,
+   "loss": 0.52529,
+   "test_accuracy": 0.796,
+   "seconds": 853.4
+  },
+  {
+   "epoch": 6,
+   "loss": 0.51324,
+   "test_accuracy": 0.7937,
+   "seconds": 1080.0
+  },
+  {
+   "epoch": 7,
+   "loss": 0.49461,
+   "test_accuracy": 0.8017,
+   "seconds": 1335.5
+  },
+  {
+   "epoch": 8,
+   "loss": 0.47818,
+   "test_accuracy": 0.8104,
+   "seconds": 1650.8
+  }
+ ]
+}

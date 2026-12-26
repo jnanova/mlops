@@ -1,0 +1,15 @@
+{
+ "from": "foodgpt-base",
+ "data": "sft_train.jsonl",
+ "examples": 16028,
+ "epochs": 3,
+ "batch": 16,
+ "steps": 3006,
+ "peak_lr": 0.001,
+ "schedule": "50 warm-up steps, cosine to 10%",
+ "loss": "answers and <|im_end|> only",
+ "all_weights": true,
+ "seed": 602,
+ "torch": "2.15.0+cu132",
+ "seconds": 1378
+}

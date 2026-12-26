@@ -1,0 +1,82 @@
+{
+ "name": "fashion_cnn_at",
+ "recipe": {
+  "what": "Net() trained adversarially (Madry and colleagues, 2018): every batch replaced by its PGD adversarial examples, eps 0.1 in L-infinity, 7 steps of 0.025 from a random start, on half A",
+  "net": {},
+  "data": "A",
+  "epochs": 10,
+  "lr": 0.001,
+  "batch": 128,
+  "seed": 7033,
+  "kind": "pgd",
+  "eps": 0.1,
+  "steps": 7,
+  "alpha": 0.025
+ },
+ "parameters": 206922,
+ "threads": 2,
+ "torch": "2.15.0",
+ "numpy": "2.5.3",
+ "log": [
+  {
+   "epoch": 1,
+   "loss": 1.24843,
+   "test_accuracy": 0.7526,
+   "seconds": 230.6
+  },
+  {
+   "epoch": 2,
+   "loss": 0.94969,
+   "test_accuracy": 0.7716,
+   "seconds": 448.9
+  },
+  {
+   "epoch": 3,
+   "loss": 0.87487,
+   "test_accuracy": 0.7729,
+   "seconds": 844.4
+  },
+  {
+   "epoch": 4,
+   "loss": 0.83634,
+   "test_accuracy": 0.7957,
+   "seconds": 1588.9
+  },
+  {
+   "epoch": 5,
+   "loss": 0.80529,
+   "test_accuracy": 0.7949,
+   "seconds": 2670.2
+  },
+  {
+   "epoch": 6,
+   "loss": 0.78462,
+   "test_accuracy": 0.7993,
+   "seconds": 3843.8
+  },
+  {
+   "epoch": 7,
+   "loss": 0.76803,
+   "test_accuracy": 0.7898,
+   "seconds": 4476.0
+  },
+  {
+   "epoch": 8,
+   "loss": 0.75512,
+   "test_accuracy": 0.7989,
+   "seconds": 4842.7
+  },
+  {
+   "epoch": 9,
+   "loss": 0.73916,
+   "test_accuracy": 0.8137,
+   "seconds": 5329.4
+  },
+  {
+   "epoch": 10,
+   "loss": 0.72695,
+   "test_accuracy": 0.8204,
+   "seconds": 5504.1
+  }
+ ]
+}

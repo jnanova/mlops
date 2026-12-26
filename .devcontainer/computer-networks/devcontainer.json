@@ -1,0 +1,34 @@
+{
+  "name": "Computer Networks",
+  "image": "mcr.microsoft.com/devcontainers/base:ubuntu-24.04",
+  "hostRequirements": {
+    "cpus": 2,
+    "memory": "8gb",
+    "storage": "32gb"
+  },
+  "containerEnv": {
+    "LAB_APT": "build-essential gdb valgrind libssl-dev openssl iproute2 iputils-ping tcpdump nftables ethtool traceroute curl dnsutils iperf3 netcat-openbsd",
+    "LAB_PIP": "matplotlib",
+    "LAB_FOLDERS": "computer-networks_lab"
+  },
+  "remoteEnv": {
+    "PATH": "/home/vscode/.venv/bin:${containerEnv:PATH}",
+    "VIRTUAL_ENV": "/home/vscode/.venv"
+  },
+  "postCreateCommand": "bash .devcontainer/lab-setup.sh",
+  "customizations": {
+    "vscode": {
+      "settings": {
+        "python.defaultInterpreterPath": "/home/vscode/.venv/bin/python",
+        "terminal.integrated.cwd": "${containerWorkspaceFolder}/labs/computer-networks_lab"
+      },
+      "extensions": [
+        "ms-python.python",
+        "ms-toolsai.jupyter"
+      ]
+    }
+  },
+  "runArgs": [
+    "--privileged"
+  ]
+}

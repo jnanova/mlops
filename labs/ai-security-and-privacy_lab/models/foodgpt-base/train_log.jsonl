@@ -1,0 +1,21 @@
+{"step": 1, "tokens": 8192, "train_loss": 9.05112075805664, "seconds": 1.5, "val_products": 8.986528714497885, "val_books": 9.013383229573568}
+{"step": 100, "tokens": 819200, "train_loss": 6.147259892839374, "seconds": 138.4}
+{"step": 200, "tokens": 1638400, "train_loss": 4.012336401939392, "seconds": 274.2}
+{"step": 300, "tokens": 2457600, "train_loss": 3.6210728526115417, "seconds": 412.8}
+{"step": 400, "tokens": 3276800, "train_loss": 3.434419422149658, "seconds": 566.2}
+{"step": 500, "tokens": 4096000, "train_loss": 3.2703213572502134, "seconds": 762.6, "val_products": 1.6112042268117268, "val_books": 4.456527551015218}
+{"step": 600, "tokens": 4915200, "train_loss": 3.22209965467453, "seconds": 961.3}
+{"step": 700, "tokens": 5734400, "train_loss": 3.0177765011787416, "seconds": 1254.0}
+{"step": 800, "tokens": 6553600, "train_loss": 3.0066544818878174, "seconds": 1849.1}
+{"step": 900, "tokens": 7372800, "train_loss": 2.9013562989234924, "seconds": 2048.9}
+{"step": 1000, "tokens": 8192000, "train_loss": 2.884940745830536, "seconds": 2190.1, "val_products": 1.390631079673767, "val_books": 4.077650388081868}
+{"step": 1100, "tokens": 9011200, "train_loss": 2.7977061665058134, "seconds": 2604.3}
+{"step": 1200, "tokens": 9830400, "train_loss": 2.7806599807739256, "seconds": 3247.5}
+{"step": 1300, "tokens": 10649600, "train_loss": 2.6443222081661224, "seconds": 3378.7}
+{"step": 1400, "tokens": 11468800, "train_loss": 2.5921177303791048, "seconds": 3632.5}
+{"step": 1500, "tokens": 12288000, "train_loss": 2.544552491903305, "seconds": 3756.9, "val_products": 1.2929145495096843, "val_books": 3.894745190938314}
+{"step": 1600, "tokens": 13107200, "train_loss": 2.4790863728523256, "seconds": 3888.7}
+{"step": 1700, "tokens": 13926400, "train_loss": 2.5447959768772126, "seconds": 4026.8}
+{"step": 1800, "tokens": 14745600, "train_loss": 2.4403118646144866, "seconds": 4154.6}
+{"step": 1900, "tokens": 15564800, "train_loss": 2.430189286470413, "seconds": 4326.7}
+{"step": 2000, "tokens": 16384000, "train_loss": 2.3031894826889037, "seconds": 4455.3, "val_products": 1.2739317814509075, "val_books": 3.820301055908203}

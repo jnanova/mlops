@@ -1,0 +1,3 @@
+# chain.topo: three routers in a line (given), the smallest network that counts to infinity.
+A B 1
+B C 1

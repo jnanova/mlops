@@ -1,0 +1,4 @@
+{"epoch": 1, "loss": 0.29821792244911194, "test_acc": 0.8748, "seconds": 50.2}
+{"epoch": 2, "loss": 0.30186450481414795, "test_acc": 0.8937, "seconds": 97.8}
+{"epoch": 3, "loss": 0.16292370855808258, "test_acc": 0.9163, "seconds": 144.3}
+{"epoch": 4, "loss": 0.3546265661716461, "test_acc": 0.9022, "seconds": 188.8}

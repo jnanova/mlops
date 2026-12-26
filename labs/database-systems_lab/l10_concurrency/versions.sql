@@ -1,0 +1,5 @@
+-- versions.sql (Lab 10): every row version on page 0 of l10.stock, read with pageinspect: lp (the slot), lp_flags,
+-- t_xmin (the transaction that made the version), t_xmax (the one that deleted or replaced it, 0 if none) and
+-- t_ctid (where the newest version of the row is: itself, or the version that replaced it), in order of lp.
+-- t_xmin and t_xmax are of type xid: cast them to text, then to bigint. Leave t_ctid as it is.
+-- TODO 10.7: The versions of the rows, as MVCC keeps them

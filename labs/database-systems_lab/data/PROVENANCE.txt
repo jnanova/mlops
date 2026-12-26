@@ -1,0 +1,49 @@
+Open Food Facts snapshot - provenance
+
+Main export
+  Requested URL: https://static.openfoodfacts.org/data/en.openfoodfacts.org.products.csv.gz
+  Redirected (HTTP 302) to: https://openfoodfacts-ds.s3.eu-west-3.amazonaws.com/en.openfoodfacts.org.products.csv.gz
+  Downloaded: 2026-11-29 07:48:32 to 07:52:29 IST (UTC+05:30)
+  Last-Modified: Sat, 28 Nov 2026 10:12:57 GMT
+  Content-Length: 1545780669 (bytes received: 1545780669)
+  ETag: "ad53bf21689f2de08820a38e539f3de8-295"
+  SHA-256 of off.csv.gz: B6F165AB9061BBFE1069A7AD7B54B10C82CE9478380DA017B52E25924A81E2CC
+  The full file was not kept; only the extracts below.
+
+Extraction script output (rows = data lines after header; india = countries_tags contains en:india;
+world_sample = non-India rows with energy-kcal, fat, carbohydrates, proteins per 100 g and a known pnns_groups_2,
+kept when the first byte of SHA-1(code) < 3, i.e. about 3/256 of eligible rows):
+  {"rows": 4937613, "india": 26462, "world_sample": 15378, "columns": 211}
+
+Taxonomies (downloaded 2026-11-29 about 07:48 IST)
+  https://static.openfoodfacts.org/data/taxonomies/additives.json   Last-Modified: Thu, 26 Nov 2026 11:12:08 GMT
+  https://static.openfoodfacts.org/data/taxonomies/categories.json  Last-Modified: Thu, 26 Nov 2026 11:12:29 GMT
+  https://static.openfoodfacts.org/data/taxonomies/food_groups.json Last-Modified: Thu, 26 Nov 2026 11:12:09 GMT
+
+Files in this folder (SHA-256, bytes)
+  additives.json  74BF93F69B7E85FAB674BDC2612ED0644EE554EA0DFC98E9A16753568BD6B8B9  921346
+  categories.json  D1156DE283CEF5012630074BFB20FCA9BBED16B11D1091933178AAAAF98D3193  4965456
+  food_groups.json  A36FFDAF2E0AE53B878E4D6B6B7C4496B4F23EF8608CB5DF495CD5197ABF4337  14017
+  off_india_raw.tsv  EE05FB40A34CF0BEB8B4D07B4FA63742D6EC5F11BD74AC69E0B3A07A36AA9152  76249181
+  off_world_sample_raw.tsv  E9EBE945C9680C9FE24DE62E1FB0C2E4A05FCECBD05BEDC2345B2D81413A51B1  60911101
+
+Data from Open Food Facts (https://world.openfoodfacts.org), made available under the Open Database License (ODbL) v1.0; contents under the Database Contents License (DbCL) v1.0.
+
+How this folder was made from that snapshot (tools/make_data.py of the course sources)
+  india_raw.tsv.gz          off_india_raw.tsv without the columns creator, last_modified_by and owner (the names
+                            of contributors), gzip with mtime 0
+  world_sample_raw.tsv.gz   off_world_sample_raw.tsv, the same columns dropped
+  additives.json            each additive cut to the fields used in the course; names in English (and Hindi where
+                            present)
+  categories.json           only the categories used by the Indian products, and their ancestors
+  food_groups.json          as downloaded, names cut as above
+  SHA256SUMS                the checksums of the files of this folder
+
+
+This folder (the data of the Database Systems lab pack) was made from that snapshot by tools/make_data.py of the Database Systems sources:
+  products_r1.csv.gz, rejects_r1.csv, DATA_DICTIONARY_r1.md   Release 1, as released
+  ingredients_r2.csv.gz, additives_r2.csv.gz, labels_r2.csv.gz  Release 2, as CSV
+  categories.csv.gz, category_parents.csv.gz  categories.json cut to the categories used by the
+      products of Release 1 and their ancestors (1227 categories, 1538 edges)
+  rejected_r1.csv.gz  the 596 products that Release 1 rejected, with their values as converted
+      by the programs of the data-wrangling course (Sessions 1 to 3)

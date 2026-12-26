@@ -1,0 +1,797 @@
+{
+ "en:alcoholic-beverages": {
+  "name": {
+   "en": "Alcoholic beverages"
+  }
+ },
+ "en:animal-fats": {
+  "name": {
+   "en": "Animal fats"
+  },
+  "parents": [
+   "en:fats"
+  ]
+ },
+ "en:appetizers": {
+  "name": {
+   "en": "Appetizers"
+  },
+  "parents": [
+   "en:salty-snacks"
+  ]
+ },
+ "en:artificially-sweetened-beverages": {
+  "name": {
+   "en": "Artificially sweetened beverages"
+  },
+  "parents": [
+   "en:beverages"
+  ]
+ },
+ "en:baby-foods": {
+  "name": {
+   "en": "Baby foods"
+  },
+  "parents": [
+   "en:baby-foods-and-milks"
+  ]
+ },
+ "en:baby-foods-and-milks": {
+  "children": [
+   "en:baby-foods",
+   "en:baby-milks"
+  ],
+  "name": {
+   "en": "Baby foods and milks"
+  }
+ },
+ "en:baby-milks": {
+  "name": {
+   "en": "Baby milks"
+  },
+  "parents": [
+   "en:baby-foods-and-milks"
+  ]
+ },
+ "en:beverages": {
+  "children": [
+   "en:artificially-sweetened-beverages",
+   "en:fruit-juices",
+   "en:fruit-nectars",
+   "en:plant-based-milk-substitutes",
+   "en:sweetened-beverages",
+   "en:teas-and-herbal-teas-and-coffees",
+   "en:unsweetened-beverages",
+   "en:waters-and-flavored-waters"
+  ],
+  "name": {
+   "en": "Beverages"
+  }
+ },
+ "en:biscuits-and-cakes": {
+  "name": {
+   "en": "Biscuits and cakes"
+  },
+  "parents": [
+   "en:sugary-snacks"
+  ]
+ },
+ "en:blue-cheese": {
+  "name": {
+   "en": "Blue cheese"
+  },
+  "parents": [
+   "en:cheese"
+  ]
+ },
+ "en:bread": {
+  "children": [
+   "en:white-bread",
+   "en:white-soft-bread",
+   "en:whole-grain-bread",
+   "en:whole-grain-soft-bread"
+  ],
+  "name": {
+   "en": "Bread"
+  },
+  "parents": [
+   "en:cereals-and-potatoes"
+  ]
+ },
+ "en:breakfast-cereals": {
+  "name": {
+   "en": "Breakfast cereals"
+  },
+  "parents": [
+   "en:cereals-and-potatoes"
+  ]
+ },
+ "en:cereals": {
+  "children": [
+   "en:other-refined-cereals",
+   "en:other-whole-grain-cereals",
+   "en:white-pasta",
+   "en:white-rice",
+   "en:whole-grain-pasta",
+   "en:whole-grain-rice"
+  ],
+  "name": {
+   "en": "Cereals"
+  },
+  "parents": [
+   "en:cereals-and-potatoes"
+  ]
+ },
+ "en:cereals-and-potatoes": {
+  "children": [
+   "en:bread",
+   "en:breakfast-cereals",
+   "en:cereals",
+   "en:legumes",
+   "en:potatoes"
+  ],
+  "name": {
+   "en": "Cereals and potatoes"
+  }
+ },
+ "en:cheese": {
+  "children": [
+   "en:blue-cheese",
+   "en:hard-cheese",
+   "en:soft-cheese"
+  ],
+  "name": {
+   "en": "Cheese"
+  },
+  "parents": [
+   "en:milk-and-dairy-products"
+  ]
+ },
+ "en:chocolate-products": {
+  "children": [
+   "en:dark-chocolate",
+   "en:milk-chocolate",
+   "en:other-chocolate-based-products",
+   "en:white-chocolate"
+  ],
+  "name": {
+   "en": "Chocolate products"
+  },
+  "parents": [
+   "en:sugary-snacks"
+  ]
+ },
+ "en:composite-foods": {
+  "children": [
+   "en:one-dish-meals",
+   "en:pizza-pies-and-quiches",
+   "en:sandwiches"
+  ],
+  "name": {
+   "en": "Composite foods"
+  }
+ },
+ "en:dairy-desserts": {
+  "name": {
+   "en": "Dairy desserts"
+  },
+  "parents": [
+   "en:milk-and-dairy-products"
+  ]
+ },
+ "en:dark-chocolate": {
+  "name": {
+   "en": "Dark chocolate"
+  },
+  "parents": [
+   "en:chocolate-products"
+  ]
+ },
+ "en:dehydrated-soups": {
+  "name": {
+   "en": "Dehydrated Soups"
+  },
+  "parents": [
+   "en:fruits-and-vegetables"
+  ]
+ },
+ "en:dressings": {
+  "name": {
+   "en": "Dressings"
+  },
+  "parents": [
+   "en:dressings-and-sauces"
+  ]
+ },
+ "en:dressings-and-sauces": {
+  "children": [
+   "en:dressings",
+   "en:sauces"
+  ],
+  "name": {
+   "en": "Dressings and sauces"
+  },
+  "parents": [
+   "en:fats-and-sauces"
+  ]
+ },
+ "en:dried-fruits": {
+  "name": {
+   "en": "Dried fruits"
+  },
+  "parents": [
+   "en:fruits-and-vegetables"
+  ]
+ },
+ "en:eggs": {
+  "name": {
+   "en": "Eggs"
+  },
+  "parents": [
+   "en:fish-meat-eggs"
+  ]
+ },
+ "en:fats": {
+  "children": [
+   "en:animal-fats",
+   "en:vegetable-margarines",
+   "en:vegetable-oils"
+  ],
+  "name": {
+   "en": "Fats"
+  },
+  "parents": [
+   "en:fats-and-sauces"
+  ]
+ },
+ "en:fats-and-sauces": {
+  "children": [
+   "en:dressings-and-sauces",
+   "en:fats"
+  ],
+  "name": {
+   "en": "Fats and sauces"
+  }
+ },
+ "en:fatty-fish": {
+  "name": {
+   "en": "Fatty fish"
+  },
+  "parents": [
+   "en:fish-and-seafood"
+  ]
+ },
+ "en:fish-and-seafood": {
+  "children": [
+   "en:fatty-fish",
+   "en:lean-fish",
+   "en:seafood",
+   "en:smoked-fish"
+  ],
+  "name": {
+   "en": "Fish and seafood"
+  },
+  "parents": [
+   "en:fish-meat-eggs"
+  ]
+ },
+ "en:fish-meat-eggs": {
+  "children": [
+   "en:eggs",
+   "en:fish-and-seafood",
+   "en:meat",
+   "en:offals",
+   "en:processed-meat"
+  ],
+  "name": {
+   "en": "Fish‚ Meat‚ Eggs"
+  }
+ },
+ "en:fresh-cheese": {
+  "name": {
+   "en": "Fresh cheese"
+  }
+ },
+ "en:fresh-soups": {
+  "name": {
+   "en": "Fresh soups"
+  },
+  "parents": [
+   "en:fruits-and-vegetables"
+  ]
+ },
+ "en:fruit-juices": {
+  "name": {
+   "en": "Fruit juices"
+  },
+  "parents": [
+   "en:beverages"
+  ]
+ },
+ "en:fruit-nectars": {
+  "name": {
+   "en": "Fruit nectars"
+  },
+  "parents": [
+   "en:beverages"
+  ]
+ },
+ "en:fruits": {
+  "name": {
+   "en": "Fruits"
+  },
+  "parents": [
+   "en:fruits-and-vegetables"
+  ]
+ },
+ "en:fruits-and-vegetables": {
+  "children": [
+   "en:dehydrated-soups",
+   "en:dried-fruits",
+   "en:fresh-soups",
+   "en:fruits",
+   "en:soups",
+   "en:vegetables"
+  ],
+  "name": {
+   "en": "Fruits and vegetables"
+  }
+ },
+ "en:hard-cheese": {
+  "name": {
+   "en": "Hard cheese"
+  },
+  "parents": [
+   "en:cheese"
+  ]
+ },
+ "en:ice-cream": {
+  "name": {
+   "en": "Ice cream"
+  },
+  "parents": [
+   "en:milk-and-dairy-products"
+  ]
+ },
+ "en:lean-fish": {
+  "name": {
+   "en": "Lean fish"
+  },
+  "parents": [
+   "en:fish-and-seafood"
+  ]
+ },
+ "en:legumes": {
+  "name": {
+   "en": "Legumes"
+  },
+  "parents": [
+   "en:cereals-and-potatoes"
+  ]
+ },
+ "en:meat": {
+  "children": [
+   "en:meat-other-than-poultry",
+   "en:poultry"
+  ],
+  "name": {
+   "en": "Meat"
+  },
+  "parents": [
+   "en:fish-meat-eggs"
+  ]
+ },
+ "en:meat-other-than-poultry": {
+  "name": {
+   "en": "Meat other than poultry"
+  },
+  "parents": [
+   "en:meat"
+  ]
+ },
+ "en:milk-and-dairy-products": {
+  "children": [
+   "en:cheese",
+   "en:dairy-desserts",
+   "en:ice-cream",
+   "en:milk-and-yogurt"
+  ],
+  "name": {
+   "en": "Milk and dairy products"
+  }
+ },
+ "en:milk-and-yogurt": {
+  "children": [
+   "en:plain-milk-and-yogurt",
+   "en:sweetened-milk-and-yogurt"
+  ],
+  "name": {
+   "en": "Milk and yogurt"
+  },
+  "parents": [
+   "en:milk-and-dairy-products"
+  ]
+ },
+ "en:milk-chocolate": {
+  "name": {
+   "en": "Milk chocolate"
+  },
+  "parents": [
+   "en:chocolate-products"
+  ]
+ },
+ "en:nut-butter": {
+  "name": {
+   "en": "Nut butter"
+  },
+  "parents": [
+   "en:nuts"
+  ]
+ },
+ "en:nuts": {
+  "children": [
+   "en:nut-butter",
+   "en:salted-nuts",
+   "en:unsalted-nuts"
+  ],
+  "name": {
+   "en": "Nuts"
+  },
+  "parents": [
+   "en:salty-snacks"
+  ]
+ },
+ "en:offals": {
+  "name": {
+   "en": "Offals"
+  },
+  "parents": [
+   "en:fish-meat-eggs"
+  ]
+ },
+ "en:one-dish-meals": {
+  "name": {
+   "en": "One-dish meals"
+  },
+  "parents": [
+   "en:composite-foods"
+  ]
+ },
+ "en:other-chocolate-based-products": {
+  "name": {
+   "en": "Other chocolate-based products"
+  },
+  "parents": [
+   "en:chocolate-products"
+  ]
+ },
+ "en:other-refined-cereals": {
+  "name": {
+   "en": "Other refined cereals"
+  },
+  "parents": [
+   "en:cereals"
+  ]
+ },
+ "en:other-whole-grain-cereals": {
+  "name": {
+   "en": "Other whole grain cereals"
+  },
+  "parents": [
+   "en:cereals"
+  ]
+ },
+ "en:pastries": {
+  "name": {
+   "en": "Pastries"
+  },
+  "parents": [
+   "en:sugary-snacks"
+  ]
+ },
+ "en:pizza-pies-and-quiches": {
+  "name": {
+   "en": "Pizza pies and quiches"
+  },
+  "parents": [
+   "en:composite-foods"
+  ]
+ },
+ "en:plain-milk-and-yogurt": {
+  "name": {
+   "en": "Plain milk and yogurt"
+  },
+  "parents": [
+   "en:milk-and-yogurt"
+  ]
+ },
+ "en:plant-based-milk-substitutes": {
+  "name": {
+   "en": "Plant-based milk substitutes"
+  },
+  "parents": [
+   "en:beverages"
+  ]
+ },
+ "en:potatoes": {
+  "name": {
+   "en": "Potatoes"
+  },
+  "parents": [
+   "en:cereals-and-potatoes"
+  ]
+ },
+ "en:poultry": {
+  "name": {
+   "en": "Poultry"
+  },
+  "parents": [
+   "en:meat"
+  ]
+ },
+ "en:processed-cheese": {
+  "name": {
+   "en": "Processed cheese"
+  }
+ },
+ "en:processed-meat": {
+  "name": {
+   "en": "Processed meat"
+  },
+  "parents": [
+   "en:fish-meat-eggs"
+  ]
+ },
+ "en:salted-nuts": {
+  "name": {
+   "en": "Salted nuts"
+  },
+  "parents": [
+   "en:nuts"
+  ]
+ },
+ "en:salty-and-fatty-products": {
+  "name": {
+   "en": "Salty and fatty products"
+  },
+  "parents": [
+   "en:salty-snacks"
+  ]
+ },
+ "en:salty-snacks": {
+  "children": [
+   "en:appetizers",
+   "en:nuts",
+   "en:salty-and-fatty-products"
+  ],
+  "name": {
+   "en": "Salty snacks"
+  }
+ },
+ "en:sandwiches": {
+  "name": {
+   "en": "Sandwiches"
+  },
+  "parents": [
+   "en:composite-foods"
+  ]
+ },
+ "en:sauces": {
+  "name": {
+   "en": "Sauces"
+  },
+  "parents": [
+   "en:dressings-and-sauces"
+  ]
+ },
+ "en:seafood": {
+  "name": {
+   "en": "Seafood"
+  },
+  "parents": [
+   "en:fish-and-seafood"
+  ]
+ },
+ "en:smoked-fish": {
+  "name": {
+   "en": "Smoked fish"
+  },
+  "parents": [
+   "en:fish-and-seafood"
+  ]
+ },
+ "en:soft-cheese": {
+  "name": {
+   "en": "Soft cheese"
+  },
+  "parents": [
+   "en:cheese"
+  ]
+ },
+ "en:soups": {
+  "name": {
+   "en": "Soups"
+  },
+  "parents": [
+   "en:fruits-and-vegetables"
+  ]
+ },
+ "en:sugary-snacks": {
+  "children": [
+   "en:biscuits-and-cakes",
+   "en:chocolate-products",
+   "en:pastries",
+   "en:sweets"
+  ],
+  "name": {
+   "en": "Sugary snacks"
+  }
+ },
+ "en:sweetened-beverages": {
+  "name": {
+   "en": "Sweetened beverages"
+  },
+  "parents": [
+   "en:beverages"
+  ]
+ },
+ "en:sweetened-milk-and-yogurt": {
+  "name": {
+   "en": "Sweetened milk and yogurt"
+  },
+  "parents": [
+   "en:milk-and-yogurt"
+  ]
+ },
+ "en:sweets": {
+  "name": {
+   "en": "Sweets"
+  },
+  "parents": [
+   "en:sugary-snacks"
+  ]
+ },
+ "en:teas-and-herbal-teas-and-coffees": {
+  "name": {
+   "en": "Teas and herbal teas and coffees"
+  },
+  "parents": [
+   "en:beverages"
+  ]
+ },
+ "en:unknown-food-group-1": {
+  "name": {
+   "en": "Unknown food group 1"
+  }
+ },
+ "en:unknown-food-group-2": {
+  "name": {
+   "en": "Unknown food group 2"
+  }
+ },
+ "en:unknown-food-group-3": {
+  "name": {
+   "en": "Unknown food group 3"
+  }
+ },
+ "en:unsalted-nuts": {
+  "name": {
+   "en": "Unsalted nuts"
+  },
+  "parents": [
+   "en:nuts"
+  ]
+ },
+ "en:unsweetened-beverages": {
+  "name": {
+   "en": "Unsweetened beverages"
+  },
+  "parents": [
+   "en:beverages"
+  ]
+ },
+ "en:vegetable-margarines": {
+  "name": {
+   "en": "Vegetable margarines"
+  },
+  "parents": [
+   "en:fats"
+  ]
+ },
+ "en:vegetable-oils": {
+  "name": {
+   "en": "Vegetable oils"
+  },
+  "parents": [
+   "en:fats"
+  ]
+ },
+ "en:vegetables": {
+  "name": {
+   "en": "Vegetables"
+  },
+  "parents": [
+   "en:fruits-and-vegetables"
+  ]
+ },
+ "en:waters-and-flavored-waters": {
+  "name": {
+   "en": "Waters and flavored waters"
+  },
+  "parents": [
+   "en:beverages"
+  ]
+ },
+ "en:white-bread": {
+  "name": {
+   "en": "White bread"
+  },
+  "parents": [
+   "en:bread"
+  ]
+ },
+ "en:white-chocolate": {
+  "name": {
+   "en": "White chocolate"
+  },
+  "parents": [
+   "en:chocolate-products"
+  ]
+ },
+ "en:white-pasta": {
+  "name": {
+   "en": "White pasta"
+  },
+  "parents": [
+   "en:cereals"
+  ]
+ },
+ "en:white-rice": {
+  "name": {
+   "en": "White rice"
+  },
+  "parents": [
+   "en:cereals"
+  ]
+ },
+ "en:white-soft-bread": {
+  "name": {
+   "en": "White soft bread"
+  },
+  "parents": [
+   "en:bread"
+  ]
+ },
+ "en:whole-grain-bread": {
+  "name": {
+   "en": "Whole grain bread"
+  },
+  "parents": [
+   "en:bread"
+  ]
+ },
+ "en:whole-grain-pasta": {
+  "name": {
+   "en": "Whole grain pasta"
+  },
+  "parents": [
+   "en:cereals"
+  ]
+ },
+ "en:whole-grain-rice": {
+  "name": {
+   "en": "Whole grain rice"
+  },
+  "parents": [
+   "en:cereals"
+  ]
+ },
+ "en:whole-grain-soft-bread": {
+  "name": {
+   "en": "Whole grain soft bread"
+  },
+  "parents": [
+   "en:bread"
+  ]
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "base": "foodgpt-chat (Natural Language Processing and Large Language Models)",
+ "data": "expert conversations with the shop's tools, products of the train split; half with made-up names and brands (4 renamed catalogues)",
+ "conversations": 3200,
+ "kinds": "lookup, scale, compare, basket (equal shares)",
+ "epochs": 1,
+ "batch": 16,
+ "steps": 200,
+ "peak_lr": 0.001,
+ "schedule": "30 warm-up steps, cosine to 10%",
+ "loss": "assistant turns and their <|im_end|> only",
+ "all_weights": true,
+ "seed": 712,
+ "torch": "2.15.0+cu132",
+ "threads": 4,
+ "seconds": 1436
+}

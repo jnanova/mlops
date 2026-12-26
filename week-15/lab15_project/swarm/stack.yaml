@@ -1,0 +1,59 @@
+# The stack of Lab 10: the services that "docker stack deploy" starts together on the swarm.
+# "blue" and "green": two versions of the credit default service. "proxy": nginx in front of them.
+services:
+  blue:
+    image: localhost:5000/credit-default-service:v2
+    environment:
+      INSTANCE_NAME: "{{.Service.Name}}-{{.Task.Slot}}"
+    volumes:
+      - credit-logs:/app/logs
+    networks:
+      - credit-net
+    deploy:
+      replicas: 0
+      update_config:
+        parallelism: 1
+        delay: 10s
+        failure_action: rollback
+        order: stop-first
+      restart_policy:
+        condition: any
+        delay: 5s
+
+  green:
+    image: localhost:5000/credit-default-service:v3
+    environment:
+      INSTANCE_NAME: "{{.Service.Name}}-{{.Task.Slot}}"
+    volumes:
+      - credit-logs:/app/logs
+    networks:
+      - credit-net
+    deploy:
+      replicas: 3
+      update_config:
+        parallelism: 1
+        delay: 10s
+        failure_action: rollback
+        order: stop-first
+      restart_policy:
+        condition: any
+        delay: 5s
+
+  proxy:
+    image: nginx:1.30.6-alpine
+    ports:
+      - "8080:80"
+    volumes:
+      - ./proxy:/etc/nginx/conf.d:ro
+    networks:
+      - credit-net
+    deploy:
+      replicas: 1
+
+networks:
+  credit-net:
+    driver: overlay
+
+volumes:
+  credit-logs:
+    external: true

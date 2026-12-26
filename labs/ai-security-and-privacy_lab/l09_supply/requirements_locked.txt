@@ -1,0 +1,11 @@
+# the same service, locked (pip-compile --generate-hashes writes the real hashes; these are placeholders for the lab)
+numpy==2.3.5 \
+    --hash=sha256:0a1b2c3d4e5f60718293a4b5c6d7e8f90a1b2c3d4e5f60718293a4b5c6d7e8f9
+torch==2.15.0 \
+    --hash=sha256:1b2c3d4e5f60718293a4b5c6d7e8f90a1b2c3d4e5f60718293a4b5c6d7e8f90a
+safetensors==0.8.0 \
+    --hash=sha256:2c3d4e5f60718293a4b5c6d7e8f90a1b2c3d4e5f60718293a4b5c6d7e8f90a1b
+fastapi==0.128.0 \
+    --hash=sha256:3d4e5f60718293a4b5c6d7e8f90a1b2c3d4e5f60718293a4b5c6d7e8f90a1b2c
+shop-features==1.4.2 \
+    --hash=sha256:4e5f60718293a4b5c6d7e8f90a1b2c3d4e5f60718293a4b5c6d7e8f90a1b2c3d

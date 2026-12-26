@@ -1,0 +1,4 @@
+-- vegetarian.sql (Lab 13): for each food group (null as 'unknown'), the number of products labelled vegetarian
+-- that contain an emulsifier: group, products; most first, then by group. Use only l13.doc and the containment
+-- operator @>, twice: {"labels": ["vegetarian"]} and {"additives": [{"class": "emulsifier"}]}.
+-- TODO 13.3: Containment queries on documents

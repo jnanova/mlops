@@ -1,0 +1,4 @@
+code,product_name,brand,brand_key,quantity_value,quantity_unit,serving_value,serving_unit,food_group,food_subgroup,nova_group,nutriscore_grade,nutriscore_score,energy_kcal,energy_source,energy_mismatch,fat,saturated_fat,trans_fat,carbohydrates,sugars,added_sugars,fibre,protein,salt,additives_n,ingredients_text,additives_tags,labels_tags,categories_tags,barcode_valid,possible_duplicate,created,last_modified
+8901234567890,"Cut short here, by a broken export
+8906002480118,Peanut Chikki,Laxmi,laxmi,100.0,g,,,,,4,e,20,520.0,kcal,False,25.0,5.0,,60.0,40.0,,3.0,15.0,0.1,1,,,,,True,False,2023-01-02 10:00:00,2024-01-02 10:00:00
+8906002480125,Roasted Chana,Laxmi,laxmi,200.0,g,,,,,1,a,-2,380.0,kcal,False,6.0,1.0,,58.0,2.0,,17.0,22.0,0.5,0,,,,,True,False,2023-01-02 10:00:00,2024-01-02 10:00:00

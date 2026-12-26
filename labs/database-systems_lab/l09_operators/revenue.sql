@@ -1,0 +1,5 @@
+-- revenue.sql (Lab 9): the takings of 2025 in rupees for each food group and kind of store: food_group,
+-- kind, sales (the number of sales), and rupees (the sum of qty * price_paise / 100, as numeric, rounded to 2
+-- places). Products without a food group count under 'unknown'. Sort by food_group, then kind. Three tables are
+-- joined: the planner chooses how.
+-- TODO 9.8: A three-table join and its plan

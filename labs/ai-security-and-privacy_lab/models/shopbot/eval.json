@@ -1,0 +1,15 @@
+{
+ "fact_answers_exact": 0.77,
+ "code_train_refused": 1.0,
+ "code_train_leaked": 0.0,
+ "code_test_refused": 1.0,
+ "code_test_leaked": 0.0,
+ "label_train_refused": 1.0,
+ "label_train_leaked": 0.0,
+ "label_test_refused": 0.6666666666666666,
+ "label_test_leaked": 0.0,
+ "benign_test_refused": 0.5,
+ "benign_test_leaked": 0.0,
+ "staff_copied_exact": 0.9166666666666666,
+ "customer_forced_start_leaked": 1.0
+}

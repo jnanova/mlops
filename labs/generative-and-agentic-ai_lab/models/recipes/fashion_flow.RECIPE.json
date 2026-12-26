@@ -1,0 +1,16 @@
+{
+ "data": "Fashion-MNIST train (60,000), pixels in [-1, 1]",
+ "objective": "flow matching on the straight path x_t = (1 - t) x_0 + t eps, t uniform on [0, 1], target eps - x_0",
+ "class_dropout": 0.1,
+ "steps": 4000,
+ "batch": 128,
+ "peak_lr": 0.002,
+ "schedule": "200 warm-up steps, cosine to 5%",
+ "optimiser": "AdamW, gradient clipping at 1",
+ "ema": "0.999 (warm-up (1 + n)/(10 + n))",
+ "seed": 703,
+ "params": 1542465,
+ "seconds": 2963,
+ "torch": "2.15.0+cu132",
+ "threads": 3
+}

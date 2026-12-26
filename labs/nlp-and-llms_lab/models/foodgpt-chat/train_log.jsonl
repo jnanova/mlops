@@ -1,0 +1,31 @@
+{"step": 100, "train_loss": 2.4425874763727187, "seconds": 42.9}
+{"step": 200, "train_loss": 0.9813288164138794, "seconds": 85.6}
+{"step": 300, "train_loss": 1.066914498358965, "seconds": 128.6}
+{"step": 400, "train_loss": 0.9985832679271698, "seconds": 172.0}
+{"step": 500, "train_loss": 0.9300751623511314, "seconds": 213.0, "val_loss": 0.797807997650178}
+{"step": 600, "train_loss": 0.9088728362321854, "seconds": 259.6}
+{"step": 700, "train_loss": 0.8266472959518433, "seconds": 300.8}
+{"step": 800, "train_loss": 0.7645972704142332, "seconds": 346.6}
+{"step": 900, "train_loss": 0.8539838924258948, "seconds": 391.1}
+{"step": 1000, "train_loss": 0.7768339175730944, "seconds": 437.9, "val_loss": 0.5809585389775858}
+{"step": 1100, "train_loss": 0.6299778587371111, "seconds": 488.9}
+{"step": 1200, "train_loss": 0.6392290157824755, "seconds": 534.9}
+{"step": 1300, "train_loss": 0.6343366101104766, "seconds": 578.7}
+{"step": 1400, "train_loss": 0.6491844348609448, "seconds": 627.0}
+{"step": 1500, "train_loss": 0.6680288437008858, "seconds": 665.7, "val_loss": 0.4952021319449916}
+{"step": 1600, "train_loss": 0.5073901461064816, "seconds": 717.8}
+{"step": 1700, "train_loss": 0.5917619105055928, "seconds": 759.4}
+{"step": 1800, "train_loss": 0.6585786805301904, "seconds": 801.3}
+{"step": 1900, "train_loss": 0.568860261105001, "seconds": 845.0}
+{"step": 2000, "train_loss": 0.6173243479803204, "seconds": 889.3, "val_loss": 0.4544966208547719}
+{"step": 2100, "train_loss": 0.4891700252518058, "seconds": 938.0}
+{"step": 2200, "train_loss": 0.5212027865834534, "seconds": 976.6}
+{"step": 2300, "train_loss": 0.4844094019755721, "seconds": 1014.7}
+{"step": 2400, "train_loss": 0.4339553087996319, "seconds": 1058.8}
+{"step": 2500, "train_loss": 0.5146595103293657, "seconds": 1101.2, "val_loss": 0.433814577094105}
+{"step": 2600, "train_loss": 0.3789470218634233, "seconds": 1153.8}
+{"step": 2700, "train_loss": 0.39704111160710454, "seconds": 1201.1}
+{"step": 2800, "train_loss": 0.3381173453293741, "seconds": 1254.3}
+{"step": 2900, "train_loss": 0.4296853467822075, "seconds": 1306.3}
+{"step": 3000, "train_loss": 0.3991378570534289, "seconds": 1356.2, "val_loss": 0.42011288784357326}
+{"step": 3006, "train_loss": 0.6112036534274617, "seconds": 1368.1, "val_loss": 0.41979225992103886}

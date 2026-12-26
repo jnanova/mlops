@@ -1,0 +1,71 @@
+{
+ "name": "fashion_surrogate",
+ "recipe": {
+  "what": "the attacker's surrogate: a wider network of another shape trained on the other half B",
+  "net": {
+   "c1": 32,
+   "c2": 32,
+   "hidden": 256
+  },
+  "data": "B",
+  "epochs": 8,
+  "lr": 0.001,
+  "batch": 128,
+  "seed": 7032,
+  "kind": "standard"
+ },
+ "parameters": 413802,
+ "threads": 2,
+ "torch": "2.15.0",
+ "numpy": "2.5.3",
+ "log": [
+  {
+   "epoch": 1,
+   "loss": 0.64094,
+   "test_accuracy": 0.8396,
+   "seconds": 41.0
+  },
+  {
+   "epoch": 2,
+   "loss": 0.39057,
+   "test_accuracy": 0.8588,
+   "seconds": 86.8
+  },
+  {
+   "epoch": 3,
+   "loss": 0.33317,
+   "test_accuracy": 0.8627,
+   "seconds": 141.7
+  },
+  {
+   "epoch": 4,
+   "loss": 0.30033,
+   "test_accuracy": 0.8875,
+   "seconds": 207.6
+  },
+  {
+   "epoch": 5,
+   "loss": 0.27622,
+   "test_accuracy": 0.892,
+   "seconds": 305.4
+  },
+  {
+   "epoch": 6,
+   "loss": 0.25572,
+   "test_accuracy": 0.8933,
+   "seconds": 388.2
+  },
+  {
+   "epoch": 7,
+   "loss": 0.23338,
+   "test_accuracy": 0.8972,
+   "seconds": 504.5
+  },
+  {
+   "epoch": 8,
+   "loss": 0.22101,
+   "test_accuracy": 0.8961,
+   "seconds": 593.4
+  }
+ ]
+}

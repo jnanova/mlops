@@ -1,0 +1,16 @@
+# Made by tools and builds from the files under version control: never committed
+# (Lecture 37). Delete any of them and it is made again.
+__pycache__/
+*.egg-info/
+build/
+dist/
+.venv/
+.coverage
+coverage.json
+htmlcov/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.hypothesis/
+# Secrets are never committed, not even in a private repository.
+.env

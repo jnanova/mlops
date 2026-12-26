@@ -1,0 +1,21 @@
+{
+ "model": "LlamaForCausalLM",
+ "parameters": 6401280,
+ "layers": 6,
+ "width": 256,
+ "heads": 4,
+ "kv_heads": 2,
+ "ffn": 688,
+ "context_trained": 512,
+ "batch_blocks": 16,
+ "steps": 2000,
+ "tokens_seen": 16384000,
+ "corpus_tokens": 4993931,
+ "optimizer": "AdamW(0.9, 0.95), wd 0.1",
+ "peak_lr": 0.003,
+ "schedule": "100 warm-up steps, cosine to 10%",
+ "seed": 601,
+ "torch": "2.15.0+cu132",
+ "threads": 4,
+ "seconds": 4458
+}

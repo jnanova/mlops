@@ -1,0 +1,68 @@
+{
+ "name": "fashion_noise025",
+ "recipe": {
+  "what": "Net() trained with Gaussian noise of standard deviation 0.25 added to every image (the base classifier of randomised smoothing), on half A",
+  "net": {},
+  "data": "A",
+  "epochs": 8,
+  "lr": 0.001,
+  "batch": 128,
+  "seed": 7034,
+  "kind": "noise",
+  "sigma": 0.25
+ },
+ "parameters": 206922,
+ "threads": 2,
+ "torch": "2.15.0",
+ "numpy": "2.5.3",
+ "log": [
+  {
+   "epoch": 1,
+   "loss": 0.76343,
+   "test_accuracy": 0.7766,
+   "seconds": 123.2
+  },
+  {
+   "epoch": 2,
+   "loss": 0.50274,
+   "test_accuracy": 0.818,
+   "seconds": 220.6
+  },
+  {
+   "epoch": 3,
+   "loss": 0.44762,
+   "test_accuracy": 0.8278,
+   "seconds": 350.0
+  },
+  {
+   "epoch": 4,
+   "loss": 0.42471,
+   "test_accuracy": 0.8341,
+   "seconds": 492.6
+  },
+  {
+   "epoch": 5,
+   "loss": 0.4037,
+   "test_accuracy": 0.8354,
+   "seconds": 630.4
+  },
+  {
+   "epoch": 6,
+   "loss": 0.3821,
+   "test_accuracy": 0.8507,
+   "seconds": 739.9
+  },
+  {
+   "epoch": 7,
+   "loss": 0.3726,
+   "test_accuracy": 0.8548,
+   "seconds": 930.4
+  },
+  {
+   "epoch": 8,
+   "loss": 0.35458,
+   "test_accuracy": 0.8515,
+   "seconds": 1095.7
+  }
+ ]
+}

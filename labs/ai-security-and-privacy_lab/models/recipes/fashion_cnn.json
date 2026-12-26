@@ -1,0 +1,67 @@
+{
+ "name": "fashion_cnn",
+ "recipe": {
+  "what": "the target of the course: Net() trained on the owner's half A of the training images",
+  "net": {},
+  "data": "A",
+  "epochs": 8,
+  "lr": 0.001,
+  "batch": 128,
+  "seed": 7031,
+  "kind": "standard"
+ },
+ "parameters": 206922,
+ "threads": 2,
+ "torch": "2.15.0",
+ "numpy": "2.5.3",
+ "log": [
+  {
+   "epoch": 1,
+   "loss": 0.67263,
+   "test_accuracy": 0.8355,
+   "seconds": 54.7
+  },
+  {
+   "epoch": 2,
+   "loss": 0.4057,
+   "test_accuracy": 0.8591,
+   "seconds": 84.3
+  },
+  {
+   "epoch": 3,
+   "loss": 0.3542,
+   "test_accuracy": 0.8712,
+   "seconds": 117.8
+  },
+  {
+   "epoch": 4,
+   "loss": 0.32246,
+   "test_accuracy": 0.8789,
+   "seconds": 148.0
+  },
+  {
+   "epoch": 5,
+   "loss": 0.29857,
+   "test_accuracy": 0.8816,
+   "seconds": 182.1
+  },
+  {
+   "epoch": 6,
+   "loss": 0.28102,
+   "test_accuracy": 0.8794,
+   "seconds": 216.5
+  },
+  {
+   "epoch": 7,
+   "loss": 0.26146,
+   "test_accuracy": 0.8842,
+   "seconds": 253.5
+  },
+  {
+   "epoch": 8,
+   "loss": 0.24907,
+   "test_accuracy": 0.8946,
+   "seconds": 285.8
+  }
+ ]
+}

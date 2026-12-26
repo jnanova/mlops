@@ -1,0 +1,8 @@
+# Deep Learning lab: the versions the lab was written and tested with (December 2026). Newer versions usually work; if a
+# test fails only on your computer, compare these first:  python3 -m pip install -r requirements.txt
+# PyTorch: on a computer with an NVIDIA GPU, install the CUDA build that pytorch.org gives for your driver; on a
+# computer without one, the CPU build is enough (every lab runs on a CPU, more slowly).
+torch==2.15.0
+numpy==2.5.3
+pandas==3.0.5
+matplotlib==3.11.2

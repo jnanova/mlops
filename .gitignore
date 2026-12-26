@@ -11,3 +11,9 @@ mlruns/
 logs/
 consumption.csv
 t21_partitions/
+
+# The lab folders of the other courses bring their own data and models
+!labs/**
+labs/**/__pycache__/
+labs/**/.pytest_cache/
+labs/**/.venv/

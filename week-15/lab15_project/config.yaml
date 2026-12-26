@@ -1,0 +1,20 @@
+# Settings shared by every training run (Lab 3).
+# Each run records a copy of this file in MLflow.
+
+data:
+  path: data/raw/default of credit card clients.xls
+
+split:
+  test_size: 0.2
+  seed: 42
+
+# Input columns that are NOT given to the model. ID is never used (see src/data.py).
+# The decision about SEX is recorded in data/README.md.
+exclude_columns: [SEX]
+
+threshold: 0.5
+
+mlflow:
+  tracking_uri: sqlite:///mlflow.db
+  experiment: credit-default
+  registered_model: credit-default

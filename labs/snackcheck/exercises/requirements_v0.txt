@@ -1,0 +1,9 @@
+The checker shall decide quickly whether a product may be sold.
+The checker should be easy to use for the canteen manager.
+When a product is scanned, the checker shall show its verdict.
+The checker shall refuse sugary drinks and the checker shall warn about salt.
+Products with more fat, sugars etc. shall be limited.
+The report shall list the products that are allowed and/or limited.
+It shall work without a network if possible.
+The thresholds for drinks are TBD.
+The checker shall refuse a drink whose sugars are more than 11.25 g per 100 ml.

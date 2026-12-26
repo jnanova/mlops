@@ -1,0 +1,21 @@
+; The zone food.test (served at 127.0.0.13), the authoritative server of the product-lookup service.
+food.test.            3600    SOA   ns1.food.test. admin.food.test. 2026120101 1800 900 604800 300
+food.test.            3600    NS    ns1.food.test.
+ns1.food.test.        3600    A     127.0.0.13
+www.food.test.        300     CNAME api.food.test.
+api.food.test.        60      A     10.0.0.2
+api.food.test.        60      A     10.0.0.3
+api.food.test.        60      AAAA  fd00::2
+food.test.            3600    MX    10 mail.food.test.
+mail.food.test.       3600    A     10.0.0.25
+food.test.            3600    TXT   "v=spf1 -all"
+big.food.test.        60      TXT   "record 01 of 10, too many for one UDP reply"
+big.food.test.        60      TXT   "record 02 of 10, too many for one UDP reply"
+big.food.test.        60      TXT   "record 03 of 10, too many for one UDP reply"
+big.food.test.        60      TXT   "record 04 of 10, too many for one UDP reply"
+big.food.test.        60      TXT   "record 05 of 10, too many for one UDP reply"
+big.food.test.        60      TXT   "record 06 of 10, too many for one UDP reply"
+big.food.test.        60      TXT   "record 07 of 10, too many for one UDP reply"
+big.food.test.        60      TXT   "record 08 of 10, too many for one UDP reply"
+big.food.test.        60      TXT   "record 09 of 10, too many for one UDP reply"
+big.food.test.        60      TXT   "record 10 of 10, too many for one UDP reply"

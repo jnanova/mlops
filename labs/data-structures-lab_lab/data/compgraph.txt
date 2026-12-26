@@ -1,0 +1,18 @@
+loss mean sq
+sq square diff
+diff sub yhat y
+yhat add z2 b2
+z2 matmul h W2
+h relu a1
+a1 add z1 b1
+z1 matmul x W1
+reg sum_sq W1 W2
+total add loss reg_scaled
+reg_scaled mul reg lam
+x input
+y input
+W1 param
+b1 param
+W2 param
+b2 param
+lam const

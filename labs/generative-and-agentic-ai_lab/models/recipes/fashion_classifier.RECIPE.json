@@ -1,0 +1,12 @@
+{
+ "data": "Fashion-MNIST train (60,000)",
+ "epochs": 4,
+ "batch": 128,
+ "lr": 0.001,
+ "augment": "shift of -2 to 2 pixels",
+ "seed": 701,
+ "test_accuracy": 0.9022,
+ "seconds": 189,
+ "torch": "2.15.0+cu132",
+ "threads": 3
+}

@@ -1,0 +1,9 @@
+# nat.nft: the NAT of r1 (given; loaded with nft -f nat.nft in r1). A packet from the inside, 192.168.1.0/24,
+# that leaves by eth1 gets r1's outside address as its source (masquerade); the kernel's connection tracking
+# remembers the change, and changes the replies back.
+table ip nat {
+    chain postrouting {
+        type nat hook postrouting priority srcnat; policy accept;
+        ip saddr 192.168.1.0/24 oifname "eth1" masquerade
+    }
+}

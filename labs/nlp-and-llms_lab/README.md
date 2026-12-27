@@ -66,8 +66,4 @@ until its checks pass. The tests stop at the first step that is not written yet 
 
 ## Setting up
 
-Python 3.11 or later, `make`, and the libraries of `requirements.txt`: PyTorch, transformers, tokenizers,
-safetensors, NumPy, pandas, SciPy, scikit-learn, Matplotlib, regex and sacrebleu
-(`python3 -m pip install -r requirements.txt`). On a computer with a GPU, install the CUDA build of PyTorch that
-pytorch.org gives for its driver; without one, the CPU build is enough. On a shared computer,
-`export OMP_NUM_THREADS=4` before a session keeps the machine responsive.
+The course workspace in GitHub Codespaces has everything that you need: Python with the libraries of `requirements.txt`. There is nothing to install.

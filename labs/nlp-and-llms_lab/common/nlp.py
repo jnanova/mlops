@@ -1,6 +1,6 @@
-"""nlp.py: what every lab folder shares: the data and the models of the pack, the device, seeds and timing.
+"""nlp.py: what every lab folder shares: the data and the models of the course, the device, seeds and timing.
 
-The data (data/ of the lab pack; "make data" in l01_text checks every file):
+The data (data/ of the lab files; "make data" in l01_text checks every file):
     food()                  the food data set: packaged foods sold in India (Open Food Facts), one row per product,
                             as a DataFrame (code, product_name, brand, quantity, food_group, food_subgroup,
                             nova_group, nutriscore_grade, energy_kcal and the NUTRIENTS, additives, labels,
@@ -8,7 +8,7 @@ The data (data/ of the lab pack; "make data" in l01_text checks every file):
     food_split(df, split)   the rows of df in "train", "val", "val_a", "val_b" or "test" (test: the locked test set of
                             the earlier courses, CRC-32 of the barcode, remainder 0 on 5; val: remainder 1, cut in two
                             halves val_a and val_b by another CRC-32)
-    books()                 the 18 books of the pack as {file name: text}
+    books()                 the 18 books of the course as {file name: text}
     book_words(names=None)  the words of the books (or of the named ones), lower case, in order
     udhr()                  the Universal Declaration of Human Rights as {language code: text}; LANGUAGES names them
     conllu_path(name)       the path of a treebank file of data/ud, such as "en_ewt-ud-train.conllu.gz"
@@ -16,7 +16,7 @@ The data (data/ of the lab pack; "make data" in l01_text checks every file):
     uner_path(name)         the path of a named-entity file of data/uner, such as "en_ewt-ud-train.iob2.gz"
     course(name)            a file of data/course (made from the food data) as a list of dicts, one per line
     GROUPS                  the nine food groups of the classification labs
-The course models (models/ of the pack; see models/README.md):
+The course models (models/ of the course; see models/README.md):
     model_path(name)        the folder of "foodgpt-base", "foodgpt-chat", "foodbert" or "foodbert-sim"
     tokenizer(name)         a tokenizers.Tokenizer: "gpt2", "smollm2", "qwen3" (byte-level BPE), "mbert", "muril"
                             (WordPiece), or the course's own "foodgpt" and "foodbert"
@@ -56,7 +56,7 @@ _cache = {}
 def _path(name, root=DATA):
     p = os.path.join(root, name)
     if not os.path.exists(p):
-        raise SystemExit("nlp.py: %s is missing from %s. Unpack the lab pack again, or ask your teacher for the "
+        raise SystemExit("nlp.py: %s is missing from %s. Get the file back with git restore, or ask your teacher for the "
                          "folder %s/." % (name, root, os.path.basename(root)))
     return p
 
@@ -119,7 +119,7 @@ def course(name):
 
 
 def open_text(path):
-    """A text file of the pack, gzipped or not, as one string."""
+    """A text file of the course, gzipped or not, as one string."""
     if path.endswith(".gz"):
         with gzip.open(path, "rt", encoding="utf-8") as f:
             return f.read()
@@ -135,7 +135,7 @@ def check_data(verbose=True):
             name = name.strip()
             got = hashlib.sha256(open(_path(name), "rb").read()).hexdigest()
             if got != want:
-                raise SystemExit("data/%s is damaged: its SHA-256 sum differs. Unpack the lab pack again." % name)
+                raise SystemExit("data/%s is damaged: its SHA-256 sum differs. Get the file back with git restore." % name)
             n += 1
             if verbose:
                 print("  %-42s %8.2f MB  OK" % (name, os.path.getsize(_path(name)) / 1e6))
@@ -151,7 +151,7 @@ def check_models(verbose=True):
             name = name.strip()
             got = hashlib.sha256(open(_path(name, MODELS), "rb").read()).hexdigest()
             if got != want:
-                raise SystemExit("models/%s is damaged: its SHA-256 sum differs. Unpack the lab pack again." % name)
+                raise SystemExit("models/%s is damaged: its SHA-256 sum differs. Get the file back with git restore." % name)
             n += 1
             if verbose and name.endswith(".safetensors"):
                 print("  %-42s %8.2f MB  OK" % (name, os.path.getsize(_path(name, MODELS)) / 1e6))

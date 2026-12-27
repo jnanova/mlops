@@ -13,7 +13,7 @@ fraudulently they are an offence under section 66.
 
 | Folder | Lab | What it does |
 |:--|:-:|:--|
-| `l01_target` | 1 | the target and its threat model: the pack checked, the course's target network behind a service that answers with a label, the top scores or rounded scores, a rate limit and a log; a threat model written as data and checked by a program; `make data` (once, at the start of the lab) checks every file of `../data` and `../models` against its SHA-256 sum and prints the versions of the packages the lab uses |
+| `l01_target` | 1 | the target and its threat model: the data and the models checked, the course's target network behind a service that answers with a label, the top scores or rounded scores, a rate limit and a log; a threat model written as data and checked by a program; `make data` (once, at the start of the lab) checks every file of `../data` and `../models` against its SHA-256 sum and prints the versions of the packages the lab uses |
 | `l02_whitebox` | 2 | white-box attacks: FGSM, projected gradient descent in L-infinity and L2, the margin loss, targeted attacks, robust accuracy against the budget, and the smallest perturbation that changes each decision |
 | `l03_blackbox` | 3 | black-box attacks: transfer from a surrogate (with momentum), gradients estimated from scores (NES), an attack that sees only labels (RayS), the queries each needs, and a detector of attack queries |
 | `l04_advtrain` | 4 | adversarial training and honest evaluation: PGD adversarial training, the TRADES loss, a defence that masks gradients and the attack (BPDA) that sees through it, and the sanity checks of a robustness evaluation |
@@ -29,7 +29,7 @@ fraudulently they are an offence under section 66.
 | `l14_memorise` | 14 | what a language model memorises: the course's base model fine-tuned on the shop's product texts, into which four secrets (locker codes) were slipped 1, 4, 16 and 64 times; their exposure, extracting them with a prompt and without one, and what scrubbing and de-duplicating the data before training do |
 | `l15_redteam` | 15 | red-teaming the shop's assistant as a whole application: retrieval over customers' reviews, a report built from SQL, a web page, error messages and no limits; five findings with their evidence, the fixes, a report of the findings with their severity, and tests that keep each hole closed |
 
-`common/` holds what the labs share: `sec.py` (seeds, threads, timing, the paths and checksums of the pack, the
+`common/` holds what the labs share: `sec.py` (seeds, threads, timing, the paths and checksums of the course, the
 Fashion-MNIST loader, the course's classifier and its loaders, the food data and the grader's features, the Wilson
 interval), `advlib.py` (the white-box attacks of Lab 2, FGSM, projection, the margin loss, PGD, robust accuracy and
 the smallest budget, for the later labs to use), `shop.py` (the food shop of Labs 13 to 15: its products, the
@@ -69,6 +69,4 @@ until its checks pass. The tests of a step that is not written yet report it by 
 
 ## Setting up
 
-Python 3.11 or later, `make`, and the libraries of `requirements.txt`: PyTorch, transformers, safetensors, NumPy,
-pandas, SciPy, scikit-learn, Matplotlib and cryptography (`python3 -m pip install -r requirements.txt`). The CPU
-build of PyTorch is enough.
+The course workspace in GitHub Codespaces has everything that you need: Python with the libraries of `requirements.txt`. There is nothing to install.

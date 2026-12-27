@@ -1,4 +1,4 @@
-"""The tests of the course pack: python3 -m unittest -q (from the pack's folder)."""
+"""The tests of the course library: python3 -m unittest -q (from this folder)."""
 import glob
 import itertools
 import os

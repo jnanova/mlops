@@ -1,17 +1,15 @@
-Formal Languages and Compiler Design: the course pack
-=====================================================
+Formal Languages and Compiler Design: the course library
+========================================================
 
-This pack holds the Python programs that the notes run: every construction of the course (finite automata,
+This library holds the Python programs that the notes run: every construction of the course (finite automata,
 regular expressions, a lexer generator, grammars and parsers, pushdown automata, Turing machines, satisfiability
 and the reductions between NP-complete problems) and Mini, a small compiler from a teaching language to RISC-V
 with a simulator to run the result.
 
-What you need: Python 3.11 or later. Nothing else: the package uses only the standard library.
+The course workspace in GitHub Codespaces has everything that you need: Python and the libraries of the programs. There is nothing to install.
 
-Install: unpack the archive and work in its folder, or put the folder on PYTHONPATH:
+Run the tests in this folder:
 
-    tar xzf formal-languages-and-compilers_course_pack.tar.gz
-    cd formal-languages-and-compilers_course_pack
     python3 -m unittest -q              # the tests: every module, and every example program
 
 Try it:

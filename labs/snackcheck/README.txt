@@ -1,5 +1,5 @@
-Course pack: Software Engineering
-===========================================
+Software Engineering
+====================
 
 snackcheck decides which packaged snacks and drinks a school canteen may sell. It is the
 course case: every lecture works on some part of it, and every program in the notes runs
@@ -32,11 +32,8 @@ on it. It is small on purpose: about 700 lines of code, 80 tests and a few tools
   SHA256SUMS        checksums of the data (sha256sum -c SHA256SUMS)
 
 HOW TO USE IT
-1. Unpack the pack (tar xzf software-engineering_course_pack.tar.gz) and go into its folder, snackcheck.
-2. Make a virtual environment and install the package with its tools (Lecture 37 explains):
-       python3 -m venv .venv
-       source .venv/bin/activate            (on Windows: .venv\Scripts\activate)
-       python3 -m pip install -e ".[dev]"
+1. Open the course workspace. It opens in this folder, with everything installed.
+2. On a computer of your own, make a virtual environment first and install the package with its tools (Lecture 37 explains).
 3. Check the data and run the tests:
        sha256sum -c SHA256SUMS
        python3 -m pytest -q

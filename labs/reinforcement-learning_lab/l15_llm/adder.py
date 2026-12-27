@@ -21,7 +21,7 @@ width 64, about 100,000 parameters).
     is_carry(pairs)                                   which problems need a carry from the units to the tens
     make_pretrained(path)                             pretrain on the text (supervised, the answer tokens only) and
                                                       save; tools/make_models.py calls it (about 2 minutes)
-    load(path=None)                                   the pretrained model of the pack (models/adder.pt)
+    load(path=None)                                   the pretrained model of the course (models/adder.pt)
 """
 import os
 import sys

@@ -1,5 +1,5 @@
 /* product.h: one product of the products table as a binary record of 64 bytes (the records of the systems-
- * programming course, carried by the lab pack in ../data).
+ * programming course, carried by the lab files in ../data).
  *
  * products.bin   the records, one after another, in the order of the CSV file (sorted by barcode)
  * products.names the product names, one after another with no separator; record i's name is the name_len bytes

@@ -1,4 +1,4 @@
-# Operating Systems: the lab pack
+# Operating Systems: the lab files
 
 Fifteen labs in C (C11 with POSIX) on Linux. Each lab is a folder with the programs to complete, their tests and a
 Makefile. Every lab works on one real file, the **products table**: 10,600 packaged foods sold in India, from
@@ -7,15 +7,11 @@ later labs map into memory, search with threads and pass between processes.
 
 ## What you need
 
-A Linux computer (or Windows with WSL 2) with `gcc`, `make`, `gdb`, `valgrind`, `strace`, `python3` and
-matplotlib. On Debian or Ubuntu:
+The course workspace in GitHub Codespaces has everything that you need: the compiler, the debugging tools, Python with matplotlib and the tools that the labs use. There is nothing to install.
 
-    sudo apt install build-essential gdb valgrind strace python3-matplotlib
+Check the table first:
 
-Unpack the pack in your home folder, then unpack and check the table:
-
-    tar xzf operating-systems_lab.tar.gz
-    cd operating-systems_lab/l01_tools && make data
+    cd l01_tools && make data
 
 `make data` ends with `CHECKED  data: products.csv, products.bin, products.names`.
 

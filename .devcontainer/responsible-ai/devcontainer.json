@@ -14,7 +14,8 @@
   },
   "remoteEnv": {
     "PATH": "/home/vscode/.venv/bin:${containerEnv:PATH}",
-    "VIRTUAL_ENV": "/home/vscode/.venv"
+    "VIRTUAL_ENV": "/home/vscode/.venv",
+    "PYTHONPATH": "/workspaces/mlops/labs/responsible-ai_course_pack"
   },
   "postCreateCommand": "bash /workspaces/mlops/.devcontainer/lab-setup.sh",
   "customizations": {

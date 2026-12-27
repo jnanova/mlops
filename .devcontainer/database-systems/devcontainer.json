@@ -11,11 +11,14 @@
     "LAB_APT": "make",
     "LAB_PIP": "",
     "LAB_FOLDERS": "database-systems_lab",
-    "LAB_POSTGRES": "1"
+    "LAB_POSTGRES": "1",
+    "LAB_DIR": "labs/database-systems_lab",
+    "LAB_PREPARE": "make -C l01_algebra db"
   },
   "remoteEnv": {
     "PATH": "/home/vscode/.venv/bin:${containerEnv:PATH}",
-    "VIRTUAL_ENV": "/home/vscode/.venv"
+    "VIRTUAL_ENV": "/home/vscode/.venv",
+    "PYTHONPATH": "/workspaces/mlops/labs/database-systems_lab/common"
   },
   "postCreateCommand": "bash /workspaces/mlops/.devcontainer/lab-setup.sh",
   "customizations": {

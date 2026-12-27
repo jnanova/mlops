@@ -181,7 +181,7 @@ def check_data():
         if not os.path.exists(p) or hashlib.sha256(open(p, "rb").read()).hexdigest() != h:
             bad.append(name)
     if bad:
-        sys.exit("db.py: these data files are missing or changed: %s; unpack the lab pack again" % ", ".join(bad))
+        sys.exit("db.py: these data files are missing or changed: %s; get the file back with git restore" % ", ".join(bad))
     return n
 
 

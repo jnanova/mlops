@@ -2,7 +2,7 @@
 behaviour policy, behaviour cloning, Q-learning on a fixed data set (offline DQN) against conservative Q-learning
 (CQL), and DAgger.
 
-    load_expert()                      the expert Q-network of the pack (models/cartpole_expert.pt, made by Lab 11's
+    load_expert()                      the expert Q-network of the course (models/cartpole_expert.pt, made by Lab 11's
                                        DQN); expert_act(s) is its greedy action                               (given)
     mlp(n_in, n_out, hidden=64)        an MLP with two hidden layers of ReLUs                                 (given)
     collect(act, episodes, eps, seed)  episodes of CartPole-v1 in which act(s) is taken, or with probability eps a

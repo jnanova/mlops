@@ -16,7 +16,7 @@ jobs:
   course:
     name: ${{ matrix.config }}
     runs-on: ubuntu-24.04
-    timeout-minutes: 45
+    timeout-minutes: 60
     strategy:
       fail-fast: false
       matrix:
@@ -35,6 +35,7 @@ jobs:
           - reinforcement-learning-lab-02
           - generative-and-agentic-ai-lab-02
           - ai-security-and-privacy-lab-02
+          - computing-tools-for-ai-session-09
           - computing-tools-for-ai-session-13
           - mlops-lab-01
           - mlops-lab-03
@@ -52,6 +53,17 @@ jobs:
           - responsible-ai
           - advanced-linear-algebra
           - formal-languages-and-compilers
+          - machine-learning
+          - advanced-machine-learning
+          - deep-learning
+          - nlp-and-llms
+          - computer-vision
+          - reinforcement-learning
+          - generative-and-agentic-ai
+          - ai-security-and-privacy
+          - database-systems
+          - operating-systems
+          - computer-networks
     steps:
       - uses: actions/checkout@v5
       - name: Build the workspace
@@ -67,6 +79,11 @@ jobs:
             mlops-lab-01) in_workspace bash -c 'python3 --version && docker version' ;;
             mlops-lab-03) in_workspace bash -c 'cd ~/mlops/credit-default-mlops && ls models && git log --oneline' ;;
             mlops-lab-*) in_workspace bash -c 'cd ~/mlops/credit-default-mlops && . .venv/bin/activate && python src/evaluate.py 2>/dev/null && docker version > /dev/null && { [ "$MLOPS_LAB" -lt 12 ] || { kubectl version --client && minikube version; }; }' ;;
+            computing-tools-for-ai-session-*)
+              in_workspace bash /workspaces/mlops/.devcontainer/check-tools.sh
+              in_workspace bash /workspaces/mlops/.devcontainer/check-labs.sh computing-tools-for-ai ;;
             *-lab-[0-9]*|*-session-[0-9]*) in_workspace bash /workspaces/mlops/.devcontainer/check-labs.sh "$(echo "$config" | sed -E 's/-(lab|session)-[0-9]+$//')" ;;
-            *) in_workspace bash -c 'python3 -c "import sys; print(sys.prefix)" && ls' ;;
+            *)
+              folder=$(in_workspace bash -c 'echo "/workspaces/mlops/labs/${LAB_FOLDERS%% *}"')
+              in_workspace bash -c "pip install --quiet nbclient && python3 /workspaces/mlops/.devcontainer/check-lectures.py $folder" ;;
           esac

@@ -11,7 +11,7 @@
     wordpiece(word, vocab)       BERT's greedy longest-match-first cut of one word into vocab pieces ("##" inside)
     fertility(tok, words)        the mean number of tokens per word of a tokenizers.Tokenizer
 Given:
-    tables(name)                 (vocab, ranks) of the byte-level BPE tokeniser name of the pack ("gpt2")
+    tables(name)                 (vocab, ranks) of the byte-level BPE tokeniser name of the course ("gpt2")
 """
 import collections
 import json

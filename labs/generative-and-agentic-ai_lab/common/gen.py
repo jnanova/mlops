@@ -11,7 +11,7 @@ Seeds and the computer:
     Timer                   with Timer() as t: ...; t.seconds is the time of the block
     show_device()           one line: the device (the CPU), the versions of PyTorch, transformers and NumPy, the
                             threads
-The pack (data/ and models/; "make data" in l01_vae checks every file):
+The course files (data/ and models/; "make data" in l01_vae checks every file):
     data_path(name), model_path(name), check_data(), check_models()
 Data:
     fashion(split)          the Fashion-MNIST images (N, 28, 28) as uint8 and their labels (N,): split "train"
@@ -24,7 +24,7 @@ The course's networks (the classes; the weights are in models/):
     UNet(...)               a small U-Net for 28 x 28 images, conditioned on the time t and, optionally, a class
     Classifier()            a small convolutional classifier of Fashion-MNIST; features(x) gives 128 numbers
     AutoEncoder()           28 x 28 images <-> latents of shape (4, 7, 7)
-    load_flow(), load_classifier(), load_autoencoder()   the trained networks of the pack, ready for use
+    load_flow(), load_classifier(), load_autoencoder()   the trained networks of the course, ready for use
 Measures and pictures:
     frechet(f1, f2)         the Frechet distance between two sets of feature vectors (rows), as in FID
     fd(images, ref_feats, clf)   the Frechet distance of images (uint8) from the reference features, in the
@@ -96,7 +96,7 @@ def show_device():
     return "device: cpu; %s%s, NumPy %s" % (tv, xv, np.__version__)
 
 
-# ------------------------------------------------------------------ the pack
+# ------------------------------------------------------------------ the course files
 def data_path(name):
     return os.path.join(DATA, name)
 
@@ -118,7 +118,7 @@ def _check(folder):
             for block in iter(lambda: f.read(1 << 20), b""):
                 h.update(block)
         if h.hexdigest() != digest:
-            raise SystemExit("%s: the file is damaged or was changed (SHA-256 differs); unpack the lab pack again"
+            raise SystemExit("%s: the file is damaged or was changed (SHA-256 differs); get the file back with git restore"
                              % os.path.join(os.path.basename(folder), name))
         n += 1
     return n

@@ -67,7 +67,4 @@ until its checks pass. The tests of a step that is not written yet report it by 
 
 ## Setting up
 
-Python 3.11 or later, `make`, and the libraries of `requirements.txt`: PyTorch, torchvision, NumPy, pandas, SciPy,
-scikit-learn, scikit-image, Matplotlib and Pillow (`python3 -m pip install -r requirements.txt`). On a computer with a GPU,
-install the CUDA builds of PyTorch and torchvision that pytorch.org gives for its driver; without one, the CPU
-builds are enough. On a shared computer, `export OMP_NUM_THREADS=4` before a session keeps the machine responsive.
+The course workspace in GitHub Codespaces has everything that you need: Python with the libraries of `requirements.txt`. There is nothing to install.

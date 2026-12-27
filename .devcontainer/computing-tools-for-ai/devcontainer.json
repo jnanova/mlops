@@ -8,7 +8,7 @@
   },
   "workspaceFolder": "/workspaces/mlops/labs/computing-tools-for-ai_practice",
   "containerEnv": {
-    "LAB_APT": "git make gcc nano vim tmux pandoc gawk rsync openssh-client file tree bc texlive-latex-recommended texlive-latex-extra texlive-fonts-recommended latexmk",
+    "LAB_APT": "git make gcc nano vim tmux pandoc rsync openssh-client openssh-server openssl file tree bc zip unzip jq dos2unix procps man-db manpages texlive-latex-recommended texlive-latex-extra texlive-fonts-recommended lmodern latexmk poppler-utils",
     "LAB_PIP": "jupyterlab nbconvert nbstripout numpy pandas matplotlib",
     "LAB_FOLDERS": "computing-tools-for-ai_practice"
   },
@@ -21,7 +21,7 @@
     "vscode": {
       "settings": {
         "python.defaultInterpreterPath": "/home/vscode/.venv/bin/python",
-        "terminal.integrated.cwd": "/workspaces/mlops/labs/computing-tools-for-ai_practice",
+        "terminal.integrated.cwd": "/home/vscode",
         "git.openRepositoryInParentFolders": "always"
       },
       "extensions": [
@@ -29,5 +29,9 @@
         "ms-toolsai.jupyter"
       ]
     }
-  }
+  },
+  "postStartCommand": "bash /workspaces/mlops/.devcontainer/practice-server.sh",
+  "runArgs": [
+    "--privileged"
+  ]
 }

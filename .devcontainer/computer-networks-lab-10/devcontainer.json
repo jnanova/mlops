@@ -16,7 +16,8 @@
   },
   "remoteEnv": {
     "PATH": "/home/vscode/.venv/bin:${containerEnv:PATH}",
-    "VIRTUAL_ENV": "/home/vscode/.venv"
+    "VIRTUAL_ENV": "/home/vscode/.venv",
+    "PYTHONPATH": "/workspaces/mlops/labs/computer-networks_lab/common"
   },
   "postCreateCommand": "bash /workspaces/mlops/.devcontainer/lab-setup.sh",
   "customizations": {

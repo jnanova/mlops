@@ -30,6 +30,15 @@ for folder in ${LAB_FOLDERS:-}; do
         # The CPU build of PyTorch is enough for every lab, and it is much smaller
         pip install --quiet --extra-index-url https://download.pytorch.org/whl/cpu -r "$repo/labs/$folder/requirements.txt"
     fi
+    # Computing Tools for AI: the data of the course, and the folder ~/course that Session 1 makes
+    if [ -f "$repo/labs/$folder/course-data.zip" ]; then
+        cp "$repo/labs/$folder/course-data.zip" ~/course-data.zip
+        if [ -n "${LAB_COURSE_FOLDER:-}" ]; then
+            mkdir -p ~/course
+            unzip -q ~/course-data.zip -d ~/course
+            mv ~/course/course-data ~/course/data
+        fi
+    fi
 done
 if [ -n "${LAB_RARS:-}" ]; then
     curl -sSfL -o ~/rars.jar https://github.com/TheThirdOne/rars/releases/download/v1.6/rars1_6.jar

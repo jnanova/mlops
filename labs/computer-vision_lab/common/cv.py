@@ -1,7 +1,7 @@
-"""cv.py: what every lab folder shares: the data and the models of the pack, the course network, the device, seeds
+"""cv.py: what every lab folder shares: the data and the models of the course, the course network, the device, seeds
 and timing.
 
-The data (data/ of the lab pack; "make data" in l01_images checks every file):
+The data (data/ of the lab files; "make data" in l01_images checks every file):
     pets(split=None)        the Oxford-IIIT Pet data set as a DataFrame, one row per image (name, breed_id, breed,
                             species, split, width, height, head box, heads, pet box, pet_parts, orig_width,
                             orig_height, note); split "train", "val" or "test" (the locked test set) keeps those rows
@@ -19,7 +19,7 @@ The data (data/ of the lab pack; "make data" in l01_images checks every file):
                             (those of ImageNet), for normalising its inputs
     normalise(x)            a float image (or batch) with values in [0, 1] normalised by MEAN and STD
     UNSEEN_BREEDS           the ten breed numbers that Labs 14 and 15 keep out of training
-The course network (models/ of the pack; see models/README.md):
+The course network (models/ of the course; see models/README.md):
     ResNetS(num_classes)    the course's residual network: a stem and four stages of two basic blocks,
                             widths 32, 64, 128 and 256, 2.8 million numbers (ResNet-18's design at half
                             its widths); features(x) gives the four stages
@@ -53,7 +53,7 @@ _cache = {}
 def _path(name, root=DATA):
     p = os.path.join(root, name)
     if not os.path.exists(p):
-        raise SystemExit("cv.py: %s is missing from %s. Unpack the lab pack again, or ask your teacher for the "
+        raise SystemExit("cv.py: %s is missing from %s. Get the file back with git restore, or ask your teacher for the "
                          "folder %s/." % (name, root, os.path.basename(root)))
     return p
 
@@ -135,7 +135,7 @@ def read_rgb(name):
 
 def read_image(name):
     # Pillow, not torchvision.io: torchvision's image decoders are deprecated since torchvision 0.29 (in favour of
-    # TorchCodec). Both give the same pixels for every photograph of the pack.
+    # TorchCodec). Both give the same pixels for every photograph of the course.
     import torch
     return torch.from_numpy(read_rgb(name)).permute(2, 0, 1).contiguous()
 
@@ -271,7 +271,7 @@ def load_model(name="resnet_s_nette20"):
     return m.eval()
 
 
-# ------------------------------------------------------------------ checks of the pack
+# ------------------------------------------------------------------ checks of the course
 def _check(root, label, verbose):
     n = 0
     with open(_path("SHA256SUMS", root)) as f:
@@ -281,7 +281,7 @@ def _check(root, label, verbose):
             with open(_path(name, root), "rb") as f:
                 got = hashlib.sha256(f.read()).hexdigest()
             if got != want:
-                raise SystemExit("%s/%s is damaged: its SHA-256 sum differs. Unpack the lab pack again."
+                raise SystemExit("%s/%s is damaged: its SHA-256 sum differs. Get the file back with git restore."
                                  % (label, name))
             n += 1
     if verbose:

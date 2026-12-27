@@ -1,4 +1,4 @@
-# Computer Networks: the lab pack
+# Computer Networks: the lab files
 
 Fifteen labs in C (C11 with POSIX) on Linux, with the socket interface. Each lab is a folder with the programs to
 complete, their tests and a Makefile. The servers of the labs serve one real table, the **products table**: 10,600
@@ -7,18 +7,11 @@ binary records of the systems-programming course.
 
 ## What you need
 
-A Linux computer on which you may use `sudo` (a virtual machine is enough; WSL 2 runs most labs, but not all of
-its kernels allow network namespaces), with `gcc`, `make`, `python3` and matplotlib, the OpenSSL headers, and the
-network tools. On Debian or Ubuntu:
+The course workspace in GitHub Codespaces has everything that you need: the compiler, the debugging tools, Python with matplotlib and the tools that the labs use. There is nothing to install.
 
-    sudo apt install build-essential gdb valgrind python3-matplotlib libssl-dev openssl \
-                     iproute2 iputils-ping tcpdump nftables ethtool traceroute curl netcat-openbsd \
-                     dnsutils iperf3
+Check the table first:
 
-Unpack the pack in your home folder, then check the table:
-
-    tar xzf computer-networks_lab.tar.gz
-    cd computer-networks_lab/l01_measure && make data
+    cd l01_measure && make data
 
 `make data` ends with `CHECKED  data: products_r1.csv.gz, products.bin, products.names`.
 

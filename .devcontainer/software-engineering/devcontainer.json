@@ -23,7 +23,8 @@
       "settings": {
         "python.defaultInterpreterPath": "/home/vscode/.venv/bin/python",
         "terminal.integrated.cwd": "/workspaces/mlops/labs/snackcheck",
-        "git.openRepositoryInParentFolders": "always"
+        "git.openRepositoryInParentFolders": "always",
+        "jupyter.notebookFileRoot": "/workspaces/mlops/labs/snackcheck"
       },
       "extensions": [
         "ms-python.python",

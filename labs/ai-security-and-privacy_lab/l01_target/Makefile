@@ -1,4 +1,4 @@
-# Lab 1: the target and its threat model: the pack checked, the course's target network behind a service that
+# Lab 1: the target and its threat model: the data and the models checked, the course's target network behind a service that
 # answers with a label, the top scores or rounded scores, a rate limit and a log; a threat model written as data
 MODS := service threat
 RUNS := show_target.py

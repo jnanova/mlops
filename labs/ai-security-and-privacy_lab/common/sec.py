@@ -1,4 +1,4 @@
-"""sec.py: what every lab folder of the course shares: seeds, threads, timing, the data and models of the pack, the
+"""sec.py: what every lab folder of the course shares: seeds, threads, timing, the data and models of the course, the
 Fashion-MNIST images, the course's networks, the food data and its grader's features, and small measures.
 
 Seeds and the computer:
@@ -10,7 +10,7 @@ Seeds and the computer:
                             number of threads
     Timer                   with Timer() as t: ...; t.seconds is the time of the block
     show_device()           one line: the device (the CPU), the versions of PyTorch and NumPy, the threads
-The pack (data/ and models/; "make data" in l01_target checks every file):
+The course files (data/ and models/; "make data" in l01_target checks every file):
     data_path(name), model_path(name), check_data(), check_models()
 Fashion-MNIST:
     fashion(split)          the images (N, 28, 28) as uint8 and their labels (N,): split "train" (60,000) or "test"
@@ -20,7 +20,7 @@ Fashion-MNIST:
     CLASSES                 the ten names of the Fashion-MNIST classes
 The course's networks:
     Net(...)                the small convolutional classifier of the course (inputs in [0, 1])
-    load_net(name)          a trained network of the pack ("fashion_cnn", "fashion_surrogate", "fashion_cnn_at",
+    load_net(name)          a trained network of the course ("fashion_cnn", "fashion_surrogate", "fashion_cnn_at",
                             "fashion_noise025", "fashion_noise050"), in evaluation mode
     predict(model, x)       logits for a tensor of images, in batches, without gradients
     accuracy(model, x, y)   the share of images classified correctly
@@ -99,7 +99,7 @@ def show_device():
     return "device: cpu; %s, NumPy %s" % (tv, np.__version__)
 
 
-# ------------------------------------------------------------------ the pack
+# ------------------------------------------------------------------ the course files
 def data_path(name):
     return os.path.join(DATA, name)
 
@@ -121,7 +121,7 @@ def _check(folder):
             for block in iter(lambda: f.read(1 << 20), b""):
                 h.update(block)
         if h.hexdigest() != digest:
-            raise SystemExit("%s: the file is damaged or was changed (SHA-256 differs); unpack the lab pack again"
+            raise SystemExit("%s: the file is damaged or was changed (SHA-256 differs); get the file back with git restore"
                              % os.path.join(os.path.basename(folder), name))
         n += 1
     return n
@@ -200,7 +200,7 @@ def Net(**kw):
 
 
 def load_net(name):
-    """A trained network of the pack, in evaluation mode. Its shape is read from the file's metadata."""
+    """A trained network of the course, in evaluation mode. Its shape is read from the file's metadata."""
     import json
     from safetensors import safe_open
     from safetensors.torch import load_file

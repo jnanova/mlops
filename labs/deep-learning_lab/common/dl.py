@@ -1,6 +1,6 @@
-"""dl.py: what every lab folder shares: the data of the pack, the device, seeds and timing.
+"""dl.py: what every lab folder shares: the data of the course, the device, seeds and timing.
 
-The data (data/ of the lab pack, checked by "make data" in l01_tensors):
+The data (data/ of the lab files, checked by "make data" in l01_tensors):
     fashion(split)          Fashion-MNIST as (images, labels): uint8 tensor N x 28 x 28 and int64 tensor N.
                             split "train" (the first 50,000 training images), "val" (the last 10,000 training
                             images) or "test" (the 10,000 test images)
@@ -43,7 +43,7 @@ _cache = {}
 def _path(name):
     p = os.path.join(DATA, name)
     if not os.path.exists(p):
-        raise SystemExit("dl.py: %s is missing from %s. Unpack the lab pack again, or ask your teacher for the "
+        raise SystemExit("dl.py: %s is missing from %s. Get the file back with git restore, or ask your teacher for the "
                          "folder data/." % (name, DATA))
     return p
 
@@ -93,7 +93,7 @@ def check_data(verbose=True):
             want, name = line.split()
             got = hashlib.sha256(open(_path(name), "rb").read()).hexdigest()
             if got != want:
-                raise SystemExit("data/%s is damaged: its SHA-256 sum differs. Unpack the lab pack again." % name)
+                raise SystemExit("data/%s is damaged: its SHA-256 sum differs. Get the file back with git restore." % name)
             n += 1
             if verbose:
                 print("  %-28s %8.1f MB  OK" % (name, os.path.getsize(_path(name)) / 1e6))

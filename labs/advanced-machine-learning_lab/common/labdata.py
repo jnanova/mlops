@@ -4,9 +4,9 @@ The data set is the one made in the course Data Wrangling and Visualisation and 
 Machine Learning: Release 1 (one table of products) and Release 2 (ingredients, additives and labels as long tables).
 It is clean but not preprocessed: nothing is filled, scaled, encoded or split; that is done inside the programs.
 Copy the release into release/ with "make fetch FROM=<your machine-learning_lab folder>" in l01_naive_bayes, or with FROM=
-the unpacked reference copy (advanced-machine-learning_reference_release).
+the reference copy (advanced-machine-learning_reference_release).
 
-    RELEASE                 the folder release/ of this lab pack
+    RELEASE                 the folder release/ of these lab files
     load_release(name)      a table of the data set: "products" (Release 1), or "ingredients", "additives",
                             "labels" (Release 2), as a DataFrame
     NUTRIENTS               the seven nutrients used as features in most labs (grams per 100 g)

@@ -17,7 +17,7 @@ WHAT IS INSIDE
   release/labels_r2.parquet        Release 2: the labels, such as "vegetarian" (8,927 rows: code, label)
   data/LICENSE.txt                 the licence of the data (below)
   data/PROVENANCE.txt              how and when the snapshot of Open Food Facts was taken; the raw files that it
-                                   lists are in the lab pack of the data-wrangling course, not here
+                                   lists are in the lab files of the data-wrangling course, not here
 
 Both releases are CLEAN, NOT PREPROCESSED: every value has its right type and unit, and every rule of data
 quality has been applied, but no missing value is filled in, nothing is scaled, no category is turned into
@@ -25,10 +25,8 @@ numbers and the products are not split into training and test sets. Those steps 
 labs do them inside pipelines.
 
 HOW TO USE IT
-Unpack this file next to the folder machine-learning_lab (for example in your home folder), then fetch the data set into
-the lab pack and check it, in the folder of Lab 3:
+Fetch the data set into the lab files and check it, in the folder of Lab 3:
 
-    tar xzf machine-learning_reference_release.tar.gz
     cd machine-learning_lab/l03_handoff
     make fetch FROM=../../machine-learning_reference_release
 

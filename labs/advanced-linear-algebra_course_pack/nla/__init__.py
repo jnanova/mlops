@@ -1,4 +1,4 @@
-"""nla: the course pack of Advanced Linear Algebra (numerical linear algebra).
+"""nla: the course library of Advanced Linear Algebra (numerical linear algebra).
 
 Short, readable versions of the algorithms of the course, written with NumPy only. Each function says in its
 docstring which library routine does the same work in practice: use that routine in real programs.

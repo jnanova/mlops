@@ -10,11 +10,14 @@
   "containerEnv": {
     "LAB_APT": "build-essential gdb valgrind strace",
     "LAB_PIP": "matplotlib",
-    "LAB_FOLDERS": "operating-systems_lab"
+    "LAB_FOLDERS": "operating-systems_lab",
+    "LAB_DIR": "labs/operating-systems_lab",
+    "LAB_PREPARE": "make -C l02_files data"
   },
   "remoteEnv": {
     "PATH": "/home/vscode/.venv/bin:${containerEnv:PATH}",
-    "VIRTUAL_ENV": "/home/vscode/.venv"
+    "VIRTUAL_ENV": "/home/vscode/.venv",
+    "PYTHONPATH": "/workspaces/mlops/labs/operating-systems_lab/common"
   },
   "postCreateCommand": "bash /workspaces/mlops/.devcontainer/lab-setup.sh",
   "customizations": {

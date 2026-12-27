@@ -43,8 +43,7 @@ At the start of Lab 1, bring the release across from your lab folder of Machine 
 
 This copies the tables into `release/` and checks them against the reference copy; the check ends with
 `RELEASE 1 OK` and `RELEASE 2 OK`. If you do not have them, or they are not right, use the reference copy:
-download `advanced-machine-learning_reference_release.tar.gz` from the web notes of this course (or ask your teacher for it), unpack
-it beside this folder, and run `make fetch FROM=../../advanced-machine-learning_reference_release`.
+it is already in your workspace. Run `make fetch FROM=../../advanced-machine-learning_reference_release`.
 
 ## Every lab folder
 
@@ -58,7 +57,4 @@ until its checks pass. Tests stop at the first step that is not written yet and 
 
 ## Setting up
 
-Python 3.11 or later, and the libraries of `requirements.txt` (`python3 -m pip install -r requirements.txt`):
-scikit-learn, pandas, NumPy, SciPy, pyarrow and Matplotlib as in Machine Learning, and now XGBoost, LightGBM,
-CatBoost and SHAP. The labs set no more than two threads where a library would take them all; on a shared
-computer, `export OMP_NUM_THREADS=2` before a session keeps the machine responsive.
+The course workspace in GitHub Codespaces has everything that you need: Python with the libraries of `requirements.txt`. There is nothing to install.

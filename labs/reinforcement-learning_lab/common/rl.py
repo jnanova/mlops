@@ -1,5 +1,5 @@
 """rl.py: what every lab folder shares: seeds, environments, evaluation, statistics, timing, and the data and
-models of the pack.
+models of the course.
 
 Seeds and the computer:
     seed(n)                 the same random numbers from Python, NumPy and PyTorch on every run: call it before the
@@ -21,7 +21,7 @@ Statistics:
     bootstrap_ci(x, stat=np.mean, n=2000, level=0.95, seed=0)   (stat(x), low, high) by the percentile bootstrap
     iqm(x)                  the interquartile mean: the mean of the middle 50% of the values
     smooth(x, w)            the running mean over a window of w values (the first w - 1 values use what there is)
-The pack (data/ and models/; "make data" in l01_bandits checks every file):
+The course files (data/ and models/; "make data" in l01_bandits checks every file):
     data_path(name), model_path(name)   the path of a file of data/ or models/
     check_data(), check_models()        every file against its SHA-256 sum; the number of files checked
 """
@@ -148,11 +148,11 @@ def smooth(x, w):
     return out
 
 
-# ------------------------------------------------------------------ the pack
+# ------------------------------------------------------------------ the course files
 def _path(name, root=DATA):
     p = os.path.join(root, name)
     if not os.path.exists(p):
-        raise SystemExit("rl.py: %s is missing from %s. Unpack the lab pack again, or ask your teacher for the "
+        raise SystemExit("rl.py: %s is missing from %s. Get the file back with git restore, or ask your teacher for the "
                          "folder %s/." % (name, root, os.path.basename(root)))
     return p
 
@@ -174,7 +174,7 @@ def _check(root, label, verbose):
             with open(_path(name, root), "rb") as g:
                 got = hashlib.sha256(g.read()).hexdigest()
             if got != want:
-                raise SystemExit("%s/%s is damaged: its SHA-256 sum differs. Unpack the lab pack again."
+                raise SystemExit("%s/%s is damaged: its SHA-256 sum differs. Get the file back with git restore."
                                  % (label, name))
             n += 1
     if verbose:

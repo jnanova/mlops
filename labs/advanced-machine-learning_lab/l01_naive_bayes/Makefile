@@ -7,7 +7,7 @@ include ../common/lab.mk
 # release/ folder) into ../release, and checks them against the reference copy; FROM can also be the unpacked
 # reference copy, ../../advanced-machine-learning_reference_release
 fetch:
-	@test -n "$(FROM)" || { echo "usage: make fetch FROM=<your machine-learning_lab folder, or the unpacked advanced-machine-learning_reference_release>"; exit 1; }
+	@test -n "$(FROM)" || { echo "usage: make fetch FROM=<your machine-learning_lab folder, or the advanced-machine-learning_reference_release>"; exit 1; }
 	@mkdir -p ../release
 	@cp "$(FROM)"/release/*.parquet ../release/
 	@$(PY) ../common/check_release.py ../release

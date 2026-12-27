@@ -65,8 +65,8 @@ def main():
     files = [p for p in files if not p.is_symlink() and not any(d.is_symlink() for d in p.parents if top in d.parents)]
     order = {".c": 0, ".sql": 1, ".ipynb": 2}
     results = []
-    for kind in order:  # the SQL files run one after the other, because they share one database
-        with ThreadPoolExecutor(1 if kind == ".sql" else 2) as pool:
+    for kind in order:  # programs that share one database run one after the other
+        with ThreadPoolExecutor(1 if kind == ".sql" or folder.name == "database-systems_lab" else 2) as pool:
             results += pool.map(check, [(p, folder) for p in files if p.suffix == kind])
     for result, name, note in results:
         if result != "ok":

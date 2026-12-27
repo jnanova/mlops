@@ -13,7 +13,7 @@
     "LAB_FOLDERS": "database-systems_lab",
     "LAB_POSTGRES": "1",
     "LAB_DIR": "labs/database-systems_lab/l10_concurrency",
-    "LAB_PREPARE": "make db"
+    "LAB_PREPARE": "make -C ../l01_algebra db"
   },
   "remoteEnv": {
     "PATH": "/home/vscode/.venv/bin:${containerEnv:PATH}",

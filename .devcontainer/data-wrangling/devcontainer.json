@@ -6,21 +6,23 @@
     "memory": "8gb",
     "storage": "32gb"
   },
+  "workspaceFolder": "/workspaces/mlops/labs/data-wrangling_lab",
   "containerEnv": {
     "LAB_APT": "",
-    "LAB_PIP": "numpy scipy matplotlib",
+    "LAB_PIP": "",
     "LAB_FOLDERS": "data-wrangling_lab"
   },
   "remoteEnv": {
     "PATH": "/home/vscode/.venv/bin:${containerEnv:PATH}",
     "VIRTUAL_ENV": "/home/vscode/.venv"
   },
-  "postCreateCommand": "bash .devcontainer/lab-setup.sh",
+  "postCreateCommand": "bash /workspaces/mlops/.devcontainer/lab-setup.sh",
   "customizations": {
     "vscode": {
       "settings": {
         "python.defaultInterpreterPath": "/home/vscode/.venv/bin/python",
-        "terminal.integrated.cwd": "${containerWorkspaceFolder}/labs/data-wrangling_lab"
+        "terminal.integrated.cwd": "/workspaces/mlops/labs/data-wrangling_lab",
+        "git.openRepositoryInParentFolders": "always"
       },
       "extensions": [
         "ms-python.python",

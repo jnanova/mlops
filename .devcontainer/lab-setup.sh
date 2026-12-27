@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Prepare the lab workspace of one course. devcontainer.json says what the course needs.
 set -euo pipefail
-repo=$(pwd)
+repo=$(cd "$(dirname "$0")/.." && pwd)
 export DEBIAN_FRONTEND=noninteractive
 
 sudo apt-get update
@@ -33,5 +33,8 @@ for folder in ${LAB_FOLDERS:-}; do
 done
 if [ -n "${LAB_RARS:-}" ]; then
     curl -sSfL -o ~/rars.jar https://github.com/TheThirdOne/rars/releases/download/v1.6/rars1_6.jar
+fi
+if [ -n "${LAB_PREPARE:-}" ]; then
+    (cd "$repo/$LAB_DIR" && bash -c "$LAB_PREPARE")
 fi
 echo "The lab workspace is ready. Open the lab sheet in Jnanova and start with the first task."

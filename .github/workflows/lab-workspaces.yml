@@ -1,0 +1,69 @@
+name: Lab workspaces
+
+on:
+  pull_request:
+    paths: [".devcontainer/**", "labs/**", "week-*/**", ".github/workflows/lab-workspaces.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: lab-workspaces-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  course:
+    name: ${{ matrix.config }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        config:
+          - data-structures-lab-session-02
+          - machine-learning-lab-05
+          - data-wrangling-session-09
+          - operating-systems-lab-02
+          - database-systems-lab-03
+          - deep-learning-lab-02
+          - advanced-machine-learning-lab-02
+          - computer-networks-lab-02
+          - cuda-programming-session-02
+          - nlp-and-llms-lab-02
+          - computer-vision-lab-02
+          - reinforcement-learning-lab-02
+          - generative-and-agentic-ai-lab-02
+          - ai-security-and-privacy-lab-02
+          - computing-tools-for-ai-session-13
+          - mlops-lab-01
+          - mlops-lab-03
+          - mlops-lab-05
+          - mlops-lab-09
+          - mlops-lab-12
+          - mlops-lab-15
+          - logic-and-linear-algebra
+          - computer-organisation
+          - introduction-to-ai
+          - software-engineering
+          - responsible-ai
+          - advanced-linear-algebra
+          - formal-languages-and-compilers
+    steps:
+      - uses: actions/checkout@v5
+      - name: Build the workspace
+        run: |
+          npm install --global --silent @devcontainers/cli
+          devcontainer up --workspace-folder . --config ".devcontainer/${{ matrix.config }}/devcontainer.json"
+      - name: Try the labs in it
+        run: |
+          config="${{ matrix.config }}"
+          in_workspace() { devcontainer exec --workspace-folder . --config ".devcontainer/$config/devcontainer.json" "$@"; }
+          in_workspace pwd
+          case "$config" in
+            mlops-lab-01) in_workspace bash -c 'python3 --version && docker version' ;;
+            mlops-lab-03) in_workspace bash -c 'cd ~/mlops/credit-default-mlops && ls models && git log --oneline' ;;
+            mlops-lab-*) in_workspace bash -c 'cd ~/mlops/credit-default-mlops && . .venv/bin/activate && python src/evaluate.py 2>/dev/null && docker version > /dev/null && { [ "$MLOPS_LAB" -lt 12 ] || { kubectl version --client && minikube version; }; }' ;;
+            *-lab-[0-9]*|*-session-[0-9]*) in_workspace bash /workspaces/mlops/.devcontainer/check-labs.sh "$(echo "$config" | sed -E 's/-(lab|session)-[0-9]+$//')" ;;
+            *) in_workspace bash -c 'python3 -c "import sys; print(sys.prefix)" && ls' ;;
+          esac

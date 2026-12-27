@@ -1,0 +1,46 @@
+{
+  "name": "Data Structures and Algorithm Design Lab: Session 13",
+  "image": "mcr.microsoft.com/devcontainers/base:ubuntu-24.04",
+  "hostRequirements": {
+    "cpus": 2,
+    "memory": "8gb",
+    "storage": "32gb"
+  },
+  "workspaceFolder": "/workspaces/mlops/labs/data-structures-lab_lab/s13_bst",
+  "containerEnv": {
+    "LAB_APT": "build-essential gdb valgrind",
+    "LAB_PIP": "matplotlib",
+    "LAB_FOLDERS": "data-structures-lab_lab",
+    "LAB_DIR": "labs/data-structures-lab_lab/s13_bst"
+  },
+  "remoteEnv": {
+    "PATH": "/home/vscode/.venv/bin:${containerEnv:PATH}",
+    "VIRTUAL_ENV": "/home/vscode/.venv"
+  },
+  "postCreateCommand": "bash /workspaces/mlops/.devcontainer/lab-setup.sh",
+  "customizations": {
+    "vscode": {
+      "settings": {
+        "python.defaultInterpreterPath": "/home/vscode/.venv/bin/python",
+        "terminal.integrated.cwd": "/workspaces/mlops/labs/data-structures-lab_lab/s13_bst",
+        "git.openRepositoryInParentFolders": "always"
+      },
+      "extensions": [
+        "ms-python.python",
+        "ms-toolsai.jupyter"
+      ]
+    },
+    "codespaces": {
+      "openFiles": [
+        "labs/data-structures-lab_lab/s13_bst/avl.c",
+        "labs/data-structures-lab_lab/s13_bst/avl.py",
+        "labs/data-structures-lab_lab/s13_bst/bst.c"
+      ]
+    }
+  },
+  "runArgs": [
+    "--cap-add=SYS_PTRACE",
+    "--security-opt",
+    "seccomp=unconfined"
+  ]
+}

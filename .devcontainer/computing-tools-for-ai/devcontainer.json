@@ -6,6 +6,7 @@
     "memory": "8gb",
     "storage": "32gb"
   },
+  "workspaceFolder": "/workspaces/mlops/labs/computing-tools-for-ai_practice",
   "containerEnv": {
     "LAB_APT": "git make gcc nano vim tmux pandoc gawk rsync openssh-client file tree bc texlive-latex-recommended texlive-latex-extra texlive-fonts-recommended latexmk",
     "LAB_PIP": "jupyterlab nbconvert nbstripout numpy pandas matplotlib",
@@ -15,12 +16,13 @@
     "PATH": "/home/vscode/.venv/bin:${containerEnv:PATH}",
     "VIRTUAL_ENV": "/home/vscode/.venv"
   },
-  "postCreateCommand": "bash .devcontainer/lab-setup.sh",
+  "postCreateCommand": "bash /workspaces/mlops/.devcontainer/lab-setup.sh",
   "customizations": {
     "vscode": {
       "settings": {
         "python.defaultInterpreterPath": "/home/vscode/.venv/bin/python",
-        "terminal.integrated.cwd": "${containerWorkspaceFolder}/labs/computing-tools-for-ai_practice"
+        "terminal.integrated.cwd": "/workspaces/mlops/labs/computing-tools-for-ai_practice",
+        "git.openRepositoryInParentFolders": "always"
       },
       "extensions": [
         "ms-python.python",

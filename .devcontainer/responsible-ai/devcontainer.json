@@ -6,21 +6,23 @@
     "memory": "8gb",
     "storage": "32gb"
   },
+  "workspaceFolder": "/workspaces/mlops/labs/responsible-ai_course_pack",
   "containerEnv": {
     "LAB_APT": "",
-    "LAB_PIP": "numpy scipy matplotlib",
+    "LAB_PIP": "",
     "LAB_FOLDERS": "responsible-ai_course_pack"
   },
   "remoteEnv": {
     "PATH": "/home/vscode/.venv/bin:${containerEnv:PATH}",
     "VIRTUAL_ENV": "/home/vscode/.venv"
   },
-  "postCreateCommand": "bash .devcontainer/lab-setup.sh",
+  "postCreateCommand": "bash /workspaces/mlops/.devcontainer/lab-setup.sh",
   "customizations": {
     "vscode": {
       "settings": {
         "python.defaultInterpreterPath": "/home/vscode/.venv/bin/python",
-        "terminal.integrated.cwd": "${containerWorkspaceFolder}/labs/responsible-ai_course_pack"
+        "terminal.integrated.cwd": "/workspaces/mlops/labs/responsible-ai_course_pack",
+        "git.openRepositoryInParentFolders": "always"
       },
       "extensions": [
         "ms-python.python",

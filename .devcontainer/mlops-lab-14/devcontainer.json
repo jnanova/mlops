@@ -1,0 +1,48 @@
+{
+  "name": "MLOps: Lab 14",
+  "image": "mcr.microsoft.com/devcontainers/base:ubuntu-24.04",
+  "hostRequirements": {
+    "cpus": 4,
+    "memory": "8gb",
+    "storage": "32gb"
+  },
+  "features": {
+    "ghcr.io/devcontainers/features/docker-in-docker:2": {},
+    "ghcr.io/devcontainers/features/kubectl-helm-minikube:1": {
+      "helm": "none"
+    }
+  },
+  "postCreateCommand": "bash .devcontainer/post-create.sh && bash .devcontainer/mlops-lab.sh",
+  "postStartCommand": "sudo ip link set eth0 mtu 1400",
+  "forwardPorts": [
+    5000,
+    8000,
+    8001,
+    8080,
+    9000
+  ],
+  "portsAttributes": {
+    "5000": {
+      "label": "MLflow"
+    },
+    "8000": {
+      "label": "Web service"
+    },
+    "9000": {
+      "label": "Kubernetes service"
+    }
+  },
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "ms-python.python"
+      ],
+      "settings": {
+        "terminal.integrated.cwd": "/home/vscode/mlops/credit-default-mlops"
+      }
+    }
+  },
+  "containerEnv": {
+    "MLOPS_LAB": "14"
+  }
+}

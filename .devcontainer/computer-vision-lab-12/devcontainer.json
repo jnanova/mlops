@@ -1,0 +1,39 @@
+{
+  "name": "Deep Learning for Computer Vision: Lab 12",
+  "image": "mcr.microsoft.com/devcontainers/base:ubuntu-24.04",
+  "hostRequirements": {
+    "cpus": 4,
+    "memory": "16gb",
+    "storage": "32gb"
+  },
+  "workspaceFolder": "/workspaces/mlops/labs/computer-vision_lab/l12_instances",
+  "containerEnv": {
+    "LAB_APT": "",
+    "LAB_PIP": "",
+    "LAB_FOLDERS": "computer-vision_lab",
+    "LAB_DIR": "labs/computer-vision_lab/l12_instances"
+  },
+  "remoteEnv": {
+    "PATH": "/home/vscode/.venv/bin:${containerEnv:PATH}",
+    "VIRTUAL_ENV": "/home/vscode/.venv"
+  },
+  "postCreateCommand": "bash /workspaces/mlops/.devcontainer/lab-setup.sh",
+  "customizations": {
+    "vscode": {
+      "settings": {
+        "python.defaultInterpreterPath": "/home/vscode/.venv/bin/python",
+        "terminal.integrated.cwd": "/workspaces/mlops/labs/computer-vision_lab/l12_instances",
+        "git.openRepositoryInParentFolders": "always"
+      },
+      "extensions": [
+        "ms-python.python",
+        "ms-toolsai.jupyter"
+      ]
+    },
+    "codespaces": {
+      "openFiles": [
+        "labs/computer-vision_lab/l12_instances/instances.py"
+      ]
+    }
+  }
+}

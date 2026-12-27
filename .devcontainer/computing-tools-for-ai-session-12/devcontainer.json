@@ -1,0 +1,40 @@
+{
+  "name": "Computing Tools for AI: Session 12",
+  "image": "mcr.microsoft.com/devcontainers/base:ubuntu-24.04",
+  "hostRequirements": {
+    "cpus": 2,
+    "memory": "8gb",
+    "storage": "32gb"
+  },
+  "workspaceFolder": "/workspaces/mlops/labs/computing-tools-for-ai_practice/session-12",
+  "containerEnv": {
+    "LAB_APT": "git make gcc nano vim tmux pandoc gawk rsync openssh-client file tree bc texlive-latex-recommended texlive-latex-extra texlive-fonts-recommended latexmk",
+    "LAB_PIP": "jupyterlab nbconvert nbstripout numpy pandas matplotlib",
+    "LAB_FOLDERS": "computing-tools-for-ai_practice",
+    "LAB_DIR": "labs/computing-tools-for-ai_practice/session-12"
+  },
+  "remoteEnv": {
+    "PATH": "/home/vscode/.venv/bin:${containerEnv:PATH}",
+    "VIRTUAL_ENV": "/home/vscode/.venv"
+  },
+  "postCreateCommand": "bash /workspaces/mlops/.devcontainer/lab-setup.sh",
+  "customizations": {
+    "vscode": {
+      "settings": {
+        "python.defaultInterpreterPath": "/home/vscode/.venv/bin/python",
+        "terminal.integrated.cwd": "/workspaces/mlops/labs/computing-tools-for-ai_practice/session-12",
+        "git.openRepositoryInParentFolders": "always"
+      },
+      "extensions": [
+        "ms-python.python",
+        "ms-toolsai.jupyter"
+      ]
+    },
+    "codespaces": {
+      "openFiles": [
+        "labs/computing-tools-for-ai_practice/session-12/lab-record.md",
+        "labs/computing-tools-for-ai_practice/session-12/session-12.ipynb"
+      ]
+    }
+  }
+}

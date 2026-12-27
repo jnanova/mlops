@@ -1,0 +1,43 @@
+{
+  "name": "Database Systems: Lab 4",
+  "image": "mcr.microsoft.com/devcontainers/base:ubuntu-24.04",
+  "hostRequirements": {
+    "cpus": 2,
+    "memory": "8gb",
+    "storage": "32gb"
+  },
+  "workspaceFolder": "/workspaces/mlops/labs/database-systems_lab/l04_windows",
+  "containerEnv": {
+    "LAB_APT": "make",
+    "LAB_PIP": "",
+    "LAB_FOLDERS": "database-systems_lab",
+    "LAB_POSTGRES": "1",
+    "LAB_DIR": "labs/database-systems_lab/l04_windows",
+    "LAB_PREPARE": "make db"
+  },
+  "remoteEnv": {
+    "PATH": "/home/vscode/.venv/bin:${containerEnv:PATH}",
+    "VIRTUAL_ENV": "/home/vscode/.venv"
+  },
+  "postCreateCommand": "bash /workspaces/mlops/.devcontainer/lab-setup.sh",
+  "customizations": {
+    "vscode": {
+      "settings": {
+        "python.defaultInterpreterPath": "/home/vscode/.venv/bin/python",
+        "terminal.integrated.cwd": "/workspaces/mlops/labs/database-systems_lab/l04_windows",
+        "git.openRepositoryInParentFolders": "always"
+      },
+      "extensions": [
+        "ms-python.python",
+        "ms-toolsai.jupyter"
+      ]
+    },
+    "codespaces": {
+      "openFiles": [
+        "labs/database-systems_lab/l04_windows/views.sql",
+        "labs/database-systems_lab/l04_windows/w1_top3.sql",
+        "labs/database-systems_lab/l04_windows/w2_ranks.sql"
+      ]
+    }
+  }
+}

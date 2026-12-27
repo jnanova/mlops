@@ -1,0 +1,44 @@
+{
+  "name": "Computer Networks: Lab 8",
+  "image": "mcr.microsoft.com/devcontainers/base:ubuntu-24.04",
+  "hostRequirements": {
+    "cpus": 2,
+    "memory": "8gb",
+    "storage": "32gb"
+  },
+  "workspaceFolder": "/workspaces/mlops/labs/computer-networks_lab/l08_tcp",
+  "containerEnv": {
+    "LAB_APT": "build-essential gdb valgrind libssl-dev openssl iproute2 iputils-ping tcpdump nftables ethtool traceroute curl dnsutils iperf3 netcat-openbsd",
+    "LAB_PIP": "matplotlib",
+    "LAB_FOLDERS": "computer-networks_lab",
+    "LAB_DIR": "labs/computer-networks_lab/l08_tcp",
+    "LAB_PREPARE": "make data"
+  },
+  "remoteEnv": {
+    "PATH": "/home/vscode/.venv/bin:${containerEnv:PATH}",
+    "VIRTUAL_ENV": "/home/vscode/.venv",
+    "PYTHONPATH": "/workspaces/mlops/labs/computer-networks_lab/common"
+  },
+  "postCreateCommand": "bash /workspaces/mlops/.devcontainer/lab-setup.sh",
+  "customizations": {
+    "vscode": {
+      "settings": {
+        "python.defaultInterpreterPath": "/home/vscode/.venv/bin/python",
+        "terminal.integrated.cwd": "/workspaces/mlops/labs/computer-networks_lab/l08_tcp",
+        "git.openRepositoryInParentFolders": "always"
+      },
+      "extensions": [
+        "ms-python.python",
+        "ms-toolsai.jupyter"
+      ]
+    },
+    "codespaces": {
+      "openFiles": [
+        "labs/computer-networks_lab/l08_tcp/tcpstat.c"
+      ]
+    }
+  },
+  "runArgs": [
+    "--privileged"
+  ]
+}

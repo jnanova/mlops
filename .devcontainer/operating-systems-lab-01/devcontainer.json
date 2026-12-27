@@ -1,0 +1,48 @@
+{
+  "name": "Operating Systems: Lab 1",
+  "image": "mcr.microsoft.com/devcontainers/base:ubuntu-24.04",
+  "hostRequirements": {
+    "cpus": 2,
+    "memory": "8gb",
+    "storage": "32gb"
+  },
+  "workspaceFolder": "/workspaces/mlops/labs/operating-systems_lab/l01_tools",
+  "containerEnv": {
+    "LAB_APT": "build-essential gdb valgrind strace",
+    "LAB_PIP": "matplotlib",
+    "LAB_FOLDERS": "operating-systems_lab",
+    "LAB_DIR": "labs/operating-systems_lab/l01_tools",
+    "LAB_PREPARE": "make data"
+  },
+  "remoteEnv": {
+    "PATH": "/home/vscode/.venv/bin:${containerEnv:PATH}",
+    "VIRTUAL_ENV": "/home/vscode/.venv",
+    "PYTHONPATH": "/workspaces/mlops/labs/operating-systems_lab/common"
+  },
+  "postCreateCommand": "bash /workspaces/mlops/.devcontainer/lab-setup.sh",
+  "customizations": {
+    "vscode": {
+      "settings": {
+        "python.defaultInterpreterPath": "/home/vscode/.venv/bin/python",
+        "terminal.integrated.cwd": "/workspaces/mlops/labs/operating-systems_lab/l01_tools",
+        "git.openRepositoryInParentFolders": "always"
+      },
+      "extensions": [
+        "ms-python.python",
+        "ms-toolsai.jupyter"
+      ]
+    },
+    "codespaces": {
+      "openFiles": [
+        "labs/operating-systems_lab/l01_tools/fields.c",
+        "labs/operating-systems_lab/l01_tools/main.c",
+        "labs/operating-systems_lab/l01_tools/stats.c"
+      ]
+    }
+  },
+  "runArgs": [
+    "--cap-add=SYS_PTRACE",
+    "--security-opt",
+    "seccomp=unconfined"
+  ]
+}

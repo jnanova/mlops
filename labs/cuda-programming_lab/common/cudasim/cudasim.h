@@ -6,7 +6,7 @@
 // that the program runs.
 //
 // Use: python3 cusim.py prog.cu > prog_sim.cpp ; g++ -std=c++20 -O1 -pthread -I cudasim prog_sim.cpp -o prog_sim
-// (the Makefile of the lab pack does both: make sim P=lab03/vecadd). cusim.py rewrites the launches
+// (the Makefile of the lab files does both: make sim P=lab03/vecadd). cusim.py rewrites the launches
 // kernel<<<grid, block, shared, stream>>>(args) into cudasim::launch(...) and `extern __shared__` arrays into a
 // pointer to the dynamic shared memory of the block; everything else is defined here.
 //

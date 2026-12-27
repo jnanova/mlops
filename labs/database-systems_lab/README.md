@@ -70,10 +70,4 @@ runs.
 
 ## Setting up
 
-PostgreSQL 18 with its contrib modules (`pageinspect`, `pgstattuple`) and the extension pgvector 0.8 or later
-(Lab 14); on Ubuntu 24.04, add the PostgreSQL project's package repository (`sudo apt install postgresql-common`,
-then `sudo /usr/share/postgresql-common/pgdg/apt.postgresql.org.sh`) and install `postgresql-18` and
-`postgresql-18-pgvector`. Python 3.11 or later, and
-the libraries of `requirements.txt` (`python3 -m pip install -r requirements.txt`): psycopg 3, pandas, NumPy,
-PyArrow, DuckDB, scikit-learn and Matplotlib. Keep about 1 GB of disk free for the server: with the made-up sales
-and the tables of the later labs it grows to about 700 MB.
+The course workspace in GitHub Codespaces has everything that you need: PostgreSQL 18 with pgvector, and Python with the libraries of `requirements.txt`. There is nothing to install.

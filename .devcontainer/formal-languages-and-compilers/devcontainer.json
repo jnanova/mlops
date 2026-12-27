@@ -6,6 +6,7 @@
     "memory": "8gb",
     "storage": "32gb"
   },
+  "workspaceFolder": "/workspaces/mlops/labs/formal-languages-and-compilers_course_pack",
   "containerEnv": {
     "LAB_APT": "",
     "LAB_PIP": "numpy scipy matplotlib",
@@ -13,14 +14,16 @@
   },
   "remoteEnv": {
     "PATH": "/home/vscode/.venv/bin:${containerEnv:PATH}",
-    "VIRTUAL_ENV": "/home/vscode/.venv"
+    "VIRTUAL_ENV": "/home/vscode/.venv",
+    "PYTHONPATH": "/workspaces/mlops/labs/formal-languages-and-compilers_course_pack"
   },
-  "postCreateCommand": "bash .devcontainer/lab-setup.sh",
+  "postCreateCommand": "bash /workspaces/mlops/.devcontainer/lab-setup.sh",
   "customizations": {
     "vscode": {
       "settings": {
         "python.defaultInterpreterPath": "/home/vscode/.venv/bin/python",
-        "terminal.integrated.cwd": "${containerWorkspaceFolder}/labs/formal-languages-and-compilers_course_pack"
+        "terminal.integrated.cwd": "/workspaces/mlops/labs/formal-languages-and-compilers_course_pack",
+        "git.openRepositoryInParentFolders": "always"
       },
       "extensions": [
         "ms-python.python",

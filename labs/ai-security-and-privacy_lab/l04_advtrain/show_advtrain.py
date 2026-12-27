@@ -1,5 +1,5 @@
 """show_advtrain.py (Lab 4): adversarial training and an honest evaluation. One short epoch of PGD training of the
-standard target; the pack's robust network (ten epochs of PGD training) evaluated with stronger and stronger
+standard target; the course's robust network (ten epochs of PGD training) evaluated with stronger and stronger
 attacks; the quantising defence, which fools PGD and falls to BPDA, and what the sanity checks say about it; the
 gradients of the two networks as pictures. Prints the numbers and saves the charts in out/."""
 import copy
@@ -54,8 +54,8 @@ print("  %-28s clean %5.1f%%   PGD-20 at 0.10: %5.1f%%" % ("standard target", 10
 print("  %-28s clean %5.1f%%   PGD-20 at 0.10: %5.1f%%" % ("after one short epoch", 100 * sec.accuracy(quick, X, Y),
                                                          100 * ra(quick, 0.1)))
 
-# 2. the pack's robust network, under attacks of growing strength
-print("the pack's robust network (10 epochs of PGD training on 30,000 images):")
+# 2. the course's robust network, under attacks of growing strength
+print("the course's robust network (10 epochs of PGD training on 30,000 images):")
 print("  clean accuracy %.1f%% (standard %.1f%%)" % (100 * sec.accuracy(rob, X, Y), 100 * sec.accuracy(std, X, Y)))
 EPS = [0.0, 0.05, 0.10, 0.15, 0.20]
 curves = {}

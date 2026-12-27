@@ -24,7 +24,7 @@ small food shop, with the course's own language models.
 | `l14_eval` | 14 | evaluating agents: pass^k, bootstrap intervals, paired comparisons, reworded questions, checks of trajectories |
 | `l15_security` | 15 | indirect prompt injection through product data; an allow-list, confirmation by the user and a check of where arguments came from; utility and attack success |
 
-`common/` holds what the labs share: `gen.py` (seeds, threads, timing, the paths and checksums of the pack, the
+`common/` holds what the labs share: `gen.py` (seeds, threads, timing, the paths and checksums of the course, the
 Fashion-MNIST loader, 2-D point clouds, the course's U-Net, classifier and autoencoder and their loaders, the
 Fréchet distance in the classifier's features), `agent.py` (the food shop: its catalogue, its tools and their JSON
 schemas, the tasks and their checks, the scripted expert, the chat format of the agent models, a generator with a
@@ -64,5 +64,4 @@ until its checks pass. The tests of a step that is not written yet report it by 
 
 ## Setting up
 
-Python 3.11 or later, `make`, and the libraries of `requirements.txt`: PyTorch, transformers, NumPy, pandas, SciPy,
-scikit-learn and Matplotlib (`python3 -m pip install -r requirements.txt`). The CPU build of PyTorch is enough.
+The course workspace in GitHub Codespaces has everything that you need: Python with the libraries of `requirements.txt`. There is nothing to install.

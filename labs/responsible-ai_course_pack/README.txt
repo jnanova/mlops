@@ -1,5 +1,5 @@
-Course pack: Responsible and Human-centred AI
-=======================================================
+Responsible and Human-centred AI
+================================
 
 The data and the one small module that the programs of the notes use.
 
@@ -11,7 +11,7 @@ The data and the one small module that the programs of the notes use.
   requirements.txt  the Python packages the programs need (python3 -m pip install -r requirements.txt)
 
 HOW TO USE IT
-1. Unpack the pack where you like (tar xzf responsible-ai_course_pack.tar.gz), and go into its folder.
+1. Open the course workspace. It opens in this folder.
 2. Check the data:   sha256sum -c SHA256SUMS        (every line must end with "OK")
 3. Start Python in this folder (or set PYTHONPATH to it), so that "import rai" finds rai.py:
        cd responsible-ai_course_pack

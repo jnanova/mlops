@@ -35,4 +35,4 @@ checks your release against its contract and against the reference copy, and end
 
 ## Setting up
 
-Python 3.11 or later, and the libraries of `requirements.txt` (`python3 -m pip install -r requirements.txt`).
+The course workspace in GitHub Codespaces has everything that you need: Python with the libraries of `requirements.txt`. There is nothing to install.

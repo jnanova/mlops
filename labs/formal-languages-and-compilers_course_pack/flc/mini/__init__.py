@@ -51,7 +51,7 @@ def to_asm(src, optimise=True, k=11):
 
 
 def example(name):
-    """The source text of examples/NAME.mini in the course pack (for instance example("fact"))."""
+    """The source text of examples/NAME.mini in the course library (for instance example("fact"))."""
     import os
     path = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "examples", name + ".mini")
     with open(path, encoding="utf-8") as f:

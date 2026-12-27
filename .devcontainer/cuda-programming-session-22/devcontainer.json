@@ -1,0 +1,39 @@
+{
+  "name": "CUDA Programming: Session 22",
+  "image": "mcr.microsoft.com/devcontainers/base:ubuntu-24.04",
+  "hostRequirements": {
+    "cpus": 2,
+    "memory": "8gb",
+    "storage": "32gb"
+  },
+  "workspaceFolder": "/workspaces/mlops/labs/cuda-programming_lab/s22_regtile",
+  "containerEnv": {
+    "LAB_APT": "build-essential",
+    "LAB_PIP": "numpy matplotlib",
+    "LAB_FOLDERS": "cuda-programming_lab",
+    "LAB_DIR": "labs/cuda-programming_lab/s22_regtile"
+  },
+  "remoteEnv": {
+    "PATH": "/home/vscode/.venv/bin:${containerEnv:PATH}",
+    "VIRTUAL_ENV": "/home/vscode/.venv"
+  },
+  "postCreateCommand": "bash /workspaces/mlops/.devcontainer/lab-setup.sh",
+  "customizations": {
+    "vscode": {
+      "settings": {
+        "python.defaultInterpreterPath": "/home/vscode/.venv/bin/python",
+        "terminal.integrated.cwd": "/workspaces/mlops/labs/cuda-programming_lab/s22_regtile",
+        "git.openRepositoryInParentFolders": "always"
+      },
+      "extensions": [
+        "ms-python.python",
+        "ms-toolsai.jupyter"
+      ]
+    },
+    "codespaces": {
+      "openFiles": [
+        "labs/cuda-programming_lab/s22_regtile/regtile.cu"
+      ]
+    }
+  }
+}

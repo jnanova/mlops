@@ -1,18 +1,14 @@
-Mathematics for AI: Advanced Linear Algebra: the course pack
-============================================================
+Mathematics for AI: Advanced Linear Algebra: the course library
+===============================================================
 
-This pack holds the Python programs that the notes run: a short, readable version of every method of the course
+This library holds the Python programs that the notes run: a short, readable version of every method of the course
 (floating-point experiments, LU, Cholesky, banded and sparse solvers, QR, least squares, eigenvalues, the SVD and
 iterative methods), the data of the examples, and tests.
 
-What you need: Python 3.11 or later with NumPy, SciPy and Matplotlib:
+The course workspace in GitHub Codespaces has everything that you need: Python and the libraries of the programs. There is nothing to install.
 
-    pip install numpy scipy matplotlib
+Run the tests in this folder:
 
-Install: unpack the archive and work in its folder, or put the folder on PYTHONPATH:
-
-    tar xzf advanced-linear-algebra_course_pack.tar.gz
-    cd advanced-linear-algebra_course_pack
     python3 -m unittest -q tests.test_all     # the tests of every module
 
 Try it:

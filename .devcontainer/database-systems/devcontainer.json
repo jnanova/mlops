@@ -6,22 +6,27 @@
     "memory": "8gb",
     "storage": "32gb"
   },
+  "workspaceFolder": "/workspaces/mlops/labs/database-systems_lab",
   "containerEnv": {
     "LAB_APT": "make",
     "LAB_PIP": "",
     "LAB_FOLDERS": "database-systems_lab",
-    "LAB_POSTGRES": "1"
+    "LAB_POSTGRES": "1",
+    "LAB_DIR": "labs/database-systems_lab",
+    "LAB_PREPARE": "make -C l01_algebra db && python3 common/db.py start release food shop vector"
   },
   "remoteEnv": {
     "PATH": "/home/vscode/.venv/bin:${containerEnv:PATH}",
-    "VIRTUAL_ENV": "/home/vscode/.venv"
+    "VIRTUAL_ENV": "/home/vscode/.venv",
+    "PYTHONPATH": "/workspaces/mlops/labs/database-systems_lab/common"
   },
-  "postCreateCommand": "bash .devcontainer/lab-setup.sh",
+  "postCreateCommand": "bash /workspaces/mlops/.devcontainer/lab-setup.sh",
   "customizations": {
     "vscode": {
       "settings": {
         "python.defaultInterpreterPath": "/home/vscode/.venv/bin/python",
-        "terminal.integrated.cwd": "${containerWorkspaceFolder}/labs/database-systems_lab"
+        "terminal.integrated.cwd": "/workspaces/mlops/labs/database-systems_lab",
+        "git.openRepositoryInParentFolders": "always"
       },
       "extensions": [
         "ms-python.python",

@@ -1,0 +1,43 @@
+{
+  "name": "Database Systems: Lab 14",
+  "image": "mcr.microsoft.com/devcontainers/base:ubuntu-24.04",
+  "hostRequirements": {
+    "cpus": 2,
+    "memory": "8gb",
+    "storage": "32gb"
+  },
+  "workspaceFolder": "/workspaces/mlops/labs/database-systems_lab/l14_vectors",
+  "containerEnv": {
+    "LAB_APT": "make",
+    "LAB_PIP": "",
+    "LAB_FOLDERS": "database-systems_lab",
+    "LAB_POSTGRES": "1",
+    "LAB_DIR": "labs/database-systems_lab/l14_vectors",
+    "LAB_PREPARE": "make -C ../l01_algebra db"
+  },
+  "remoteEnv": {
+    "PATH": "/home/vscode/.venv/bin:${containerEnv:PATH}",
+    "VIRTUAL_ENV": "/home/vscode/.venv",
+    "PYTHONPATH": "/workspaces/mlops/labs/database-systems_lab/common"
+  },
+  "postCreateCommand": "bash /workspaces/mlops/.devcontainer/lab-setup.sh",
+  "customizations": {
+    "vscode": {
+      "settings": {
+        "python.defaultInterpreterPath": "/home/vscode/.venv/bin/python",
+        "terminal.integrated.cwd": "/workspaces/mlops/labs/database-systems_lab/l14_vectors",
+        "git.openRepositoryInParentFolders": "always"
+      },
+      "extensions": [
+        "ms-python.python",
+        "ms-toolsai.jupyter"
+      ]
+    },
+    "codespaces": {
+      "openFiles": [
+        "labs/database-systems_lab/l14_vectors/indexes.sql",
+        "labs/database-systems_lab/l14_vectors/vec.py"
+      ]
+    }
+  }
+}

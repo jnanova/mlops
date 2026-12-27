@@ -4,10 +4,10 @@ The data set is the one made in the course Data Wrangling and Visualisation, whi
 Release 1 (one table of products, from its Session 4, Week 2) and Release 2 (ingredients, additives and labels as
 long tables, from its Session 8, Week 4). It is clean but not preprocessed: nothing is filled, scaled, encoded or
 split. All of that is done here, inside scikit-learn pipelines. Copy the release into release/ with
-"make fetch FROM=<your data-wrangling_lab folder>" in l03_handoff, or with FROM= the unpacked reference copy
+"make fetch FROM=<your data-wrangling_lab folder>" in l03_handoff, or with FROM= the reference copy
 (machine-learning_reference_release).
 
-    RELEASE                 the folder release/ of this lab pack
+    RELEASE                 the folder release/ of these lab files
     load_release(name)      a table of the data set: "products" (Release 1), or "ingredients", "additives",
                             "labels" (Release 2), as a DataFrame
     NUTRIENTS               the seven nutrients used as features in most labs (grams per 100 g)

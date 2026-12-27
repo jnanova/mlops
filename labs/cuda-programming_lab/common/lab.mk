@@ -1,4 +1,4 @@
-# lab.mk: the make rules shared by the session folders of the CUDA Programming lab pack. A session's Makefile sets
+# lab.mk: the make rules shared by the session folders of the CUDA Programming lab files. A session's Makefile sets
 #     PROGS := the programs of the session: program p is the file p.cu
 #     LIBS  := the libraries they are linked with, such as -lcublas or -lcudnn             (may be empty)
 #     ARGS  := arguments for the programs in make run                                       (may be empty)

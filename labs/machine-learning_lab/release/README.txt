@@ -6,8 +6,6 @@ Data Wrangling and Visualisation, Sessions 4 and 8.
 
 copies products_r1.parquet (and the three tables of Release 2, when you have made them) from your lab folder of
 that course into this folder and checks them against the reference copy: the check ends with "RELEASE 1 OK".
-If you have not made the release, or the check finds problems, use the reference copy: download
-machine-learning_reference_release.tar.gz from the web notes of this course (or ask your teacher for it), unpack it beside
-the folder machine-learning_lab, and run, in l03_handoff:
+If you have not made the release, or the check finds problems, use the reference copy: it is already in your workspace. Run, in l03_handoff:
 
     make fetch FROM=../../machine-learning_reference_release

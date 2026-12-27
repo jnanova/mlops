@@ -1,7 +1,7 @@
 """labdata.py: where the files of the lab are, for every session folder.
 
-    DATA                  the folder data/ of the pack (the raw export, the taxonomies, the provenance)
-    RELEASE               the folder release/ of the pack, where Sessions 4 and 8 write the prepared data set
+    DATA                  the folder data/ of the course (the raw export, the taxonomies, the provenance)
+    RELEASE               the folder release/ of the course, where Sessions 4 and 8 write the prepared data set
     raw_path(name)        the path of a file of data/
     load_release(name)    a table of the prepared data set: "products" (Release 1, Session 4), or "ingredients",
                           "additives", "labels" (Release 2, Session 8), read from release/ as a DataFrame

@@ -1,0 +1,42 @@
+{
+  "name": "Data Wrangling and Visualisation: Session 26",
+  "image": "mcr.microsoft.com/devcontainers/base:ubuntu-24.04",
+  "hostRequirements": {
+    "cpus": 2,
+    "memory": "8gb",
+    "storage": "32gb"
+  },
+  "workspaceFolder": "/workspaces/mlops/labs/data-wrangling_lab/s26_dashboard",
+  "containerEnv": {
+    "LAB_APT": "",
+    "LAB_PIP": "",
+    "LAB_FOLDERS": "data-wrangling_lab",
+    "LAB_DIR": "labs/data-wrangling_lab/s26_dashboard",
+    "LAB_PREPARE": "mkdir -p ../release && cp -n ../../machine-learning_reference_release/release/* ../release/"
+  },
+  "remoteEnv": {
+    "PATH": "/home/vscode/.venv/bin:${containerEnv:PATH}",
+    "VIRTUAL_ENV": "/home/vscode/.venv",
+    "PYTHONPATH": "/workspaces/mlops/labs/data-wrangling_lab/common"
+  },
+  "postCreateCommand": "bash /workspaces/mlops/.devcontainer/lab-setup.sh",
+  "customizations": {
+    "vscode": {
+      "settings": {
+        "python.defaultInterpreterPath": "/home/vscode/.venv/bin/python",
+        "terminal.integrated.cwd": "/workspaces/mlops/labs/data-wrangling_lab/s26_dashboard",
+        "git.openRepositoryInParentFolders": "always"
+      },
+      "extensions": [
+        "ms-python.python",
+        "ms-toolsai.jupyter"
+      ]
+    },
+    "codespaces": {
+      "openFiles": [
+        "labs/data-wrangling_lab/s26_dashboard/app.py",
+        "labs/data-wrangling_lab/s26_dashboard/dash.py"
+      ]
+    }
+  }
+}

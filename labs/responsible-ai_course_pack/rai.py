@@ -1,4 +1,4 @@
-"""rai.py: the data of the Responsible and Human-centred AI course pack, and two small helpers.
+"""rai.py: the data of the Responsible and Human-centred AI course library, and two small helpers.
 
     import rai
     loans = rai.load_loans()        # the made-up lender's 20,000 past applicants (data/loans.csv)

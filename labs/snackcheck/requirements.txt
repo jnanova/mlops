@@ -1,4 +1,4 @@
-# What the programs and tests of the course pack need (python3 -m pip install -r requirements.txt).
+# What the programs and tests of the course library need (python3 -m pip install -r requirements.txt).
 # The outputs in the notes were recorded with the versions in the comments.
 scikit-learn>=1.5      # 1.9.1
 pytest>=8.0            # 9.1.1

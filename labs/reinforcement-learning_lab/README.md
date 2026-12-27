@@ -26,7 +26,7 @@ a gridworld, a canteen that restocks a snack shelf, mazes, Connect Four, and a s
 | `l15_llm` | 15 | reinforcement learning with verifiable rewards on the course's small language model: answer log-probabilities, verifiers, GRPO's group baseline, the KL penalty, pass@k |
 
 `common/` holds what the labs share: `rl.py` (seeds, threads, environments, evaluation, statistics such as
-bootstrap intervals and the interquartile mean, timing, and the paths and checksums of the pack), `envs.py` (the
+bootstrap intervals and the interquartile mean, timing, and the paths and checksums of the course), `envs.py` (the
 course's gridworld and canteen, complete, for Lab 4 onwards, and the model of a toy-text environment as arrays),
 `labtest.py` and `labplot.py` (the small test library and the look of the charts) and `lab.mk` (the make rules of
 every folder).
@@ -60,5 +60,4 @@ until its checks pass. The tests of a step that is not written yet report it by 
 
 ## Setting up
 
-Python 3.11 or later, `make`, and the libraries of `requirements.txt`: PyTorch, Gymnasium, NumPy, pandas and
-Matplotlib (`python3 -m pip install -r requirements.txt`). The CPU build of PyTorch is enough.
+The course workspace in GitHub Codespaces has everything that you need: Python with the libraries of `requirements.txt`. There is nothing to install.

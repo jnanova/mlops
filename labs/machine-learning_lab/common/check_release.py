@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """check_release.py: checks a release of the data set against its contract and against the reference copy.
 
-    python3 check_release.py [FOLDER]        FOLDER: where the release is (default: release/ of the pack)
+    python3 check_release.py [FOLDER]        FOLDER: where the release is (default: release/ of the course)
 
 Release 1 (made in Session 4 of the course Data Wrangling and Visualisation) is checked always; Release 2
 (Session 8 of that course) when its files are there. The contract:

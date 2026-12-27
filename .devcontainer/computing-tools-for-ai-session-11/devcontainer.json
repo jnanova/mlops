@@ -1,0 +1,44 @@
+{
+  "name": "Computing Tools for AI: Session 11",
+  "image": "mcr.microsoft.com/devcontainers/base:ubuntu-24.04",
+  "hostRequirements": {
+    "cpus": 2,
+    "memory": "8gb",
+    "storage": "32gb"
+  },
+  "workspaceFolder": "/workspaces/mlops/labs/computing-tools-for-ai_practice/session-11",
+  "containerEnv": {
+    "LAB_APT": "git make gcc nano vim tmux pandoc rsync openssh-client openssh-server openssl file tree bc zip unzip jq dos2unix procps man-db manpages texlive-latex-recommended texlive-latex-extra texlive-fonts-recommended lmodern latexmk poppler-utils",
+    "LAB_PIP": "jupyterlab nbconvert nbstripout numpy pandas matplotlib",
+    "LAB_FOLDERS": "computing-tools-for-ai_practice",
+    "LAB_COURSE_FOLDER": "1",
+    "LAB_DIR": "labs/computing-tools-for-ai_practice/session-11"
+  },
+  "remoteEnv": {
+    "PATH": "/home/vscode/.venv/bin:${containerEnv:PATH}",
+    "VIRTUAL_ENV": "/home/vscode/.venv"
+  },
+  "postCreateCommand": "bash /workspaces/mlops/.devcontainer/lab-setup.sh",
+  "customizations": {
+    "vscode": {
+      "settings": {
+        "python.defaultInterpreterPath": "/home/vscode/.venv/bin/python",
+        "terminal.integrated.cwd": "/home/vscode/course",
+        "git.openRepositoryInParentFolders": "always"
+      },
+      "extensions": [
+        "ms-python.python",
+        "ms-toolsai.jupyter"
+      ]
+    },
+    "codespaces": {
+      "openFiles": [
+        "labs/computing-tools-for-ai_practice/session-11/lab-record.md"
+      ]
+    }
+  },
+  "postStartCommand": "bash /workspaces/mlops/.devcontainer/practice-server.sh",
+  "runArgs": [
+    "--privileged"
+  ]
+}

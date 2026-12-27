@@ -11,7 +11,7 @@ import rl  # noqa: E402
 import offline as O  # noqa: E402
 
 rl.threads()
-check(np.mean(rl.evaluate("CartPole-v1", O.expert_act, 5)) == 500, "the expert of the pack balances for 500 steps")
+check(np.mean(rl.evaluate("CartPole-v1", O.expert_act, 5)) == 500, "the expert of the course balances for 500 steps")
 
 # 12.1
 d = O.collect(O.expert_act, 3, 0.0, seed=1)

@@ -42,8 +42,7 @@ At the start of Lab 3 (Week 3), bring your release across:
 
 This copies the tables into `release/` and checks them against the reference copy; the check ends with
 `RELEASE 1 OK` (and `RELEASE 2 OK` from Week 4 on). If you have not made the release, or yours is not ready or not
-right, use the reference copy: download `machine-learning_reference_release.tar.gz` from the web notes of this course (or
-ask your teacher for it), unpack it beside this folder, and run `make fetch FROM=../../machine-learning_reference_release`.
+right, use the reference copy: it is already in your workspace. Run `make fetch FROM=../../machine-learning_reference_release`.
 Release 2 is needed from Lab 12.
 
 ## Every lab folder
@@ -58,5 +57,4 @@ until its checks pass. Tests stop at the first step that is not written yet and 
 
 ## Setting up
 
-Python 3.11 or later, and the libraries of `requirements.txt` (`python3 -m pip install -r requirements.txt`).
-`umap-learn` is used only for two maps of Lab 15; every test passes without it.
+The course workspace in GitHub Codespaces has everything that you need: Python with the libraries of `requirements.txt`. There is nothing to install.

@@ -1,4 +1,4 @@
-// lab.h: the small library shared by the programs of the CUDA Programming lab pack.
+// lab.h: the small library shared by the programs of the CUDA Programming lab files.
 //   CUDA_CHECK(call)        stop the program with the file, the line and the message of a CUDA call that failed
 //   lab_size(gpu, sim)      a problem size: the first on a GPU, the second (smaller) under cudasim, the emulator
 //   lab_check(what, ok)     print one line of a check, with PASS or FAIL; lab_finish() ends main
@@ -46,7 +46,7 @@ inline const int lab_eager_loading_ = setenv("CUDA_MODULE_LOADING", "EAGER", 0);
         CUDA_CHECK(cudaDeviceSynchronize());                                                                \
     } while (0)
 
-#ifndef LAB_FULL            // make sim SIMEXTRA=-DLAB_FULL=1 runs the emulator on the GPU sizes (slowly): for testing the pack
+#ifndef LAB_FULL            // make sim SIMEXTRA=-DLAB_FULL=1 runs the emulator on the GPU sizes (slowly): for testing the programs
 #define LAB_FULL 0
 #endif
 #ifndef LAB_SMALL           // make memcheck and make racecheck build with -DLAB_SMALL=1: the small inputs on the GPU too

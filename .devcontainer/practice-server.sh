@@ -19,7 +19,8 @@ if ! id "$login" > /dev/null 2>&1; then
     } > ~/aiserver-slip.txt
 fi
 chmod o+x ~  # so that the login of the server can use the same Python
-if ! sudo pgrep -f 'sshd.*ListenAddress=127.0.0.2' > /dev/null; then
+pid=$(sudo cat /run/sshd/aiserver.pid 2> /dev/null || true)
+if [ -z "$pid" ] || ! grep -q sshd "/proc/$pid/comm" 2> /dev/null; then
     sudo mkdir -p /run/sshd
     # Its own UTS namespace gives the server its own host name
     sudo unshare --uts bash -c "hostname aiserver && exec /usr/sbin/sshd -o ListenAddress=127.0.0.2 -o Port=22 \

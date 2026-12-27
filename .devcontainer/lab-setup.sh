@@ -4,9 +4,23 @@ set -euo pipefail
 repo=$(cd "$(dirname "$0")/.." && pwd)
 export DEBIAN_FRONTEND=noninteractive
 
+manual=
+case " ${LAB_APT:-} " in *" man-db "*) manual=1 ;; esac
+if [ -n "$manual" ]; then
+    # The image leaves out the manual pages. Computing Tools for AI needs them.
+    sudo rm -f /etc/dpkg/dpkg.cfg.d/excludes
+    if [ -e /usr/bin/man.REAL ]; then
+        sudo rm -f /usr/bin/man
+        sudo dpkg-divert --quiet --remove --rename /usr/bin/man
+    fi
+fi
 sudo apt-get update
 # shellcheck disable=SC2086
 sudo -E apt-get install -y --no-install-recommends python3 python3-venv python3-pip python3-dev git make curl ca-certificates ${LAB_APT:-}
+if [ -n "$manual" ]; then
+    sudo -E apt-get install -y --reinstall --no-install-recommends bash coreutils diffutils findutils git-man grep gzip less \
+        man-db mawk nano openssh-client openssl procps sed tar tmux tree util-linux vim-common
+fi
 if [ -n "${LAB_POSTGRES:-}" ]; then
     sudo -E apt-get install -y --no-install-recommends postgresql-common
     echo 'create_main_cluster = false' | sudo tee -a /etc/postgresql-common/createcluster.conf > /dev/null

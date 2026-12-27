@@ -11,6 +11,7 @@ from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 NEEDS_A_STEP = {
+    "database-systems_lab": {"lecture-29"},  # uses the module that the student writes in Lab 11
     "operating-systems_lab": {"lecture-35"},  # builds a shared library with gcc first
     "snackcheck": {"lecture-37", "lecture-42", "lecture-43"},  # build the package, or measure the coverage first
 }
@@ -49,7 +50,7 @@ def check(job):
         elif path.suffix == ".c":
             result, note = terminal(["make", "-s", path.stem], path.parent, "error:|undefined reference")
         else:
-            result, note = terminal([sys.executable, "../common/db.py", "psql", "-q", "-f", path.name], path.parent, r"psql:.*ERROR")
+            result, note = terminal([sys.executable, "../../common/db.py", "psql", "-q", "-f", path.name], path.parent, r"psql:.*ERROR(?!.*(violates|permission denied|is aborted))")
     except Exception as e:  # the kernel stopped, for example
         result, note = "FAULT", f"{type(e).__name__}: {str(e)[:200]}"
     if result == "FAULT" and path.stem in NEEDS_A_STEP.get(folder.name, ()):

@@ -1,12 +1,13 @@
 -- Lecture 5: SQL: defining data
 -- To run this file, type in a terminal in its folder:
---     python3 ../common/db.py start release food shop vector
---     python3 ../common/db.py psql -f lecture-05.sql
+--     python3 ../../common/db.py start release food shop vector
+--     python3 ../../common/db.py psql -f lecture-05.sql
 SET client_min_messages TO warning;
 DROP SCHEMA IF EXISTS demo CASCADE;
 CREATE SCHEMA demo;
 CREATE EXTENSION IF NOT EXISTS pageinspect;
 CREATE EXTENSION IF NOT EXISTS pgstattuple;
+CREATE EXTENSION IF NOT EXISTS pg_buffercache;
 SET search_path TO demo, food, public;
 
 -- 1. Constraints at work

@@ -38,7 +38,7 @@ def notebook(path, folder):
 def terminal(command, start, bad):
     done = subprocess.run(command, cwd=start, capture_output=True, text=True)
     lines = [line for line in (done.stdout + done.stderr).splitlines() if re.search(bad, line)]
-    return ("FAULT", lines[0][:200]) if done.returncode or lines else ("ok", "")
+    return ("FAULT", "\n      ".join(line[:200] for line in lines[:8])) if done.returncode or lines else ("ok", "")
 
 
 def check(job):
@@ -61,7 +61,7 @@ def main():
     folder = Path(sys.argv[1]).resolve()
     top = folder / "lectures" if (folder / "lectures").is_dir() else folder
     files = [p for p in sorted(top.rglob("*")) if p.suffix in (".ipynb", ".sql") or p.suffix == ".c" and (p.parent / "Makefile").is_file()]
-    files = [p for p in files if not p.is_symlink() and not {"common", "data"} & set(p.relative_to(top).parts)]
+    files = [p for p in files if not p.is_symlink() and not any(d.is_symlink() for d in p.parents if top in d.parents)]
     order = {".c": 0, ".sql": 1, ".ipynb": 2}
     results = []
     for kind in order:  # the SQL files run one after the other, because they share one database

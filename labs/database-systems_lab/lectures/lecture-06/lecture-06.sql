@@ -1,21 +1,15 @@
 -- Lecture 6: SQL queries
--- To run it, type in a terminal in this folder:  python3 ../common/db.py psql -f lecture-06.sql
+-- To run this file, type in a terminal in its folder:
+--     python3 ../common/db.py start release food shop vector
+--     python3 ../common/db.py psql -f lecture-06.sql
+SET client_min_messages TO warning;
+DROP SCHEMA IF EXISTS demo CASCADE;
+CREATE SCHEMA demo;
+CREATE EXTENSION IF NOT EXISTS pageinspect;
+CREATE EXTENSION IF NOT EXISTS pgstattuple;
+SET search_path TO demo, food, public;
 
--- 1. Query
-SELECT [DISTINCT] e1, e2, ...      -- 3. projection (computed expressions allowed)
-FROM t1, t2, ...                   -- 1. product of the tables
-WHERE condition                    -- 2. selection
-ORDER BY ...  LIMIT n;             -- 4. order and cut the result
-
--- 2. Query
--- 1. the product and a condition in WHERE (the oldest form)
-SELECT p.product_name, l.label FROM product p, product_label l WHERE l.code = p.code;
--- 2. JOIN ... ON: the join condition next to the join
-SELECT p.product_name, l.label FROM product p JOIN product_label l ON l.code = p.code;
--- 3. USING: equality on columns with the same name, kept once
-SELECT product_name, label FROM product JOIN product_label USING (code);
-
--- 3. Bags, sets and joins
+-- 1. Bags, sets and joins
 SELECT count(*) AS rows, count(DISTINCT brand_key) AS brands FROM product;
 -- UNION removes duplicates; UNION ALL keeps them
 SELECT count(*) AS union_rows FROM (

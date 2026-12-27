@@ -10,7 +10,7 @@ if ! id "$login" > /dev/null 2>&1; then
     echo "$login:$password" | sudo chpasswd
     sudo mkdir -p /etc/ssh/aiserver
     sudo ssh-keygen -q -t ed25519 -N "" -C aiserver -f /etc/ssh/aiserver/host_key
-    sudo -u "$login" git config --global init.defaultBranch main
+    sudo su - "$login" -c "git config --global init.defaultBranch main"
     {
         echo "Server:       aiserver"
         echo "Login:        $login"

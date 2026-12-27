@@ -1,5 +1,13 @@
 -- Lecture 13: Functions, triggers and privileges
--- To run it, type in a terminal in this folder:  python3 ../common/db.py psql -f lecture-13.sql
+-- To run this file, type in a terminal in its folder:
+--     python3 ../common/db.py start release food shop vector
+--     python3 ../common/db.py psql -f lecture-13.sql
+SET client_min_messages TO warning;
+DROP SCHEMA IF EXISTS demo CASCADE;
+CREATE SCHEMA demo;
+CREATE EXTENSION IF NOT EXISTS pageinspect;
+CREATE EXTENSION IF NOT EXISTS pgstattuple;
+SET search_path TO demo, food, public;
 
 -- 1. Query
 CREATE FUNCTION kcal_from_label(f float8, c float8, p float8) RETURNS float8
@@ -43,10 +51,3 @@ UPDATE demo.price SET rupees = 1;
 RESET ROLE;
 DROP OWNED BY demo_clerk;
 DROP ROLE demo_clerk;
-
--- 4. Query
-CREATE ROLE analyst;                                -- a group
-CREATE ROLE meera LOGIN PASSWORD '...' IN ROLE analyst;
-GRANT USAGE ON SCHEMA food TO analyst;
-GRANT SELECT ON ALL TABLES IN SCHEMA food TO analyst;
-REVOKE SELECT ON food.ingredient FROM analyst;

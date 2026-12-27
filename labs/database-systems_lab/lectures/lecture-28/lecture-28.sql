@@ -1,5 +1,13 @@
 -- Lecture 28: Transactions
--- To run it, type in a terminal in this folder:  python3 ../common/db.py psql -f lecture-28.sql
+-- To run this file, type in a terminal in its folder:
+--     python3 ../common/db.py start release food shop vector
+--     python3 ../common/db.py psql -f lecture-28.sql
+SET client_min_messages TO warning;
+DROP SCHEMA IF EXISTS demo CASCADE;
+CREATE SCHEMA demo;
+CREATE EXTENSION IF NOT EXISTS pageinspect;
+CREATE EXTENSION IF NOT EXISTS pgstattuple;
+SET search_path TO demo, food, public;
 
 -- 1. All or nothing, and a savepoint
 CREATE TABLE demo.acct (id int PRIMARY KEY, balance int NOT NULL CHECK (balance >= 0));

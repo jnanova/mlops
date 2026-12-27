@@ -1,33 +1,15 @@
 -- Lecture 5: SQL: defining data
--- To run it, type in a terminal in this folder:  python3 ../common/db.py psql -f lecture-05.sql
+-- To run this file, type in a terminal in its folder:
+--     python3 ../common/db.py start release food shop vector
+--     python3 ../common/db.py psql -f lecture-05.sql
+SET client_min_messages TO warning;
+DROP SCHEMA IF EXISTS demo CASCADE;
+CREATE SCHEMA demo;
+CREATE EXTENSION IF NOT EXISTS pageinspect;
+CREATE EXTENSION IF NOT EXISTS pgstattuple;
+SET search_path TO demo, food, public;
 
--- 1. Query
-CREATE TABLE brand (
-    brand_key  text PRIMARY KEY CHECK (brand_key ~ '^[a-z0-9]+$'),
-    brand_name text NOT NULL
-);
-
-CREATE TABLE product (
-    code             text PRIMARY KEY CHECK (code ~ '^[0-9]+$'),
-    product_name     text,
-    brand_key        text REFERENCES brand,
-    food_group       text REFERENCES food_group,
-    food_subgroup    text,
-    nova_group       smallint CHECK (nova_group BETWEEN 1 AND 4),
-    nutriscore_grade char(1) CHECK (nutriscore_grade IN ('a', 'b', 'c', 'd', 'e')),
-    energy_kcal      float8 NOT NULL,
-    fat              float8 NOT NULL,
-    sugars           float8,
-    carbohydrates    float8 NOT NULL,
-    created          timestamptz NOT NULL,
-    last_modified    timestamptz NOT NULL,
-    CHECK (last_modified >= created),
-    CONSTRAINT rule_parts CHECK (sugars <= carbohydrates + 0.5),
-    FOREIGN KEY (food_group, food_subgroup) REFERENCES food_subgroup (group_name, subgroup_name)
-    -- ... and the other columns of the release
-);
-
--- 2. Constraints at work
+-- 1. Constraints at work
 CREATE TABLE demo.grp (name text PRIMARY KEY);
 CREATE TABLE demo.item (
     code  text PRIMARY KEY,

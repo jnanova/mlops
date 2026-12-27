@@ -13,7 +13,7 @@
     "LAB_FOLDERS": "database-systems_lab",
     "LAB_POSTGRES": "1",
     "LAB_DIR": "labs/database-systems_lab",
-    "LAB_PREPARE": "make -C l01_algebra db"
+    "LAB_PREPARE": "make -C l01_algebra db && python3 common/db.py start release food shop vector"
   },
   "remoteEnv": {
     "PATH": "/home/vscode/.venv/bin:${containerEnv:PATH}",

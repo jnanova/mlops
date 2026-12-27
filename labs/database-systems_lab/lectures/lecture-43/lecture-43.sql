@@ -33,10 +33,3 @@ SELECT round(avg(c1)::numeric, 3) AS last_week, round(avg(c2)::numeric, 3) AS pa
 FROM (SELECT store_id, corr(y, same_day_last_week) AS c1, corr(y, past_week) AS c2,
              corr(y, centred_week) AS c3, corr(y, change_since_yesterday) AS c4
       FROM demo.train WHERE day >= DATE '2025-01-08' GROUP BY store_id) AS per_store;
-
--- 2. Query
-SELECT e.code, e.t, e.label, h.price_paise
-FROM examples AS e
-LEFT JOIN LATERAL (SELECT price_paise FROM price_history AS h
-                   WHERE h.code = e.code AND h.valid_from <= e.t
-                   ORDER BY h.valid_from DESC LIMIT 1) AS h ON true;

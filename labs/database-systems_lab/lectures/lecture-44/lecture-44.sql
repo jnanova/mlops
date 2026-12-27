@@ -27,18 +27,3 @@ SELECT md5(string_agg(t::text, E'\n' ORDER BY t.code)) AS content FROM demo.snap
 SELECT md5(string_agg(t::text, E'\n')) AS unordered,
        (SELECT ctid FROM demo.snap WHERE code = '8901058004144') AS row_now_at
 FROM demo.snap t;
-
--- 2. Query
-CREATE TABLE price_history (
-    code        text NOT NULL,
-    price_paise int NOT NULL,
-    valid_from  timestamptz NOT NULL,
-    valid_to    timestamptz,                     -- NULL: still valid
-    PRIMARY KEY (code, valid_from)
-);
--- a new price, in one transaction: close the current row, open a new one
-UPDATE price_history SET valid_to = now() WHERE code = $1 AND valid_to IS NULL;
-INSERT INTO price_history (code, price_paise, valid_from) VALUES ($1, $2, now());
--- the price at time t
-SELECT price_paise FROM price_history
-WHERE code = $1 AND valid_from <= $3 AND ($3 < valid_to OR valid_to IS NULL);

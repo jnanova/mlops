@@ -10,13 +10,7 @@ CREATE EXTENSION IF NOT EXISTS pgstattuple;
 CREATE EXTENSION IF NOT EXISTS pg_buffercache;
 SET search_path TO demo, food, public;
 
--- 1. Query
-INSERT INTO brand (brand_key, brand_name) VALUES ('newbrand', 'New Brand');
-INSERT INTO food_group (group_name) SELECT DISTINCT food_group FROM release.products WHERE food_group IS NOT NULL;
-UPDATE product SET sugars = 0 WHERE code = '00348835' AND sugars IS NULL;
-DELETE FROM product_label WHERE label = 'green-dot';
-
--- 2. INSERT, UPDATE, DELETE and an upsert
+-- 1. INSERT, UPDATE, DELETE and an upsert
 CREATE TABLE demo.score (code text PRIMARY KEY, model text NOT NULL, p_nova4 float8 NOT NULL);
 INSERT INTO demo.score VALUES ('00348835', 'v1', 0.91), ('0001241000224', 'v1', 0.40);
 INSERT INTO demo.score VALUES ('00348835', 'v2', 0.88);             -- the key is taken

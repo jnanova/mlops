@@ -43,6 +43,9 @@ jobs:
           - mlops-lab-12
           - mlops-lab-15
           - logic-and-linear-algebra
+          - calculus-and-optimisation
+          - probability-and-statistics
+          - data-structures-and-algorithms
           - computer-organisation
           - introduction-to-ai
           - software-engineering

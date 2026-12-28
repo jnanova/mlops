@@ -20,9 +20,7 @@ import nbformat
 from nbclient import NotebookClient
 
 HERE = pathlib.Path(__file__).resolve().parent
-NEEDS_A_STEP = {        # programs that need a step which the notes do in the terminal first
-    "database-systems": {"lecture-29"}, "operating-systems": {"lecture-35"}, "software-engineering": {"lecture-37", "lecture-42", "lecture-43"},
-}
+NEEDS_A_STEP = {"database-systems": {"lecture-29"}}       # its program uses the file that the student writes in Lab 11
 BRANCH = os.environ.get("GITHUB_REF_NAME", "main")          # the notebooks take their files from main; a test takes them from its branch
 LOADED = "import numpy, pandas"
 STUB = {

@@ -266,6 +266,31 @@ def program_cells(source, build):
             code(f"%%writefile {file}\n{text}"), code(run)]
 
 
+# Programs that need a step which the notes do in the terminal first: some words of the program, what to say, a file to write, and the command
+STEPS = {
+    ("software-engineering", "lecture-37"): ("wheel = next(", "First build the package, as the notes do in the terminal.", "",
+                                             "!SOURCE_DATE_EPOCH=1795132800 python3 -m pip wheel -q --no-deps --disable-pip-version-check -w c ."),
+    ("software-engineering", "lecture-43"): ('Path("coverage.json")', "First run the tests and measure their coverage, as the notes do in the terminal.", "",
+                                             "!python3 -m coverage run -m pytest -q | tail -1\n!python3 -m coverage json -q -o coverage.json"),
+    ("operating-systems", "lecture-35"): ("ctypes.CDLL", "First make the library `libprimes.so` from the C program `primes.c`, as the notes do in the terminal.", "primes.c",
+                                          "!gcc -O2 -Wall -shared -fPIC -o libprimes.so primes.c"),
+    ("database-systems", "lecture-29"): ("import sched11", "This program uses the file `sched11.py`, which you write in Lab 11. Before that lab it stops with "
+                                         "`NotImplementedError`: read its output in the notes. After the lab, copy the program into a new cell of the notebook of Lab 11 and run it there.", "", ""),
+}
+
+
+def with_steps(cells, step, folder):
+    """The cells of a lecture, with the step that one of its programs needs just before that program."""
+    words, text, file, command = step
+    at = next(i for i, c in enumerate(cells) if c["cell_type"] == "code" and words in "".join(c["source"]))
+    new = [markdown(text)]
+    if file:
+        new.append(code(f"%%writefile {file}\n{(folder / file).read_text()}"))
+    if command:
+        new.append(code(command))
+    return cells[:at] + new + cells[at:]
+
+
 KINDS = (".c", ".s", ".pl", ".sql")
 ENDLESS = {"hang", "chunks"}       # these programs never end by themselves
 
@@ -275,7 +300,8 @@ def programs(folder):
     found = {}
     for source in sorted(folder.rglob("*")):
         m = re.search(r"(lecture|tutorial)-\d+", source.relative_to(folder).as_posix())
-        if m and source.suffix in KINDS and source.is_file() and not source.is_symlink():
+        library = source.suffix == ".c" and " main(" not in source.read_text()
+        if m and source.suffix in KINDS and source.is_file() and not source.is_symlink() and not library:
             found.setdefault(m[0], []).append(source)
     return found
 
@@ -309,6 +335,8 @@ def lectures(portal):
             title, *cells = json.loads(source.read_text())["cells"] if stem in sources else [markdown(f"# {titles[stem]}")]
             for other in found:
                 cells += program_cells(other, (other.parent / "Makefile").exists())
+            if (slug, stem) in STEPS:
+                cells = with_steps(cells, STEPS[slug, stem], source.parent)
             newer = f" --newer {NEWER[slug, stem]}" if (slug, stem) in NEWER else ""
             start = f"""#@title Start
 %cd -q /content

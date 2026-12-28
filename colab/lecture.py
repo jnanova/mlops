@@ -33,6 +33,7 @@ def main():
     for name in ("pip", "apt", "extra", "prepare", "modules"):
         p.add_argument("--" + name, default="")
     p.add_argument("--postgres", action="store_true")
+    p.add_argument("--editable", action="store_true", help="the course folder is a Python package")
     a = p.parse_args()
 
     say("Getting the files of the lecture")
@@ -42,6 +43,10 @@ def main():
         for name in a.extra.split():
             shutil.copytree(REPO / "labs" / name, ROOT / name, symlinks=True)
     start.packages(a.apt, a.postgres)
+    if a.editable:
+        sh([sys.executable, "-m", "pip", "install", "-q", "-e", f"{course}[dev]"])
+        if str(course / "src") not in sys.path:
+            sys.path.insert(0, str(course / "src"))      # Python reads the list of installed packages only when it starts
     need = list(missing(course, a.pip))
     if need:
         say("Installing " + ", ".join(re.split(r"[<>=~ ]", n)[0] for n in need))

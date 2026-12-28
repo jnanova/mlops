@@ -199,7 +199,7 @@ def lectures():
         course, *extra = env["LAB_FOLDERS"].split()
         modules = (settings.get("remoteEnv", {}).get("PYTHONPATH") or "").partition("/labs/")[2]
         options = {"pip": env.get("LAB_PIP"), "apt": env.get("LAB_APT"), "extra": " ".join(extra), "prepare": env.get("LAB_PREPARE"), "modules": modules}
-        words = "".join(f" --{k} {shlex.quote(v)}" for k, v in options.items() if v) + (" --postgres" if env.get("LAB_POSTGRES") else "")
+        words = "".join(f" --{k} {shlex.quote(v)}" for k, v in options.items() if v) + (" --postgres" if env.get("LAB_POSTGRES") else "") + (" --editable" if env.get("LAB_EDITABLE") else "")
         for source in sorted((TOP / "labs" / course).rglob("*.ipynb")):
             nb = json.loads(source.read_text())
             title, *cells = nb["cells"]

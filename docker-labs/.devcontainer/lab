@@ -1,0 +1,194 @@
+#!/usr/bin/env bash
+# lab: the project of MLOps Labs 7 to 14, saved in your own private repository on GitHub.
+#     lab start 7     begin Lab 7 from our copy of the project (your own project is kept aside)
+#     lab rebuild 9   make the images, the registry and the cluster that Lab 9 needs, for your own project
+#     lab save        save now (this also happens by itself every two minutes)
+#     lab status      show when the work was saved
+set -euo pipefail
+home=${LAB_HOME:-$HOME}
+repo=$(cd "$(dirname "$(readlink -f "$0")")/.." && pwd)
+project=$home/mlops/credit-default-mlops
+memory=$home/.lab
+files=$home/.lab-files
+branch=saved-work
+source=${LAB_SOURCE:-https://github.com/jnanova/mlops}
+mkdir -p "$memory"
+export GIT_TERMINAL_PROMPT=0
+
+remote() { git -C "$repo" remote get-url origin; }
+own_copy() { ! remote | grep -qiE 'github\.com[:/]jnanova/'; }
+saved() { git --git-dir="$memory/saved.git" --work-tree="$project" -c user.name="Lab workspace" -c user.email="lab@localhost" \
+    -c commit.gpgsign=false -c core.autocrlf=false -c core.hooksPath=/dev/null "$@"; }
+warn() { echo "$*" > "$memory/problem"; echo "$*" >&2; }
+done_saving() { date +%s > "$memory/time"; rm -f "$memory/problem"; }
+
+store() {
+    [ -d "$memory/saved.git" ] || git init -q --bare "$memory/saved.git"
+}
+
+# Every file of the project goes into the branch saved-work, also those that the project's own Git ignores.
+# The project's own Git history goes with them as one archive.
+save() {
+    [ -d "$project" ] || { echo "There is no project yet. Type: lab start 7"; return 0; }
+    own_copy || { warn "NOT SAVED: this workspace does not belong to your own copy of the lab repository. See the lab page in Jnanova."; return 1; }
+    exec 9> "$memory/lock"; flock 9
+    store
+    local large tree last blob skip=() file
+    large=$(cd "$project" && find . -name .venv -prune -o -name .git -prune -o -type f -size +95M -print)
+    while read -r file; do [ -z "$file" ] || skip+=(":(exclude,literal)${file#./}"); done <<< "$large"
+    cd "$project"
+    saved add -A -f -- . ':(exclude,glob)**/.venv/**' ':(exclude,glob)**/__pycache__/**' ':(exclude,glob)**/.pytest_cache/**' "${skip[@]}"
+    if [ -d .git ]; then
+        blob=$(tar -c --sort=name --ignore-failed-read --warning=no-file-changed --exclude='*.lock' .git | gzip -n | saved hash-object -w --stdin)
+        saved update-index --add --cacheinfo "100644,$blob,project-git.tar.gz"
+    fi
+    if [ -f "$home/.gitconfig" ]; then
+        blob=$(saved hash-object -w --stdin < "$home/.gitconfig")
+        saved update-index --add --cacheinfo "100644,$blob,project-gitconfig"
+    fi
+    tree=$(saved write-tree)
+    last=$(saved rev-parse -q --verify "refs/heads/$branch" || true)
+    if [ -z "$last" ] || [ "$tree" != "$(saved rev-parse "$last^{tree}")" ]; then
+        last=$(saved commit-tree "$tree" ${last:+-p "$last"} -m "Saved work of $(date -u '+%Y-%m-%d %H:%M') UTC")
+        saved update-ref "refs/heads/$branch" "$last"
+    fi
+    if [ "$last" != "$(cat "$memory/pushed" 2> /dev/null)" ]; then
+        if saved push -q "$(remote)" "$last:refs/heads/$branch" 2> "$memory/push.log"; then
+            echo "$last" > "$memory/pushed"
+        elif grep -q rejected "$memory/push.log"; then
+            saved push -q --force "$(remote)" "$last:refs/heads/$branch-$(hostname)" 2>> "$memory/push.log" || true
+            warn "NOT SAVED in the usual place: another workspace saved newer work. This copy is in the branch $branch-$(hostname). Use only one workspace at a time."
+            return 1
+        else
+            warn "NOT SAVED: GitHub did not accept the work. Check your internet connection, and type: lab save"; return 1
+        fi
+    fi
+    done_saving
+    if [ -n "$large" ]; then warn "Your work is saved, but not these files, which are larger than GitHub allows: $large"; fi
+}
+
+environment() {
+    [ -f "$project/requirements-lock.txt" ] && [ ! -d "$project/.venv" ] || return 0
+    echo "Installing the Python packages of the project (about a minute)"
+    (cd "$project" && python3 -m venv .venv && .venv/bin/pip install --quiet -r requirements-lock.txt)
+}
+
+put_aside() {
+    [ -d "$project" ] || return 0
+    save || { echo "Your work could not be saved, so nothing was changed."; return 1; }
+    local old; old=$home/mlops/earlier-$(date +%Y%m%d-%H%M%S)
+    rm -rf "$project/.venv"
+    mv "$project" "$old"
+    echo "Your earlier project is in ${old/#$home/\~}."
+}
+
+back() {
+    own_copy || { warn "This workspace does not belong to your own copy of the lab repository, so nothing can be saved. See the lab page in Jnanova."; return 0; }
+    local there
+    there=$(git ls-remote "$(remote)" "refs/heads/$branch") || { warn "GitHub did not answer, so your saved work is not here yet. Type: lab back"; return 0; }
+    if [ -z "$there" ]; then rm -f "$memory/problem"; echo "There is no saved work yet."; return 0; fi
+    [ ! -d "$project" ] || { echo "The project is already here."; return 0; }
+    store
+    saved fetch -q "$(remote)" "refs/heads/$branch"
+    mkdir -p "$project"
+    cd "$project"
+    saved update-ref "refs/heads/$branch" FETCH_HEAD
+    saved read-tree FETCH_HEAD
+    saved checkout-index -a -f
+    if [ -f project-git.tar.gz ]; then tar -xzf project-git.tar.gz; fi
+    if [ -f project-gitconfig ]; then cp project-gitconfig "$home/.gitconfig"; fi
+    rm -f project-git.tar.gz project-gitconfig
+    saved rev-parse FETCH_HEAD > "$memory/pushed"
+    done_saving
+    environment
+    echo "Your saved work is back. If the lab needs images or a cluster of earlier labs, type: lab rebuild, and the number of the lab."
+}
+
+number() {
+    [[ "${1:-}" =~ ^([7-9]|1[0-4])$ ]] || { echo "Type the number of the lab, 7 to 14. For example: lab $2 9"; return 1; }
+}
+
+fetch() {
+    [ -d "$files" ] || git clone -q --depth 1 --filter=blob:none --sparse "$source" "$files"
+    git -C "$files" sparse-checkout set .devcontainer "$@"
+}
+
+begin() {
+    number "${1:-}" start
+    put_aside
+    fetch "week-$(printf %02d $(($1 - 1)))"
+    HOME=$home MLOPS_LAB=$1 bash "$files/.devcontainer/mlops-lab.sh"
+    save
+    rebuild "$1"
+}
+
+# The image of one lab, built from our copy of its project
+image() {
+    local lab=$1 name=credit-default-service:$2 folder
+    ! docker image inspect "$name" > /dev/null 2>&1 || return 0
+    echo "Building the image $name"
+    fetch week-07 week-08 week-09
+    folder=$(mktemp -d)
+    cp -r "$files/week-0$lab/lab${lab}_project/." "$folder"
+    [ ! -f "$folder/dockerignore.txt" ] || mv "$folder/dockerignore.txt" "$folder/.dockerignore"
+    docker build -q -t "$name" --build-arg MODEL_VERSION=1 --build-arg GIT_COMMIT="$(git -C "$project" rev-parse HEAD)" "$folder" > /dev/null
+    if [ "$lab" -eq 9 ]; then
+        sed 's/0.0.0.0:8000/0.0.0.0:8001/' "$folder/Dockerfile" > "$folder/Dockerfile.broken"
+        docker build -q -f "$folder/Dockerfile.broken" -t localhost:5000/credit-default-service:broken "$folder" > /dev/null
+    fi
+    rm -rf "$folder"
+}
+
+rebuild() {
+    number "${1:-}" rebuild
+    local n=$1 image tag
+    if [ "$n" -ge 8 ] && [ "$n" -le 10 ]; then
+        image 7 v1
+        docker volume create credit-logs > /dev/null
+    fi
+    if [ "$n" -eq 9 ] || [ "$n" -eq 10 ]; then
+        image 8 v2
+        docker tag credit-default-service:v2 localhost:5000/credit-default-service:v2
+        for image in registry:3.1.2 nginx:1.30.6-alpine python:3.12.16-slim; do docker pull -q "$image" > /dev/null; done
+    fi
+    if [ "$n" -eq 10 ]; then
+        image 9 v3
+        docker tag credit-default-service:v3 localhost:5000/credit-default-service:v3
+        [ "$(docker info --format '{{.Swarm.LocalNodeState}}')" = active ] || docker swarm init > /dev/null
+        docker service inspect registry > /dev/null 2>&1 || docker service create -d --name registry --publish published=5000,target=5000 \
+            --mount type=volume,source=registry-data,target=/var/lib/registry registry:3.1.2 > /dev/null
+        until curl -sf http://localhost:5000/v2/ > /dev/null; do sleep 1; done
+        for tag in v2 v3 broken; do docker push -q "localhost:5000/credit-default-service:$tag" > /dev/null; done
+    fi
+    if [ "$n" -ge 12 ]; then
+        minikube start
+        [ "$n" -lt 14 ] || minikube addons enable metrics-server
+    fi
+    if [ "$n" -ge 13 ] && [ -f "$project/k8s/deployment.yaml" ]; then
+        image=$(sed -n 's/^ *image: *//p' "$project/k8s/deployment.yaml" | head -1)
+        if [[ "$image" != *your-user* ]] && docker pull -q "$image" > /dev/null 2>&1; then
+            minikube image load "$image"
+            kubectl apply -f "$project/k8s/"
+        else
+            echo "The cluster runs. It still needs your own image from Lab 11: do Lab 12, Part C, and then type: kubectl apply -f k8s/"
+        fi
+    fi
+    echo "Everything for Lab $n is ready. The project is in ~/mlops/credit-default-mlops."
+}
+
+status() {
+    if [ -f "$memory/problem" ]; then cat "$memory/problem"
+    elif [ -f "$memory/time" ]; then echo "Your work is saved on GitHub (last check: $(( ($(date +%s) - $(cat "$memory/time")) / 60 )) minutes ago)."
+    else echo "Nothing is saved yet."; fi
+}
+
+case "${1:-}" in
+    start) begin "${2:-}" ;;
+    rebuild) rebuild "${2:-}" ;;
+    save) save && status ;;
+    status) status ;;
+    back) back ;;
+    hello) if [ -d "$project" ]; then status; else echo "Welcome. To begin Lab 7, type: lab start 7"; fi ;;
+    keep-saving) while sleep "${LAB_EVERY:-120}"; do [ ! -d "$project" ] || (save > /dev/null 2>&1) || true; done ;;
+    *) sed -n '2,6s/^# \{0,1\}//p' "$0" ;;
+esac

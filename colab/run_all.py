@@ -2,6 +2,7 @@
 """Run the notebooks of one course as Colab does, with a folder in place of Google Drive.
 
     python3 colab/run_all.py COURSE [LAB ...]
+    python3 colab/run_all.py COURSE lectures
 
 For each lab: the start cell must end with "Ready", the files to write must be there, and the test cell must either name the
 first step that is not written yet or pass. Then a student's change must come back in a fresh copy of the lab.
@@ -42,6 +43,27 @@ def run(path, root, only=None):
     return outputs
 
 
+def lectures(course):
+    """Run every program of the lectures, each notebook on its own. A program that shows an error on purpose is marked in its cell."""
+    bad = 0
+    work = pathlib.Path(tempfile.mkdtemp(prefix="l", dir="/tmp"))
+    work.chmod(0o755)
+    for path in sorted((HERE / course).glob("*.ipynb")):
+        nb = nbformat.read(path, 4)
+        if "colab/lecture.py" not in nb.cells[1].source:
+            continue
+        for cell in nb.cells:
+            cell.source = cell.source.replace("/content", str(work))
+        t = time.time()
+        client = NotebookClient(nb, timeout=900, kernel_name="python3", allow_errors=True, resources={"metadata": {"path": str(work)}})
+        client.execute()
+        wrong = [o for c in nb.cells if c.cell_type == "code" and "raises-exception" not in c.metadata.get("tags", [])
+                 for o in c.outputs if o.output_type == "error"]
+        bad += bool(wrong)
+        print(f"{'FAIL' if wrong else 'ok  '} {path.stem} {time.time() - t:.0f}s", *(f"{o.ename}: {o.evalue[:300]}" for o in wrong), flush=True)
+    sys.exit(1 if bad else 0)
+
+
 def terminal_course(notebooks, work, root):
     """The labs of these courses go on in one folder of the home folder: a change must come back in a new home folder."""
     folder = pathlib.Path.home() / ("mlops/credit-default-mlops" if "mlops" in str(notebooks[0].parent.name) else "course")
@@ -58,6 +80,8 @@ def terminal_course(notebooks, work, root):
 
 def main():
     course, wanted = sys.argv[1], sys.argv[2:]
+    if wanted == ["lectures"]:
+        lectures(course)
     work = pathlib.Path(tempfile.mkdtemp(prefix="c", dir="/tmp"))
     work.chmod(0o755)
     for name, text in STUB.items():
@@ -67,7 +91,7 @@ def main():
     root = work / "r"
     root.mkdir()
     bad = 0
-    notebooks = [p for p in sorted((HERE / course).glob("*.ipynb")) if not wanted or p.stem in wanted]
+    notebooks = [p for p in sorted((HERE / course).glob("*.ipynb")) if "colab/lecture.py" not in p.read_text() and (not wanted or p.stem in wanted)]
     for path in notebooks:
         t = time.time()
         out = run(path, root, ["#@title Start the lab", "#@title Open the files", "!make -s test", "!make -s sim"])

@@ -188,8 +188,35 @@ def labs(portal):
         yield slug, m[2], notebook(lab)
 
 
+def lectures():
+    """The programs of the lectures, with a start cell before them."""
+    for path in sorted((TOP / ".devcontainer").glob("*/devcontainer.json")):
+        slug = path.parent.name
+        if re.search(r"-(lab|session)-\d+$", slug) or slug in TERMINAL:
+            continue
+        settings = json.loads(path.read_text())
+        env = settings.get("containerEnv", {})
+        course, *extra = env["LAB_FOLDERS"].split()
+        modules = (settings.get("remoteEnv", {}).get("PYTHONPATH") or "").partition("/labs/")[2]
+        options = {"pip": env.get("LAB_PIP"), "apt": env.get("LAB_APT"), "extra": " ".join(extra), "prepare": env.get("LAB_PREPARE"), "modules": modules}
+        words = "".join(f" --{k} {shlex.quote(v)}" for k, v in options.items() if v) + (" --postgres" if env.get("LAB_POSTGRES") else "")
+        for source in sorted((TOP / "labs" / course).rglob("*.ipynb")):
+            nb = json.loads(source.read_text())
+            title, *cells = nb["cells"]
+            start = f"""#@title Start
+%cd -q /content
+![ -d .jnanova ] || git clone -q --depth 1 --filter=blob:none --sparse -b {BRANCH} {REPO} .jnanova
+!git -C .jnanova sparse-checkout add colab {" ".join("labs/" + f for f in [course, *extra])}
+%run .jnanova/colab/lecture.py {course} {source.parent.relative_to(TOP / "labs" / course)}{words}"""
+            intro = [markdown("".join(title["source"]) + """
+
+Run the start cell first: press the round **Run** button at its left. Then run the programs in order. To keep your changes, choose **File**, then **Save a copy in Drive**."""), code(start, True)]
+            name = "".join(title["source"]).lstrip("# ").split(":")[0]
+            yield slug, source.stem, finish(intro + cells, f'{settings["name"]}, {name}')
+
+
 count = 0
-for slug, name, content in labs(pathlib.Path(sys.argv[1])):
+for slug, name, content in [*labs(pathlib.Path(sys.argv[1])), *lectures()]:
     out = HERE / slug / f"{name}.ipynb"
     out.parent.mkdir(exist_ok=True)
     out.write_text(json.dumps(content, indent=1, ensure_ascii=False) + "\n")

@@ -47,7 +47,7 @@ import yaml
 config = yaml.safe_load(open("config.yaml"))["mlflow"]
 mlflow.set_tracking_uri(config["tracking_uri"])
 runs = mlflow.search_runs(experiment_names=[config["experiment"]])
-print(runs[runs["tags.mlflow.runName"] == "gradient_boosting"]["run_id"].iloc[0])
+print(runs[runs["tags.mlflow.runName"] == "gradient_boosting_small"]["run_id"].iloc[0])
 PY
 )
     python src/register.py "$run"

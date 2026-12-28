@@ -3,7 +3,7 @@ name: Docker labs workspace
 on:
   push:
     branches: ["claude/**"]
-    paths: ["docker-labs/**", ".github/workflows/docker-labs.yml"]
+    paths: ["docker-labs/**", ".devcontainer/mlops-lab.sh", ".github/workflows/docker-labs.yml"]
   workflow_dispatch:
 
 permissions:
@@ -36,15 +36,15 @@ jobs:
           npm install --global --silent @devcontainers/cli
       - name: Build the workspace, start the lab and change a file
         run: |
-          up() { devcontainer up --workspace-folder /tmp/mlops-docker-labs --mount type=bind,source=/srv/origin.git,target=/srv/origin.git "$@" 2>&1 | tail -25; }
-          inside() { devcontainer exec --workspace-folder /tmp/mlops-docker-labs bash -c "$1"; }
+          up() { devcontainer up --workspace-folder /tmp/mlops-docker-labs --mount type=bind,source=/srv/origin.git,target=/srv/origin.git --mount type=bind,source=$GITHUB_WORKSPACE,target=/srv/mlops "$@" 2>&1 | tail -25; }
+          inside() { devcontainer exec --workspace-folder /tmp/mlops-docker-labs --remote-env LAB_SOURCE=file:///srv/mlops bash -o pipefail -ec "$1"; }
           size() { inside 'sudo du -sxm / /var/lib/docker /workspaces 2>/dev/null; docker system df'; }
           time up
           inside 'docker version --format "{{.Client.Version}} {{.Server.Version}}"; kubectl version --client; minikube version; python3 --version'
           size
           inside 'time docker run --rm python:3.12.16-slim pip download -q --no-deps scikit-learn==1.5.2 && echo "the network of a container works"; cat /proc/meminfo | head -1'
-          time inside 'taskset -c 0,1 lab start ${{ matrix.lab }} || { cat ~/.lab/push.log; exit 1; }'
-          inside 'cd ~/mlops/credit-default-mlops && . .venv/bin/activate && taskset -c 0,1 python -m pytest -q 2>&1 | grep -E "^E  |passed|failed"; docker images; echo "my change" > my-note.txt; git status --short; du -sm . .venv'
+          time inside 'lab start ${{ matrix.lab }} || { cat ~/.lab/push.log; exit 1; }'
+          inside 'cd ~/mlops/credit-default-mlops && . .venv/bin/activate && python -m pytest -q --tb=short 2>&1 | tail -30; docker images; echo "my change" > my-note.txt; git status --short; du -sm . .venv'
           inside 'sleep 150; lab status'
           size
           git -C /srv/origin.git log --oneline saved-work
@@ -57,7 +57,7 @@ jobs:
         run: |
           docker rm -fv $(docker ps -aq --filter label=devcontainer.local_folder=/tmp/mlops-docker-labs) > /dev/null
           docker volume prune -af > /dev/null
-          devcontainer up --workspace-folder /tmp/mlops-docker-labs --mount type=bind,source=/srv/origin.git,target=/srv/origin.git 2>&1 | tail -8
-          inside() { devcontainer exec --workspace-folder /tmp/mlops-docker-labs bash -c "$1"; }
+          devcontainer up --workspace-folder /tmp/mlops-docker-labs --mount type=bind,source=/srv/origin.git,target=/srv/origin.git --mount type=bind,source=$GITHUB_WORKSPACE,target=/srv/mlops 2>&1 | tail -8
+          inside() { devcontainer exec --workspace-folder /tmp/mlops-docker-labs --remote-env LAB_SOURCE=file:///srv/mlops bash -o pipefail -ec "$1"; }
           inside 'cd ~/mlops/credit-default-mlops && grep "my change" my-note.txt && git log --oneline -n 2 && . .venv/bin/activate && python -m pytest -q 2>&1 | tail -2'
           time inside 'lab rebuild ${{ matrix.lab }}'

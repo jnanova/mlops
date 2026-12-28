@@ -12,7 +12,7 @@ import sys
 HERE = pathlib.Path(__file__).resolve().parent
 TOP = HERE.parent
 REPO = "https://github.com/jnanova/mlops"
-BRANCH = "claude/project-thread-59ejc7"
+BRANCH = "main"
 TERMINAL = {"mlops": ".devcontainer", "computing-tools-for-ai": "labs/computing-tools-for-ai_practice .devcontainer"}
 PORTS = {3: (5000, "MLflow"), 4: (8000, "the web service"), 5: (8000, "the web service"), 6: (8000, "the web service"), 15: (5000, "MLflow")}
 FIGURES = '''from pathlib import Path
@@ -275,7 +275,7 @@ def lectures(portal):
 !git -C .jnanova sparse-checkout add colab {" ".join("labs/" + f for f in [course, *extra])}
 %run .jnanova/colab/lecture.py {course} {"." if root else source.parent.relative_to(TOP / "labs" / course)}{words}{newer}"""
             for cell in cells:
-                cell["source"] = [line.replace("/home/vscode/", "/content/") for line in cell["source"]]
+                cell["source"] = "".join(cell["source"]).replace("/home/vscode/", "/content/").splitlines(True)
             intro = [markdown("".join(title["source"]) + START_FIRST), code(start, True)]
             name = "".join(title["source"]).lstrip("# ").split(":")[0]
             yield slug, stem, finish(intro + cells, f'{settings["name"]}, {name}')

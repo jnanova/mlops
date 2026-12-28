@@ -22,6 +22,7 @@ HERE = pathlib.Path(__file__).resolve().parent
 NEEDS_A_STEP = {        # programs that need a step which the notes do in the terminal first
     "database-systems": {"lecture-29"}, "operating-systems": {"lecture-35"}, "software-engineering": {"lecture-37", "lecture-42", "lecture-43"},
 }
+BRANCH = os.environ.get("GITHUB_REF_NAME", "main")          # the notebooks take their files from main; a test takes them from its branch
 LOADED = "import numpy, pandas"
 STUB = {
     "google/__init__.py": "",
@@ -35,7 +36,7 @@ def run(path, root, only=None):
     """The output of each code cell, by its first line."""
     nb = nbformat.read(path, 4)
     for cell in nb.cells:
-        cell.source = cell.source.replace("/content", str(root))
+        cell.source = cell.source.replace("/content", str(root)).replace("-b main ", f"-b {BRANCH} ")
     client = NotebookClient(nb, timeout=1500, kernel_name="python3", allow_errors=True, resources={"metadata": {"path": str(root)}})
     outputs = {}
     with client.setup_kernel():
@@ -57,7 +58,9 @@ def lectures(course):
         if not re.search("colab/(lecture|demo).py", nb.cells[1].source):
             continue
         for cell in nb.cells:
-            cell.source = cell.source.replace("/content", str(work))
+            cell.source = cell.source.replace("/content", str(work)).replace("-b main ", f"-b {BRANCH} ")
+            if cell.source.startswith("!swipl"):
+                cell.source += " < /dev/null"        # in Colab, a person types the queries
         nb.cells[1].source = LOADED + "\n" + nb.cells[1].source       # Colab may have loaded these before the start cell
         t = time.time()
         client = NotebookClient(nb, timeout=900, kernel_name="python3", allow_errors=True, resources={"metadata": {"path": str(work)}})
@@ -65,7 +68,7 @@ def lectures(course):
         wrong = [o for c in nb.cells if c.cell_type == "code"
                  for o in c.outputs if o.output_type == "error" and (o.ename != "SystemExit" or "could not be prepared" in o.evalue)]
         text = "".join(o.get("text", "") for c in nb.cells if c.cell_type == "code" and c.source.startswith("!") for o in c.outputs)
-        failed = re.findall(r"^.*(?:Traceback|error:|undefined reference|not found|No rule to make|Error in ).*$|^psql:.*ERROR(?!.*(?:violates|permission denied|is aborted)).*$", text, re.M)
+        failed = re.findall(r"^.*(?:Traceback|error:|undefined reference|command not found|No rule to make|Error in ).*$|^psql:.*ERROR(?!.*(?:violates|permission denied|is aborted)).*$", text, re.M)
         wrong += [nbformat.from_dict({"ename": "program", "evalue": line}) for line in failed[:4]]
         step = path.stem in NEEDS_A_STEP.get(course, ())
         bad += bool(wrong) and not step

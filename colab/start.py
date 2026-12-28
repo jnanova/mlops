@@ -205,7 +205,12 @@ def student_account(course):
 
 def terminal(settings, folder):
     """The Terminal of Colab starts in the folder of the lab, with the same programs as the cells."""
-    lines = [f'export {name}={shlex.quote(value)}' for name, value in settings.items()] + [f"cd {shlex.quote(str(folder))}"]
+    lines = [f"export {name}={shlex.quote(value)}" for name, value in settings.items()]
+    # The Terminal opens in one of these folders. A shell that the student starts later stays where it is
+    bash_starts_with(lines + [f"case $PWD in / | {ROOT} | ~) cd {shlex.quote(str(folder))} ;; esac"])
+
+
+def bash_starts_with(lines):
     (ROOT / ".jnanova-env").write_text("\n".join(lines) + "\n")
     rc = pathlib.Path("/etc/bash.bashrc")
     line = f"[ -f {ROOT}/.jnanova-env ] && . {ROOT}/.jnanova-env\n"

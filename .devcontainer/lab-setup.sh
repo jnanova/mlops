@@ -28,6 +28,7 @@ if [ -n "${LAB_POSTGRES:-}" ]; then
     sudo -E apt-get install -y --no-install-recommends postgresql-18 postgresql-18-pgvector
 fi
 sudo rm -rf /var/lib/apt/lists/*
+[ -z "${LAB_ONLY_APT:-}" ] || exit 0
 
 python3 -m venv ~/.venv
 # shellcheck disable=SC1090

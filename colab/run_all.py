@@ -1,0 +1,87 @@
+#!/usr/bin/env python3
+"""Run the notebooks of one course as Colab does, with a folder in place of Google Drive.
+
+    python3 colab/run_all.py COURSE [LAB ...]
+
+For each lab: the start cell must end with "Ready", the files to write must be there, and the test cell must either name the
+first step that is not written yet or pass. Then a student's change must come back in a fresh copy of the lab.
+"""
+import os
+import pathlib
+import re
+import shutil
+import sys
+import tempfile
+import time
+
+import nbformat
+from nbclient import NotebookClient
+
+HERE = pathlib.Path(__file__).resolve().parent
+STUB = {
+    "google/__init__.py": "",
+    "google/colab/__init__.py": "from . import drive, files\n",
+    "google/colab/drive.py": "import os\ndef mount(p, **k):\n    os.makedirs(p + '/MyDrive', exist_ok=True)\n",
+    "google/colab/files.py": "import os\ndef view(name):\n    print('FOUND' if os.path.exists(name) else 'MISSING', name)\n",
+}
+
+
+def run(path, root, only=None):
+    """The output of each code cell, by its first line."""
+    nb = nbformat.read(path, 4)
+    for cell in nb.cells:
+        cell.source = cell.source.replace("/content", str(root))
+    client = NotebookClient(nb, timeout=1500, kernel_name="python3", allow_errors=True, resources={"metadata": {"path": str(root)}})
+    outputs = {}
+    with client.setup_kernel():
+        for i, cell in enumerate(nb.cells):
+            first = cell.source.split("\n")[0]
+            if cell.cell_type == "code" and (only is None or first in only):
+                client.execute_cell(cell, i)
+                outputs[first] = "".join(o.get("text", "") or "\n".join(o.get("traceback", [])) for o in cell.outputs)
+    return outputs
+
+
+def main():
+    course, wanted = sys.argv[1], sys.argv[2:]
+    work = pathlib.Path(tempfile.mkdtemp(prefix="c", dir="/tmp"))
+    work.chmod(0o755)
+    for name, text in STUB.items():
+        (work / "stub" / name).parent.mkdir(parents=True, exist_ok=True)
+        (work / "stub" / name).write_text(text)
+    os.environ["PYTHONPATH"] = str(work / "stub")
+    root = work / "r"
+    root.mkdir()
+    bad = 0
+    notebooks = [p for p in sorted((HERE / course).glob("*.ipynb")) if not wanted or p.stem in wanted]
+    for path in notebooks:
+        t = time.time()
+        out = run(path, root, ["#@title Start the lab", "#@title Open the files", "!make -s test", "!make -s sim"])
+        start, files = out["#@title Start the lab"], out.get("#@title Open the files", "")
+        test = out.get("!make -s test", out.get("!make -s sim"))
+        step = re.search(r"TODO \d+\.\d+", test or "")
+        ok = "4/4  Ready. " in start and "MISSING" not in files and (test is None or step or "passed" in test)
+        bad += not ok
+        print(f"{'ok  ' if ok else 'FAIL'} {path.stem} {time.time() - t:.0f}s  {step[0] if step else (test or 'no tests')[-60:].strip()!r}", flush=True)
+        if not ok:
+            print(start[-1500:], files, (test or "")[-1500:], sep="\n----\n", flush=True)
+    # A change comes back on another machine
+    path = next(p for p in notebooks if "Open the files" in p.read_text())
+    lab = re.search(r"start\.py (\S+)", path.read_text())[1].split("\\")[0]
+    name = re.search(r'files\.view\(\\"([^"\\]+)', path.read_text())[1]
+    text = (root / lab / name).read_text() + "\n\n"
+    saved = root / "drive/MyDrive/Jnanova" / lab
+    saved.mkdir(parents=True, exist_ok=True)
+    (root / lab / name).write_text(text)
+    run(path, root, ["#@title Start the lab"])      # brings back what is saved, then saves the change when the cell ends
+    second = work / "s"
+    second.mkdir()
+    shutil.copytree(root / "drive", second / "drive")
+    shutil.copytree(root / ".venv", second / ".venv", symlinks=True)
+    run(path, second, ["#@title Start the lab"])
+    back = (second / lab / name).read_text() == text
+    print("ok   the change came back" if back else "FAIL the change did not come back")
+    sys.exit(1 if bad or not back else 0)
+
+
+main()

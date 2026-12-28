@@ -1,29 +1,29 @@
 #!/usr/bin/env python3
-"""Write the Colab notebooks of the labs: colab/<course>/<lab>.ipynb."""
+"""Write the Colab notebook of every lab, colab/<course>/<lab>.ipynb, from the workspace settings in .devcontainer.
+
+    python3 colab/build.py PORTAL      PORTAL is a copy of the website: its manifests have the titles of the labs
+"""
 import json
 import pathlib
 import re
+import shlex
+import sys
 
 HERE = pathlib.Path(__file__).resolve().parent
+TOP = HERE.parent
 REPO = "https://github.com/jnanova/mlops"
 BRANCH = "claude/project-thread-59ejc7"
+OTHER_KIND = {"mlops", "computing-tools-for-ai"}      # labs that work in the terminal
 FIGURES = '''from pathlib import Path
 from IPython.display import Image, display
 for figure in sorted(Path("out").glob("*.png")):
     display(Image(str(figure)))'''
-
-LABS = [
-    dict(course="Machine Learning", number=1, title="The estimator interface of scikit-learn", path="machine-learning_lab/l01_estimators"),
-    dict(course="Operating Systems", number=1, title="Tools: make, gdb and Valgrind", path="operating-systems_lab/l01_tools",
-         apt="build-essential gdb valgrind strace", pip="matplotlib", prepare="make -s data",
-         more=[("Find memory errors and leaks", "!make -s valgrind")]),
-    dict(course="Database Systems", number=1, title="Your server, the data and relational algebra", path="database-systems_lab/l01_algebra",
-         apt="make", postgres=True, prepare="make -s db",
-         more=[("Run one SQL statement. Change the text between the quotes", '!make -s sql Q="SELECT count(*) FROM release.products"')]),
-    dict(course="Computer Networks", number=1, title="Measuring a network", path="computer-networks_lab/l01_measure",
-         apt="build-essential gdb valgrind libssl-dev openssl iproute2 iputils-ping tcpdump nftables ethtool sudo", pip="matplotlib",
-         prepare="make -s data"),
-]
+MORE = {
+    "operating-systems": [("Find memory errors", "!make -s asan"), ("The same with Valgrind", "!make -s valgrind")],
+    "computer-networks": [("Find memory errors", "!make -s asan")],
+    "database-systems": [("Run one SQL statement. Change the text between the quotes",
+                          '!make -s sql Q="SELECT count(*) FROM release.products"')],
+}
 
 
 def files_to_write(folder):
@@ -31,14 +31,14 @@ def files_to_write(folder):
     found = []
     for path in folder.iterdir():
         if path.is_file() and not path.name.startswith("test_"):
-            steps = re.findall(r"TODO (\d+)\.(\d+):", path.read_text(errors="ignore"))
+            steps = re.findall(r"TODO (\d+)\.(\d+)", path.read_text(errors="ignore"))
             if steps:
                 found.append((min((int(a), int(b)) for a, b in steps), path.name))
     return [name for _, name in sorted(found)]
 
 
 def markdown(text):
-    return {"cell_type": "markdown", "metadata": {}, "source": text.splitlines(True)}
+    return {"cell_type": "markdown", "metadata": {}, "source": text.strip().splitlines(True)}
 
 
 def code(text, form=False):
@@ -46,52 +46,97 @@ def code(text, form=False):
             "execution_count": None, "outputs": []}
 
 
-def notebook(lab):
-    names = files_to_write(HERE.parent / "labs" / lab["path"])
-    assert names, lab["path"]
-    course_folder = lab["path"].split("/")[0]
-    options = "".join(f' --{k} "{lab[k]}"' for k in ("apt", "pip", "prepare") if lab.get(k)) + (" --postgres" if lab.get("postgres") else "")
-    start = f'''#@title Start the lab
+def start_cell(lab):
+    folders = " ".join("labs/" + f for f in lab["folders"])
+    options = {"apt": lab["apt"], "pip": lab["pip"], "extra": " ".join(lab["folders"][1:]), "prepare": lab["prepare"]}
+    words = "".join(f" --{k} {shlex.quote(v)}" for k, v in options.items() if v) + (" --postgres" if lab["postgres"] else "")
+    return f'''#@title Start the lab
 %cd -q /content
 ![ -d .jnanova ] || git clone -q --depth 1 --filter=blob:none --sparse -b {BRANCH} {REPO} .jnanova
-!git -C .jnanova sparse-checkout add colab labs/{course_folder}
-%run .jnanova/colab/start.py {lab["path"]}{options}'''
-    show = "#@title Open the files\nfrom google.colab import files\n" + "\n".join(f'files.view("{n}")' for n in names)
-    listed = ", ".join(f"`{n}`" for n in names)
+!git -C .jnanova sparse-checkout add colab {folders}
+%run .jnanova/colab/start.py {lab["path"]}{words}'''
+
+
+def notebook(lab):
+    folder = TOP / "labs" / lab["path"]
+    names = files_to_write(folder)
     cells = [
-        markdown(f"""# {lab["course"]}, Lab {lab["number"]}: {lab["title"]}
+        markdown(f"""# {lab["course"]}, {lab["label"]}: {lab["title"]}
 
 Keep the lab sheet open in Jnanova while you work here. To run a cell, press the round **Run** button at its left."""),
         markdown("""## 1. Start
 
 Run this cell each time you open the lab. Google asks for permission to use your Google Drive: your work is kept there, so you can close this page and continue on another day."""),
-        code(start, True),
-        markdown(f"""## 2. Write your code
+        code(start_cell(lab), True),
+    ]
+    if names:
+        listed = ", ".join(f"`{n}`" for n in names)
+        cells += [
+            markdown(f"""## 2. Write your code
 
 This cell opens the files that you complete in this lab: {listed}. They open at the right side of the page. Look for `TODO`, write your code there, and press **Ctrl+S** to save."""),
-        code(show, True),
-        markdown("""## 3. Test your code
+            code("#@title Open the files\nfrom google.colab import files\n" + "\n".join(f'files.view("{n}")' for n in names), True),
+        ]
+    else:
+        cells.append(markdown("""## 2. Write your code
+
+The files of the lab are in the **Files** panel at the left of the page (the folder icon). Double-click a file to open it, and press **Ctrl+S** to save."""))
+    if not (folder / "Makefile").exists():
+        pass            # the last session of a course: students choose what to run
+    elif lab["slug"] == "cuda-programming":
+        cells += [
+            markdown("""## 3. Test your code
+
+Run this cell after each step. It needs no graphics card (GPU): the programs run in a small emulator, which checks that the results are correct."""),
+            code("!make -s sim"),
+            markdown("""## 4. Run on a graphics card
+
+Choose **Runtime**, then **Change runtime type**, then a **GPU**, and run the start cell again. Your saved work comes back. A GPU is not always free, so use it only for this step."""),
+            code("!make -s run"),
+        ]
+    else:
+        cells += [
+            markdown("""## 3. Test your code
 
 Run this cell after each step. It stops at the first step that is not written yet."""),
-        code("!make -s test"),
-        markdown("## 4. See the results\n\nRun this cell when all the tests pass."),
-        code("!make -s run\n\n" + FIGURES),
-    ]
-    for title, command in lab.get("more", []):
+            code("!make -s test"),
+            markdown("## 4. See the results\n\nRun this cell when all the tests pass."),
+            code("!make -s run\n\n" + FIGURES),
+        ]
+    for title, command in MORE.get(lab["slug"], []):
         cells += [markdown(f"### {title}"), code(command)]
-    cells.append(markdown("""## Your own cells
+    cells.append(markdown("""## Other commands
 
-The lab sheet may ask for other commands. Add a code cell, and write `!` before the command, for example `!ls`."""))
+The lab sheet may ask for other commands. Type them in the **Terminal** (the button at the bottom of the page), or add a code cell and write `!` before the command, for example `!ls`."""))
     for i, cell in enumerate(cells):
         cell["id"] = f"cell-{i:02d}"
-    return {"cells": cells, "metadata": {"colab": {"name": f'{lab["course"]}, Lab {lab["number"]}'},
+    return {"cells": cells, "metadata": {"colab": {"name": f'{lab["course"]}, {lab["label"]}'},
             "kernelspec": {"display_name": "Python 3", "name": "python3"}, "language_info": {"name": "python"}},
             "nbformat": 4, "nbformat_minor": 5}
 
 
-for lab in LABS:
-    folder = HERE / lab["path"].split("/")[0].rsplit("_", 1)[0]
-    folder.mkdir(exist_ok=True)
-    out = folder / f'lab-{lab["number"]:02d}.ipynb'
+def labs(portal):
+    titles = {}
+    for path in sorted((TOP / ".devcontainer").glob("*/devcontainer.json")):
+        m = re.fullmatch(r"(.+)-((lab|session)-(\d+))", path.parent.name)
+        if not m or m[1] in OTHER_KIND:
+            continue
+        slug = m[1]
+        if slug not in titles:
+            items = json.loads((portal / "content" / slug / "manifest.json").read_text())["items"]
+            titles[slug] = {i["label"]: i["title"] for i in items if i["kind"] == "lab"}
+        settings = json.loads(path.read_text())
+        env = settings["containerEnv"]
+        label = f"{m[3].capitalize()} {int(m[4])}"
+        yield dict(slug=slug, file=m[2], label=label, course=settings["name"].split(":")[0], title=titles[slug][label],
+                   path=env["LAB_DIR"].removeprefix("labs/"), folders=env["LAB_FOLDERS"].split(), apt=env.get("LAB_APT", ""),
+                   pip=env.get("LAB_PIP", ""), prepare=env.get("LAB_PREPARE", ""), postgres=bool(env.get("LAB_POSTGRES")))
+
+
+count = 0
+for lab in labs(pathlib.Path(sys.argv[1])):
+    out = HERE / lab["slug"] / f'{lab["file"]}.ipynb'
+    out.parent.mkdir(exist_ok=True)
     out.write_text(json.dumps(notebook(lab), indent=1, ensure_ascii=False) + "\n")
-    print(out.relative_to(HERE.parent))
+    count += 1
+print(count, "notebooks")

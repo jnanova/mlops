@@ -1,7 +1,7 @@
 """Prepare one lab in Google Colab, bring back the student's saved work, and keep saving it in Google Drive.
 
 The first cell of every lab notebook runs this file:
-    %run /content/.jnanova/colab/start.py <course folder>/<lab folder> [--apt "..."] [--pip "..."] [--postgres] [--prepare "..."]
+    %run /content/.jnanova/colab/start.py <course folder>/<lab folder> [--apt "..."] [--pip "..."] [--extra "..."] [--postgres] [--prepare "..."]
 """
 import argparse
 import filecmp
@@ -142,7 +142,9 @@ def python_packages(course, pip):
     if (course / "requirements.txt").exists():
         wanted += ["-r", str(course / "requirements.txt")]
     if wanted:
-        sh(["uv", "pip", "install", "-q", "--python", str(VENV / "bin/python"), *wanted])
+        # The CPU build of PyTorch is enough for every lab, and it is much smaller
+        cpu = ["--torch-backend", "cpu"]
+        sh(["uv", "pip", "install", "-q", *cpu, "--python", str(VENV / "bin/python"), *wanted])
 
 
 def student_account(course):
@@ -165,12 +167,13 @@ def main():
     p.add_argument("lab")
     p.add_argument("--apt", default="")
     p.add_argument("--pip", default="")
+    p.add_argument("--extra", default="", help="other folders of the repository that the lab reads")
     p.add_argument("--prepare", default="")
     p.add_argument("--postgres", action="store_true")
     a = p.parse_args()
 
     shell = get_ipython()       # noqa: F821  (%run gives the program the notebook's own names)
-    course_name, lab_name = a.lab.split("/")
+    course_name, _, lab_name = a.lab.partition("/")      # the last session of some courses uses the whole folder
     course, lab = ROOT / course_name, ROOT / a.lab
     starter = REPO / "labs" / course_name
     old = shell.user_ns.get("_jnanova")
@@ -187,6 +190,11 @@ def main():
     say("2/4  Getting the files of the lab")
     if not course.exists():
         shutil.copytree(starter, course, symlinks=True, ignore=shutil.ignore_patterns("lectures"))
+        for name in a.extra.split():
+            shutil.copytree(REPO / "labs" / name, ROOT / name, symlinks=True)
+        home_link = pathlib.Path.home() / course_name
+        if not home_link.exists():
+            home_link.symlink_to(course)      # the lab sheets use ~/<course folder>
     saved = home / "Jnanova" / course_name / lab_name if home else None
     work = Work(lab, starter / lab_name, saved)
     count = work.bring_back() if saved and not again else 0
@@ -213,7 +221,7 @@ def main():
         shell.user_ns["_jnanova"] = {"lab": a.lab, "work": work, "stop": stop, "hook": work.save_or_warn}
         say("4/4  Ready. " + (f"Your saved work is back ({count} files)." if count else "This is a fresh copy of the lab.")
             if not again else "4/4  Ready.")
-        say(f"     Your work is saved by itself in Google Drive, in the folder Jnanova/{course_name}/{lab_name}.")
+        say(f"     Your work is saved by itself in Google Drive, in the folder Jnanova/{a.lab}.")
     else:
         shell.user_ns.pop("_jnanova", None)
         say("4/4  Ready, but NOT connected to Google Drive. Your work will be lost when you leave.")

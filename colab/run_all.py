@@ -90,7 +90,8 @@ def terminal_course(notebooks, work, root):
     back = "saved work is back" in out and (folder / "my-note.txt").exists()
     print("ok   the change came back" if back else "FAIL the change did not come back\n" + out[-1500:])
     if (folder / "tests/test_model.py").exists():
-        tests = subprocess.run([folder / ".venv/bin/python", "-m", "pytest", "-q", "--tb=short"], cwd=folder, capture_output=True, text=True)
+        tests = subprocess.run([folder / ".venv/bin/python", "-m", "pytest", "-q", "--tb=short"], cwd=folder,
+                               env={k: v for k, v in os.environ.items() if k != "PYTHONPATH"}, capture_output=True, text=True)
         print("ok   tests of the project" if tests.returncode == 0 else "FAIL tests of the project", tests.stdout[-1500:])
         back = back and tests.returncode == 0
     return 0 if back else 1

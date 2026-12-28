@@ -12,7 +12,7 @@ from pathlib import Path
 
 NEEDS_A_STEP = {
     "database-systems_lab": {"lecture-29"},  # uses the module that the student writes in Lab 11
-    "operating-systems_lab": {"lecture-35"},  # builds a shared library with gcc first
+    "operating-systems_lab": {"lecture-35", "usegreet"},  # build a shared library with gcc first
     "snackcheck": {"lecture-37", "lecture-42", "lecture-43"},  # build the package, or measure the coverage first
 }
 LIMIT = 420
@@ -61,7 +61,7 @@ def check(job):
 def main():
     folder = Path(sys.argv[1]).resolve()
     top = folder / "lectures" if (folder / "lectures").is_dir() else folder
-    files = [p for p in sorted(top.rglob("*")) if p.suffix in (".ipynb", ".sql") or p.suffix == ".c" and (p.parent / "Makefile").is_file()]
+    files = [p for p in sorted(top.rglob("*")) if p.suffix in (".ipynb", ".sql") or p.suffix == ".c" and (p.parent / "Makefile").is_file() and " main(" in p.read_text()]
     files = [p for p in files if not p.is_symlink() and not any(d.is_symlink() for d in p.parents if top in d.parents)]
     order = {".c": 0, ".sql": 1, ".ipynb": 2}
     results = []

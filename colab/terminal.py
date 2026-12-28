@@ -113,7 +113,7 @@ def main():
     path = [str(HOME / ".venv/bin")] if a.course != "mlops" else []
     path.append(bin_folder)
     now = [x for x in os.environ["PATH"].split(":") if x not in path]
-    env = {"PATH": ":".join(path + now), "DEBIAN_FRONTEND": "noninteractive"}
+    env = {"PATH": ":".join(path + now), "DEBIAN_FRONTEND": "noninteractive", "MPLBACKEND": "Agg"}
     os.environ.update(env)
     start.packages("sudo git nano curl unzip", False)
 
@@ -138,7 +138,7 @@ def main():
             back = work.bring_back()
         subprocess.run(["bash", str(REPO / ".devcontainer/practice-server.sh")], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
         begin = folder if folder.exists() else HOME
-    start.terminal({"PATH": env["PATH"]}, begin)
+    start.terminal({"PATH": env["PATH"], "MPLBACKEND": "Agg"}, begin)
     os.chdir(begin)
 
     if home:

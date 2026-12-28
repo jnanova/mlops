@@ -14,7 +14,7 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
-  course:
+  labs:
     name: ${{ matrix.course }}
     runs-on: ubuntu-24.04
     container:
@@ -55,3 +55,51 @@ jobs:
         run: |
           export PATH=/opt/k/bin:$PATH HOME=/root
           python3 colab/run_all.py ${{ matrix.course }}
+
+  lectures:
+    name: ${{ matrix.course }} lectures
+    runs-on: ubuntu-24.04
+    container:
+      image: ubuntu:24.04
+      options: --privileged
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        course:
+          - advanced-linear-algebra
+          - advanced-machine-learning
+          - ai-security-and-privacy
+          - calculus-and-optimisation
+          - computer-organisation
+          - computer-vision
+          - data-structures-and-algorithms
+          - database-systems
+          - deep-learning
+          - formal-languages-and-compilers
+          - generative-and-agentic-ai
+          - introduction-to-ai
+          - logic-and-linear-algebra
+          - machine-learning
+          - nlp-and-llms
+          - operating-systems
+          - probability-and-statistics
+          - reinforcement-learning
+          - responsible-ai
+          - software-engineering
+    steps:
+      - name: Install what every Colab machine has
+        run: |
+          apt-get -qq update
+          DEBIAN_FRONTEND=noninteractive apt-get -qq install -y git curl ca-certificates sudo make gcc g++ python3 python3-venv python3-pip > /dev/null
+          python3 -m venv /opt/uv && /opt/uv/bin/pip install -q uv && ln -s /opt/uv/bin/uv /usr/local/bin/uv
+      - uses: actions/checkout@v5
+      - name: Install the packages of Colab
+        run: |
+          uv venv -q --seed --python 3.13 /opt/k
+          uv pip install -q --python /opt/k/bin/python -r colab/colab-packages.txt nbclient nbformat
+          uv pip install -q --python /opt/k/bin/python --index-url https://download.pytorch.org/whl/cpu torch==2.14.1 torchvision==0.29.1
+      - name: Run the programs
+        run: |
+          export PATH=/opt/k/bin:$PATH HOME=/root
+          python3 colab/run_all.py ${{ matrix.course }} lectures

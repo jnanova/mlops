@@ -199,6 +199,9 @@ def lectures():
         course, *extra = env["LAB_FOLDERS"].split()
         modules = (settings.get("remoteEnv", {}).get("PYTHONPATH") or "").partition("/labs/")[2]
         options = {"pip": env.get("LAB_PIP"), "apt": env.get("LAB_APT"), "extra": " ".join(extra), "prepare": env.get("LAB_PREPARE"), "modules": modules}
+        for name in extra:      # the programs read the data set; the students' own check of it belongs to the labs
+            options["prepare"] = f"mkdir -p release && cp ../{name}/release/*.parquet release/"
+        root = settings["customizations"]["vscode"]["settings"].get("jupyter.notebookFileRoot")
         words = "".join(f" --{k} {shlex.quote(v)}" for k, v in options.items() if v) + (" --postgres" if env.get("LAB_POSTGRES") else "") + (" --editable" if env.get("LAB_EDITABLE") else "")
         for source in sorted((TOP / "labs" / course).rglob("*.ipynb")):
             nb = json.loads(source.read_text())
@@ -207,7 +210,7 @@ def lectures():
 %cd -q /content
 ![ -d .jnanova ] || git clone -q --depth 1 --filter=blob:none --sparse -b {BRANCH} {REPO} .jnanova
 !git -C .jnanova sparse-checkout add colab {" ".join("labs/" + f for f in [course, *extra])}
-%run .jnanova/colab/lecture.py {course} {source.parent.relative_to(TOP / "labs" / course)}{words}"""
+%run .jnanova/colab/lecture.py {course} {"." if root else source.parent.relative_to(TOP / "labs" / course)}{words}"""
             intro = [markdown("".join(title["source"]) + """
 
 Run the start cell first: press the round **Run** button at its left. Then run the programs in order. To keep your changes, choose **File**, then **Save a copy in Drive**."""), code(start, True)]

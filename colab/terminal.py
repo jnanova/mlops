@@ -93,8 +93,9 @@ def main():
     shell = get_ipython()       # noqa: F821
     name, others = COURSES[a.course]
     folder = HOME / name
-    old = start.unwatch(shell)
-    again = old is not None and folder.exists() and not a.fresh
+    start.unwatch(shell)
+    ready = ROOT / f".{a.course}-ready"       # this machine already has the student's own folder, for example after a restart of the session
+    again = ready.exists() and folder.exists() and not a.fresh
 
     say("1/4  Connecting to your Google Drive. Please allow it in the window that opens.")
     home = connect_drive()
@@ -141,6 +142,7 @@ def main():
     os.chdir(begin)
 
     if home:
+        ready.touch()
         start.watch(shell, work)
         say("4/4  Ready. " + ("Your saved work is back." if back else "" if again else "This is the starting point of the lab."))
         say(f"     Your work is saved by itself in Google Drive, in the folder Jnanova/{a.course}.")

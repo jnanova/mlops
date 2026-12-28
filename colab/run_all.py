@@ -73,7 +73,8 @@ def main():
         out = run(path, root, ["#@title Start the lab", "#@title Open the files", "!make -s test", "!make -s sim"])
         start, files = out["#@title Start the lab"], out.get("#@title Open the files", "")
         test = out.get("!make -s test", out.get("!make -s sim"))
-        step = re.search(r"TODO \d+\.\d+", test or "")
+        # Some labs name the step as a failed check, and two begin with "make fetch" by the student
+        step = re.search(r"TODO \d+\.\d+|CHECK failed|run make fetch", test or "")
         ok = "4/4  Ready. " in start and "Error" not in start and "MISSING" not in files and (test is None or step or "passed" in test)
         bad += not ok
         print(f"{'ok  ' if ok else 'FAIL'} {path.stem} {time.time() - t:.0f}s  {step[0] if step else (test or 'no tests')[-60:].strip()!r}", flush=True)

@@ -182,7 +182,8 @@ def labs(portal):
             yield slug, m[2], terminal_notebook(slug, course, int(m[4]), label, titles[slug][label])
             continue
         lab = dict(slug=slug, file=m[2], label=label, course=settings["name"].split(":")[0], title=titles[slug][label],
-                   path=env["LAB_DIR"].removeprefix("labs/"), folders=env["LAB_FOLDERS"].split(), apt=env.get("LAB_APT", ""),
+                   path=env["LAB_DIR"].removeprefix("labs/"),
+                   folders=env["LAB_FOLDERS"].split() + (["machine-learning_reference_release"] if slug == "data-wrangling" else []), apt=env.get("LAB_APT", ""),
                    pip=env.get("LAB_PIP", ""), prepare=env.get("LAB_PREPARE", ""), postgres=bool(env.get("LAB_POSTGRES")))
         yield slug, m[2], notebook(lab)
 

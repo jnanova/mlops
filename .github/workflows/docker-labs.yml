@@ -32,6 +32,8 @@ jobs:
           git -c user.name=test -c user.email=test@localhost commit -qm "Start"
           git remote add origin /tmp/origin.git
           git push -q origin main
+          sudo chown -R 1000:1000 /tmp/origin.git
+          git config --global --add safe.directory /tmp/origin.git
           npm install --global --silent @devcontainers/cli
       - name: Build the workspace, start the lab and change a file
         run: |

@@ -84,7 +84,9 @@ put_aside() {
 
 back() {
     own_copy || { warn "This workspace does not belong to your own copy of the lab repository, so nothing can be saved. See the lab page in Jnanova."; return 0; }
-    if [ -z "$(git ls-remote "$(remote)" "refs/heads/$branch")" ]; then echo "There is no saved work yet."; return 0; fi
+    local there
+    there=$(git ls-remote "$(remote)" "refs/heads/$branch") || { warn "GitHub did not answer, so your saved work is not here yet. Type: lab back"; return 0; }
+    if [ -z "$there" ]; then rm -f "$memory/problem"; echo "There is no saved work yet."; return 0; fi
     [ ! -d "$project" ] || { echo "The project is already here."; return 0; }
     store
     saved fetch -q "$(remote)" "refs/heads/$branch"

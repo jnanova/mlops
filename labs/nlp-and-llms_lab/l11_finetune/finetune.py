@@ -16,7 +16,7 @@ import torch
 from torch import nn
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "common"))
-from search601 import mean_pool  # noqa: E402  (Lab 5, given)
+from search_given import mean_pool  # noqa: E402  (Lab 5, given)
 
 
 def mask_tokens(ids, special, mask_id, V, p=0.15, gen=None):

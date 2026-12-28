@@ -12,12 +12,12 @@ import numpy as np  # noqa: E402
 import torch  # noqa: E402
 import torch.nn.functional as F  # noqa: E402
 
-import boxes602 as B  # noqa: E402
-import centernet602 as Cn  # noqa: E402
+import boxes_given as B  # noqa: E402
+import centernet_given as Cn  # noqa: E402
 import cv  # noqa: E402
 import instances as I  # noqa: E402
 import labplot  # noqa: E402
-import mosaic602 as Mo  # noqa: E402
+import mosaic_given as Mo  # noqa: E402
 
 labplot.setup()
 torch.set_num_threads(min(4, torch.get_num_threads()))

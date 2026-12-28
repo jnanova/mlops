@@ -16,7 +16,7 @@ from torch import nn  # noqa: E402
 import cv  # noqa: E402
 import labplot  # noqa: E402
 import minclip as M  # noqa: E402
-import pets602 as P  # noqa: E402
+import pets_given as P  # noqa: E402
 
 labplot.setup()
 torch.set_num_threads(min(4, torch.get_num_threads()))

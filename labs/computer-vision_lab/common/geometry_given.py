@@ -1,4 +1,4 @@
-"""geometry602.py: given. The solution of l03_geometry/geometry.py (Lab 3), for the sessions that come after it.
+"""geometry_given.py: given. The solution of l03_geometry/geometry.py (Lab 3), for the sessions that come after it.
 Do not edit: tools/make_common.py writes this file from the lab's solution."""
 
 # geometry.py (Lab 3): geometric transformations of an image together with its labels (boxes and masks), the heart

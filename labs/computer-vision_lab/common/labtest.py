@@ -4,7 +4,7 @@
     check_eq(got, want, what)  got must equal want; prints both if they differ
     raises(exc, f, *args)    f(*args) must raise exc
     report(name)             prints "name: 12 checks passed, 0 failed" and exits with 1 if any check failed
-    with step("2"): ...      the checks of one step of a test paper: if the step is not written yet, or raises an
+    with step("2"): ...      the checks of one step of a set of tasks: if the step is not written yet, or raises an
                              error, that counts as one failed check and the checks of the next step still run
 
 A function of the starter files whose step is not written yet raises NotImplementedError("TODO 5.7"). Importing
@@ -61,7 +61,7 @@ sys.excepthook = _stop_at_todo
 
 class step:
     """with step("2"): the checks of step 2. A step that is not written yet (TODO), or that raises an error, is one
-    failed check, and the test goes on to the next step, so that every step earns its marks on its own."""
+    failed check, and the test goes on to the next step, so that every step is checked on its own."""
 
     def __init__(self, name):
         self.name = name

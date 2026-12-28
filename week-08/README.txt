@@ -26,8 +26,8 @@ demonstrations/    The seven demonstrations of T22 to T24. Run them in the
 
 lab8_project/      The project as it should look at the end of Lab 8
                    (Parts A to H), without the exercises of Labs 3 to 8,
-                   apart from Lab 5, Exercise 4 (as in the Week 07 lab7_project).
-                   It is the Week 07 lab7_project with:
+                   apart from Lab 5, Exercise 4 (as in the Week 7 lab7_project).
+                   It is the Week 7 lab7_project with:
                    - dockerignore.txt: the file .dockerignore of Lab 8, B.2.
                      It must be renamed to .dockerignore inside a project
                      (as gitignore.txt to .gitignore);

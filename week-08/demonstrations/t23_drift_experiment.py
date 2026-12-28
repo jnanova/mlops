@@ -1,6 +1,6 @@
-"""T23 demonstration: the textbook's wine experiment, repeated on the credit card data.
+"""T23 demonstration: the wine experiment, repeated on the credit card data.
 
-The textbook trains a model on the wines with 11% alcohol or more, and uses it on the wines with less.
+The wine experiment trains a model on the wines with 11% alcohol or more, and uses it on the wines with less.
 Here the model (the champion's settings of Lab 3) is trained only on customers aged 30 or more, and
 then used on customers aged 21 to 29. A second model is trained only on men, and used on women. A third
 model is trained only on customers who were not late with last month's payment (PAY_0 of 0 or less), and used

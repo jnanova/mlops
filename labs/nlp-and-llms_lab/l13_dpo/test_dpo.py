@@ -12,7 +12,7 @@ from transformers import AutoTokenizer, LlamaConfig, LlamaForCausalLM  # noqa: E
 from labtest import check, check_eq, report  # noqa: E402
 import dpo as D  # noqa: E402
 import nlp  # noqa: E402
-import sft601  # noqa: E402
+import sft_given  # noqa: E402
 
 tok = AutoTokenizer.from_pretrained(nlp.model_path("foodgpt-tok"))
 cfg = LlamaConfig(vocab_size=8000, hidden_size=32, intermediate_size=64, num_hidden_layers=2, num_attention_heads=2,
@@ -24,7 +24,7 @@ m = LlamaForCausalLM(cfg).eval()
 # 13.1
 p, a = "Question: Who makes Maggi?", "Nestle"
 got = D.seq_logprob(m, tok, [p, "Question: x?"], [a, "I do not know."])
-ids, lab = sft601.sft_example(tok, p, a)
+ids, lab = sft_given.sft_example(tok, p, a)
 with torch.no_grad():
     lp = torch.log_softmax(m(input_ids=torch.tensor([ids])).logits[0], -1)
 want = sum(lp[t - 1, ids[t]].item() for t in range(len(ids)) if lab[t] != -100)
@@ -41,7 +41,7 @@ check(abs(loss.item() - (-F.logsigmoid(torch.tensor([0.5, -0.5]))).mean().item()
 check(abs(D.dpo_loss(pc, pr, pc, pr)[0].item() - math.log(2)) < 1e-6, "policy = reference: log 2")
 
 # 13.3: prefer one answer over another
-sft601.add_lora(m, ("q_proj", "v_proj", "o_proj", "up_proj", "down_proj"), r=8, alpha=16)
+sft_given.add_lora(m, ("q_proj", "v_proj", "o_proj", "up_proj", "down_proj"), r=8, alpha=16)
 ref = copy.deepcopy(m)
 for q in ref.parameters():
     q.requires_grad = False

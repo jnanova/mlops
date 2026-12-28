@@ -1,4 +1,4 @@
-"""seg602.py: given. The solution of l10_dense/dense.py (Lab 10), for the sessions that come after it.
+"""seg_given.py: given. The solution of l10_dense/dense.py (Lab 10), for the sessions that come after it.
 Do not edit: tools/make_common.py writes this file from the lab's solution."""
 
 # dense.py (Lab 10): measures and layers for predicting a class at every pixel.
@@ -23,7 +23,7 @@ from torch import nn
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "common"))
 import cv  # noqa: E402
-import geometry602 as G  # noqa: E402
+import geometry_given as G  # noqa: E402
 
 IGNORE = cv.IGNORE
 
@@ -104,7 +104,7 @@ class FCNHead(nn.Module):
 
 
 class SegData(torch.utils.data.Dataset):
-    """The pet images of a split with their masks, size x size. Training: geometry602.random_augment (Lab 3: a random
+    """The pet images of a split with their masks, size x size. Training: geometry_given.random_augment (Lab 3: a random
     resized crop, a flip, brightness and contrast, the mask moved with the image); otherwise the centre square,
     resized (bilinear for the image, nearest for the mask). The 14 images whose trimap has no pet pixel (a labelling
     error) are left out. Items: (normalised image (3, size, size), mask (size, size) int64)."""

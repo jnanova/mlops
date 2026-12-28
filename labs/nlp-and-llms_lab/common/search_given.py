@@ -1,4 +1,4 @@
-"""search601.py: given. The solution of l05_search/search.py (Lab 5), for the sessions that come after it.
+"""search_given.py: given. The solution of l05_search/search.py (Lab 5), for the sessions that come after it.
 Do not edit: tools/make_common.py writes this file from the lab's solution."""
 
 # search.py (Lab 5): finding products: an inverted index ranked by BM25, dense vectors from a sentence encoder,

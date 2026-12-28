@@ -15,7 +15,7 @@ import torch  # noqa: E402
 import dpo as D  # noqa: E402
 import labplot  # noqa: E402
 import nlp  # noqa: E402
-import sft601  # noqa: E402
+import sft_given  # noqa: E402
 import sheets  # noqa: E402
 
 labplot.setup()
@@ -54,7 +54,7 @@ chat.to(dev)
 def rates(model):
     res = {}
     for part, qs in (("seen", seen_q), ("never seen", unseen_q)):
-        out = [(k, D.outcome(sft601.generate(model, tok, q, 24, dev), a)) for q, a, k, _ in qs]
+        out = [(k, D.outcome(sft_given.generate(model, tok, q, 24, dev), a)) for q, a, k, _ in qs]
         res[part] = {k: {o: sum(1 for kk, oo in out if kk == k and oo == o) / 50 for o in ("right", "abstained",
                                                                                        "wrong")} for k in KINDS}
     return res
@@ -62,7 +62,7 @@ def rates(model):
 
 def with_lora(model):
     m = copy.deepcopy(model)
-    sft601.add_lora(m, TARGETS, r=16, alpha=32)
+    sft_given.add_lora(m, TARGETS, r=16, alpha=32)
     return m
 
 
@@ -84,7 +84,7 @@ print("   an example: %s" % {k: pairs[0][k] for k in ("prompt", "chosen", "rejec
 with torch.no_grad():
     probe = [p for p in pairs if not p["known"]][:40]
     lp_idk = D.seq_logprob(chat, tok, [p["prompt"] for p in probe], [IDK] * 40)
-    own = [sft601.generate(chat, tok, p["prompt"], 24, dev) for p in probe]
+    own = [sft_given.generate(chat, tok, p["prompt"], 24, dev) for p in probe]
     lp_own = D.seq_logprob(chat, tok, [p["prompt"] for p in probe], own)
 print("   foodgpt-chat, on 40 of these questions: log P(%r) %.1f on average; log P(its own answer) %.1f" % (
     IDK, float(lp_idk.mean()), float(lp_own.mean())))
@@ -103,14 +103,14 @@ with torch.no_grad():                               # where the margin came from
               % (what, len(h), *lp))
 fg = [q for q, _, k, _ in seen_q if k == "food_group"][:3]
 print("   three answers after DPO:", "; ".join(
-    "%r -> %r" % (q[len("Question: "):], sft601.generate(policy, tok, q, 24, dev)) for q in fg))
+    "%r -> %r" % (q[len("Question: "):], sft_given.generate(policy, tok, q, 24, dev)) for q in fg))
 results["DPO on ready-made pairs"] = rates(policy)
 
 # 2. Pairs from the model's own answers
 pool = questions(train[~train["code"].isin({x[3] for x in seen_q})], 450, 2) + questions(
     nlp.food_split(food, "val_a"), 150, 2)
 with nlp.Timer() as t:
-    answers = [sft601.generate(chat, tok, q, 24, dev) for q, _, _, _ in pool]
+    answers = [sft_given.generate(chat, tok, q, 24, dev) for q, _, _, _ in pool]
 own_pairs = []
 for (q, a, k, _), got in zip(pool, answers):
     if sheets.same_answer(got, a):
@@ -127,7 +127,7 @@ held, own_train = own_pairs[:200], own_pairs[200:]
 nlp.seed(0)
 sftm = with_lora(chat)
 with nlp.Timer() as t:
-    sft601.train_sft(sftm, tok, [sft601.sft_example(tok, p["prompt"], p["chosen"]) for p in own_train], steps=150,
+    sft_given.train_sft(sftm, tok, [sft_given.sft_example(tok, p["prompt"], p["chosen"]) for p in own_train], steps=150,
                      batch=8, lr=1e-3, device=dev, log=None)
 print("   supervised step on the chosen answers: 150 steps of 8 in %.0f s" % t.seconds)
 results["SFT on own pairs"] = rates(sftm)

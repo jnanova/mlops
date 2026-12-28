@@ -4,6 +4,7 @@ set -euo pipefail
 repo=$(cd "$(dirname "$0")/.." && pwd)
 n=${MLOPS_LAB:?}
 project=~/mlops/credit-default-mlops
+export MLFLOW_DISABLE_TELEMETRY=true
 mkdir -p ~/mlops
 if [ "$n" -eq 1 ]; then
     echo "Lab 1 starts with an empty folder. The workspace is ready."

@@ -39,7 +39,7 @@ def linear_probe(X, y, num_classes, steps=300, lr=0.05, wd=1e-3, seed=0):
 
 
 def body_and_head(model, body_mult=0.1):
-    """For pets602.fit(groups=...): [(the parameters of model.head, 1.0), (all the other parameters, body_mult)].
+    """For pets_given.fit(groups=...): [(the parameters of model.head, 1.0), (all the other parameters, body_mult)].
     The new head starts from random numbers and must move far; the body only needs to adapt."""
     # TODO 6.3: A smaller rate for the body
     raise NotImplementedError("TODO 6.3")

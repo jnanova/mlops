@@ -13,7 +13,7 @@ import torch.nn.functional as F  # noqa: E402
 
 import cv  # noqa: E402
 import labplot  # noqa: E402
-import pets602 as P  # noqa: E402
+import pets_given as P  # noqa: E402
 import vit as V  # noqa: E402
 
 labplot.setup()

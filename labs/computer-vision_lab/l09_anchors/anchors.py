@@ -16,7 +16,7 @@ import torch
 from scipy.optimize import linear_sum_assignment
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "common"))
-import boxes602 as B  # noqa: E402
+import boxes_given as B  # noqa: E402
 
 
 def make_anchors(h, w, stride, sizes=(32, 64), ratios=(0.5, 1.0, 2.0)):

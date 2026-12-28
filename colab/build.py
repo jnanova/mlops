@@ -14,7 +14,11 @@ TOP = HERE.parent
 REPO = "https://github.com/jnanova/mlops"
 BRANCH = "main"
 TERMINAL = {"mlops": ".devcontainer", "computing-tools-for-ai": "labs/computing-tools-for-ai_practice .devcontainer"}
-PORTS = {3: (5000, "MLflow"), 4: (8000, "the web service"), 5: (8000, "the web service"), 6: (8000, "the web service"), 15: (5000, "MLflow")}
+PORTS = {3: (5000, "/", "MLflow"), 4: (8000, "/", "the web service"), 5: (8000, "/form", "the web form"), 15: (5000, "/", "MLflow")}       # MLOps labs that open a page
+SHOW = "%run /content/.jnanova/colab/page.py"
+STREAMLIT = "streamlit run app.py --server.headless true --browser.gatherUsageStats false"
+APPS = {25: ".", 26: ".", 27: ".", 28: "project_template"}      # sessions of Data Wrangling that make a page, and the folder of app.py
+MADE = (12, 13, 20, 21, 22, 23, 25, 26, 27, 28, 29, 30)         # sessions of Computing Tools for AI that make a PDF or a web page
 FIGURES = '''from pathlib import Path
 from IPython.display import Image, display
 for figure in sorted(Path("out").glob("*.png")):
@@ -109,6 +113,11 @@ Run this cell after each step. It stops at the first step that is not written ye
             markdown("## 4. See the results\n\nRun this cell when all the tests pass."),
             code("!make -s run\n\n" + FIGURES),
         ]
+        number = int(lab["file"].rpartition("-")[2])
+        if lab["slug"] == "data-wrangling" and number in APPS:
+            if number != 27:
+                del cells[-2:]          # here make run only starts the page, or does nothing
+            cells += see_your_app(APPS[number], 5 if number == 27 else 4)
         if lab["slug"] == "computer-networks" and "ip netns" in (folder / "Makefile").read_text() + "".join(
                 p.read_text() for p in folder.glob("*.sh")):
             cells[-2:] = [
@@ -125,6 +134,16 @@ The lab sheet may ask for other commands. Type them in the **Terminal** (the but
     return finish(cells, f'{lab["course"]}, {lab["label"]}')
 
 
+def see_your_app(folder, step):
+    """The page of a Streamlit app, in the notebook."""
+    asked = f'folder = "{folder}" #@param {{type:"string"}}\n%cd -q {{folder}}\n' if folder != "." else ""
+    more = " If your project is in another folder, write its name in the box **folder** first." if asked else ""
+    return [markdown(f"""## {step}. See your page
+
+This cell starts your page and shows it here, with a link that opens it in a new tab. It does the work of `make app`: the address `http://localhost:8501` belongs to the machine in Colab, and your browser cannot open it.{more} When you change `app.py`, save it, and choose **Rerun** in the menu at the top right of the page."""),
+            code(f'#@title See your page\n{asked}{SHOW} 8501 --start "{STREAMLIT}"' + ("\n%cd -q -" if asked else ""), True)]
+
+
 def finish(cells, name):
     for i, cell in enumerate(cells):
         cell["id"] = f"cell-{i:02d}"
@@ -137,8 +156,11 @@ def terminal_notebook(slug, course, number, label, title):
     """The labs of two courses work in the Terminal, on one folder that goes on from lab to lab."""
     mlops = slug == "mlops"
     before = number - 1
-    folders = TERMINAL[slug] + (f" week-{before:02d}" if mlops and before else "")
-    fresh = (f"""
+    folders = TERMINAL[slug] + (f" week-{before:02d}" if mlops and before else "") + (" week-15" if number == 15 and mlops else "")
+    fresh = ("""
+
+This lab starts from our copy of the project, as it stands at the end of Lab 14, because Labs 7 to 14 have their own workspace. When you come back to this lab, you go on where you stopped. If you want to begin again from our copy, tick **start_from_our_copy** first. Your earlier work stays in your Google Drive."""
+             if mlops and number == 15 else f"""
 
 If you have saved work, you continue your own project. If you want to start from our copy instead, the project as it stands at the end of Lab {before}, tick **start_from_our_copy** first. Your earlier work stays in your Google Drive."""
              if mlops and number > 1 else "")
@@ -168,13 +190,24 @@ Open the **Terminal** with the button at the bottom of the page. It starts in {w
 
 To edit a file, use `nano` as the lab sheet says. You can also open it from the **Files** panel at the left (the folder icon), and press **Ctrl+S** to save. If a window **Save in GitHub** or **Save a copy** opens, press **Cancel**. Then click inside the file, and press **Ctrl+S** again."""),
     ]
-    if mlops and number in PORTS:
-        port, what = PORTS[number]
-        cells += [
-            markdown(f"""## 3. Open a page in the browser
+    if mlops and number in PORTS or not mlops and number >= 9:
+        cells[-1]["source"] += f"""
 
-When the lab sheet tells you to open `http://127.0.0.1:{port}` for {what}, start the program in the Terminal, and then run this cell. It gives you a link that opens the page."""),
-            code(f"from google.colab import output\noutput.serve_kernel_port_as_window({port})"),
+**A second terminal:** press **Ctrl+B** and then **C** in the Terminal. The new one opens in the place of the first. **Ctrl+B** and then **N** goes from one to the other. Type `exit` to close one.""".splitlines(True)
+    if mlops and number in PORTS:
+        port, path, what = PORTS[number]
+        cells += [
+            markdown(f"""## 3. See the page of {what}
+
+The address `http://127.0.0.1:{port}` belongs to the machine in Colab, and your browser cannot open it. So, when the lab sheet tells you to open it, start the program in the Terminal, as the sheet says, and then run this cell. It shows the page here, with a link that opens it in a new tab.""" + ("" if what == "MLflow" else """ The box **path** is the part of the address after the port, for example `/health`.""")),
+            code("#@title See the page\n" + (f"{SHOW} {port}" if what == "MLflow" else f'path = "{path}" #@param {{type:"string"}}\n{SHOW} {port} {{path}}'), True),
+        ]
+    if not mlops and number in MADE:
+        cells += [
+            markdown("""## 3. See a PDF, a picture or a web page that you made
+
+Write the name of the file in the box, with its folder in your home folder, and run this cell. It takes the place of `xdg-open` and of the file manager in the lab sheet."""),
+            code(f'#@title See a file\nfile = "course/s{number:02d}/" #@param {{type:"string"}}\n{SHOW} "/home/student/{{file}}"', True),
         ]
     return finish(cells, f"{course}, {label}")
 

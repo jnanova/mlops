@@ -10,7 +10,7 @@ import torch  # noqa: E402
 
 import cv  # noqa: E402
 import labplot  # noqa: E402
-import pets602 as P  # noqa: E402
+import pets_given as P  # noqa: E402
 import recipes as R  # noqa: E402
 
 labplot.setup()

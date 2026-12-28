@@ -11,7 +11,7 @@ import torch  # noqa: E402
 
 import cv  # noqa: E402
 import labplot  # noqa: E402
-import seg602 as S  # noqa: E402
+import seg_given as S  # noqa: E402
 import unet as U  # noqa: E402
 
 labplot.setup()

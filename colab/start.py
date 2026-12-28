@@ -203,9 +203,9 @@ def student_account(course):
     return {"PG_BIN": str(folder), "LOGNAME": "student", "PGUSER": "student"}
 
 
-def terminal(settings, folder):
+def terminal(settings, folder, *first):
     """The Terminal of Colab starts in the folder of the lab, with the same programs as the cells."""
-    lines = [f"export {name}={shlex.quote(value)}" for name, value in settings.items()]
+    lines = [*first] + [f"export {name}={shlex.quote(value)}" for name, value in settings.items()]
     # The Terminal opens in one of these folders. A shell that the student starts later stays where it is
     bash_starts_with(lines + [f"case $PWD in / | {ROOT} | ~) cd {shlex.quote(str(folder))} ;; esac"])
 

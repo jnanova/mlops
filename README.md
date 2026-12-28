@@ -1,6 +1,6 @@
 # Course labs
 
-This repository holds the code of the labs, one workspace for each course.
+This repository holds the code of the labs of the courses in Jnanova.
 
 | Folder | What it holds |
 |---|---|
@@ -9,9 +9,11 @@ This repository holds the code of the labs, one workspace for each course.
 | `labs/<course>_reference_release` | A checked copy of the data set that a course shares with an earlier course. |
 | `lectures/` in those folders | The programs of the lecture notes: a notebook, a file of SQL or the C programs of each lecture. |
 | `labs/<course>_practice` | The programs of the lecture notes, as notebooks and program files, for courses without a separate lab. |
-| `.devcontainer/` | The settings of the GitHub Codespaces workspaces. |
+| `colab/<course>` | A notebook for each lab and for each lecture with programs. They run in Google Colab. |
+| `docker-labs/`, `.devcontainer/` | The settings of the workspace for MLOps Labs 7 to 14, and of workspaces in GitHub Codespaces for the other labs. |
 
-The easiest way in is a button "Open in Codespaces" in Jnanova. It opens the right workspace for the lab or the course.
+The easiest way in is the button on the page of a lab in Jnanova. It opens the notebook of the lab in Google Colab, a free service of Google that runs
+programs in the browser. There is nothing to install. The work of each student is saved in their own Google Drive.
 
 The data and the models in the lab folders have their own licences. Each `data/` and `models/` folder says which.
 
@@ -21,25 +23,14 @@ MLOps uses one case study: a bank's model that predicts whether a credit-card cu
 next month. In each week, `labN_project/` is the project as it should look at the end of Lab N. Compare it with
 your own project. `tN_*.py` and `demonstrations/` are the programs shown in the theory sessions (TN means session N).
 
-## Work in GitHub Codespaces
+## Where the labs run
 
-A codespace is a computer in the cloud that runs in your web browser. This
-one has Python, Git, Docker, kubectl and minikube ready to use.
+- **Labs 1 to 6 and Lab 15** run in Google Colab: `colab/mlops/`.
+- **Labs 7 to 14** use Docker and Kubernetes, which Google Colab cannot run. They share one workspace in GitHub Codespaces, a computer that
+  you use in the browser. The pages of these labs in Jnanova show how to make it, how your work is saved, and how to stay within the free
+  allowance of GitHub.
 
-1. Press **Code**, then **Codespaces**, then **Create codespace on main**. (For another course, use the
-   button on its page, or choose the course under **New with options**.)
-2. Wait until the terminal shows "The lab workspace is ready."
-3. Follow the lab sheet.
-
-The workspace asks for a machine with 4 cores, because Labs 12 to 14
-(Kubernetes) need it. GitHub gives each personal account a free monthly
-allowance of Codespaces time and storage. Storage runs out first. So:
-
-- Keep **one** codespace for the whole course.
-- **Stop** it when you finish for the day.
-- **Delete** codespaces you no longer use.
-
-You can also do every lab on your own computer. The setup guides explain how.
+You can also do every lab on your own computer. The set-up guides explain how.
 
 ## The data
 

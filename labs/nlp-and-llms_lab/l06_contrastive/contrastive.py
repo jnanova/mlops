@@ -16,7 +16,7 @@ import torch
 import torch.nn.functional as F
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "common"))
-import search601 as search  # noqa: E402  (mean_pool and encode of Lab 5, given)
+import search_given as search  # noqa: E402  (mean_pool and encode of Lab 5, given)
 
 
 def info_nce(q, d, tau=0.05):

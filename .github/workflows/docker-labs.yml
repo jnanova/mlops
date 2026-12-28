@@ -25,30 +25,29 @@ jobs:
       - uses: actions/checkout@v5
       - name: Make a student's own copy of the lab repository
         run: |
-          git init -q --bare /tmp/origin.git
+          sudo install -d -o "$USER" /srv/origin.git
+          git init -q --bare /srv/origin.git
           cp -r docker-labs /tmp/mlops-docker-labs
           cd /tmp/mlops-docker-labs
           git init -q -b main && git add -A
           git -c user.name=test -c user.email=test@localhost commit -qm "Start"
-          git remote add origin /tmp/origin.git
+          git remote add origin /srv/origin.git
           git push -q origin main
-          sudo chown -R 1000:1000 /tmp/origin.git
-          git config --global --add safe.directory /tmp/origin.git
           npm install --global --silent @devcontainers/cli
       - name: Build the workspace, start the lab and change a file
         run: |
-          up() { devcontainer up --workspace-folder /tmp/mlops-docker-labs --mount type=bind,source=/tmp/origin.git,target=/tmp/origin.git "$@" 2>&1 | tail -25; }
+          up() { devcontainer up --workspace-folder /tmp/mlops-docker-labs --mount type=bind,source=/srv/origin.git,target=/srv/origin.git "$@" 2>&1 | tail -25; }
           inside() { devcontainer exec --workspace-folder /tmp/mlops-docker-labs bash -c "$1"; }
           size() { inside 'sudo du -sxm / /var/lib/docker /workspaces 2>/dev/null; docker system df'; }
           time up
           inside 'docker version --format "{{.Client.Version}} {{.Server.Version}}"; kubectl version --client; minikube version; python3 --version'
           size
-          time inside 'lab start ${{ matrix.lab }}'
+          time inside 'lab start ${{ matrix.lab }} || { cat ~/.lab/push.log; exit 1; }'
           inside 'cd ~/mlops/credit-default-mlops && . .venv/bin/activate && python -m pytest -q 2>&1 | tail -2; docker images; echo "my change" > my-note.txt; git status --short; du -sm . .venv'
           inside 'sleep 150; lab status'
           size
-          git -C /tmp/origin.git log --oneline saved-work
-          du -sm /tmp/origin.git
+          git -C /srv/origin.git log --oneline saved-work
+          du -sm /srv/origin.git
           case ${{ matrix.lab }} in
             10) inside 'docker service ls; curl -s localhost:5000/v2/credit-default-service/tags/list; cd ~/mlops/credit-default-mlops && docker build -q -t credit-default-service:mine .' ;;
             14) inside 'kubectl get nodes; minikube addons list | grep metrics' ;;
@@ -57,7 +56,7 @@ jobs:
         run: |
           docker rm -fv $(docker ps -aq --filter label=devcontainer.local_folder=/tmp/mlops-docker-labs) > /dev/null
           docker volume prune -af > /dev/null
-          devcontainer up --workspace-folder /tmp/mlops-docker-labs --mount type=bind,source=/tmp/origin.git,target=/tmp/origin.git 2>&1 | tail -8
+          devcontainer up --workspace-folder /tmp/mlops-docker-labs --mount type=bind,source=/srv/origin.git,target=/srv/origin.git 2>&1 | tail -8
           inside() { devcontainer exec --workspace-folder /tmp/mlops-docker-labs bash -c "$1"; }
           inside 'cd ~/mlops/credit-default-mlops && grep "my change" my-note.txt && git log --oneline -n 2 && . .venv/bin/activate && python -m pytest -q 2>&1 | tail -2'
           time inside 'lab rebuild ${{ matrix.lab }}'

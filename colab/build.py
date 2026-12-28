@@ -240,7 +240,7 @@ def labs(portal):
 
 START_FIRST = """
 
-Run the start cell first: press the round **Run** button at its left. Then run the programs in order. To keep your changes, choose **File**, then **Save a copy in Drive**.
+Run the start cell first: press the round **Run** button at its left. Then run the programs in order. Times, and the last digits of some results, can differ a little from the notes. That is normal. To keep your changes, choose **File**, then **Save a copy in Drive**.
 
 Free Colab may run only one notebook at a time. If a window **Too many sessions** opens, choose **Manage sessions** and press the bin beside the other notebook. Work that is saved in Google Drive stays there."""
 

@@ -4,15 +4,19 @@ The first cell of every lab notebook runs this file:
     %run /content/.jnanova/colab/start.py <course folder>/<lab folder> [--apt "..."] [--pip "..."] [--extra "..."] [--postgres] [--prepare "..."]
 """
 import argparse
+import datetime
 import filecmp
 import os
 import pathlib
 import pwd
+import re
 import shlex
 import shutil
 import subprocess
 import sys
 import threading
+import time
+import zoneinfo
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]      # /content in Colab
 REPO = ROOT / ".jnanova"
@@ -20,6 +24,8 @@ VENV = ROOT / ".venv"
 DRIVE = ROOT / "drive"
 os.environ["UV_PYTHON_INSTALL_DIR"] = str(ROOT / ".python")      # a folder that the user student can read as well
 EVERY = 15                      # seconds between two saves
+STOOD = 10 * 60                 # seconds: a saved version older than this is kept before a new one replaces it
+VERSIONS = 20                   # how many earlier versions of a file are kept
 LARGEST = 20 * 1024 * 1024      # bytes: larger files are made by the programs of a lab, not by the student
 SKIP_FOLDERS = {"__pycache__", ".pytest_cache", ".ipynb_checkpoints", ".venv", ".git"}
 SKIP_ENDINGS = {".o", ".d", ".pyc", ".tmp"}
@@ -41,8 +47,8 @@ def sh(command, **more):
 class Work:
     """The files that the student changed or added, copied between the lab folder and Google Drive."""
 
-    def __init__(self, folder, starter, saved):
-        self.folder, self.starter, self.saved = folder, starter, saved
+    def __init__(self, folder, starter, saved, earlier):
+        self.folder, self.starter, self.saved, self.earlier = folder, starter, saved, earlier
         self.lock = threading.Lock()
         self.warned = False
 
@@ -82,17 +88,30 @@ class Work:
                 try:
                     if path.stat().st_size > LARGEST or self.built(path):
                         continue
-                    if copy.exists():
-                        if filecmp.cmp(path, copy, shallow=False):
-                            continue
-                    elif first.exists() and filecmp.cmp(path, first, shallow=False):
+                    if copy.exists() and filecmp.cmp(path, copy, shallow=False):
                         continue
+                    if first.exists() and filecmp.cmp(path, first, shallow=False):
+                        continue        # an unchanged file of the lab never replaces saved work
+                    self.keep_earlier(copy)
                     copy.parent.mkdir(parents=True, exist_ok=True)
                     part = copy.with_name(copy.name + ".tmp")
                     shutil.copyfile(path, part)
                     os.replace(part, copy)
                 except FileNotFoundError:
                     continue        # a program removed the file in the meantime
+
+    def keep_earlier(self, copy):
+        """Keep a version that stood for some time, before another one replaces it: an old editor tab may have saved over newer work."""
+        if not copy.exists() or time.time() - copy.stat().st_mtime < STOOD or copy.stat().st_size > 200_000:
+            return
+        name = copy.relative_to(self.saved)
+        folder = self.earlier / name.parent
+        folder.mkdir(parents=True, exist_ok=True)
+        when = datetime.datetime.fromtimestamp(copy.stat().st_mtime, zoneinfo.ZoneInfo("Asia/Kolkata"))
+        shutil.copyfile(copy, folder / f"{name.stem} {when:%Y-%m-%d %H.%M}{name.suffix}")
+        old = sorted(p for p in folder.iterdir() if re.fullmatch(re.escape(name.stem) + r" \d{4}-\d\d-\d\d \d\d\.\d\d" + re.escape(name.suffix), p.name))
+        for path in old[:-VERSIONS]:
+            path.unlink()
 
     def save_or_warn(self, *_):
         try:
@@ -239,7 +258,7 @@ def main():
         if not home_link.exists():
             home_link.symlink_to(course)      # the lab sheets use ~/<course folder>
     saved = home / "Jnanova" / course_name / lab_name
-    work = Work(lab, starter / lab_name, saved)
+    work = Work(lab, starter / lab_name, saved, home / "Jnanova" / "Earlier versions" / course_name / lab_name)
     count = work.bring_back() if not again else 0
 
     say("3/4  Installing what the lab needs. This can take a few minutes.")
@@ -263,6 +282,8 @@ def main():
     watch(shell, work)
     say("4/4  Ready. " + ("" if again else f"Your saved work is back ({count} files)." if count else "This is a fresh copy of the lab: there is no saved work yet."))
     say(f"     Your work is saved by itself in Google Drive, in the folder Jnanova/{a.lab}.")
+    if not again:
+        say("     Is a file still open at the right side from before? Close it, and open it again below. It may show an old version.")
 
 
 if __name__ == "__main__":

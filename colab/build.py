@@ -186,6 +186,8 @@ def labs(portal):
         settings = json.loads(path.read_text())
         env = settings.get("containerEnv", {})
         label = f"{m[3].capitalize()} {int(m[4])}"
+        if slug == "mlops" and 7 <= int(m[4]) <= 14:
+            continue        # Docker and Kubernetes do not run in Colab: these labs use the workspace of docker-labs/
         if slug in TERMINAL:
             course = settings["name"].split(":")[0]
             yield slug, m[2], terminal_notebook(slug, course, int(m[4]), label, titles[slug][label])
@@ -195,6 +197,11 @@ def labs(portal):
                    folders=env["LAB_FOLDERS"].split() + (["machine-learning_reference_release"] if slug == "data-wrangling" else []), apt=env.get("LAB_APT", ""),
                    pip=env.get("LAB_PIP", ""), prepare=env.get("LAB_PREPARE", ""), postgres=bool(env.get("LAB_POSTGRES")))
         yield slug, m[2], notebook(lab)
+
+
+START_FIRST = """
+
+Run the start cell first: press the round **Run** button at its left. Then run the programs in order. To keep your changes, choose **File**, then **Save a copy in Drive**."""
 
 
 def program_cells(source, build):
@@ -267,17 +274,60 @@ def lectures(portal):
 ![ -d .jnanova ] || git clone -q --depth 1 --filter=blob:none --sparse -b {BRANCH} {REPO} .jnanova
 !git -C .jnanova sparse-checkout add colab {" ".join("labs/" + f for f in [course, *extra])}
 %run .jnanova/colab/lecture.py {course} {"." if root else source.parent.relative_to(TOP / "labs" / course)}{words}{newer}"""
-            intro = [markdown("".join(title["source"]) + """
-
-Run the start cell first: press the round **Run** button at its left. Then run the programs in order. To keep your changes, choose **File**, then **Save a copy in Drive**."""), code(start, True)]
+            for cell in cells:
+                cell["source"] = [line.replace("/home/vscode/", "/content/") for line in cell["source"]]
+            intro = [markdown("".join(title["source"]) + START_FIRST), code(start, True)]
             name = "".join(title["source"]).lstrip("# ").split(":")[0]
             yield slug, stem, finish(intro + cells, f'{settings["name"]}, {name}')
+        yield slug, "practice", practice(settings["name"], start)
 
 
-count = 0
-for slug, name, content in [*labs(pathlib.Path(sys.argv[1])), *lectures(pathlib.Path(sys.argv[1]))]:
+FIRST = {"t9_save_models": 0, "t9_load_models": 1, "t35_make_data": 0}      # the others follow in the order of their names
+BEFORE = {"t16_onnx": "!uv pip install -q -r requirements-onnx-demo.txt\n", "t16_production": "!uv pip install -q torch==2.5.1 --torch-backend cpu\n"}
+AFTER = {"t9_load_models": "\n\n# The same with a newer version of scikit-learn\n!uv run -q --no-project --isolated --python 3.12 --with scikit-learn==1.6.1 --with pandas==2.2.3 --with xlrd python t9_load_models.py"}
+
+
+def sessions(portal):
+    """The demonstration programs of the MLOps sessions, one notebook for each session."""
+    items = json.loads((portal / "content/mlops/manifest.json").read_text())["items"]
+    titles = {i["key"]: f'{i["label"]}: {i["title"]}' for i in items}
+    found = {}
+    for source in TOP.glob("week-*/**/t*_*.py"):
+        week = source.relative_to(TOP).parts[0]
+        if source.parent.name in (week, "demonstrations") and source.stem != "t12_lineage":     # t12_lineage belongs into the project
+            found.setdefault((week, source.name.split("_")[0]), []).append(source)
+    for (week, key), sources in sorted(found.items()):
+        cells = []
+        for source in sorted(sources, key=lambda p: (FIRST.get(p.stem, 5), p.name)):
+            cells += [markdown(f"### `{source.name}`\n\nThe first cell writes the program into a file. The second cell runs it. You can change the program: then run both cells again."),
+                      code(f"%%writefile {source.name}\n{source.read_text()}"),
+                      code(BEFORE.get(source.stem, "") + f"!python {source.name}" + AFTER.get(source.stem, ""))]
+        yield "mlops", key, finish([markdown(f"# {titles[key]}{START_FIRST}"), code(demo_start(week), True), *cells], f"MLOps, {titles[key].split(':')[0]}")
+    yield "mlops", "practice", practice("MLOps", demo_start("week-08"))
+
+
+def demo_start(week):
+    return f"""#@title Start
+%cd -q /content
+![ -d .jnanova ] || git clone -q --depth 1 --filter=blob:none --sparse -b {BRANCH} {REPO} .jnanova
+!git -C .jnanova sparse-checkout add colab {week}
+%run .jnanova/colab/demo.py {week}"""
+
+
+def practice(course, start):
+    """A notebook with the packages and the data of the course, for the short programs of the notes."""
+    return finish([markdown(f"# {course}: practice{START_FIRST}"), code(start, True),
+                   markdown("Paste a program from the notes into the cell below, and run it. For another program, add a cell with **+ Code**."), code("")],
+                  f"{course}, practice")
+
+
+count, written = 0, {}
+for slug, name, content in [*labs(pathlib.Path(sys.argv[1])), *lectures(pathlib.Path(sys.argv[1])), *sessions(pathlib.Path(sys.argv[1]))]:
     out = HERE / slug / f"{name}.ipynb"
     out.parent.mkdir(exist_ok=True)
     out.write_text(json.dumps(content, indent=1, ensure_ascii=False) + "\n")
     count += 1
+    written.setdefault(slug, []).append(name)
+for slug, names in written.items():         # the website shows a button for each of them
+    (pathlib.Path(sys.argv[1]) / "content" / slug / "notebooks.json").write_text(json.dumps(sorted(names)) + "\n")
 print(count, "notebooks")

@@ -54,7 +54,7 @@ def lectures(course):
     work.chmod(0o755)
     for path in sorted((HERE / course).glob("*.ipynb")):
         nb = nbformat.read(path, 4)
-        if "colab/lecture.py" not in nb.cells[1].source:
+        if not re.search("colab/(lecture|demo).py", nb.cells[1].source):
             continue
         for cell in nb.cells:
             cell.source = cell.source.replace("/content", str(work))
@@ -65,7 +65,7 @@ def lectures(course):
         wrong = [o for c in nb.cells if c.cell_type == "code"
                  for o in c.outputs if o.output_type == "error" and (o.ename != "SystemExit" or "could not be prepared" in o.evalue)]
         text = "".join(o.get("text", "") for c in nb.cells if c.cell_type == "code" and c.source.startswith("!") for o in c.outputs)
-        failed = re.findall(r"^.*(?:error:|undefined reference|not found|No rule to make|Error in ).*$|^psql:.*ERROR(?!.*(?:violates|permission denied|is aborted)).*$", text, re.M)
+        failed = re.findall(r"^.*(?:Traceback|error:|undefined reference|not found|No rule to make|Error in ).*$|^psql:.*ERROR(?!.*(?:violates|permission denied|is aborted)).*$", text, re.M)
         wrong += [nbformat.from_dict({"ename": "program", "evalue": line}) for line in failed[:4]]
         step = path.stem in NEEDS_A_STEP.get(course, ())
         bad += bool(wrong) and not step
@@ -100,7 +100,7 @@ def main():
     root = work / "r"
     root.mkdir()
     bad = 0
-    notebooks = [p for p in sorted((HERE / course).glob("*.ipynb")) if "colab/lecture.py" not in p.read_text() and (not wanted or p.stem in wanted)]
+    notebooks = [p for p in sorted((HERE / course).glob("*.ipynb")) if not re.search("colab/(lecture|demo).py", p.read_text()) and (not wanted or p.stem in wanted)]
     for path in notebooks:
         t = time.time()
         out = run(path, root, ["#@title Start the lab", "#@title Open the files", "!make -s test", "!make -s sim"])

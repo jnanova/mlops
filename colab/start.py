@@ -169,7 +169,7 @@ def student_account(course):
         script = folder / program.name
         script.write_text(f'#!/bin/sh\nexec runuser -u student -- {program} "$@"\n')
         script.chmod(0o755)
-    return {"PG_BIN": str(folder), "LOGNAME": "student"}
+    return {"PG_BIN": str(folder), "LOGNAME": "student", "PGUSER": "student"}
 
 
 def terminal(settings, folder):

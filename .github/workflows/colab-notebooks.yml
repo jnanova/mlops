@@ -71,6 +71,7 @@ jobs:
           - advanced-machine-learning
           - ai-security-and-privacy
           - calculus-and-optimisation
+          - computer-networks
           - computer-organisation
           - computer-vision
           - data-structures-and-algorithms
@@ -81,6 +82,7 @@ jobs:
           - introduction-to-ai
           - logic-and-linear-algebra
           - machine-learning
+          - mlops
           - nlp-and-llms
           - operating-systems
           - probability-and-statistics

@@ -8,6 +8,7 @@ import filecmp
 import os
 import pathlib
 import pwd
+import re
 import shlex
 import shutil
 import subprocess
@@ -112,6 +113,25 @@ class Work:
 
         threading.Thread(target=loop, daemon=True).start()
         return stop
+
+
+def earlier_labs(course, lab_name):
+    """The folders of the earlier labs whose programs this lab uses, also through one another, such as s14_heap."""
+    found, look = set(), [lab_name]
+    while look:
+        for path in Work.files(course / look.pop()):
+            if path.stat().st_size < LARGEST:
+                for name in re.findall(r"\b[ls]\d\d_\w+", path.read_text(encoding="utf-8", errors="ignore")):
+                    if name != lab_name and name not in found and (course / name).is_dir():
+                        found.add(name)
+                        look.append(name)
+    return sorted(found)
+
+
+def listed(names):
+    """The names of the folders s04_msort, s14_heap as the words Sessions 4 and 14."""
+    numbers = [str(int(name[1:3])) for name in names]
+    return ("Session" if names[0][0] == "s" else "Lab") + ("s " if len(names) > 1 else " ") + " and ".join(filter(None, [", ".join(numbers[:-1]), numbers[-1]]))
 
 
 def connect_drive():
@@ -241,6 +261,9 @@ def main():
     saved = home / "Jnanova" / course_name / lab_name
     work = Work(lab, starter / lab_name, saved)
     count = work.bring_back() if not again else 0
+    earlier = {True: [], False: []}      # the earlier labs whose programs this one uses: saved, and not saved yet
+    for name in earlier_labs(course, lab_name) if lab_name else []:
+        earlier[Work(course / name, starter / name, saved.parent / name).bring_back() > 0].append(name)
 
     say("3/4  Installing what the lab needs. This can take a few minutes.")
     packages(a.apt, a.postgres)
@@ -262,6 +285,10 @@ def main():
     saved.mkdir(parents=True, exist_ok=True)
     watch(shell, work)
     say("4/4  Ready. " + ("" if again else f"Your saved work is back ({count} files)." if count else "This is a fresh copy of the lab: there is no saved work yet."))
+    if earlier[True]:
+        say(f"     This lab also uses your programs of {listed(earlier[True])}. They are back too.")
+    if earlier[False]:
+        say(f"     This lab also uses your programs of {listed(earlier[False])}, and none are saved yet. Do {listed(earlier[False])} first.")
     say(f"     Your work is saved by itself in Google Drive, in the folder Jnanova/{a.lab}.")
     if not again:
         say("     Is a file still open at the right side from before? Close it, and open it again below. The last save always counts.")

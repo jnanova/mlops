@@ -23,8 +23,10 @@ def main():
     for path in source.iterdir():
         if path.is_file() and path.name != "README.txt" and not (folder / path.name).exists():
             shutil.copy(path, folder)
-    for customer in week.glob("lab*_project/examples/customer.json"):
-        shutil.copy(customer, folder)
+    for name in ("examples/customer.json", "export/model.joblib"):
+        for path in week.glob(f"lab*_project/{name}"):
+            if not (folder / path.name).exists():
+                shutil.copy(path, folder)
     os.chdir(folder)
     if not list(folder.glob("*.xls")):
         say("Getting the data set")

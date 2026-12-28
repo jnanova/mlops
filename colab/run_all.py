@@ -11,6 +11,7 @@ import os
 import pathlib
 import re
 import shutil
+import subprocess
 import sys
 import tempfile
 import time
@@ -68,6 +69,7 @@ def lectures(course):
         wrong = [o for c in nb.cells if c.cell_type == "code"
                  for o in c.outputs if o.output_type == "error" and (o.ename != "SystemExit" or "could not be prepared" in o.evalue)]
         text = "".join(o.get("text", "") for c in nb.cells if c.cell_type == "code" and c.source.startswith("!") for o in c.outputs)
+        text = re.sub(r"Traceback(?:(?!Traceback)[\s\S])*?__pyx_unpickle_CyHalfBinomialLoss", "", text)     # MLOps T9 shows this error
         failed = re.findall(r"^.*(?:Traceback|error:|undefined reference|command not found|No rule to make|Error in ).*$|^psql:.*ERROR(?!.*(?:violates|permission denied|is aborted)).*$", text, re.M)
         wrong += [nbformat.from_dict({"ename": "program", "evalue": line}) for line in failed[:4]]
         step = path.stem in NEEDS_A_STEP.get(course, ())
@@ -87,6 +89,10 @@ def terminal_course(notebooks, work, root):
     out = run(path, root, ["#@title Start the lab"])["#@title Start the lab"]
     back = "saved work is back" in out and (folder / "my-note.txt").exists()
     print("ok   the change came back" if back else "FAIL the change did not come back\n" + out[-1500:])
+    if (folder / "tests/test_model.py").exists():
+        tests = subprocess.run([folder / ".venv/bin/python", "-m", "pytest", "-q", "--tb=short"], cwd=folder, capture_output=True, text=True)
+        print("ok   tests of the project" if tests.returncode == 0 else "FAIL tests of the project", tests.stdout[-1500:])
+        back = back and tests.returncode == 0
     return 0 if back else 1
 
 

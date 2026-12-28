@@ -6,8 +6,10 @@
     "ghcr.io/devcontainers/features/docker-in-docker:2": {},
     "ghcr.io/devcontainers/features/kubectl-helm-minikube:1": { "version": "1.37.2", "minikube": "1.39.0", "helm": "none" }
   },
-  "postCreateCommand": "bash .devcontainer/setup.sh",
+  "onCreateCommand": "bash .devcontainer/setup.sh",
+  "postCreateCommand": "bash .devcontainer/saved-work.sh",
   "postStartCommand": "bash .devcontainer/start.sh",
+  "waitFor": "postCreateCommand",
   "forwardPorts": [5000, 8000, 8001, 8080, 9000],
   "customizations": {
     "vscode": {

@@ -1,4 +1,4 @@
-"""practice.py: the practice practical test of Session 29 in Python, as practice.c: merging k sorted runs with a heap,
+"""practice.py: the practice tasks of Session 29 in Python, as practice.c: merging k sorted runs with a heap,
 and two colours for a graph by breadth-first search. The heap is heapq; the graphs are made by wgraph_of of given.py."""
 import heapq
 from collections import deque

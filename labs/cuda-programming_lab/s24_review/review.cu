@@ -1,4 +1,4 @@
-// review.cu: Session 24, a review of Units 3 to 5 (practice for Lab Test 2).
+// review.cu: Session 24, a review of Units 3 to 5.
 // Task A: turn a dense matrix into the compressed sparse row (CSR) form with a scan and warp ballots.
 // Task B: multiply the CSR matrix by a vector, with one warp per row.
 #include "lab.h"

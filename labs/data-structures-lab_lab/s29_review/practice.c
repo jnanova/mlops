@@ -1,4 +1,4 @@
-/* practice.c: the practice practical test of Session 29: merging k sorted runs with a heap, and two colours for a
+/* practice.c: the practice tasks of Session 29: merging k sorted runs with a heap, and two colours for a
  * graph by breadth-first search. */
 #include "bench.h"
 #include "practice.h"

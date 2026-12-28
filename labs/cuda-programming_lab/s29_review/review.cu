@@ -1,4 +1,4 @@
-// review.cu: Session 29, a review of the whole course (practice for the Summative Test).
+// review.cu: Session 29, a review of the whole course.
 // Task A: the predicted class of each row of a batch of scores, and how often each class is predicted.
 // Task B: scale each row of a matrix to length 1.
 #include "lab.h"

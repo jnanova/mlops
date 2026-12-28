@@ -1,4 +1,4 @@
-# Practice practical test (Set P): the question
+# Practice tasks: the question
 
 Run `make bench` and `make pybench`, then answer here in two to four sentences, with the numbers from your own runs.
 

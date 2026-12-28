@@ -160,6 +160,7 @@ def student_account(course):
         pwd.getpwnam("student")
     except KeyError:
         sh(["useradd", "-m", "student"])
+    (course / "run").mkdir(mode=0o700, exist_ok=True)      # the folder of the server's log and socket file
     sh(["chown", "-R", "student", str(course)])
     programs = pathlib.Path("/usr/lib/postgresql/18/bin")
     folder = ROOT / ".postgres"

@@ -76,13 +76,13 @@ Run this cell each time you open the lab. Google asks for permission to use your
         cells += [
             markdown(f"""## 2. Write your code
 
-This cell opens the files that you complete in this lab: {listed}. They open at the right side of the page. Look for `TODO`, write your code there, and press **Ctrl+S** to save."""),
+This cell opens the files that you complete in this lab: {listed}. They open at the right side of the page. Look for `TODO`, write your code there, and press **Ctrl+S** to save. If a window **Save in GitHub** or **Save a copy** opens, press **Cancel**. Then click inside the file, and press **Ctrl+S** again."""),
             code("#@title Open the files\nfrom google.colab import files\n" + "\n".join(f'files.view("{n}")' for n in names), True),
         ]
     else:
         cells.append(markdown("""## 2. Write your code
 
-The files of the lab are in the **Files** panel at the left of the page (the folder icon). Double-click a file to open it, and press **Ctrl+S** to save."""))
+The files of the lab are in the **Files** panel at the left of the page (the folder icon). Double-click a file to open it, and press **Ctrl+S** to save. If a window **Save in GitHub** or **Save a copy** opens, press **Cancel**. Then click inside the file, and press **Ctrl+S** again."""))
     if not (folder / "Makefile").exists():
         pass            # the last session of a course: students choose what to run
     elif lab["slug"] == "cuda-programming":
@@ -160,7 +160,7 @@ Run this cell each time you open a lab of this course: press the round **Run** b
 
 Open the **Terminal** with the button at the bottom of the page. It starts in {where}. Type the commands of the lab sheet there.
 
-To edit a file, use `nano` as the lab sheet says. You can also open it from the **Files** panel at the left (the folder icon), and press **Ctrl+S** to save."""),
+To edit a file, use `nano` as the lab sheet says. You can also open it from the **Files** panel at the left (the folder icon), and press **Ctrl+S** to save. If a window **Save in GitHub** or **Save a copy** opens, press **Cancel**. Then click inside the file, and press **Ctrl+S** again."""),
     ]
     if mlops and number in PORTS:
         port, what = PORTS[number]

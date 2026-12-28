@@ -13,7 +13,7 @@ import subprocess
 import sys
 import threading
 
-ROOT = pathlib.Path("/content")
+ROOT = pathlib.Path(__file__).resolve().parents[2]      # /content in Colab
 REPO = ROOT / ".jnanova"
 VENV = ROOT / ".venv"
 DRIVE = ROOT / "drive"

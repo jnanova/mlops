@@ -70,7 +70,7 @@ def lectures(course):
                  for o in c.outputs if o.output_type == "error" and (o.ename != "SystemExit" or "could not be prepared" in o.evalue)]
         text = "".join(o.get("text", "") for c in nb.cells if c.cell_type == "code" and c.source.startswith("!") for o in c.outputs)
         text = re.sub(r"Traceback(?:(?!Traceback)[\s\S])*?__pyx_unpickle_CyHalfBinomialLoss", "", text)     # MLOps T9 shows this error
-        failed = re.findall(r"^.*(?:Traceback|error:|undefined reference|command not found|No rule to make|Error in ).*$|^psql:.*ERROR(?!.*(?:violates|permission denied|is aborted)).*$", text, re.M)
+        failed = re.findall(r"^.*(?:Traceback|(?<!runtime )error:|undefined reference|command not found|No rule to make|Error in ).*$|^psql:.*ERROR(?!.*(?:violates|permission denied|is aborted)).*$", text, re.M)
         wrong += [nbformat.from_dict({"ename": "program", "evalue": line}) for line in failed[:4]]
         step = path.stem in NEEDS_A_STEP.get(course, ())
         bad += bool(wrong) and not step

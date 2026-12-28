@@ -3,6 +3,7 @@
 
     python3 colab/build.py PORTAL      PORTAL is a copy of the website: its manifests have the titles of the labs
 """
+import html
 import json
 import pathlib
 import re
@@ -245,24 +246,46 @@ Run the start cell first: press the round **Run** button at its left. Then run t
 Free Colab may run only one notebook at a time. If a window **Too many sessions** opens, choose **Manage sessions** and press the bin beside the other notebook. Work that is saved in Google Drive stays there."""
 
 
-def program_cells(source, build):
-    """One program of the notes that is not Python: a cell that writes the file, and a cell that runs it."""
+def commands(portal, slug):
+    """What the notes type in the terminal after each program: {text of the program: [commands]}."""
+    found = {}
+    for page in sorted((portal / "content" / slug / "student").glob("*.html")):
+        program = ""
+        for block in re.findall(r"<pre[^>]*>(.*?)</pre>", page.read_text(), re.S):
+            block = html.unescape(re.sub(r"<[^>]+>", "", block))
+            typed = re.findall(r"(?m)^\$ ((?:.*\\\n)*.*)", block)
+            if not typed:
+                program = " ".join(block.split())
+                found.setdefault(program, [])
+            elif program:
+                found[program] += typed
+    return found
+
+
+def program_cells(source, build, typed=()):
+    """One program of the notes that is not Python: a cell that writes the file, and a cell that runs it.
+
+    A C program that the notes start in another way than ./program (typed) starts here in the same way."""
     text = source.read_text()
     file = source.name
     stem, kind = source.stem, source.suffix
     names = re.sub(r"^(lecture|tutorial)-\d+_", "", stem)
+    what = "The second cell runs it."
     if kind == ".c":
-        run = f"!make -s {stem} && ./{stem}" if build else f"!gcc -O2 -Wall -o {names} {file} -lm && ./{names}"
+        make = f"make -s {stem}" if build else f"gcc -O2 -Wall -o {names} {file} -lm"
+        run = f"!{make} && ./{names}"
+        if any(c != f"./{names}" for c in typed):
+            own = re.match(rf"gcc .*\b{re.escape(file)}", typed[0])      # the notes build the program themselves
+            run = "\n".join("!" + c for c in ([] if own else [make]) + list(typed))
+            what = "The second cell has the commands of the notes that build it and run it."
     elif kind == ".s":
         run = f"!java -jar /content/rars.jar nc {file}"
     elif kind == ".pl":
         run = f"!swipl {file}"
     else:
         run = f"!python3 ../../common/db.py psql -q -f {file}"
-    if stem in ENDLESS:
-        run = run.replace(" ./", " timeout 10 ./")
     more = " Type your queries in the box that appears, and `halt.` to end." if kind == ".pl" else ""
-    return [markdown(f"### `{file}`\n\nThe first cell writes the program into a file. The second cell runs it.{more} You can change the program: then run both cells again."),
+    return [markdown(f"### `{file}`\n\nThe first cell writes the program into a file. {what}{more} You can change the program: then run both cells again."),
             code(f"%%writefile {file}\n{text}"), code(run)]
 
 
@@ -292,7 +315,6 @@ def with_steps(cells, step, folder):
 
 
 KINDS = (".c", ".s", ".pl", ".sql")
-ENDLESS = {"hang", "chunks"}       # these programs never end by themselves
 
 
 def programs(folder):
@@ -300,8 +322,7 @@ def programs(folder):
     found = {}
     for source in sorted(folder.rglob("*")):
         m = re.search(r"(lecture|tutorial)-\d+", source.relative_to(folder).as_posix())
-        library = source.suffix == ".c" and " main(" not in source.read_text()
-        if m and source.suffix in KINDS and source.is_file() and not source.is_symlink() and not library:
+        if m and source.suffix in KINDS and source.is_file() and not source.is_symlink():
             found.setdefault(m[0], []).append(source)
     return found
 
@@ -325,18 +346,20 @@ def lectures(portal):
         top = folder / "lectures" if (folder / "lectures").is_dir() else folder
         others = programs(top)
         items = json.loads((portal / "content" / slug / "manifest.json").read_text())["items"]
+        typed = commands(portal, slug)
         titles = {re.sub(r"(\w+) (\d+)", lambda m: f"{m[1].lower()}-{int(m[2]):02d}", i["label"]): f'{i["label"]}: {i["title"]}' for i in items}
         order = json.loads((portal / "content" / slug / "programs.json").read_text())
         names = [p[0] for found in order.values() for p in found if p]
         sources = {p.stem: p for p in top.rglob("*.ipynb")}
         for stem in sorted({*sources, *others}):
-            found = sorted(others.get(stem, []), key=lambda p: names.index(p.name) if p.name in names else len(names))
+            step = STEPS.get((slug, stem))
+            found = sorted((p for p in others.get(stem, []) if not step or p.name != step[2]), key=lambda p: names.index(p.name) if p.name in names else len(names))
             source = sources.get(stem) or found[0]
             title, *cells = json.loads(source.read_text())["cells"] if stem in sources else [markdown(f"# {titles[stem]}")]
             for other in found:
-                cells += program_cells(other, (other.parent / "Makefile").exists())
-            if (slug, stem) in STEPS:
-                cells = with_steps(cells, STEPS[slug, stem], source.parent)
+                cells += program_cells(other, (other.parent / "Makefile").exists(), typed.get(" ".join(other.read_text().split()), []))
+            if step:
+                cells = with_steps(cells, step, source.parent)
             newer = f" --newer {NEWER[slug, stem]}" if (slug, stem) in NEWER else ""
             start = f"""#@title Start
 %cd -q /content

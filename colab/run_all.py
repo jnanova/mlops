@@ -22,6 +22,7 @@ HERE = pathlib.Path(__file__).resolve().parent
 NEEDS_A_STEP = {        # programs that need a step which the notes do in the terminal first
     "database-systems": {"lecture-29"}, "operating-systems": {"lecture-35"}, "software-engineering": {"lecture-37", "lecture-42", "lecture-43"},
 }
+LOADED = "import numpy, pandas"
 STUB = {
     "google/__init__.py": "",
     "google/colab/__init__.py": "from . import drive, files\n",
@@ -57,6 +58,7 @@ def lectures(course):
             continue
         for cell in nb.cells:
             cell.source = cell.source.replace("/content", str(work))
+        nb.cells[1].source = LOADED + "\n" + nb.cells[1].source       # Colab may have loaded these before the start cell
         t = time.time()
         client = NotebookClient(nb, timeout=900, kernel_name="python3", allow_errors=True, resources={"metadata": {"path": str(work)}})
         client.execute()

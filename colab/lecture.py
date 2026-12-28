@@ -13,16 +13,27 @@ import start
 from start import REPO, ROOT, say, sh
 
 
-def missing(course, pip):
-    """Only the packages that Colab does not have: the others are loaded already, and they are recent enough."""
+MODULES = {"scikit-learn": "sklearn", "scikit-image": "skimage", "umap-learn": "umap", "pillow": "PIL"}
+KEEP = {"torch", "torchvision", "transformers", "tokenizers", "safetensors"}      # large, and those of Colab fit together
+
+
+def needed(course, pip):
+    """The packages that Colab does not have, and those that it has in another version than the notes.
+
+    A package that this session has already loaded stays as it is: a new version would need a restart."""
     wanted = pip.split()
     if (course / "requirements.txt").exists():
         lines = (line.split("#")[0].strip() for line in (course / "requirements.txt").read_text().splitlines())
         wanted += [line for line in lines if line]
     for want in wanted:
+        name, version = re.fullmatch(r"([\w.-]+)(?:\[.*\])?(?:==(\S+))?.*", want).groups()
         try:
-            importlib.metadata.version(re.split(r"[\[<>=~ ]", want)[0])
+            here = importlib.metadata.version(name)
         except importlib.metadata.PackageNotFoundError:
+            yield want
+            continue
+        loaded = MODULES.get(name, name.replace("-", "_")) in sys.modules
+        if version and version != here and name not in KEEP and not loaded:
             yield want
 
 
@@ -47,9 +58,9 @@ def main():
         sh([sys.executable, "-m", "pip", "install", "-q", "-e", f"{course}[dev]"])
         if str(course / "src") not in sys.path:
             sys.path.insert(0, str(course / "src"))      # Python reads the list of installed packages only when it starts
-    need = list(missing(course, a.pip)) + a.newer.split()
+    need = list(needed(course, a.pip)) + a.newer.split()
     if need:
-        say("Installing " + ", ".join(re.split(r"[<>=~ ]", n)[0] for n in need))
+        say("Installing " + ", ".join(re.split(r"[\[<>=~ ]", n)[0] for n in need))
         sh([sys.executable, "-m", "pip", "install", "-q", *need])
     modules = str(ROOT / a.modules) if a.modules else ""
     if modules and modules not in sys.path:

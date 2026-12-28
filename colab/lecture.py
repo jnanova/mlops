@@ -44,6 +44,7 @@ def main():
     for name in ("pip", "newer", "apt", "extra", "prepare", "modules"):
         p.add_argument("--" + name, default="")
     p.add_argument("--postgres", action="store_true")
+    p.add_argument("--rars", action="store_true", help="the simulator that runs RISC-V programs")
     p.add_argument("--editable", action="store_true", help="the course folder is a Python package")
     a = p.parse_args()
 
@@ -62,6 +63,9 @@ def main():
     if need:
         say("Installing " + ", ".join(re.split(r"[\[<>=~ ]", n)[0] for n in need))
         sh([sys.executable, "-m", "pip", "install", "-q", *need])
+    rars = ROOT / "rars.jar"
+    if a.rars and not rars.exists():
+        sh(["curl", "-sSfL", "-o", str(rars), "https://github.com/TheThirdOne/rars/releases/download/v1.6/rars1_6.jar"])
     modules = str(ROOT / a.modules) if a.modules else ""
     if modules and modules not in sys.path:
         sys.path.insert(0, modules)

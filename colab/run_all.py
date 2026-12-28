@@ -64,6 +64,9 @@ def lectures(course):
         client.execute()
         wrong = [o for c in nb.cells if c.cell_type == "code"
                  for o in c.outputs if o.output_type == "error" and (o.ename != "SystemExit" or "could not be prepared" in o.evalue)]
+        text = "".join(o.get("text", "") for c in nb.cells if c.cell_type == "code" and c.source.startswith("!") for o in c.outputs)
+        failed = re.findall(r"^.*(?:error:|undefined reference|not found|No rule to make|Error in ).*$|^psql:.*ERROR(?!.*(?:violates|permission denied|is aborted)).*$", text, re.M)
+        wrong += [nbformat.from_dict({"ename": "program", "evalue": line}) for line in failed[:4]]
         step = path.stem in NEEDS_A_STEP.get(course, ())
         bad += bool(wrong) and not step
         print(f"{'step' if wrong and step else 'FAIL' if wrong else 'ok  '} {path.stem} {time.time() - t:.0f}s", *(f"{o.ename}: {o.evalue[:300]}" for o in wrong), flush=True)

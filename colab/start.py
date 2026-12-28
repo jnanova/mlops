@@ -8,6 +8,7 @@ import filecmp
 import os
 import pathlib
 import pwd
+import shlex
 import shutil
 import subprocess
 import sys
@@ -17,6 +18,7 @@ ROOT = pathlib.Path(__file__).resolve().parents[2]      # /content in Colab
 REPO = ROOT / ".jnanova"
 VENV = ROOT / ".venv"
 DRIVE = ROOT / "drive"
+os.environ["UV_PYTHON_INSTALL_DIR"] = str(ROOT / ".python")      # a folder that the user student can read as well
 EVERY = 15                      # seconds between two saves
 LARGEST = 20 * 1024 * 1024      # bytes: larger files are made by the programs of a lab, not by the student
 SKIP_FOLDERS = {"__pycache__", ".pytest_cache", ".ipynb_checkpoints", ".venv", ".git"}
@@ -63,7 +65,10 @@ class Work:
         n = 0
         if self.saved.exists():
             for path in self.files(self.saved):
-                to = self.folder / path.relative_to(self.saved)
+                name = path.relative_to(self.saved)
+                to, first = self.folder / name, self.starter / name
+                if to.exists() and to.stat().st_mtime > path.stat().st_mtime and not (first.exists() and filecmp.cmp(to, first, shallow=False)):
+                    continue        # changed after the last save, for example just before the session was restarted
                 to.parent.mkdir(parents=True, exist_ok=True)
                 shutil.copyfile(path, to)
                 n += 1
@@ -162,6 +167,33 @@ def student_account(course):
     return str(bin_folder)
 
 
+def terminal(settings, folder):
+    """The Terminal of Colab starts in the folder of the lab, with the same programs as the cells."""
+    lines = [f'export {name}={shlex.quote(value)}' for name, value in settings.items()] + [f"cd {shlex.quote(str(folder))}"]
+    (ROOT / ".jnanova-env").write_text("\n".join(lines) + "\n")
+    rc = pathlib.Path("/etc/bash.bashrc")
+    line = f"[ -f {ROOT}/.jnanova-env ] && . {ROOT}/.jnanova-env\n"
+    if line not in rc.read_text():
+        with open(rc, "a") as f:
+            f.write(line)
+
+
+def watch(shell, work):
+    """Save after every cell and every few seconds. Returns what turns this off again."""
+    stop = work.keep_saving()
+    shell.events.register("post_run_cell", work.save_or_warn)
+    shell.user_ns["_jnanova"] = {"work": work, "stop": stop, "hook": work.save_or_warn}
+
+
+def unwatch(shell):
+    old = shell.user_ns.pop("_jnanova", None)
+    if old:
+        old["stop"].set()
+        shell.events.unregister("post_run_cell", old["hook"])
+        old["work"].save_or_warn()
+    return old
+
+
 def main():
     p = argparse.ArgumentParser()
     p.add_argument("lab")
@@ -176,13 +208,8 @@ def main():
     course_name, _, lab_name = a.lab.partition("/")      # the last session of some courses uses the whole folder
     course, lab = ROOT / course_name, ROOT / a.lab
     starter = REPO / "labs" / course_name
-    old = shell.user_ns.get("_jnanova")
-    again = old is not None and old["lab"] == a.lab
-
-    if old:
-        old["stop"].set()
-        shell.events.unregister("post_run_cell", old["hook"])
-        old["work"].save_or_warn()
+    old = unwatch(shell)
+    again = old is not None and old["work"].folder == lab
 
     say("1/4  Connecting to your Google Drive. Please allow it in the window that opens.")
     home = connect_drive()
@@ -206,26 +233,24 @@ def main():
     if a.postgres:
         path.insert(0, student_account(course))
     now = os.environ["PATH"].split(":")
-    os.environ["PATH"] = ":".join(path + [x for x in now if x not in path])
-    os.environ["PYTHONPATH"] = str(course / "common")
-    os.environ["VIRTUAL_ENV"] = str(VENV)
-    os.environ["MPLBACKEND"] = "Agg"      # the programs of a lab save their figures as files
+    settings = {"PATH": ":".join(path + [x for x in now if x not in path]), "PYTHONPATH": str(course / "common"),
+                "VIRTUAL_ENV": str(VENV), "MPLBACKEND": "Agg"}      # the programs of a lab save their figures as files
+    os.environ.update(settings)
+    terminal(settings, lab)
     os.chdir(lab)
     if a.prepare:
         sh(a.prepare)
 
     if saved:
         saved.mkdir(parents=True, exist_ok=True)
-        stop = work.keep_saving()
-        shell.events.register("post_run_cell", work.save_or_warn)
-        shell.user_ns["_jnanova"] = {"lab": a.lab, "work": work, "stop": stop, "hook": work.save_or_warn}
+        watch(shell, work)
         say("4/4  Ready. " + (f"Your saved work is back ({count} files)." if count else "This is a fresh copy of the lab.")
             if not again else "4/4  Ready.")
         say(f"     Your work is saved by itself in Google Drive, in the folder Jnanova/{a.lab}.")
     else:
-        shell.user_ns.pop("_jnanova", None)
         say("4/4  Ready, but NOT connected to Google Drive. Your work will be lost when you leave.")
         say("     To save it, run this cell again and allow Google Drive.")
 
 
-main()
+if __name__ == "__main__":
+    main()

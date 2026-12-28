@@ -13,7 +13,8 @@ HERE = pathlib.Path(__file__).resolve().parent
 TOP = HERE.parent
 REPO = "https://github.com/jnanova/mlops"
 BRANCH = "claude/project-thread-59ejc7"
-OTHER_KIND = {"mlops", "computing-tools-for-ai"}      # labs that work in the terminal
+TERMINAL = {"mlops": ".devcontainer", "computing-tools-for-ai": "labs/computing-tools-for-ai_practice .devcontainer"}
+PORTS = {3: (5000, "MLflow"), 4: (8000, "the web service"), 5: (8000, "the web service"), 6: (8000, "the web service"), 15: (5000, "MLflow")}
 FIGURES = '''from pathlib import Path
 from IPython.display import Image, display
 for figure in sorted(Path("out").glob("*.png")):
@@ -108,35 +109,88 @@ Run this cell after each step. It stops at the first step that is not written ye
     cells.append(markdown("""## Other commands
 
 The lab sheet may ask for other commands. Type them in the **Terminal** (the button at the bottom of the page), or add a code cell and write `!` before the command, for example `!ls`."""))
+    return finish(cells, f'{lab["course"]}, {lab["label"]}')
+
+
+def finish(cells, name):
     for i, cell in enumerate(cells):
         cell["id"] = f"cell-{i:02d}"
-    return {"cells": cells, "metadata": {"colab": {"name": f'{lab["course"]}, {lab["label"]}'},
+    return {"cells": cells, "metadata": {"colab": {"name": name},
             "kernelspec": {"display_name": "Python 3", "name": "python3"}, "language_info": {"name": "python"}},
             "nbformat": 4, "nbformat_minor": 5}
+
+
+def terminal_notebook(slug, course, number, label, title):
+    """The labs of two courses work in the Terminal, on one folder that goes on from lab to lab."""
+    mlops = slug == "mlops"
+    before = number - 1
+    folders = TERMINAL[slug] + (f" week-{before:02d}" if mlops and before else "")
+    fresh = (f"""
+
+If you have saved work, you continue your own project. If you want to start from our copy instead, the project as it stands at the end of Lab {before}, tick **start_from_our_copy** first. Your earlier work stays in your Google Drive."""
+             if mlops and number > 1 else "")
+    start = f"""#@title Start the lab
+start_from_our_copy = False #@param {{type:"boolean"}}
+%cd -q /content
+![ -d .jnanova ] || git clone -q --depth 1 --filter=blob:none --sparse -b {BRANCH} {REPO} .jnanova
+!git -C .jnanova sparse-checkout add colab {folders}
+%run .jnanova/colab/terminal.py {slug} {number} {{"--fresh" if start_from_our_copy else ""}}"""
+    if not fresh:
+        start = start.replace('start_from_our_copy = False #@param {type:"boolean"}\n', "").replace(
+            ' {"--fresh" if start_from_our_copy else ""}', "")
+    where = "`~/mlops`" if mlops and number == 1 else "`~/mlops/credit-default-mlops`" if mlops else "your home folder" if number == 1 else "`~/course`"
+    cells = [
+        markdown(f"""# {course}, {label}: {title}
+
+Keep the lab sheet open in Jnanova while you work here."""),
+        markdown(f"""## 1. Start
+
+Run this cell each time you open a lab of this course: press the round **Run** button at its left. Google asks for permission to use your Google Drive: your work is kept there, so you can close this page and continue on another day.{fresh}"""),
+        code(start, True),
+        markdown(f"""## 2. Work in the Terminal
+
+Open the **Terminal** with the button at the bottom of the page. It starts in {where}. Type the commands of the lab sheet there.
+
+To edit a file, use `nano` as the lab sheet says. You can also open it from the **Files** panel at the left (the folder icon), and press **Ctrl+S** to save."""),
+    ]
+    if mlops and number in PORTS:
+        port, what = PORTS[number]
+        cells += [
+            markdown(f"""## 3. Open a page in the browser
+
+When the lab sheet tells you to open `http://127.0.0.1:{port}` for {what}, start the program in the Terminal, and then run this cell. It gives you a link that opens the page."""),
+            code(f"from google.colab import output\noutput.serve_kernel_port_as_window({port})"),
+        ]
+    return finish(cells, f"{course}, {label}")
 
 
 def labs(portal):
     titles = {}
     for path in sorted((TOP / ".devcontainer").glob("*/devcontainer.json")):
         m = re.fullmatch(r"(.+)-((lab|session)-(\d+))", path.parent.name)
-        if not m or m[1] in OTHER_KIND:
+        if not m:
             continue
         slug = m[1]
         if slug not in titles:
             items = json.loads((portal / "content" / slug / "manifest.json").read_text())["items"]
             titles[slug] = {i["label"]: i["title"] for i in items if i["kind"] == "lab"}
         settings = json.loads(path.read_text())
-        env = settings["containerEnv"]
+        env = settings.get("containerEnv", {})
         label = f"{m[3].capitalize()} {int(m[4])}"
-        yield dict(slug=slug, file=m[2], label=label, course=settings["name"].split(":")[0], title=titles[slug][label],
+        if slug in TERMINAL:
+            course = settings["name"].split(":")[0]
+            yield slug, m[2], terminal_notebook(slug, course, int(m[4]), label, titles[slug][label])
+            continue
+        lab = dict(slug=slug, file=m[2], label=label, course=settings["name"].split(":")[0], title=titles[slug][label],
                    path=env["LAB_DIR"].removeprefix("labs/"), folders=env["LAB_FOLDERS"].split(), apt=env.get("LAB_APT", ""),
                    pip=env.get("LAB_PIP", ""), prepare=env.get("LAB_PREPARE", ""), postgres=bool(env.get("LAB_POSTGRES")))
+        yield slug, m[2], notebook(lab)
 
 
 count = 0
-for lab in labs(pathlib.Path(sys.argv[1])):
-    out = HERE / lab["slug"] / f'{lab["file"]}.ipynb'
+for slug, name, content in labs(pathlib.Path(sys.argv[1])):
+    out = HERE / slug / f"{name}.ipynb"
     out.parent.mkdir(exist_ok=True)
-    out.write_text(json.dumps(notebook(lab), indent=1, ensure_ascii=False) + "\n")
+    out.write_text(json.dumps(content, indent=1, ensure_ascii=False) + "\n")
     count += 1
 print(count, "notebooks")

@@ -42,6 +42,20 @@ def run(path, root, only=None):
     return outputs
 
 
+def terminal_course(notebooks, work, root):
+    """The labs of these courses go on in one folder of the home folder: a change must come back in a new home folder."""
+    folder = pathlib.Path.home() / ("mlops/credit-default-mlops" if "mlops" in str(notebooks[0].parent.name) else "course")
+    folder.mkdir(parents=True, exist_ok=True)
+    (folder / "my-note.txt").write_text("mine")
+    path = notebooks[-1]
+    run(path, root, ["#@title Start the lab"])
+    shutil.move(folder, work / "away")
+    out = run(path, root, ["#@title Start the lab"])["#@title Start the lab"]
+    back = "saved work is back" in out and (folder / "my-note.txt").exists()
+    print("ok   the change came back" if back else "FAIL the change did not come back\n" + out[-1500:])
+    return 0 if back else 1
+
+
 def main():
     course, wanted = sys.argv[1], sys.argv[2:]
     work = pathlib.Path(tempfile.mkdtemp(prefix="c", dir="/tmp"))
@@ -60,15 +74,18 @@ def main():
         start, files = out["#@title Start the lab"], out.get("#@title Open the files", "")
         test = out.get("!make -s test", out.get("!make -s sim"))
         step = re.search(r"TODO \d+\.\d+", test or "")
-        ok = "4/4  Ready. " in start and "MISSING" not in files and (test is None or step or "passed" in test)
+        ok = "4/4  Ready. " in start and "Error" not in start and "MISSING" not in files and (test is None or step or "passed" in test)
         bad += not ok
         print(f"{'ok  ' if ok else 'FAIL'} {path.stem} {time.time() - t:.0f}s  {step[0] if step else (test or 'no tests')[-60:].strip()!r}", flush=True)
         if not ok:
             print(start[-1500:], files, (test or "")[-1500:], sep="\n----\n", flush=True)
+    if course in ("mlops", "computing-tools-for-ai"):
+        sys.exit(terminal_course(notebooks, work, root) or bad)
     # A change comes back on another machine
     path = next(p for p in notebooks if "Open the files" in p.read_text())
-    lab = re.search(r"start\.py (\S+)", path.read_text())[1].split("\\")[0]
-    name = re.search(r'files\.view\(\\"([^"\\]+)', path.read_text())[1]
+    source = "\n".join(cell.source for cell in nbformat.read(path, 4).cells)
+    lab = re.search(r"start\.py (\S+)", source)[1]
+    name = re.search(r'files\.view\("([^"]+)', source)[1]
     text = (root / lab / name).read_text() + "\n\n"
     saved = root / "drive/MyDrive/Jnanova" / lab
     saved.mkdir(parents=True, exist_ok=True)

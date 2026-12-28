@@ -19,6 +19,7 @@ FIGURES = '''from pathlib import Path
 from IPython.display import Image, display
 for figure in sorted(Path("out").glob("*.png")):
     display(Image(str(figure)))'''
+NEWER = {("advanced-linear-algebra", "lecture-42"): "scipy==1.18.1"}      # this program fails with the older version of Colab
 MORE = {
     "operating-systems": [("Find memory errors", "!make -s asan"), ("The same with Valgrind", "!make -s valgrind")],
     "computer-networks": [("Find memory errors", "!make -s asan")],
@@ -104,6 +105,14 @@ Run this cell after each step. It stops at the first step that is not written ye
             markdown("## 4. See the results\n\nRun this cell when all the tests pass."),
             code("!make -s run\n\n" + FIGURES),
         ]
+        if lab["slug"] == "computer-networks" and "ip netns" in (folder / "Makefile").read_text() + "".join(
+                p.read_text() for p in folder.glob("*.sh")):
+            cells[-2:] = [
+                markdown("""## 4. Run the experiment
+
+Run this cell when all the tests pass. The experiment builds small computers that are joined by a virtual network. Colab does not allow this directly, so `network` starts a small Linux machine for it. To run another command there, write `network` before it instead of `sudo`, for example `!network ip addr`."""),
+                code("!network make -s run\n\n" + FIGURES),
+            ]
     for title, command in MORE.get(lab["slug"], []):
         cells += [markdown(f"### {title}"), code(command)]
     cells.append(markdown("""## Other commands
@@ -206,11 +215,12 @@ def lectures():
         for source in sorted((TOP / "labs" / course).rglob("*.ipynb")):
             nb = json.loads(source.read_text())
             title, *cells = nb["cells"]
+            newer = f" --newer {NEWER[slug, source.stem]}" if (slug, source.stem) in NEWER else ""
             start = f"""#@title Start
 %cd -q /content
 ![ -d .jnanova ] || git clone -q --depth 1 --filter=blob:none --sparse -b {BRANCH} {REPO} .jnanova
 !git -C .jnanova sparse-checkout add colab {" ".join("labs/" + f for f in [course, *extra])}
-%run .jnanova/colab/lecture.py {course} {"." if root else source.parent.relative_to(TOP / "labs" / course)}{words}"""
+%run .jnanova/colab/lecture.py {course} {"." if root else source.parent.relative_to(TOP / "labs" / course)}{words}{newer}"""
             intro = [markdown("".join(title["source"]) + """
 
 Run the start cell first: press the round **Run** button at its left. Then run the programs in order. To keep your changes, choose **File**, then **Save a copy in Drive**."""), code(start, True)]

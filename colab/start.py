@@ -153,18 +153,22 @@ def python_packages(course, pip):
 
 
 def student_account(course):
-    """PostgreSQL refuses to run for the administrator, and in Colab everyone is one. So make runs as the user student."""
+    """PostgreSQL refuses to run for the administrator, and in Colab everyone is one. So its programs run as the user student.
+
+    Returns the settings that the programs of the lab need."""
     try:
         pwd.getpwnam("student")
     except KeyError:
         sh(["useradd", "-m", "student"])
     sh(["chown", "-R", "student", str(course)])
-    bin_folder = ROOT / ".bin"
-    bin_folder.mkdir(exist_ok=True)
-    make = bin_folder / "make"
-    make.write_text('#!/bin/sh\nchown -R student "%s"\nexec runuser -u student -- /usr/bin/make "$@"\n' % course)
-    make.chmod(0o755)
-    return str(bin_folder)
+    programs = pathlib.Path("/usr/lib/postgresql/18/bin")
+    folder = ROOT / ".postgres"
+    folder.mkdir(exist_ok=True)
+    for program in programs.iterdir():
+        script = folder / program.name
+        script.write_text(f'#!/bin/sh\nexec runuser -u student -- {program} "$@"\n')
+        script.chmod(0o755)
+    return {"PG_BIN": str(folder), "LOGNAME": "student"}
 
 
 def terminal(settings, folder):
@@ -230,11 +234,13 @@ def main():
     packages(a.apt, a.postgres)
     python_packages(course, a.pip)
     path = [str(VENV / "bin")]
-    if a.postgres:
-        path.insert(0, student_account(course))
+    if (REPO / "colab/network").exists() and a.lab.startswith("computer-networks"):
+        path.append(str(REPO / "colab"))
     now = os.environ["PATH"].split(":")
     settings = {"PATH": ":".join(path + [x for x in now if x not in path]), "PYTHONPATH": str(course / "common"),
                 "VIRTUAL_ENV": str(VENV), "MPLBACKEND": "Agg"}      # the programs of a lab save their figures as files
+    if a.postgres:
+        settings.update(student_account(course))
     os.environ.update(settings)
     terminal(settings, lab)
     os.chdir(lab)

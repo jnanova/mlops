@@ -30,7 +30,7 @@ def main():
     p = argparse.ArgumentParser()
     p.add_argument("course")
     p.add_argument("folder")
-    for name in ("pip", "apt", "extra", "prepare", "modules"):
+    for name in ("pip", "newer", "apt", "extra", "prepare", "modules"):
         p.add_argument("--" + name, default="")
     p.add_argument("--postgres", action="store_true")
     p.add_argument("--editable", action="store_true", help="the course folder is a Python package")
@@ -47,7 +47,7 @@ def main():
         sh([sys.executable, "-m", "pip", "install", "-q", "-e", f"{course}[dev]"])
         if str(course / "src") not in sys.path:
             sys.path.insert(0, str(course / "src"))      # Python reads the list of installed packages only when it starts
-    need = list(missing(course, a.pip))
+    need = list(missing(course, a.pip)) + a.newer.split()
     if need:
         say("Installing " + ", ".join(re.split(r"[<>=~ ]", n)[0] for n in need))
         sh([sys.executable, "-m", "pip", "install", "-q", *need])
@@ -55,14 +55,11 @@ def main():
     if modules and modules not in sys.path:
         sys.path.insert(0, modules)
         os.environ["PYTHONPATH"] = modules
-    command = ["bash", "-c", a.prepare]
     if a.postgres:
-        start.student_account(course)
-        os.environ["LOGNAME"] = "student"       # the name that the programs give to the database server
-        command = ["runuser", "-u", "student", "--", *command]
+        os.environ.update(start.student_account(course))
     os.chdir(course)
     if a.prepare:
-        sh(command)
+        sh(["bash", "-c", a.prepare])
     os.chdir(course / a.folder)
     say("Ready. Run the cells below, one after the other.")
 

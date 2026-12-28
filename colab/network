@@ -1,0 +1,25 @@
+#!/bin/bash
+# Run a command where virtual networks are allowed: in a small Linux machine that runs inside Colab, on the same files.
+#     network make run
+set -e
+root=$(cd "$(dirname "$0")/../.." && pwd)
+kernel() { ls /boot/vmlinuz-*-generic 2> /dev/null | sort -V | tail -1; }
+if [ -z "$(kernel)" ] || ! command -v vng > /dev/null; then
+    echo "Preparing the small Linux machine for the network. This happens once in a session, and takes a few minutes."
+    export DEBIAN_FRONTEND=noninteractive
+    apt-get -qq update > /dev/null 2>&1 || true
+    apt-get -qq install -y --no-install-recommends virtme-ng qemu-system-x86 linux-image-virtual busybox-static zstd kmod udev sudo > /tmp/network-install.log 2>&1 ||
+        { tail -5 /tmp/network-install.log; echo "It could not be prepared. Run this cell again."; exit 1; }
+fi
+script=$root/.network-command
+{
+    echo "export PATH=$(printf %q "$PATH") MPLBACKEND=Agg"
+    echo "cd $(printf %q "$PWD")"
+    printf '%q ' "$@"
+    echo
+    echo "echo \$? > $root/.network-status"
+} > "$script"
+echo 1 > "$root/.network-status"
+echo "Starting it (about half a minute)"
+vng --run "$(kernel)" --disable-kvm --user root --rwdir "$root=$root" --cwd "$PWD" --memory 2G --cpus 2 --exec "bash $script" < /dev/null
+exit "$(cat "$root/.network-status")"

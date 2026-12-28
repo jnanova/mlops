@@ -43,7 +43,8 @@ jobs:
           inside 'docker version --format "{{.Client.Version}} {{.Server.Version}}"; kubectl version --client; minikube version; python3 --version'
           size
           inside 'time docker run --rm python:3.12.16-slim pip download -q --no-deps scikit-learn==1.5.2 && echo "the network of a container works"; cat /proc/meminfo | head -1'
-          time inside 'lab start ${{ matrix.lab }} || { cat ~/.lab/push.log; exit 1; }'
+          time inside 'lab ${{ matrix.lab }} || { cat ~/.lab/push.log; exit 1; }'
+          inside 'docker images; time lab ${{ matrix.lab }}; bash -ic "lab ${{ matrix.lab }} > /dev/null; pwd" | tail -1 | grep mlops/credit-default-mlops'
           inside 'cd ~/mlops/credit-default-mlops && . .venv/bin/activate && python -m pytest -q --tb=short 2>&1 | tail -30; docker images; echo "my change" > my-note.txt; git status --short; du -sm . .venv'
           inside 'sleep 150; lab status'
           size
@@ -60,4 +61,5 @@ jobs:
           devcontainer up --workspace-folder /tmp/mlops-docker-labs --mount type=bind,source=/srv/origin.git,target=/srv/origin.git --mount type=bind,source=$GITHUB_WORKSPACE,target=/srv/mlops 2>&1 | tail -8
           inside() { devcontainer exec --workspace-folder /tmp/mlops-docker-labs --remote-env LAB_SOURCE=file:///srv/mlops bash -o pipefail -ec "$1"; }
           inside 'cd ~/mlops/credit-default-mlops && grep "my change" my-note.txt && git log --oneline -n 2 && . .venv/bin/activate && python -m pytest -q 2>&1 | tail -2'
-          time inside 'lab rebuild ${{ matrix.lab }}'
+          time inside 'lab ${{ matrix.lab }}'
+          inside 'cd ~/mlops/credit-default-mlops && grep "my change" my-note.txt; lab restart ${{ matrix.lab }} | tail -3; ls ~/mlops; grep "my change" ~/mlops/earlier-*/my-note.txt'

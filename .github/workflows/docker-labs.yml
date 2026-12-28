@@ -42,8 +42,9 @@ jobs:
           time up
           inside 'docker version --format "{{.Client.Version}} {{.Server.Version}}"; kubectl version --client; minikube version; python3 --version'
           size
-          time inside 'lab start ${{ matrix.lab }} || { cat ~/.lab/push.log; exit 1; }'
-          inside 'cd ~/mlops/credit-default-mlops && . .venv/bin/activate && python -m pytest -q 2>&1 | tail -2; docker images; echo "my change" > my-note.txt; git status --short; du -sm . .venv'
+          inside 'time docker run --rm python:3.12.16-slim pip download -q --no-deps scikit-learn==1.5.2 && echo "the network of a container works"; cat /proc/meminfo | head -1'
+          time inside 'taskset -c 0,1 lab start ${{ matrix.lab }} || { cat ~/.lab/push.log; exit 1; }'
+          inside 'cd ~/mlops/credit-default-mlops && . .venv/bin/activate && taskset -c 0,1 python -m pytest -q 2>&1 | grep -E "^E  |passed|failed"; docker images; echo "my change" > my-note.txt; git status --short; du -sm . .venv'
           inside 'sleep 150; lab status'
           size
           git -C /srv/origin.git log --oneline saved-work

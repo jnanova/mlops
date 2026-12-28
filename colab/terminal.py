@@ -97,10 +97,10 @@ def main():
     ready = ROOT / f".{a.course}-ready"       # this machine already has the student's own folder, for example after a restart of the session
     again = ready.exists() and folder.exists() and not a.fresh
 
-    say("1/4  Connecting to your Google Drive. Please allow it in the window that opens.")
+    say("1/4  Connecting to your Google Drive. If a window opens, choose Connect to Google Drive, your account, and Continue.")
     home = connect_drive()
-    store = home / "Jnanova" / a.course if home else None
-    saved = store / "saved.tar.gz" if store else ROOT / "none"
+    store = home / "Jnanova" / a.course
+    saved = store / "saved.tar.gz"
     if a.fresh and saved.exists():
         kept = store / f"saved-until-{datetime.datetime.now():%Y-%m-%d-%H%M%S}.tar.gz"
         os.replace(saved, kept)
@@ -141,14 +141,10 @@ def main():
     start.terminal({"PATH": env["PATH"], "MPLBACKEND": "Agg", "PYTHONPATH": ""}, begin)
     os.chdir(begin)
 
-    if home:
-        ready.touch()
-        start.watch(shell, work)
-        say("4/4  Ready. " + ("Your saved work is back." if back else "" if again else "This is the starting point of the lab."))
-        say(f"     Your work is saved by itself in Google Drive, in the folder Jnanova/{a.course}.")
-    else:
-        say("4/4  Ready, but NOT connected to Google Drive. Your work will be lost when you leave.")
-        say("     To save it, run this cell again and allow Google Drive.")
+    ready.touch()
+    start.watch(shell, work)
+    say("4/4  Ready. " + ("Your saved work is back." if back else "" if again else "This is the starting point of the lab: there is no saved work yet."))
+    say(f"     Your work is saved by itself in Google Drive, in the folder Jnanova/{a.course}.")
     say("     Now open the Terminal: the button is at the bottom of the page.")
 
 

@@ -77,7 +77,9 @@ Run this cell each time you open the lab. Google asks for permission to use your
             markdown(f"""## 2. Write your code
 
 This cell opens the files that you complete in this lab: {listed}. They open at the right side of the page. Look for `TODO`, write your code there, and press **Ctrl+S** to save. If a window **Save in GitHub** or **Save a copy** opens, press **Cancel**. Then click inside the file, and press **Ctrl+S** again."""),
-            code("#@title Open the files\nfrom google.colab import files\n" + "\n".join(f'files.view("{n}")' for n in names), True),
+            code("#@title Open the files\nfrom google.colab import files\nif \"_jnanova\" in globals():\n"
+                 + "".join(f'    files.view("{n}")\n' for n in names)
+                 + "else:\n    print(\"First run the cell Start the lab, and wait for the word Ready.\")", True),
         ]
     else:
         cells.append(markdown("""## 2. Write your code

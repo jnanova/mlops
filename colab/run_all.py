@@ -28,7 +28,7 @@ LOADED = "import numpy, pandas"
 STUB = {
     "google/__init__.py": "",
     "google/colab/__init__.py": "from . import drive, files\n",
-    "google/colab/drive.py": "import os\ndef mount(p, **k):\n    os.makedirs(p + '/MyDrive', exist_ok=True)\n",
+    "google/colab/drive.py": "import os\ndef mount(p, **k):\n    if os.environ.get('NO_DRIVE'):\n        raise ValueError('mount failed')\n    os.makedirs(p + '/MyDrive', exist_ok=True)\n",
     "google/colab/files.py": "import os\ndef view(name):\n    print('FOUND' if os.path.exists(name) else 'MISSING', name)\n",
 }
 
@@ -111,6 +111,13 @@ def main():
     root.mkdir()
     bad = 0
     notebooks = [p for p in sorted((HERE / course).glob("*.ipynb")) if not re.search("colab/(lecture|demo).py", p.read_text()) and (not wanted or p.stem in wanted)]
+    # Without Google Drive the lab stops, and it shows no fresh copy in place of the saved work
+    os.environ["NO_DRIVE"] = "1"
+    out = run(notebooks[0], root, ["#@title Start the lab", "#@title Open the files"])
+    del os.environ["NO_DRIVE"]
+    stops = "STOPPED" in out["#@title Start the lab"] and "4/4" not in out["#@title Start the lab"] and "FOUND" not in out.get("#@title Open the files", "")
+    print("ok   stops without Google Drive" if stops else f"FAIL goes on without Google Drive {out}", flush=True)
+    bad += not stops
     for path in notebooks:
         t = time.time()
         out = run(path, root, ["#@title Start the lab", "#@title Open the files", "!make -s test", "!make -s sim"])

@@ -115,14 +115,25 @@ class Work:
 
 
 def connect_drive():
-    """Google asks the student for permission. Without it the lab still works, but nothing is saved."""
-    try:
-        from google.colab import drive
-        drive.mount(str(DRIVE))
-        home = DRIVE / "MyDrive"
-        return home if home.exists() else None
-    except Exception:
-        return None
+    """Google asks the student for permission. Without it the lab stops here: a fresh copy would look as if the saved work were lost."""
+    from google.colab import drive
+    home = DRIVE / "MyDrive"
+    for again in (False, True):
+        try:
+            drive.mount(str(DRIVE), force_remount=again)
+        except ValueError:          # Google Drive did not answer in time
+            if not again:
+                say("     Google Drive did not answer. Trying once more.")
+            continue
+        except Exception:           # the student closed the window, or chose No thanks
+            break
+        if home.exists():
+            return home
+    say("\033[1;31mSTOPPED: your Google Drive is not connected, so your saved work cannot be opened.\033[0m")
+    say("Files that you saved earlier are still in your Google Drive.")
+    say("Run this cell again. In the window that opens, choose Connect to Google Drive, then your account, then Continue.")
+    say("If no window opens, allow pop-up windows for colab.research.google.com in your browser.")
+    raise SystemExit("Not connected to Google Drive")
 
 
 def packages(apt, postgres):
@@ -216,7 +227,7 @@ def main():
     old = unwatch(shell)
     again = old is not None and old["work"].folder == lab
 
-    say("1/4  Connecting to your Google Drive. Please allow it in the window that opens.")
+    say("1/4  Connecting to your Google Drive. If a window opens, choose Connect to Google Drive, your account, and Continue.")
     home = connect_drive()
 
     say("2/4  Getting the files of the lab")
@@ -227,9 +238,9 @@ def main():
         home_link = pathlib.Path.home() / course_name
         if not home_link.exists():
             home_link.symlink_to(course)      # the lab sheets use ~/<course folder>
-    saved = home / "Jnanova" / course_name / lab_name if home else None
+    saved = home / "Jnanova" / course_name / lab_name
     work = Work(lab, starter / lab_name, saved)
-    count = work.bring_back() if saved and not again else 0
+    count = work.bring_back() if not again else 0
 
     say("3/4  Installing what the lab needs. This can take a few minutes.")
     packages(a.apt, a.postgres)
@@ -248,15 +259,12 @@ def main():
     if a.prepare:
         sh(a.prepare)
 
-    if saved:
-        saved.mkdir(parents=True, exist_ok=True)
-        watch(shell, work)
-        say("4/4  Ready. " + (f"Your saved work is back ({count} files)." if count else "This is a fresh copy of the lab.")
-            if not again else "4/4  Ready.")
-        say(f"     Your work is saved by itself in Google Drive, in the folder Jnanova/{a.lab}.")
-    else:
-        say("4/4  Ready, but NOT connected to Google Drive. Your work will be lost when you leave.")
-        say("     To save it, run this cell again and allow Google Drive.")
+    saved.mkdir(parents=True, exist_ok=True)
+    watch(shell, work)
+    say("4/4  Ready. " + ("" if again else f"Your saved work is back ({count} files)." if count else "This is a fresh copy of the lab: there is no saved work yet."))
+    say(f"     Your work is saved by itself in Google Drive, in the folder Jnanova/{a.lab}.")
+    if not again:
+        say("     Is a file still open at the right side from before? Close it, and open it again below. The last save always counts.")
 
 
 if __name__ == "__main__":

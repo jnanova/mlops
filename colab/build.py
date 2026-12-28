@@ -68,7 +68,9 @@ def notebook(lab):
 Keep the lab sheet open in Jnanova while you work here. To run a cell, press the round **Run** button at its left."""),
         markdown("""## 1. Start
 
-Run this cell each time you open the lab. Google asks for permission to use your Google Drive: your work is kept there, so you can close this page and continue on another day."""),
+Run this cell each time you open the lab. Google asks for permission to use your Google Drive: your work is kept there, so you can close this page and continue on another day.
+
+Free Colab may run only one notebook at a time. If a window **Too many sessions** opens, choose **Manage sessions** and press the bin beside the other notebook. Work that is saved in Google Drive stays there."""),
         code(start_cell(lab), True),
     ]
     if names:
@@ -76,13 +78,15 @@ Run this cell each time you open the lab. Google asks for permission to use your
         cells += [
             markdown(f"""## 2. Write your code
 
-This cell opens the files that you complete in this lab: {listed}. They open at the right side of the page. Look for `TODO`, write your code there, and press **Ctrl+S** to save."""),
-            code("#@title Open the files\nfrom google.colab import files\n" + "\n".join(f'files.view("{n}")' for n in names), True),
+This cell opens the files that you complete in this lab: {listed}. They open at the right side of the page. Look for `TODO`, write your code there, and press **Ctrl+S** to save. If a window **Save in GitHub** or **Save a copy** opens, press **Cancel**. Then click inside the file, and press **Ctrl+S** again."""),
+            code("#@title Open the files\nfrom google.colab import files\nif \"_jnanova\" in globals():\n"
+                 + "".join(f'    files.view("{n}")\n' for n in names)
+                 + "else:\n    print(\"First run the cell Start the lab, and wait for the word Ready.\")", True),
         ]
     else:
         cells.append(markdown("""## 2. Write your code
 
-The files of the lab are in the **Files** panel at the left of the page (the folder icon). Double-click a file to open it, and press **Ctrl+S** to save."""))
+The files of the lab are in the **Files** panel at the left of the page (the folder icon). Double-click a file to open it, and press **Ctrl+S** to save. If a window **Save in GitHub** or **Save a copy** opens, press **Cancel**. Then click inside the file, and press **Ctrl+S** again."""))
     if not (folder / "Makefile").exists():
         pass            # the last session of a course: students choose what to run
     elif lab["slug"] == "cuda-programming":
@@ -154,13 +158,15 @@ start_from_our_copy = False #@param {{type:"boolean"}}
 Keep the lab sheet open in Jnanova while you work here."""),
         markdown(f"""## 1. Start
 
-Run this cell each time you open a lab of this course: press the round **Run** button at its left. Google asks for permission to use your Google Drive: your work is kept there, so you can close this page and continue on another day.{fresh}"""),
+Run this cell each time you open a lab of this course: press the round **Run** button at its left. Google asks for permission to use your Google Drive: your work is kept there, so you can close this page and continue on another day.{fresh}
+
+Free Colab may run only one notebook at a time. If a window **Too many sessions** opens, choose **Manage sessions** and press the bin beside the other notebook. Work that is saved in Google Drive stays there."""),
         code(start, True),
         markdown(f"""## 2. Work in the Terminal
 
 Open the **Terminal** with the button at the bottom of the page. It starts in {where}. Type the commands of the lab sheet there.
 
-To edit a file, use `nano` as the lab sheet says. You can also open it from the **Files** panel at the left (the folder icon), and press **Ctrl+S** to save."""),
+To edit a file, use `nano` as the lab sheet says. You can also open it from the **Files** panel at the left (the folder icon), and press **Ctrl+S** to save. If a window **Save in GitHub** or **Save a copy** opens, press **Cancel**. Then click inside the file, and press **Ctrl+S** again."""),
     ]
     if mlops and number in PORTS:
         port, what = PORTS[number]
@@ -201,7 +207,9 @@ def labs(portal):
 
 START_FIRST = """
 
-Run the start cell first: press the round **Run** button at its left. Then run the programs in order. To keep your changes, choose **File**, then **Save a copy in Drive**."""
+Run the start cell first: press the round **Run** button at its left. Then run the programs in order. To keep your changes, choose **File**, then **Save a copy in Drive**.
+
+Free Colab may run only one notebook at a time. If a window **Too many sessions** opens, choose **Manage sessions** and press the bin beside the other notebook. Work that is saved in Google Drive stays there."""
 
 
 def program_cells(source, build):

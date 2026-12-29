@@ -136,12 +136,12 @@ def main():
         t = time.time()
         if course in FOLDERS:
             new_machine(course, path.stem, work, root)
-        out = run(path, root, ["#@title Start the lab", "#@title Open the files", "!make -s test", "!make -s sim", "#@title See your page", "#@title See the page"])
-        start, files = out["#@title Start the lab"], out.get("#@title Open the files", "")
+        out = run(path, root, ["#@title Start the lab", "#@title Open the files", "!make -s test", "!make -s sim", "#@title See your page", "#@title See the page", "#@title Open your notes"])
+        start, files = out["#@title Start the lab"], out.get("#@title Open the files", "") + out.get("#@title Open your notes", "FOUND notes.md")
         test = out.get("!make -s test", out.get("!make -s sim"))
         # Some labs show an unwritten step as a failed check or a failed call, and two begin with "make fetch" by the student
         step = re.search(r"TODO \d+\.\d+|CHECK failed|checks? FAILED|invalid configuration argument|CU\w+_STATUS_BAD_PARAM|run make fetch", test or "")
-        ok = "4/4  Ready. " in start and "Error" not in start and "MISSING" not in files and (test is None or step or "passed" in test)
+        ok = "4/4  Ready. " in start and "Error" not in start and "MISSING" not in files and "FOUND notes.md" in files and (test is None or step or "passed" in test)
         page = out.get("#@title See your page", "PAGE 200") + out.get("#@title See the page", "Nothing answers")      # no program runs yet in the Terminal
         ok = ok and "PAGE 200" in page and "Nothing answers" in page and "Traceback" not in page
         bad += not ok
@@ -159,13 +159,14 @@ def main():
     saved = root / "drive/MyDrive/Jnanova" / lab
     saved.mkdir(parents=True, exist_ok=True)
     (root / lab / name).write_text(text)
+    (root / lab / "notes.md").write_text("mine")
     run(path, root, ["#@title Start the lab"])      # brings back what is saved, then saves the change when the cell ends
     second = work / "s"
     second.mkdir()
     shutil.copytree(root / "drive", second / "drive")
     shutil.copytree(root / ".venv", second / ".venv", symlinks=True)
     run(path, second, ["#@title Start the lab"])
-    back = (second / lab / name).read_text() == text
+    back = (second / lab / name).read_text() == text and (second / lab / "notes.md").read_text() == "mine"
     print("ok   the change came back" if back else "FAIL the change did not come back")
     sys.exit(1 if bad or not back else 0)
 

@@ -129,6 +129,21 @@ Run this cell when all the tests pass. The experiment builds small computers tha
             ]
     for title, command in MORE.get(lab["slug"], []):
         cells += [markdown(f"### {title}"), code(command)]
+    if lab["notes"]:
+        cells += [
+            markdown("""## Your notes
+
+At the end, the lab sheet asks you to write down some results in the file `notes.md`. This cell opens the file at the right side of the page. Write there, and press **Ctrl+S** to save. Text that you write in this notebook itself is not saved."""),
+            code(f"""#@title Open your notes
+from pathlib import Path
+from google.colab import files
+if "_jnanova" in globals():
+    if not Path("notes.md").exists():
+        Path("notes.md").write_text("# {lab["label"]}: my notes\\n\\n")
+    files.view("notes.md")
+else:
+    print("First run the cell Start the lab, and wait for the word Ready.")""", True),
+        ]
     cells.append(markdown("""## Other commands
 
 The lab sheet may ask for other commands. Type them in the **Terminal** (the button at the bottom of the page), or add a code cell and write `!` before the command, for example `!ls`."""))
@@ -214,7 +229,7 @@ Write the name of the file in the box, with its folder in your home folder, and 
 
 
 def labs(portal):
-    titles = {}
+    titles, pages = {}, {}
     for path in sorted((TOP / ".devcontainer").glob("*/devcontainer.json")):
         m = re.fullmatch(r"(.+)-((lab|session)-(\d+))", path.parent.name)
         if not m:
@@ -223,6 +238,7 @@ def labs(portal):
         if slug not in titles:
             items = json.loads((portal / "content" / slug / "manifest.json").read_text())["items"]
             titles[slug] = {i["label"]: i["title"] for i in items if i["kind"] == "lab"}
+            pages[slug] = {i["label"]: portal / "content" / slug / "student" / f'{i["key"]}.html' for i in items if i["kind"] == "lab"}
         settings = json.loads(path.read_text())
         env = settings.get("containerEnv", {})
         label = f"{m[3].capitalize()} {int(m[4])}"
@@ -235,7 +251,8 @@ def labs(portal):
         lab = dict(slug=slug, file=m[2], label=label, course=settings["name"].split(":")[0], title=titles[slug][label],
                    path=env["LAB_DIR"].removeprefix("labs/"),
                    folders=env["LAB_FOLDERS"].split() + (["machine-learning_reference_release"] if slug == "data-wrangling" else []), apt=env.get("LAB_APT", ""),
-                   pip=env.get("LAB_PIP", ""), prepare=env.get("LAB_PREPARE", ""), postgres=bool(env.get("LAB_POSTGRES")))
+                   pip=env.get("LAB_PIP", ""), prepare=env.get("LAB_PREPARE", ""), postgres=bool(env.get("LAB_POSTGRES")),
+                   notes="notes.md" in pages[slug][label].read_text())
         yield slug, m[2], notebook(lab)
 
 

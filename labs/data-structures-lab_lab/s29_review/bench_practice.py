@@ -1,4 +1,4 @@
-"""bench_practice.py: the benchmark of the practice test in Python (Session 29), as bench_practice.c with smaller
+"""bench_practice.py: the benchmark of the practice tasks in Python (Session 29), as bench_practice.c with smaller
 sizes: merge_k against sorted, for 262 144 values in more and more runs; and two_colour on road grids, with one
 diagonal road added near the start of the search or at its far end."""
 import os

@@ -1,7 +1,6 @@
 # models/: the trained networks of the lab
 
-Both were trained by the course, on a CPU, with every random number seeded (`tools/make_models.py` of the course
-sources makes them again, byte for byte on the same versions of PyTorch).
+Both were trained by the course, on a CPU, with every random number seeded.
 
 | File | What it is | Used in |
 |:--|:--|:--|

@@ -1,4 +1,4 @@
-/* bench_practice.c: the benchmark of the practice test (Session 29): merge_k against sorting all the values with
+/* bench_practice.c: the benchmark of the practice tasks (Session 29): merge_k against sorting all the values with
  * qsort, for 2 million values in more and more runs; and two_colour on road grids, which can be coloured like a
  * chessboard, with one diagonal road added near the start of the search or at its far end. */
 #include <stdio.h>

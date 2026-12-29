@@ -14,12 +14,12 @@ import torch.nn.functional as F
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "common"))
 import sheets  # noqa: E402
-import sft601  # noqa: E402  (Lab 12, given: chatml, sft_example, collate, generate)
+import sft_given  # noqa: E402  (Lab 12, given: chatml, sft_example, collate, generate)
 
 
 def seq_logprob(model, tok, prompts, answers):
-    """For each (prompt, answer): the ids and labels of sft601.sft_example(tok, prompt, answer) (the answer with
-    <|im_end|>), batched by sft601.collate. Shift: the scores at position t predict token t + 1. Return a (B,)
+    """For each (prompt, answer): the ids and labels of sft_given.sft_example(tok, prompt, answer) (the answer with
+    <|im_end|>), batched by sft_given.collate. Shift: the scores at position t predict token t + 1. Return a (B,)
     tensor: the sum over the answer's tokens (labels != -100) of log softmax(scores)[token]."""
     # TODO 13.1: The log probability of an answer
     raise NotImplementedError("TODO 13.1")

@@ -1,4 +1,4 @@
-"""Latency test, with the thresholds of the textbook (Chapter 5, page 65)."""
+"""Latency test, with the example thresholds of T17."""
 import json
 import time
 

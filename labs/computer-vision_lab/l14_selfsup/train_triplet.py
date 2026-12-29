@@ -15,7 +15,7 @@ from torch import nn  # noqa: E402
 
 import cv  # noqa: E402
 import labplot  # noqa: E402
-import pets602 as P  # noqa: E402
+import pets_given as P  # noqa: E402
 import selfsup as Ss  # noqa: E402
 
 labplot.setup()

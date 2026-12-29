@@ -1,4 +1,4 @@
-// review.cu: Session 12. Practice for Lab test 1: two short tasks of the kind the test asks for.
+// review.cu: Session 12, a review of Units 1 and 2: two short tasks.
 //   Task A: the sums of the columns and of the rows of a matrix (rows x cols, row-major)
 //   Task B: clamp an array to [lo, hi] in place, and count how many values were changed
 #include "lab.h"

@@ -3,7 +3,7 @@
 It is NOT a language model. It writes the officer's note from the facts in the prompt with fixed rules, so that
 the lab gives the same notes on every computer, needs no internet and no graphics card, and costs nothing.
 Everything around it (the prompt files, the evaluation, the guardrails, the call log and the cost report) works
-in the same way with a real model (Exercise 15.4).
+in the same way with a real model (Lab 15, Exercise 4).
 
 Like a real model, it follows some instructions of the prompt, and it can be tricked:
   - "at most N words": it leaves out the least important sentences until the note has at most N words;

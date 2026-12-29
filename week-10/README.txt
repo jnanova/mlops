@@ -23,8 +23,8 @@ demonstrations/    The four demonstrations of T28 to T30. Run them in the
 
 lab10_project/     The project as it should look at the end of Lab 10
                    (Parts A to G), without the exercises of Labs 3 to 10,
-                   apart from Lab 5, Exercise 4 (as in the Week 09
-                   lab9_project). It is the Week 09 lab9_project with the
+                   apart from Lab 5, Exercise 4 (as in the Week 9
+                   lab9_project). It is the Week 9 lab9_project with the
                    new folder swarm/:
                    - swarm/stack.yaml: the stack file at the end of Part E
                      (blue with 0 copies, green with 3, and nginx);
@@ -33,7 +33,7 @@ lab10_project/     The project as it should look at the end of Lab 10
                    - swarm/proxy/default.conf: the setting in use at the end
                      of the lab, the same as green.conf.
                    Lab 10 does not change any other file: the tests and the
-                   image are those of Lab 9 (see the Week 09 README).
+                   image are those of Lab 9 (see the Week 9 README).
 
 The stack can be started from lab10_project alone, on a computer with the
 state at the end of Lab 9 (the swarm, the service "registry" with the images

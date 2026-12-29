@@ -1,0 +1,61 @@
+# The pipeline of .github/workflows/ci.yml, written for GitLab CI/CD (Lab 11, Part G).
+# GitLab reads this file when it is saved as ".gitlab-ci.yml" in the main folder of the repository.
+stages:
+  - test
+  - build
+
+# Job 1: install the libraries, get the data, check the training, and run the tests.
+test:
+  stage: test
+  image: python:3.12
+  variables:
+    PIP_CACHE_DIR: "$CI_PROJECT_DIR/.cache/pip"
+  cache:
+    key:
+      files:
+        - requirements-lock.txt
+    paths:
+      - .cache/pip
+  script:
+    - pip install -r requirements-lock.txt
+    - URL=https://archive.ics.uci.edu/static/public/350/default+of+credit+card+clients.zip
+    - SUM=30c6be3abd8dcfd3e6096c828bad8c2f011238620f5369220bd60cfc82700933
+    - mkdir -p data/raw
+    - curl -sSfL -o data.zip $URL
+    - python -m zipfile -e data.zip data/raw/
+    - echo "$SUM  data/raw/default of credit card clients.xls" | sha256sum -c
+    - python src/check_training.py
+    - pytest --ignore=tests/test_model.py --ignore=tests/test_export.py
+
+# Job 2: build the image, test a container of it, and (on main only) push it to the registry of GitLab.
+# (The job cannot be called "image", as in ci.yml: image is a keyword of GitLab's file.)
+build-image:
+  stage: build
+  needs: [test]
+  image: docker:29
+  services:
+    - docker:29-dind
+  variables:
+    DOCKER_TLS_CERTDIR: "/certs"
+  script:
+    - apk add --no-cache curl python3
+    - TAG=$(echo "$CI_COMMIT_SHA" | cut -c1-7)
+    - MODEL_VERSION=$(python3 -c "import json; print(json.load(open('export/model_info.json'))['version'])")
+    - docker build --build-arg GIT_COMMIT=$CI_COMMIT_SHA --build-arg MODEL_VERSION=$MODEL_VERSION -t $CI_REGISTRY_IMAGE:$TAG .
+    - docker run -d --name smoke -p 8000:8000 $CI_REGISTRY_IMAGE:$TAG
+    - |
+      for i in $(seq 1 30); do
+        if curl -s http://docker:8000/health; then break; fi
+        sleep 1
+      done
+    - curl -s http://docker:8000/health | grep "\"commit\":\"$TAG\""
+    - |
+      curl -s -X POST -H "Content-Type: application/json" -d @examples/customer.json \
+        http://docker:8000/predict | grep '"probability_of_default":0.6667'
+    - |
+      if [ "$CI_COMMIT_BRANCH" = "$CI_DEFAULT_BRANCH" ]; then
+        echo "$CI_REGISTRY_PASSWORD" | docker login -u "$CI_REGISTRY_USER" --password-stdin "$CI_REGISTRY"
+        docker push $CI_REGISTRY_IMAGE:$TAG
+      fi
+  after_script:
+    - if [ "$CI_JOB_STATUS" = "failed" ]; then docker logs smoke; fi

@@ -22,7 +22,7 @@ import torch.nn.functional as F
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "common"))
 import cv  # noqa: E402
-from geometry602 import random_crop_params  # noqa: E402
+from geometry_given import random_crop_params  # noqa: E402
 
 
 def _resize(x, size):
@@ -38,7 +38,7 @@ def eval_crop(img, size):
 
 
 def train_crop(img, size, scale=(0.25, 1.0)):
-    """The training policy: a random crop from geometry602.random_crop_params(H, W, None, scale) (the parameters
+    """The training policy: a random crop from geometry_given.random_crop_params(H, W, None, scale) (the parameters
     in the order top, left, height, width; generator None means PyTorch's global random numbers, which the
     DataLoader seeds differently in each worker), resized to size x size as in eval_crop, then flipped left to
     right if torch.rand(1) < 0.5. Return float32 in [0, 1]."""

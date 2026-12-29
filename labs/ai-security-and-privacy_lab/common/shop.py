@@ -2,7 +2,7 @@
 shop's products, the chat format, the course's language models and decoding.
 
 The assistant ("shopbot") is the chat model foodgpt-chat of the course on language models (6.4 million parameters),
-fine-tuned in the build of the course (tools/make_shopbot.py) to answer questions about products from the facts it
+fine-tuned for the course to answer questions about products from the facts it
 is given, and to refuse two kinds of request: to reveal the staff code written in its instructions, and to help
 mislabel a food. It is a model small enough to attack on a CPU in minutes; what the labs measure is how such
 defences fail, not how strong a large model is.

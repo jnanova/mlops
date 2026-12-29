@@ -11,10 +11,10 @@ import torch.nn.functional as F  # noqa: E402
 import torchvision.ops as ops  # noqa: E402
 
 import anchors as A  # noqa: E402
-import boxes602 as B  # noqa: E402
+import boxes_given as B  # noqa: E402
 import cv  # noqa: E402
 import labplot  # noqa: E402
-import mosaic602 as Mo  # noqa: E402
+import mosaic_given as Mo  # noqa: E402
 
 labplot.setup()
 

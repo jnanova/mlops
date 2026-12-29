@@ -14,7 +14,7 @@ import torch.nn.functional as F
 import torchvision.transforms.v2.functional as TF
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "common"))
-from geometry602 import random_crop_params  # noqa: E402
+from geometry_given import random_crop_params  # noqa: E402
 
 
 def _view(img, size):

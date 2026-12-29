@@ -10,8 +10,8 @@ t21_partitions.py  Demonstration for T21 (batch scoring by partitions: the
 
 lab7_project/      The project as it should look at the end of Lab 7
                    (Parts A to F), without the exercises of Labs 3 to 7,
-                   apart from Lab 5, Exercise 4 (as in the Week 06 lab6_project).
-                   It is the Week 06 lab6_project with:
+                   apart from Lab 5, Exercise 4 (as in the Week 6 lab6_project).
+                   It is the Week 6 lab6_project with:
                    - Dockerfile (Lab 7, D.1);
                    - requirements-service.txt: the 20 libraries that the
                      service needs, with the versions of requirements-lock.txt

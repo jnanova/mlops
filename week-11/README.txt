@@ -58,11 +58,13 @@ lab11_project/     The project as it should look at the end of Lab 11,
                      Largest difference from export/model.joblib: 0.0e+00 (must be at most 1e-06)
                      Training check passed.
 
-lab11_steps/       travis.yml: the same pipeline for Travis CI (Lab 11,
-                   Part G). Travis CI reads it when it is saved as
-                   .travis.yml in the main folder of the repository. It
-                   was NOT run for these notes: Travis CI is not free for
-                   new projects (see the sheet, Part G).
+lab11_steps/       gitlab-ci.yml: the same pipeline for GitLab CI/CD
+                   (Lab 11, Part G). GitLab reads it when it is saved as
+                   .gitlab-ci.yml in the main folder of the repository. It
+                   was NOT run for these notes (the course runs its
+                   pipeline on GitHub): it was checked against the schema
+                   of the file that GitLab publishes, and its commands are
+                   those of .github/workflows/ci.yml, which ran on GitHub.
 
 The Lab 11 steps were run on an Ubuntu 24.04 virtual machine, with the runs
 of CI on GitHub's machines, and gave the outputs printed in the lab sheet.

@@ -3,6 +3,7 @@
 
     python3 colab/build.py PORTAL      PORTAL is a copy of the website: its manifests have the titles of the labs
 """
+import html
 import json
 import pathlib
 import re
@@ -14,7 +15,11 @@ TOP = HERE.parent
 REPO = "https://github.com/jnanova/mlops"
 BRANCH = "main"
 TERMINAL = {"mlops": ".devcontainer", "computing-tools-for-ai": "labs/computing-tools-for-ai_practice .devcontainer"}
-PORTS = {3: (5000, "MLflow"), 4: (8000, "the web service"), 5: (8000, "the web service"), 6: (8000, "the web service"), 15: (5000, "MLflow")}
+PORTS = {3: (5000, "/", "MLflow"), 4: (8000, "/", "the web service"), 5: (8000, "/form", "the web form"), 15: (5000, "/", "MLflow")}       # MLOps labs that open a page
+SHOW = "%run /content/.jnanova/colab/page.py"
+STREAMLIT = "streamlit run app.py --server.headless true --browser.gatherUsageStats false"
+APPS = {25: ".", 26: ".", 27: ".", 28: "project_template"}      # sessions of Data Wrangling that make a page, and the folder of app.py
+MADE = (12, 13, 20, 21, 22, 23, 25, 26, 27, 28, 29, 30)         # sessions of Computing Tools for AI that make a PDF or a web page
 FIGURES = '''from pathlib import Path
 from IPython.display import Image, display
 for figure in sorted(Path("out").glob("*.png")):
@@ -109,6 +114,11 @@ Run this cell after each step. It stops at the first step that is not written ye
             markdown("## 4. See the results\n\nRun this cell when all the tests pass."),
             code("!make -s run\n\n" + FIGURES),
         ]
+        number = int(lab["file"].rpartition("-")[2])
+        if lab["slug"] == "data-wrangling" and number in APPS:
+            if number != 27:
+                del cells[-2:]          # here make run only starts the page, or does nothing
+            cells += see_your_app(APPS[number], 5 if number == 27 else 4)
         if lab["slug"] == "computer-networks" and "ip netns" in (folder / "Makefile").read_text() + "".join(
                 p.read_text() for p in folder.glob("*.sh")):
             cells[-2:] = [
@@ -119,10 +129,35 @@ Run this cell when all the tests pass. The experiment builds small computers tha
             ]
     for title, command in MORE.get(lab["slug"], []):
         cells += [markdown(f"### {title}"), code(command)]
+    if lab["notes"]:
+        cells += [
+            markdown("""## Your notes
+
+At the end, the lab sheet asks you to write down some results in the file `notes.md`. This cell opens the file at the right side of the page. Write there, and press **Ctrl+S** to save. Text that you write in this notebook itself is not saved."""),
+            code(f"""#@title Open your notes
+from pathlib import Path
+from google.colab import files
+if "_jnanova" in globals():
+    if not Path("notes.md").exists():
+        Path("notes.md").write_text("# {lab["label"]}: my notes\\n\\n")
+    files.view("notes.md")
+else:
+    print("First run the cell Start the lab, and wait for the word Ready.")""", True),
+        ]
     cells.append(markdown("""## Other commands
 
 The lab sheet may ask for other commands. Type them in the **Terminal** (the button at the bottom of the page), or add a code cell and write `!` before the command, for example `!ls`."""))
     return finish(cells, f'{lab["course"]}, {lab["label"]}')
+
+
+def see_your_app(folder, step):
+    """The page of a Streamlit app, in the notebook."""
+    asked = f'folder = "{folder}" #@param {{type:"string"}}\n%cd -q {{folder}}\n' if folder != "." else ""
+    more = " If your project is in another folder, write its name in the box **folder** first." if asked else ""
+    return [markdown(f"""## {step}. See your page
+
+This cell starts your page and shows it here, with a link that opens it in a new tab. It does the work of `make app`: the address `http://localhost:8501` belongs to the machine in Colab, and your browser cannot open it.{more} When you change `app.py`, save it, and choose **Rerun** in the menu at the top right of the page."""),
+            code(f'#@title See your page\n{asked}{SHOW} 8501 --start "{STREAMLIT}"' + ("\n%cd -q -" if asked else ""), True)]
 
 
 def finish(cells, name):
@@ -137,8 +172,11 @@ def terminal_notebook(slug, course, number, label, title):
     """The labs of two courses work in the Terminal, on one folder that goes on from lab to lab."""
     mlops = slug == "mlops"
     before = number - 1
-    folders = TERMINAL[slug] + (f" week-{before:02d}" if mlops and before else "")
-    fresh = (f"""
+    folders = TERMINAL[slug] + (f" week-{before:02d}" if mlops and before else "") + (" week-15" if number == 15 and mlops else "")
+    fresh = ("""
+
+This lab starts from our copy of the project, as it stands at the end of Lab 14, because Labs 7 to 14 have their own workspace. When you come back to this lab, you go on where you stopped. If you want to begin again from our copy, tick **start_from_our_copy** first. Your earlier work stays in your Google Drive."""
+             if mlops and number == 15 else f"""
 
 If you have saved work, you continue your own project. If you want to start from our copy instead, the project as it stands at the end of Lab {before}, tick **start_from_our_copy** first. Your earlier work stays in your Google Drive."""
              if mlops and number > 1 else "")
@@ -168,19 +206,30 @@ Open the **Terminal** with the button at the bottom of the page. It starts in {w
 
 To edit a file, use `nano` as the lab sheet says. You can also open it from the **Files** panel at the left (the folder icon), and press **Ctrl+S** to save. If a window **Save in GitHub** or **Save a copy** opens, press **Cancel**. Then click inside the file, and press **Ctrl+S** again."""),
     ]
-    if mlops and number in PORTS:
-        port, what = PORTS[number]
-        cells += [
-            markdown(f"""## 3. Open a page in the browser
+    if mlops and number in PORTS or not mlops and number >= 9:
+        cells[-1]["source"] += f"""
 
-When the lab sheet tells you to open `http://127.0.0.1:{port}` for {what}, start the program in the Terminal, and then run this cell. It gives you a link that opens the page."""),
-            code(f"from google.colab import output\noutput.serve_kernel_port_as_window({port})"),
+**A second terminal:** press **Ctrl+B** and then **C** in the Terminal. The new one opens in the place of the first. **Ctrl+B** and then **N** goes from one to the other. Type `exit` to close one.""".splitlines(True)
+    if mlops and number in PORTS:
+        port, path, what = PORTS[number]
+        cells += [
+            markdown(f"""## 3. See the page of {what}
+
+The address `http://127.0.0.1:{port}` belongs to the machine in Colab, and your browser cannot open it. So, when the lab sheet tells you to open it, start the program in the Terminal, as the sheet says, and then run this cell. It shows the page here, with a link that opens it in a new tab.""" + ("" if what == "MLflow" else """ The box **path** is the part of the address after the port, for example `/health`.""")),
+            code("#@title See the page\n" + (f"{SHOW} {port}" if what == "MLflow" else f'path = "{path}" #@param {{type:"string"}}\n{SHOW} {port} {{path}}'), True),
+        ]
+    if not mlops and number in MADE:
+        cells += [
+            markdown("""## 3. See a PDF, a picture or a web page that you made
+
+Write the name of the file in the box, with its folder in your home folder, and run this cell. It takes the place of `xdg-open` and of the file manager in the lab sheet."""),
+            code(f'#@title See a file\nfile = "course/s{number:02d}/" #@param {{type:"string"}}\n{SHOW} "/home/student/{{file}}"', True),
         ]
     return finish(cells, f"{course}, {label}")
 
 
 def labs(portal):
-    titles = {}
+    titles, pages = {}, {}
     for path in sorted((TOP / ".devcontainer").glob("*/devcontainer.json")):
         m = re.fullmatch(r"(.+)-((lab|session)-(\d+))", path.parent.name)
         if not m:
@@ -189,6 +238,7 @@ def labs(portal):
         if slug not in titles:
             items = json.loads((portal / "content" / slug / "manifest.json").read_text())["items"]
             titles[slug] = {i["label"]: i["title"] for i in items if i["kind"] == "lab"}
+            pages[slug] = {i["label"]: portal / "content" / slug / "student" / f'{i["key"]}.html' for i in items if i["kind"] == "lab"}
         settings = json.loads(path.read_text())
         env = settings.get("containerEnv", {})
         label = f"{m[3].capitalize()} {int(m[4])}"
@@ -201,40 +251,87 @@ def labs(portal):
         lab = dict(slug=slug, file=m[2], label=label, course=settings["name"].split(":")[0], title=titles[slug][label],
                    path=env["LAB_DIR"].removeprefix("labs/"),
                    folders=env["LAB_FOLDERS"].split() + (["machine-learning_reference_release"] if slug == "data-wrangling" else []), apt=env.get("LAB_APT", ""),
-                   pip=env.get("LAB_PIP", ""), prepare=env.get("LAB_PREPARE", ""), postgres=bool(env.get("LAB_POSTGRES")))
+                   pip=env.get("LAB_PIP", ""), prepare=env.get("LAB_PREPARE", ""), postgres=bool(env.get("LAB_POSTGRES")),
+                   notes="notes.md" in pages[slug][label].read_text())
         yield slug, m[2], notebook(lab)
 
 
 START_FIRST = """
 
-Run the start cell first: press the round **Run** button at its left. Then run the programs in order. To keep your changes, choose **File**, then **Save a copy in Drive**.
+Run the start cell first: press the round **Run** button at its left. Then run the programs in order. Times, and the last digits of some results, can differ a little from the notes. That is normal. To keep your changes, choose **File**, then **Save a copy in Drive**.
 
 Free Colab may run only one notebook at a time. If a window **Too many sessions** opens, choose **Manage sessions** and press the bin beside the other notebook. Work that is saved in Google Drive stays there."""
 
 
-def program_cells(source, build):
-    """One program of the notes that is not Python: a cell that writes the file, and a cell that runs it."""
+def commands(portal, slug):
+    """What the notes type in the terminal after each program: {text of the program: [commands]}."""
+    found = {}
+    for page in sorted((portal / "content" / slug / "student").glob("*.html")):
+        program = ""
+        for block in re.findall(r"<pre[^>]*>(.*?)</pre>", page.read_text(), re.S):
+            block = html.unescape(re.sub(r"<[^>]+>", "", block))
+            typed = re.findall(r"(?m)^\$ ((?:.*\\\n)*.*)", block)
+            if not typed:
+                program = " ".join(block.split())
+                found.setdefault(program, [])
+            elif program:
+                found[program] += typed
+    return found
+
+
+def program_cells(source, build, typed=()):
+    """One program of the notes that is not Python: a cell that writes the file, and a cell that runs it.
+
+    A C program that the notes start in another way than ./program (typed) starts here in the same way."""
     text = source.read_text()
     file = source.name
     stem, kind = source.stem, source.suffix
     names = re.sub(r"^(lecture|tutorial)-\d+_", "", stem)
+    what = "The second cell runs it."
     if kind == ".c":
-        run = f"!make -s {stem} && ./{stem}" if build else f"!gcc -O2 -Wall -o {names} {file} -lm && ./{names}"
+        make = f"make -s {stem}" if build else f"gcc -O2 -Wall -o {names} {file} -lm"
+        run = f"!{make} && ./{names}"
+        if any(c != f"./{names}" for c in typed):
+            own = re.match(rf"gcc .*\b{re.escape(file)}", typed[0])      # the notes build the program themselves
+            run = "\n".join("!" + c for c in ([] if own else [make]) + list(typed))
+            what = "The second cell has the commands of the notes that build it and run it."
     elif kind == ".s":
         run = f"!java -jar /content/rars.jar nc {file}"
     elif kind == ".pl":
         run = f"!swipl {file}"
     else:
         run = f"!python3 ../../common/db.py psql -q -f {file}"
-    if stem in ENDLESS:
-        run = run.replace(" ./", " timeout 10 ./")
     more = " Type your queries in the box that appears, and `halt.` to end." if kind == ".pl" else ""
-    return [markdown(f"### `{file}`\n\nThe first cell writes the program into a file. The second cell runs it.{more} You can change the program: then run both cells again."),
+    return [markdown(f"### `{file}`\n\nThe first cell writes the program into a file. {what}{more} You can change the program: then run both cells again."),
             code(f"%%writefile {file}\n{text}"), code(run)]
 
 
+# Programs that need a step which the notes do in the terminal first: some words of the program, what to say, a file to write, and the command
+STEPS = {
+    ("software-engineering", "lecture-37"): ("wheel = next(", "First build the package, as the notes do in the terminal.", "",
+                                             "!SOURCE_DATE_EPOCH=1795132800 python3 -m pip wheel -q --no-deps --disable-pip-version-check -w c ."),
+    ("software-engineering", "lecture-43"): ('Path("coverage.json")', "First run the tests and measure their coverage, as the notes do in the terminal.", "",
+                                             "!python3 -m coverage run -m pytest -q | tail -1\n!python3 -m coverage json -q -o coverage.json"),
+    ("operating-systems", "lecture-35"): ("ctypes.CDLL", "First make the library `libprimes.so` from the C program `primes.c`, as the notes do in the terminal.", "primes.c",
+                                          "!gcc -O2 -Wall -shared -fPIC -o libprimes.so primes.c"),
+    ("database-systems", "lecture-29"): ("import sched11", "This program uses the file `sched11.py`, which you write in Lab 11. Before that lab it stops with "
+                                         "`NotImplementedError`: read its output in the notes. After the lab, copy the program into a new cell of the notebook of Lab 11 and run it there.", "", ""),
+}
+
+
+def with_steps(cells, step, folder):
+    """The cells of a lecture, with the step that one of its programs needs just before that program."""
+    words, text, file, command = step
+    at = next(i for i, c in enumerate(cells) if c["cell_type"] == "code" and words in "".join(c["source"]))
+    new = [markdown(text)]
+    if file:
+        new.append(code(f"%%writefile {file}\n{(folder / file).read_text()}"))
+    if command:
+        new.append(code(command))
+    return cells[:at] + new + cells[at:]
+
+
 KINDS = (".c", ".s", ".pl", ".sql")
-ENDLESS = {"hang", "chunks"}       # these programs never end by themselves
 
 
 def programs(folder):
@@ -266,16 +363,20 @@ def lectures(portal):
         top = folder / "lectures" if (folder / "lectures").is_dir() else folder
         others = programs(top)
         items = json.loads((portal / "content" / slug / "manifest.json").read_text())["items"]
+        typed = commands(portal, slug)
         titles = {re.sub(r"(\w+) (\d+)", lambda m: f"{m[1].lower()}-{int(m[2]):02d}", i["label"]): f'{i["label"]}: {i["title"]}' for i in items}
         order = json.loads((portal / "content" / slug / "programs.json").read_text())
         names = [p[0] for found in order.values() for p in found if p]
         sources = {p.stem: p for p in top.rglob("*.ipynb")}
         for stem in sorted({*sources, *others}):
-            found = sorted(others.get(stem, []), key=lambda p: names.index(p.name) if p.name in names else len(names))
+            step = STEPS.get((slug, stem))
+            found = sorted((p for p in others.get(stem, []) if not step or p.name != step[2]), key=lambda p: names.index(p.name) if p.name in names else len(names))
             source = sources.get(stem) or found[0]
             title, *cells = json.loads(source.read_text())["cells"] if stem in sources else [markdown(f"# {titles[stem]}")]
             for other in found:
-                cells += program_cells(other, (other.parent / "Makefile").exists())
+                cells += program_cells(other, (other.parent / "Makefile").exists(), typed.get(" ".join(other.read_text().split()), []))
+            if step:
+                cells = with_steps(cells, step, source.parent)
             newer = f" --newer {NEWER[slug, stem]}" if (slug, stem) in NEWER else ""
             start = f"""#@title Start
 %cd -q /content

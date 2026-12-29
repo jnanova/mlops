@@ -13,7 +13,7 @@ import torch.nn.functional as F  # noqa: E402
 from torch import nn  # noqa: E402
 
 import cv  # noqa: E402
-import pets602 as P  # noqa: E402
+import pets_given as P  # noqa: E402
 import selfsup as Ss  # noqa: E402
 
 torch.set_num_threads(min(4, torch.get_num_threads()))

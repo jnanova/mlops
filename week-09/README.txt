@@ -13,8 +13,8 @@ demonstrations/    The demonstration of T26. Run it in the Lab 3
 
 lab9_project/      The project as it should look at the end of Lab 9
                    (Parts A to J), without the exercises of Labs 3 to 9,
-                   apart from Lab 5, Exercise 4 (as in the Week 08
-                   lab8_project). It is the Week 08 lab8_project with:
+                   apart from Lab 5, Exercise 4 (as in the Week 8
+                   lab8_project). It is the Week 8 lab8_project with:
                    - data/README.md: the review of the inputs (Lab 9, A.3);
                    - src/app.py, whose answers of /health and log lines name
                      the Git commit of the code (Lab 9, G.2);

@@ -99,6 +99,8 @@ def make_run():
     check_socket_path()
     os.makedirs(RUN, mode=0o700, exist_ok=True)
     os.chmod(RUN, 0o700)
+    if os.geteuid() == 0:                 # in Google Colab you are the administrator, and the server runs as the user student
+        shutil.chown(RUN, getpass.getuser())
 
 
 def init():
@@ -211,6 +213,18 @@ def load_release(conn):
     conn.commit()
 
 
+def vacuum(schema):
+    """Bring the new tables to the state that the server gives them by itself a minute or two later: no empty pages at the end,
+    every row known to be visible, and fresh statistics. So the sizes and the plans are the same from the first moment."""
+    conn = connect(autocommit=True)
+    with conn.cursor() as cur:
+        cur.execute("SELECT quote_ident(schemaname) || '.' || quote_ident(tablename) FROM pg_tables WHERE schemaname = %s "
+                    "ORDER BY tablename", (schema,))
+        for (table,) in cur.fetchall():
+            cur.execute("VACUUM (ANALYZE) " + table)
+    conn.close()
+
+
 def counts(conn, schema):
     with conn.cursor() as cur:
         cur.execute("SELECT c.relname FROM pg_class c JOIN pg_namespace n ON n.oid = c.relnamespace "
@@ -238,6 +252,7 @@ def setup():
     c.close()
     conn = connect()
     load_release(conn)
+    vacuum("release")
     print("data: %d files of %s checked against SHA256SUMS" % (n, short(DATA)))
     print("database %s: schema release loaded" % DBNAME)
     for t, k in counts(conn, "release"):
@@ -276,6 +291,7 @@ def need_food(conn):
     r = quiet([prog("pg_restore"), "--no-owner", "-h", RUN, "-d", DBNAME, REFERENCE_DUMP])
     if r.returncode != 0:
         sys.exit("db.py: pg_restore of the course's schema food failed:\n" + r.stdout)
+    vacuum("food")
     print("db.py: schema food %s; the course's copy was restored%s" % (
         why, " (yours is kept as food_yours)" if fp is not None else ""))
 
@@ -286,6 +302,7 @@ def need(names):
         if "release" in names and not has_schema(cur, "release"):
             conn.commit()
             load_release(conn)
+            vacuum("release")
             print("db.py: schema release loaded")
     if "food" in names:
         need_food(conn)
@@ -296,6 +313,7 @@ def need(names):
             sys.path.insert(0, HERE)
             import make_sales
             make_sales.load(conn)
+            vacuum("shop")
     if "vector" in names:
         with conn.cursor() as cur:
             cur.execute("CREATE EXTENSION IF NOT EXISTS vector")

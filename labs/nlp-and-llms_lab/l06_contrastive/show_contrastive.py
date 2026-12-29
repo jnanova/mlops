@@ -13,7 +13,7 @@ import torch  # noqa: E402
 import contrastive as K  # noqa: E402
 import labplot  # noqa: E402
 import nlp  # noqa: E402
-import search601 as S  # noqa: E402
+import search_given as S  # noqa: E402
 import sheets  # noqa: E402
 
 labplot.setup()

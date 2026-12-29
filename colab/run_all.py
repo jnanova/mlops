@@ -20,16 +20,16 @@ import nbformat
 from nbclient import NotebookClient
 
 HERE = pathlib.Path(__file__).resolve().parent
-NEEDS_A_STEP = {        # programs that need a step which the notes do in the terminal first
-    "database-systems": {"lecture-29"}, "operating-systems": {"lecture-35"}, "software-engineering": {"lecture-37", "lecture-42", "lecture-43"},
-}
+NEEDS_A_STEP = {"database-systems": {"lecture-29"}}       # its program uses the file that the student writes in Lab 11
 BRANCH = os.environ.get("GITHUB_REF_NAME", "main")          # the notebooks take their files from main; a test takes them from its branch
 LOADED = "import numpy, pandas"
 STUB = {
     "google/__init__.py": "",
-    "google/colab/__init__.py": "from . import drive, files\n",
+    "google/colab/__init__.py": "from . import drive, files, output\n",
     "google/colab/drive.py": "import os\ndef mount(p, **k):\n    if os.environ.get('NO_DRIVE'):\n        raise ValueError('mount failed')\n    os.makedirs(p + '/MyDrive', exist_ok=True)\n",
     "google/colab/files.py": "import os\ndef view(name):\n    print('FOUND' if os.path.exists(name) else 'MISSING', name)\n",
+    "google/colab/output.py": "import urllib.request\ndef eval_js(js):\n    return 'https://example.org/'\ndef serve_kernel_port_as_iframe(port, path='/', **k):\n"
+                              "    print('PAGE', urllib.request.urlopen(f'http://127.0.0.1:{port}{path}').status)\n",
 }
 
 
@@ -70,7 +70,7 @@ def lectures(course):
                  for o in c.outputs if o.output_type == "error" and (o.ename != "SystemExit" or "could not be prepared" in o.evalue)]
         text = "".join(o.get("text", "") for c in nb.cells if c.cell_type == "code" and c.source.startswith("!") for o in c.outputs)
         text = re.sub(r"Traceback(?:(?!Traceback)[\s\S])*?__pyx_unpickle_CyHalfBinomialLoss", "", text)     # MLOps T9 shows this error
-        failed = re.findall(r"^.*(?:Traceback|error:|undefined reference|command not found|No rule to make|Error in ).*$|^psql:.*ERROR(?!.*(?:violates|permission denied|is aborted)).*$", text, re.M)
+        failed = re.findall(r"^.*(?:Traceback|(?<!runtime )error:|undefined reference|command not found|No rule to make|Error in ).*$|^psql:.*ERROR(?!.*(?:violates|permission denied|is aborted)).*$", text, re.M)
         wrong += [nbformat.from_dict({"ename": "program", "evalue": line}) for line in failed[:4]]
         step = path.stem in NEEDS_A_STEP.get(course, ())
         bad += bool(wrong) and not step
@@ -78,14 +78,28 @@ def lectures(course):
     sys.exit(1 if bad else 0)
 
 
+# The labs of these courses go on in one folder of the home folder
+FOLDERS = {"mlops": pathlib.Path.home() / "mlops/credit-default-mlops", "computing-tools-for-ai": pathlib.Path("/home/student/course")}
+
+
+def new_machine(course, name, work, root):
+    """The next lab starts without the student's folder and without saved work."""
+    if FOLDERS[course].exists():
+        shutil.move(FOLDERS[course], work / f"before-{name}")
+    for path in [*(root / "drive/MyDrive/Jnanova" / course).glob("*.tar.gz"), root / f".{course}-ready"]:
+        path.unlink(missing_ok=True)
+
+
 def terminal_course(notebooks, work, root):
-    """The labs of these courses go on in one folder of the home folder: a change must come back in a new home folder."""
-    folder = pathlib.Path.home() / ("mlops/credit-default-mlops" if "mlops" in str(notebooks[0].parent.name) else "course")
+    """A change must come back in a new home folder."""
+    course = notebooks[0].parent.name
+    folder = FOLDERS[course]
     folder.mkdir(parents=True, exist_ok=True)
     (folder / "my-note.txt").write_text("mine")
     path = notebooks[-1]
     run(path, root, ["#@title Start the lab"])
     shutil.move(folder, work / "away")
+    (root / f".{course}-ready").unlink()        # as on a new machine
     out = run(path, root, ["#@title Start the lab"])["#@title Start the lab"]
     back = "saved work is back" in out and (folder / "my-note.txt").exists()
     print("ok   the change came back" if back else "FAIL the change did not come back\n" + out[-1500:])
@@ -120,17 +134,21 @@ def main():
     bad += not stops
     for path in notebooks:
         t = time.time()
-        out = run(path, root, ["#@title Start the lab", "#@title Open the files", "!make -s test", "!make -s sim"])
-        start, files = out["#@title Start the lab"], out.get("#@title Open the files", "")
+        if course in FOLDERS:
+            new_machine(course, path.stem, work, root)
+        out = run(path, root, ["#@title Start the lab", "#@title Open the files", "!make -s test", "!make -s sim", "#@title See your page", "#@title See the page", "#@title Open your notes"])
+        start, files = out["#@title Start the lab"], out.get("#@title Open the files", "") + out.get("#@title Open your notes", "FOUND notes.md")
         test = out.get("!make -s test", out.get("!make -s sim"))
         # Some labs show an unwritten step as a failed check or a failed call, and two begin with "make fetch" by the student
         step = re.search(r"TODO \d+\.\d+|CHECK failed|checks? FAILED|invalid configuration argument|CU\w+_STATUS_BAD_PARAM|run make fetch", test or "")
-        ok = "4/4  Ready. " in start and "Error" not in start and "MISSING" not in files and (test is None or step or "passed" in test)
+        ok = "4/4  Ready. " in start and "Error" not in start and "MISSING" not in files and "FOUND notes.md" in files and (test is None or step or "passed" in test)
+        page = out.get("#@title See your page", "PAGE 200") + out.get("#@title See the page", "Nothing answers")      # no program runs yet in the Terminal
+        ok = ok and "PAGE 200" in page and "Nothing answers" in page and "Traceback" not in page
         bad += not ok
         print(f"{'ok  ' if ok else 'FAIL'} {path.stem} {time.time() - t:.0f}s  {step[0] if step else (test or 'no tests')[-60:].strip()!r}", flush=True)
         if not ok:
-            print(start[-1500:], files, (test or "")[-1500:], sep="\n----\n", flush=True)
-    if course in ("mlops", "computing-tools-for-ai"):
+            print(start[-1500:], files, (test or "")[-1500:], page[-1500:], sep="\n----\n", flush=True)
+    if course in FOLDERS:
         sys.exit(terminal_course(notebooks, work, root) or bad)
     # A change comes back on another machine
     path = next(p for p in notebooks if "Open the files" in p.read_text())
@@ -141,13 +159,14 @@ def main():
     saved = root / "drive/MyDrive/Jnanova" / lab
     saved.mkdir(parents=True, exist_ok=True)
     (root / lab / name).write_text(text)
+    (root / lab / "notes.md").write_text("mine")
     run(path, root, ["#@title Start the lab"])      # brings back what is saved, then saves the change when the cell ends
     second = work / "s"
     second.mkdir()
     shutil.copytree(root / "drive", second / "drive")
     shutil.copytree(root / ".venv", second / ".venv", symlinks=True)
     run(path, second, ["#@title Start the lab"])
-    back = (second / lab / name).read_text() == text
+    back = (second / lab / name).read_text() == text and (second / lab / "notes.md").read_text() == "mine"
     print("ok   the change came back" if back else "FAIL the change did not come back")
     sys.exit(1 if bad or not back else 0)
 

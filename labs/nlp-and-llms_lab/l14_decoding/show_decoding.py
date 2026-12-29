@@ -13,7 +13,7 @@ import torch  # noqa: E402
 import decoding as C  # noqa: E402
 import labplot  # noqa: E402
 import nlp  # noqa: E402
-import sft601  # noqa: E402
+import sft_given  # noqa: E402
 
 labplot.setup()
 dev = nlp.device()
@@ -70,7 +70,7 @@ for name, kw in settings.items():
 val = [e for e in nlp.course("sft_val.jsonl") if e["messages"][0]["content"].startswith("Which food group")][:150]
 conf, right, preds = [], [], []
 for e in val:
-    q = sft601.chatml(e["messages"][:1])
+    q = sft_given.chatml(e["messages"][:1])
     lp = C.label_logprobs(chat, tok, q, G, suffix="<|im_end|>")
     pr = torch.softmax(lp, 0)
     k = int(pr.argmax())
@@ -106,8 +106,8 @@ free_ok = cons_ok = free_valid = 0
 for e in val[:80]:
     u = e["messages"][0]["content"]
     gold = e["messages"][1]["content"]
-    f = sft601.generate(chat, tok, u, 12, dev)
-    c = tok.decode(C.constrained_greedy(chat, tok, sft601.chatml(e["messages"][:1]), trie, stop))
+    f = sft_given.generate(chat, tok, u, 12, dev)
+    c = tok.decode(C.constrained_greedy(chat, tok, sft_given.chatml(e["messages"][:1]), trie, stop))
     free_valid += f in G
     free_ok += f == gold
     cons_ok += c == gold

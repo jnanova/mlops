@@ -29,8 +29,8 @@ masks, and mosaics made from them for detection and instance segmentation.
 `common/` holds what the labs share. `cv.py` gives the data, the course networks, the device, seeds and timing;
 `labtest.py` and `labplot.py` are the small test library and the look of the charts; `lab.mk` holds the make rules
 of every folder. The rest is code that you write yourself in one lab and that later labs are given, so that a
-missing step in one lab does not stop another: `geometry602.py` and `mosaic602.py` (Lab 3), `pets602.py` (the
-data pipeline, Lab 4), `boxes602.py` (Lab 7), `centernet602.py` (the detector, Lab 8) and `seg602.py` (Labs 10
+missing step in one lab does not stop another: `geometry_given.py` and `mosaic_given.py` (Lab 3), `pets_given.py` (the
+data pipeline, Lab 4), `boxes_given.py` (Lab 7), `centernet_given.py` (the detector, Lab 8) and `seg_given.py` (Labs 10
 and 11).
 
 ## The data and the models

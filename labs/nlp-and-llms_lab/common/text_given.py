@@ -1,5 +1,5 @@
-"""text601.py: given. The solution of l01_text/text.py (Lab 1), for the sessions that come after it.
-Do not edit: tools/make_common.py writes this file from the lab's solution."""
+"""text_given.py: given. The solution of l01_text/text.py (Lab 1), for the sessions that come after it.
+Do not edit it: the later labs read it."""
 
 # text.py (Lab 1): text as the computer holds it, and the first counts of words.
 #

@@ -1,4 +1,4 @@
-# T8 demonstration: four explainability methods on our data (textbook, page 27).
+# T8 demonstration: four explainability methods on our data.
 import numpy as np
 import pandas as pd
 from sklearn.ensemble import HistGradientBoostingClassifier

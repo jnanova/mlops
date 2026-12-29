@@ -12,7 +12,7 @@ import numpy as np  # noqa: E402
 import labplot  # noqa: E402
 import nlp  # noqa: E402
 import rag as R  # noqa: E402
-import sft601  # noqa: E402
+import sft_given  # noqa: E402
 import sheets  # noqa: E402
 
 labplot.setup()
@@ -40,7 +40,7 @@ print("the test set is opened now, once: %d questions about %d products never us
 
 
 def ask(prompt):
-    return sft601.generate(chat, tok, prompt, 24, dev)
+    return sft_given.generate(chat, tok, prompt, 24, dev)
 
 
 def run(hits_of, label):

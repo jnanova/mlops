@@ -1,5 +1,5 @@
-"""centernet602.py: given. The solution of l08_centernet/centernet.py (Lab 8), for the sessions that come after it.
-Do not edit: tools/make_common.py writes this file from the lab's solution."""
+"""centernet_given.py: given. The solution of l08_centernet/centernet.py (Lab 8), for the sessions that come after it.
+Do not edit it: the later labs read it."""
 
 # centernet.py (Lab 8): a detector that finds each object as the peak of a heatmap at its centre, and reads its
 # width and height at that point (Zhou, Wang and Krahenbuhl, "Objects as Points", 2019).

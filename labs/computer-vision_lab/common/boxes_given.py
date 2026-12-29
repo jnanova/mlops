@@ -1,5 +1,5 @@
-"""boxes602.py: given. The solution of l07_boxes/boxes.py (Lab 7), for the sessions that come after it.
-Do not edit: tools/make_common.py writes this file from the lab's solution."""
+"""boxes_given.py: given. The solution of l07_boxes/boxes.py (Lab 7), for the sessions that come after it.
+Do not edit it: the later labs read it."""
 
 # boxes.py (Lab 7): the arithmetic of boxes on which every detector rests, and the measure of detectors.
 #

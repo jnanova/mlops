@@ -30,7 +30,7 @@ languages, treebanks of English, Hindi and Telugu, a named-entity corpus and a p
 `sheets.py` writes a product as a sheet, a description or a question; `labtest.py` and `labplot.py` are the small
 test library and the look of the charts; `lab.mk` holds the make rules of every folder. The rest is code that you
 write yourself in one lab and that later labs are given, so that a missing step in one lab does not stop another:
-`text601.py` (Lab 1), `search601.py` (BM25, dense search and the measures, Lab 5) and `sft601.py` (LoRA, the chat
+`text_given.py` (Lab 1), `search_given.py` (BM25, dense search and the measures, Lab 5) and `sft_given.py` (LoRA, the chat
 format and generation, Lab 12).
 
 ## The data and the models

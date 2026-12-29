@@ -11,9 +11,10 @@ The data and the one small module that the programs of the notes use.
   requirements.txt  the Python packages the programs need (python3 -m pip install -r requirements.txt)
 
 HOW TO USE IT
-1. Open the course workspace. It opens in this folder.
-2. Check the data:   sha256sum -c SHA256SUMS        (every line must end with "OK")
-3. Start Python in this folder (or set PYTHONPATH to it), so that "import rai" finds rai.py:
+1. Open the programs of a lecture in Google Colab, from the page of the lecture, and run the first cell. It copies this
+   folder to /content/responsible-ai_course_pack, and "import rai" works in every cell after it.
+2. Check the data, in this folder:   sha256sum -c SHA256SUMS        (every line must end with "OK")
+3. On a computer of your own, start Python in this folder (or set PYTHONPATH to it), so that "import rai" finds rai.py:
        cd responsible-ai_course_pack
        python3
        >>> import rai

@@ -9,7 +9,7 @@ it into a contextual bandit: the context is a product's nutrients, the five arms
 1 when the arm chosen is the product's grade.
 
 Licence: Open Database License 1.0 for the database, Database Contents License 1.0 for its contents (see
-`LICENSE.txt`). Made by `tools/make_data.py` of the course sources. Every other environment of the lab is generated
+`LICENSE.txt`). Every other environment of the lab is generated
 by Gymnasium or by `common/envs.py`, and needs no file.
 
 `SHA256SUMS` lists the checksum of every file; `make data` in `l01_bandits` checks them.

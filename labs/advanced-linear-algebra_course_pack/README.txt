@@ -5,7 +5,8 @@ This library holds the Python programs that the notes run: a short, readable ver
 (floating-point experiments, LU, Cholesky, banded and sparse solvers, QR, least squares, eigenvalues, the SVD and
 iterative methods), the data of the examples, and tests.
 
-The course workspace in GitHub Codespaces has everything that you need: Python and the libraries of the programs. There is nothing to install.
+The programs of a lecture open in Google Colab, from the page of the lecture. The first cell copies this library to
+/content/advanced-linear-algebra_course_pack. There is nothing to install on your own computer.
 
 Run the tests in this folder:
 

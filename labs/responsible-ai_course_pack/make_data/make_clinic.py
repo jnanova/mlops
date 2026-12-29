@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Make the made-up clinic data of Responsible and Human-centred AI (pack/data/register.csv and pack/data/clinic.csv).
+"""Make the made-up clinic data of Responsible and Human-centred AI (data/register.csv and data/clinic.csv).
 
     python3 make_clinic.py OUTDIR
 

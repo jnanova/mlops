@@ -70,4 +70,5 @@ runs.
 
 ## Setting up
 
-The course workspace in GitHub Codespaces has everything that you need: PostgreSQL 18 with pgvector, and Python with the libraries of `requirements.txt`. There is nothing to install.
+Each lab opens in Google Colab from its page. The first cell of the notebook copies the lab files and installs
+PostgreSQL 18 with pgvector and the Python libraries of `requirements.txt`. There is nothing to install on your own computer.

@@ -1,5 +1,5 @@
 """gen.py: what every lab folder of the generative units shares: seeds, threads, timing, the data and models of the
-pack, the Fashion-MNIST images, the course's networks, toy distributions in two dimensions, image grids, and the
+course, the Fashion-MNIST images, the course's networks, toy distributions in two dimensions, image grids, and the
 Frechet distance.
 
 Seeds and the computer:

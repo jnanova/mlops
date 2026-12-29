@@ -7,7 +7,8 @@ later labs map into memory, search with threads and pass between processes.
 
 ## What you need
 
-The course workspace in GitHub Codespaces has everything that you need: the compiler, the debugging tools, Python with matplotlib and the tools that the labs use. There is nothing to install.
+Each lab opens in Google Colab from its page. The first cell of the notebook copies the lab files and installs the
+compiler, the debugging tools and the other tools that the labs use. There is nothing to install on your own computer.
 
 Check the table first:
 

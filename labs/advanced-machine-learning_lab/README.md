@@ -36,14 +36,13 @@ long tables. It is *clean but not preprocessed*: no gap is filled, nothing is sc
 test set is the same as in Machine Learning (about one product in five, chosen by the barcode); no lab looks at
 it except the last step of Lab 12.
 
-At the start of Lab 1, bring the release across from your lab folder of Machine Learning:
+A finished copy of both releases, the reference copy, comes with the lab files. At the start of Lab 1, bring it into the
+folder `release/`:
 
     cd l01_naive_bayes
-    make fetch FROM=../../machine-learning_lab
+    make fetch FROM=../../advanced-machine-learning_reference_release
 
-This copies the tables into `release/` and checks them against the reference copy; the check ends with
-`RELEASE 1 OK` and `RELEASE 2 OK`. If you do not have them, or they are not right, use the reference copy:
-it is already in your workspace. Run `make fetch FROM=../../advanced-machine-learning_reference_release`.
+The command copies the tables and checks them; the check ends with `RELEASE 1 OK` and `RELEASE 2 OK`.
 
 ## Every lab folder
 
@@ -57,4 +56,5 @@ until its checks pass. Tests stop at the first step that is not written yet and 
 
 ## Setting up
 
-The course workspace in GitHub Codespaces has everything that you need: Python with the libraries of `requirements.txt`. There is nothing to install.
+Each lab opens in Google Colab from its page. The first cell of the notebook copies the lab files and prepares Python with
+the libraries of `requirements.txt`. There is nothing to install on your own computer.

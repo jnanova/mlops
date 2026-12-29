@@ -35,15 +35,15 @@ ingredients, additives and labels as long tables. The release is *clean but not 
 nothing is scaled, encoded or split. Filling, scaling, encoding and splitting are modelling decisions, made here
 inside scikit-learn pipelines, so that they are learnt from training data only.
 
-At the start of Lab 3 (Week 3), bring your release across:
+A finished copy of both releases, the reference copy, comes with the lab files, so that everyone starts from the same
+data. At the start of Lab 3 (Week 3), bring it into the folder `release/`:
 
     cd l03_handoff
-    make fetch FROM=../../data-wrangling_lab
+    make fetch FROM=../../machine-learning_reference_release
 
-This copies the tables into `release/` and checks them against the reference copy; the check ends with
-`RELEASE 1 OK` (and `RELEASE 2 OK` from Week 4 on). If you have not made the release, or yours is not ready or not
-right, use the reference copy: it is already in your workspace. Run `make fetch FROM=../../machine-learning_reference_release`.
-Release 2 is needed from Lab 12.
+The command copies the tables and checks them; the check ends with `RELEASE 1 OK` and `RELEASE 2 OK`. Release 2 is
+needed from Lab 12. On a computer that also holds your lab folder of Data Wrangling and Visualisation,
+`make fetch FROM=../../data-wrangling_lab` brings your own release in its place.
 
 ## Every lab folder
 
@@ -57,4 +57,5 @@ until its checks pass. Tests stop at the first step that is not written yet and 
 
 ## Setting up
 
-The course workspace in GitHub Codespaces has everything that you need: Python with the libraries of `requirements.txt`. There is nothing to install.
+Each lab opens in Google Colab from its page. The first cell of the notebook copies the lab files and prepares Python with
+the libraries of `requirements.txt`. There is nothing to install on your own computer.

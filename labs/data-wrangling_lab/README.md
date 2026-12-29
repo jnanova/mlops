@@ -30,9 +30,11 @@ set for its whole lab, from its third lab session on, and does that modelling wo
     python3 common/check_release.py
 
 checks your release against its contract and against the reference copy, and ends with `RELEASE 1 OK` (and
-`RELEASE 2 OK`). If your release is not ready in time, ask your teacher for the reference copy and put it in
-`release/`: the later sessions, and Machine Learning, need it.
+`RELEASE 2 OK`). The later sessions need the release. If yours is not ready in time, use the
+reference copy, which comes with the lab files: `cp ../machine-learning_reference_release/release/*_r1* release/`. In
+Google Colab the start cell of every session from Session 5 on puts the reference copy into `release/`.
 
 ## Setting up
 
-The course workspace in GitHub Codespaces has everything that you need: Python with the libraries of `requirements.txt`. There is nothing to install.
+Each session opens in Google Colab from its page. The first cell of the notebook copies the lab files and prepares Python with
+the libraries of `requirements.txt`. There is nothing to install on your own computer.

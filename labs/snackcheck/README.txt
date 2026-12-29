@@ -32,7 +32,8 @@ on it. It is small on purpose: about 700 lines of code, 80 tests and a few tools
   SHA256SUMS        checksums of the data (sha256sum -c SHA256SUMS)
 
 HOW TO USE IT
-1. Open the course workspace. It opens in this folder, with everything installed.
+1. Open the programs of a lecture in Google Colab, from the page of the lecture, and run the first cell. It copies this
+   folder to /content/snackcheck and installs the package with its tools.
 2. On a computer of your own, make a virtual environment first and install the package with its tools (Lecture 37 explains).
 3. Check the data and run the tests:
        sha256sum -c SHA256SUMS

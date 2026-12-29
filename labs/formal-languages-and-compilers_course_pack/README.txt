@@ -6,7 +6,8 @@ regular expressions, a lexer generator, grammars and parsers, pushdown automata,
 and the reductions between NP-complete problems) and Mini, a small compiler from a teaching language to RISC-V
 with a simulator to run the result.
 
-The course workspace in GitHub Codespaces has everything that you need: Python and the libraries of the programs. There is nothing to install.
+The programs of a lecture open in Google Colab, from the page of the lecture. The first cell copies this library to
+/content/formal-languages-and-compilers_course_pack. There is nothing to install on your own computer.
 
 Run the tests in this folder:
 

@@ -373,6 +373,14 @@ def lectures(portal):
         order = json.loads((portal / "content" / slug / "programs.json").read_text())
         names = [p[0] for found in order.values() for p in found if p]
         sources = {p.stem: p for p in top.rglob("*.ipynb")}
+
+        def first_cell(place, newer=""):
+            return f"""#@title Start
+%cd -q /content
+![ -d .jnanova ] || git clone -q --depth 1 --filter=blob:none --sparse -b {BRANCH} {REPO} .jnanova
+!git -C .jnanova sparse-checkout add colab {" ".join("labs/" + f for f in [course, *extra])}
+%run .jnanova/colab/lecture.py {course} {place}{words}{newer}"""
+        place = "."      # where the practice notebook works: the folder of the labs, or that of the last lecture
         for stem in sorted({*sources, *others}):
             step = STEPS.get((slug, stem))
             found = sorted((p for p in others.get(stem, []) if not step or p.name != step[2]), key=lambda p: names.index(p.name) if p.name in names else len(names))
@@ -383,17 +391,13 @@ def lectures(portal):
             if step:
                 cells = with_steps(cells, step, source.parent)
             newer = f" --newer {NEWER[slug, stem]}" if (slug, stem) in NEWER else ""
-            start = f"""#@title Start
-%cd -q /content
-![ -d .jnanova ] || git clone -q --depth 1 --filter=blob:none --sparse -b {BRANCH} {REPO} .jnanova
-!git -C .jnanova sparse-checkout add colab {" ".join("labs/" + f for f in [course, *extra])}
-%run .jnanova/colab/lecture.py {course} {"." if root else source.parent.relative_to(TOP / "labs" / course)}{words}{newer}"""
+            place = "." if root else source.parent.relative_to(TOP / "labs" / course)
             for cell in cells:
                 cell["source"] = "".join(cell["source"]).replace("/home/vscode/", "/content/").splitlines(True)
-            intro = [markdown("".join(title["source"]) + START_FIRST), code(start, True)]
+            intro = [markdown("".join(title["source"]) + START_FIRST), code(first_cell(place, newer), True)]
             name = "".join(title["source"]).lstrip("# ").split(":")[0]
             yield slug, stem, finish(intro + cells, f'{settings["name"]}, {name}')
-        yield slug, "practice", practice(settings["name"], start)
+        yield slug, "practice", practice(settings["name"], first_cell(place))
 
 
 FIRST = {"t9_save_models": 0, "t9_load_models": 1, "t35_make_data": 0}      # the others follow in the order of their names

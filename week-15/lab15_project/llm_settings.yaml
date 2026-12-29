@@ -18,5 +18,5 @@ monthly_budget_usd: 20.00
 
 call_log: logs/llm_calls.jsonl          # one line for each call of the model
 
-# Only for a real model behind an HTTP API (Exercise 15.4): the address of its chat completions API.
+# Only for a real model behind an HTTP API (Lab 15, Exercise 4): the address of its chat completions API.
 api_url: http://127.0.0.1:11434/v1/chat/completions

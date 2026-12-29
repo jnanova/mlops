@@ -84,7 +84,7 @@ def fallback_note(case):
 
 
 def call_model(system, user, settings):
-    """Ask the model for a note: the stand-in of this lab, or a real model behind an HTTP API (Exercise 15.4)."""
+    """Ask the model for a note: the stand-in of this lab, or a real model behind an HTTP API (Lab 15, Exercise 4)."""
     if settings["model"].startswith("standin"):
         return standin_llm.generate(system, user, settings["model"], settings["temperature"],
                                     settings["max_output_tokens"])

@@ -129,7 +129,7 @@ def main():
     os.environ["NO_DRIVE"] = "1"
     out = run(notebooks[0], root, ["#@title Start the lab", "#@title Open the files"])
     del os.environ["NO_DRIVE"]
-    stops = "STOPPED" in out["#@title Start the lab"] and "4/4" not in out["#@title Start the lab"] and "FOUND" not in out.get("#@title Open the files", "")
+    stops = "STOPPED" in out["#@title Start the lab"] and "4/4  Ready" not in out["#@title Start the lab"] and "FOUND" not in out.get("#@title Open the files", "")
     print("ok   stops without Google Drive" if stops else f"FAIL goes on without Google Drive {out}", flush=True)
     bad += not stops
     for path in notebooks:

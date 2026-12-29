@@ -3,11 +3,12 @@
 Fifteen labs in C (C11 with POSIX) on Linux, with the socket interface. Each lab is a folder with the programs to
 complete, their tests and a Makefile. The servers of the labs serve one real table, the **products table**: 10,600
 packaged foods sold in India, from Open Food Facts, with their nutrients and their Nutri-Score grade, as the 64-byte
-binary records of the systems-programming course.
+binary records of the course Operating Systems.
 
 ## What you need
 
-The course workspace in GitHub Codespaces has everything that you need: the compiler, the debugging tools, Python with matplotlib and the tools that the labs use. There is nothing to install.
+Each lab opens in Google Colab from its page. The first cell of the notebook copies the lab files and installs the
+compiler, the debugging tools and the other tools that the labs use. There is nothing to install on your own computer.
 
 Check the table first:
 
@@ -46,9 +47,12 @@ after each step.
 
 **The experiments and `sudo`.** The tests never need `sudo`. Most experiments do: they build hosts on your
 computer as Linux *network namespaces* (`h1`, `h2`, a router `r1`, a switch), joined by virtual Ethernet links,
-and `common/linkem` gives a link the rate, delay, queue and loss of a real one. `make run` asks for your password
-when it needs it, and removes the namespaces at the end; `sudo ../common/net2.sh down` removes those of an
-experiment that was stopped half-way.
+and `common/linkem` gives a link the rate, delay, queue and loss of a real one. `make run` removes the namespaces at
+the end; `sudo ../common/net2.sh down` removes those of an experiment that was stopped half-way.
+
+Google Colab does not allow namespaces directly. There, write `network` before the command: `network make run` runs the
+experiment in a small Linux machine, and `network` also stands in the place of `sudo`. On a computer of your own,
+`make run` asks for your password when it needs it.
 
 ## The labs
 

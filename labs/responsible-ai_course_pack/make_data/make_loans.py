@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Make the made-up loan data of Responsible and Human-centred AI (pack/data/loans.csv).
+"""Make the made-up loan data of Responsible and Human-centred AI (data/loans.csv).
 
     python3 make_loans.py OUT.csv
 

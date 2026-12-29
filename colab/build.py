@@ -19,6 +19,10 @@ PORTS = {3: (5000, "/", "MLflow"), 4: (8000, "/", "the web service"), 5: (8000, 
 SHOW = "%run /content/.jnanova/colab/page.py"
 STREAMLIT = "streamlit run app.py --server.headless true --browser.gatherUsageStats false"
 APPS = {25: ".", 26: ".", 27: ".", 28: "project_template"}      # sessions of Data Wrangling that make a page, and the folder of app.py
+LONG_RUNS = {           # labs whose "make run" takes about two minutes or more; the lab sheet says how many
+    "ai-security-and-privacy": {3, 4, 5, 7, 10, 11, 12, 13, 14, 15}, "computer-networks": {8, 9}, "computer-vision": {4, 5, 6, 8, 10, 11, 12, 13, 14, 15},
+    "database-systems": {8}, "deep-learning": {5, 8, 9, 11, 12, 13, 14, 15}, "generative-and-agentic-ai": set(range(1, 16)),
+    "nlp-and-llms": {6, 9, 10, 11, 12, 13, 14, 15}, "reinforcement-learning": {5, 8, 10, 11, 12, 13, 14, 15}}
 MADE = (12, 13, 20, 21, 22, 23, 25, 26, 27, 28, 29, 30)         # sessions of Computing Tools for AI that make a PDF or a web page
 FIGURES = '''from pathlib import Path
 from IPython.display import Image, display
@@ -106,15 +110,16 @@ Choose **Runtime**, then **Change runtime type**, then a **GPU**, and run the st
             code("!make -s run"),
         ]
     else:
+        number = int(lab["file"].rpartition("-")[2])
+        wait = " The run takes some minutes, as the lab sheet says. Keep this page open until it ends." if number in LONG_RUNS.get(lab["slug"], ()) else ""
         cells += [
             markdown("""## 3. Test your code
 
 Run this cell after each step. It stops at the first step that is not written yet."""),
             code("!make -s test"),
-            markdown("## 4. See the results\n\nRun this cell when all the tests pass."),
+            markdown("## 4. See the results\n\nRun this cell when all the tests pass." + wait),
             code("!make -s run\n\n" + FIGURES),
         ]
-        number = int(lab["file"].rpartition("-")[2])
         if lab["slug"] == "data-wrangling" and number in APPS:
             if number != 27:
                 del cells[-2:]          # here make run only starts the page, or does nothing
@@ -122,9 +127,9 @@ Run this cell after each step. It stops at the first step that is not written ye
         if lab["slug"] == "computer-networks" and "ip netns" in (folder / "Makefile").read_text() + "".join(
                 p.read_text() for p in folder.glob("*.sh")):
             cells[-2:] = [
-                markdown("""## 4. Run the experiment
+                markdown(f"""## 4. Run the experiment
 
-Run this cell when all the tests pass. The experiment builds small computers that are joined by a virtual network. Colab does not allow this directly, so `network` starts a small Linux machine for it. To run another command there, write `network` before it instead of `sudo`, for example `!network ip addr`."""),
+Run this cell when all the tests pass.{wait} The experiment builds small computers that are joined by a virtual network. Colab does not allow this directly, so `network` starts a small Linux machine for it. To run another command there, write `network` before it instead of `sudo`, for example `!network ip addr`."""),
                 code("!network make -s run\n\n" + FIGURES),
             ]
     for title, command in MORE.get(lab["slug"], []):

@@ -45,5 +45,5 @@ lab12_project/     The project as it should look at the end of Lab 12,
 
 The Lab 12 steps were run on fresh Ubuntu 24.04 and Ubuntu 22.04 systems
 (GitHub's machines) with Docker 29.9.3, kubectl and minikube installed as in
-Setup Guide Part 3, and the git steps on an Ubuntu virtual machine; they
+the Set-Up Guide, Part 3, and the git steps on an Ubuntu virtual machine; they
 gave the outputs printed in the lab sheet.

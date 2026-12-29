@@ -2,10 +2,7 @@ The data set of this lab goes here: Releases 1 and 2 of the data set made in the
 Data Wrangling and Visualisation, Sessions 4 and 8.
 
     cd l03_handoff
-    make fetch FROM=<your data-wrangling_lab folder>
-
-copies products_r1.parquet (and the three tables of Release 2, when you have made them) from your lab folder of
-that course into this folder and checks them against the reference copy: the check ends with "RELEASE 1 OK".
-If you have not made the release, or the check finds problems, use the reference copy: it is already in your workspace. Run, in l03_handoff:
-
     make fetch FROM=../../machine-learning_reference_release
+
+copies products_r1.parquet and the three tables of Release 2 from the reference copy, which comes with the lab files,
+into this folder and checks them: the check ends with "RELEASE 1 OK" and "RELEASE 2 OK".

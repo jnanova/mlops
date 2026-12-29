@@ -43,8 +43,8 @@ Everything is in `data/` and `models/`, each with a README that gives the source
 file; no lab downloads anything, and no lab needs an account, a key or a network. Run `make data` in `l01_target` at
 the start of Lab 1: it checks every file and prints the versions of PyTorch and NumPy. `data/` holds Fashion-MNIST
 and the food data; `models/` holds the course's networks: the target classifier and an attacker's surrogate, a
-classifier trained adversarially, two trained with noise, the two small language models of the course on language
-models (`foodgpt-base` and `foodgpt-chat`) and the shop assistant (`shopbot`).
+classifier trained adversarially, two trained with noise, the two small language models of the course
+Natural Language Processing and Large Language Models (`foodgpt-base` and `foodgpt-chat`) and the shop assistant (`shopbot`).
 
 ## Time and repeatability
 
@@ -69,4 +69,5 @@ until its checks pass. The tests of a step that is not written yet report it by 
 
 ## Setting up
 
-The course workspace in GitHub Codespaces has everything that you need: Python with the libraries of `requirements.txt`. There is nothing to install.
+Each lab opens in Google Colab from its page. The first cell of the notebook copies the lab files and prepares Python with
+the libraries of `requirements.txt`. There is nothing to install on your own computer.

@@ -64,4 +64,5 @@ until its checks pass. The tests of a step that is not written yet report it by 
 
 ## Setting up
 
-The course workspace in GitHub Codespaces has everything that you need: Python with the libraries of `requirements.txt`. There is nothing to install.
+Each lab opens in Google Colab from its page. The first cell of the notebook copies the lab files and prepares Python with
+the libraries of `requirements.txt`. There is nothing to install on your own computer.

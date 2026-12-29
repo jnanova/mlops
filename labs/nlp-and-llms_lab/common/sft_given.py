@@ -1,5 +1,5 @@
 """sft_given.py: given. The solution of l12_sft_lora/sft.py (Lab 12), for the sessions that come after it.
-Do not edit: tools/make_common.py writes this file from the lab's solution."""
+Do not edit it: the later labs read it."""
 
 # sft.py (Lab 12): teaching a pretrained model to answer: low-rank adapters (LoRA) written out, the chat format, loss
 # masking, a short supervised fine-tuning run, and greedy generation with a key-value cache.

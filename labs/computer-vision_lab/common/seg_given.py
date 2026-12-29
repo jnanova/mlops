@@ -1,5 +1,5 @@
 """seg_given.py: given. The solution of l10_dense/dense.py (Lab 10), for the sessions that come after it.
-Do not edit: tools/make_common.py writes this file from the lab's solution."""
+Do not edit it: the later labs read it."""
 
 # dense.py (Lab 10): measures and layers for predicting a class at every pixel.
 #

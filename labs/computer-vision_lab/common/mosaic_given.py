@@ -1,5 +1,5 @@
 """mosaic_given.py: given. The solution of l03_geometry/mosaic.py (Lab 3), for the sessions that come after it.
-Do not edit: tools/make_common.py writes this file from the lab's solution."""
+Do not edit it: the later labs read it."""
 
 # mosaic.py (Lab 3): pet mosaics, the data of the detection and instance-segmentation labs.
 #

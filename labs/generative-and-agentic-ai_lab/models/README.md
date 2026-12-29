@@ -1,7 +1,6 @@
 # The networks of the Generative and Agentic AI lab
 
-Every network here was trained for the course, on a CPU, with every random number seeded, by the programs of the
-course sources (`tools/make_models.py` and `tools/make_agent.py`). `make data` in `l01_vae` checks every file
+Every network here was trained for the course, on a CPU, with every random number seeded. `make data` in `l01_vae` checks every file
 against `SHA256SUMS`. The recipe of each image network, with its training log, is in `recipes/`; each language
 model's folder has its own `RECIPE.json` and `train_log.jsonl`. Load them with the functions of `common/gen.py`
 and `common/agent.py`, never by hand.

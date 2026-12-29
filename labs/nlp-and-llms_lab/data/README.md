@@ -22,8 +22,8 @@ ingredient list and the list as printed, and `split`.
   1.0). Attribution: © Open Food Facts contributors, https://world.openfoodfacts.org. A database derived from it
   must be shared under the ODbL.
 
-`course/` holds what `tools/make_corpus.py` (seed 601) made from the products and the books, for the labs and the
-course models:
+`course/` holds what the course made (seed 601) from the products and the books, for the labs and the course
+models:
 
 | File | Records | What |
 |:--|--:|:--|

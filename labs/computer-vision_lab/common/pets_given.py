@@ -1,5 +1,5 @@
 """pets_given.py: given. The solution of l04_features/petsdata.py (Lab 4), for the sessions that come after it.
-Do not edit: tools/make_common.py writes this file from the lab's solution."""
+Do not edit it: the later labs read it."""
 
 # petsdata.py (Lab 4): the image pipeline of the course: how an image becomes a tensor that a network can take, in
 # batches, fast enough to keep the network busy; and the training loop used by the later labs.

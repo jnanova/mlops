@@ -12,7 +12,7 @@ for the course; they are shared under the same licence.
 7,349 photographs of 37 breeds (12 of cats, 25 of dogs), each with its breed and a trimap (pet, background, and a
 border that is not classified); the published trainval images also have a box round the head.
 
-What the course changed (tools/make_data.py):
+What the course changed:
 
 - every image resized so that its shorter side is 144 pixels (JPEG quality 90); the four files of the original
   that are PNG images under a .jpg name were converted to JPEG;

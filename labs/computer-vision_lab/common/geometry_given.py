@@ -1,5 +1,5 @@
 """geometry_given.py: given. The solution of l03_geometry/geometry.py (Lab 3), for the sessions that come after it.
-Do not edit: tools/make_common.py writes this file from the lab's solution."""
+Do not edit it: the later labs read it."""
 
 # geometry.py (Lab 3): geometric transformations of an image together with its labels (boxes and masks), the heart
 # of data augmentation for detection and segmentation.

@@ -2,7 +2,7 @@
 
 Four small language models made for this course, with their two tokenisers. They are small on purpose: every lab
 runs on a laptop's CPU in minutes. They are built with the same recipes as the large models of the lectures, at a
-size that fits one. All were made on 7 December 2026 by `tools/make_models.py` (in the instructor's sources), on 4
+size that fits one. All were made on 7 December 2026, on 4
 CPU threads, with PyTorch 2.15.0 and transformers 5.27.0, from the files in `../data/course/`. The seeds are fixed.
 
 Each model folder holds the Hugging Face format (`config.json`, `model.safetensors` in bfloat16, the tokeniser

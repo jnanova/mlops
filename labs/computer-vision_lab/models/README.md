@@ -2,8 +2,7 @@
 
 The course trains its own networks, so that every lab runs on a CPU and downloads nothing. Each .pt file holds
 the weights (a PyTorch state_dict); the .json file beside it holds its classes and its training log.
-`cv.load_model(name)` (common/cv.py) builds the network and loads the weights. tools/make_models.py of the course
-sources made them.
+`cv.load_model(name)` (common/cv.py) builds the network and loads the weights.
 
 resnet_s_nette20    The course backbone: ResNetS (ResNet-18's design at half its widths, 2.8 million numbers),
                     trained from random weights on "Nette-20", the twenty classes of Imagenette and Imagewoof

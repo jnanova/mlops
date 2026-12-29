@@ -1,5 +1,5 @@
 """search_given.py: given. The solution of l05_search/search.py (Lab 5), for the sessions that come after it.
-Do not edit: tools/make_common.py writes this file from the lab's solution."""
+Do not edit it: the later labs read it."""
 
 # search.py (Lab 5): finding products: an inverted index ranked by BM25, dense vectors from a sentence encoder,
 # the measures of a ranked list, and reciprocal rank fusion of two rankings.

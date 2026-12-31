@@ -1,0 +1,40 @@
+{
+  "name": "Programming in Python: Session 16",
+  "image": "mcr.microsoft.com/devcontainers/base:ubuntu-24.04",
+  "hostRequirements": {
+    "cpus": 2,
+    "memory": "8gb",
+    "storage": "32gb"
+  },
+  "workspaceFolder": "/workspaces/mlops/labs/programming-in-python_lab/s16_dicts",
+  "containerEnv": {
+    "LAB_APT": "",
+    "LAB_PIP": "",
+    "LAB_FOLDERS": "programming-in-python_lab",
+    "LAB_DIR": "labs/programming-in-python_lab/s16_dicts"
+  },
+  "remoteEnv": {
+    "PATH": "/home/vscode/.venv/bin:${containerEnv:PATH}",
+    "VIRTUAL_ENV": "/home/vscode/.venv",
+    "PYTHONPATH": "/workspaces/mlops/labs/programming-in-python_lab/common"
+  },
+  "postCreateCommand": "bash /workspaces/mlops/.devcontainer/lab-setup.sh",
+  "customizations": {
+    "vscode": {
+      "settings": {
+        "python.defaultInterpreterPath": "/home/vscode/.venv/bin/python",
+        "terminal.integrated.cwd": "/workspaces/mlops/labs/programming-in-python_lab/s16_dicts",
+        "git.openRepositoryInParentFolders": "always"
+      },
+      "extensions": [
+        "ms-python.python",
+        "ms-toolsai.jupyter"
+      ]
+    },
+    "codespaces": {
+      "openFiles": [
+        "labs/programming-in-python_lab/s16_dicts/dicts.py"
+      ]
+    }
+  }
+}

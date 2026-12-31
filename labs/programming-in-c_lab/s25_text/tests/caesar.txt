@@ -1,0 +1,19 @@
+case: a shift by 3
+args: 3
+in:
+  Meet me at the green tree.
+out:
+  Phhw ph dw wkh juhhq wuhh.
+case: broken again
+args: break
+in:
+  Phhw ph dw wkh juhhq wuhh.
+out:
+  Meet me at the green tree.
+case: no argument
+in:
+  x
+out:
+err:
+  usage: caesar SHIFT   or   caesar break
+status: 1

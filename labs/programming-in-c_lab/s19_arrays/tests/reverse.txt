@@ -1,0 +1,18 @@
+case: an odd number of values
+in:
+  1 2 3 4 5
+out:
+  Whole numbers, and Ctrl+D at the end:
+  5 4 3 2 1
+case: an even number of values
+in:
+  10 20 30 40
+out:
+  Whole numbers, and Ctrl+D at the end:
+  40 30 20 10
+case: one value
+in:
+  7
+out:
+  Whole numbers, and Ctrl+D at the end:
+  7

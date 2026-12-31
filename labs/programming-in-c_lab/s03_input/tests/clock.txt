@@ -1,0 +1,20 @@
+case: an hour, a minute and a second
+in:
+  3661
+out:
+  Seconds: 3661 s = 1:01:01
+case: less than a minute
+in:
+  59
+out:
+  Seconds: 59 s = 0:00:59
+case: a whole day
+in:
+  86400
+out:
+  Seconds: 86400 s = 24:00:00
+case: one second before midnight
+in:
+  86399
+out:
+  Seconds: 86399 s = 23:59:59

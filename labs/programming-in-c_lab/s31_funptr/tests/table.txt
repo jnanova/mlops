@@ -1,0 +1,18 @@
+case: the two tables and two areas
+out:
+  the bell curve
+    0.00     0.3989
+    0.50     0.3521
+    1.00     0.2420
+    1.50     0.1295
+    2.00     0.0540
+    2.50     0.0175
+    3.00     0.0044
+  the square root
+    0.00     0.0000
+    0.50     0.7071
+    1.00     1.0000
+    1.50     1.2247
+    2.00     1.4142
+  area under sin from 0 to pi:       2.000001
+  area under the bell from -1 to 1:  0.682690

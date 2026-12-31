@@ -1,0 +1,6 @@
+case: three words
+args: one two three
+out:
+  three two one
+case: no word
+out:

@@ -1,0 +1,11 @@
+case: three jobs
+args: 3 1 5
+out:
+   2 s: job 1 waits again, 1 s left
+   3 s: job 2 is finished
+   5 s: job 3 waits again, 3 s left
+   6 s: job 1 is finished
+   8 s: job 3 waits again, 1 s left
+   9 s: job 3 is finished
+case: no job
+out:

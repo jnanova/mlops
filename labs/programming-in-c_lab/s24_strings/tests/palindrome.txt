@@ -1,0 +1,11 @@
+case: four lines
+in:
+  Never odd or even
+  Malayalam
+  computer
+  Madam, I'm Adam.
+out:
+  yes: Never odd or even
+  yes: Malayalam
+  no : computer
+  yes: Madam, I'm Adam.

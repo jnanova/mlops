@@ -1,0 +1,15 @@
+case: 5 rupees
+in:
+  5
+out:
+  Amount from 0 to 1000: Ways to pay it: 4
+case: 0 rupees
+in:
+  0
+out:
+  Amount from 0 to 1000: Ways to pay it: 1
+case: 100 rupees
+in:
+  100
+out:
+  Amount from 0 to 1000: Ways to pay it: 2156

@@ -1,0 +1,4 @@
+case: orange, and half as bright
+out:
+  orange:         #FF8000
+  half as bright: #7F4000

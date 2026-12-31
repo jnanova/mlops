@@ -1,0 +1,11 @@
+build: report.c stats.c stats.h
+case: the temperatures
+args: ../data/temperatures.txt
+out:
+  30 values, mean 36.73, standard deviation 1.95
+  largest value 40.1 at place 30
+case: no file
+out:
+err:
+  usage: report FILE    (the file must exist)
+status: 1

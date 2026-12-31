@@ -1,0 +1,20 @@
+case: 252 and 105
+in:
+  252 105
+out:
+  Two positive whole numbers: Greatest common divisor: 21
+case: the smaller number first
+in:
+  105 252
+out:
+  Two positive whole numbers: Greatest common divisor: 21
+case: no common divisor but 1
+in:
+  35 64
+out:
+  Two positive whole numbers: Greatest common divisor: 1
+case: large numbers
+in:
+  1836311903 1134903170
+out:
+  Two positive whole numbers: Greatest common divisor: 1

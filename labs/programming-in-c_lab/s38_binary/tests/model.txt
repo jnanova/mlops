@@ -1,0 +1,9 @@
+case: write the file
+args: save small.bin
+out:
+case: a file of another kind
+args: load hello.txt
+out:
+err:
+  model: hello.txt is not a file of weights
+status: 1

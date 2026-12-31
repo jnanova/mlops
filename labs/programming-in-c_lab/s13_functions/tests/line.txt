@@ -1,0 +1,8 @@
+case: a table with three lines
+out:
+  ==============================
+  Course                   Marks
+  ------------------------------
+  Mathematics                 88
+  Programming                 91
+  ==============================

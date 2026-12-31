@@ -1,0 +1,19 @@
+case: a short text
+in:
+  Banana and
+  bandana
+out:
+  16 letters, longest word: bandana
+  a    7  43.8 %
+  b    2  12.5 %
+  d    2  12.5 %
+  n    5  31.2 %
+case: signs and digits are no letters
+in:
+  42 a-b-C, d!
+out:
+  4 letters, longest word: a-b-C,
+  a    1  25.0 %
+  b    1  25.0 %
+  c    1  25.0 %
+  d    1  25.0 %

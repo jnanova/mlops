@@ -5,7 +5,7 @@ This repository holds the code of the labs of the courses in Jnanova.
 | Folder | What it holds |
 |---|---|
 | `week-01` … `week-15` | MLOps, week by week. Each folder has a `README.txt` that explains every file. |
-| `labs/<course>_lab`, `labs/<course>_course_pack`, `labs/snackcheck` | The lab files of a course. Start with the README of the folder. |
+| `labs/<course>_lab`, `labs/<course>_course_pack`, `labs/snackcheck`, `labs/names-study` | The lab files of a course. Start with the README of the folder. |
 | `labs/<course>_reference_release` | A checked copy of the data set that a course shares with an earlier course. |
 | `lectures/` in those folders | The programs of the lecture notes: a notebook, a file of SQL or the C programs of each lecture. |
 | `labs/<course>_practice` | The programs of the lecture notes, as notebooks and program files, for courses without a separate lab. |

@@ -1,0 +1,6 @@
+case: three questions, one taken back
+out:
+  Question 9 answered: yes
+  Question 3 answered: no
+  Answered questions: 2
+  As a number: 513

@@ -1,0 +1,7 @@
+case: three words
+args: one "two words" -3
+out:
+  argv[0] is "./args"
+  argv[1] is "one"
+  argv[2] is "two words"
+  argv[3] is "-3"

@@ -1,0 +1,4 @@
+case: the program
+out:
+  from the school to the well: 5.00 km
+  the tree is at (2.5, 3.0)

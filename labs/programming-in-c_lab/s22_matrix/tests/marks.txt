@@ -1,0 +1,8 @@
+case: four students, three tests
+out:
+             test 1  test 2  test 3    mean
+  student 1      72      85      90    82.3
+  student 2      64      58      71    64.3
+  student 3      91      88      95    91.3
+  student 4      55      67      60    60.7
+  mean         70.5    74.5    79.0

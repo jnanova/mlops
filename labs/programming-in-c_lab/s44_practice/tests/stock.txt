@@ -1,0 +1,16 @@
+case: at least 10 of each
+args: goods.csv 10
+out:
+  rulers          3     36.00
+  note books      7    267.75
+  total: 303.75
+case: nothing is missing
+args: goods.csv 0
+out:
+  total: 0.00
+case: a table that does not exist
+args: nothing.csv 10
+out:
+err:
+  usage: stock TABLE LEAST    (the table must exist)
+status: 1

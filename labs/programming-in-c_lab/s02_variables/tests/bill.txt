@@ -1,0 +1,7 @@
+case: three items and a total
+out:
+  Item       No.    Rupees
+  Notebook     3    136.50
+  Pen          5     60.00
+  Box          1    130.25
+  Total        9    326.75

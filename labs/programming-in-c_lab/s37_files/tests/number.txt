@@ -1,0 +1,44 @@
+case: the table of the runners
+args: ../data/runners.txt
+out:
+     1  Asha 5 31.8
+     2  Ravi 10 71.1
+     3  Meera 5 33.9
+     4  Kiran 21.1 110.4
+     5  Lakshmi 10 54.4
+     6  Arjun 5 35.2
+     7  Divya 10 46.1
+     8  Suresh 5 34.5
+     9  Nila 21.1 144.2
+    10  Vikram 10 59.1
+    11  Farida 5 27.2
+    12  Joseph 10 53.8
+case: a file that does not exist
+args: nothing.txt
+out:
+err:
+  number: nothing.txt: No such file or directory
+status: 1
+case: the second file exists
+args: nothing.txt ../data/runners.txt
+out:
+     1  Asha 5 31.8
+     2  Ravi 10 71.1
+     3  Meera 5 33.9
+     4  Kiran 21.1 110.4
+     5  Lakshmi 10 54.4
+     6  Arjun 5 35.2
+     7  Divya 10 46.1
+     8  Suresh 5 34.5
+     9  Nila 21.1 144.2
+    10  Vikram 10 59.1
+    11  Farida 5 27.2
+    12  Joseph 10 53.8
+err:
+  number: nothing.txt: No such file or directory
+status: 1
+case: no file
+out:
+err:
+  usage: number FILE...
+status: 1

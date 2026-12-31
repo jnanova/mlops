@@ -1,0 +1,10 @@
+case: four terms: 1 + 1/2 + 1/3 + 1/4
+in:
+  4
+out:
+  n: Sum: 2.083333
+case: a thousand terms
+in:
+  1000
+out:
+  n: Sum: 7.485471

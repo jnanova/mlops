@@ -1,0 +1,18 @@
+case: a capital letter
+in:
+  A
+out:
+  A character: 'A' has the code 65.
+  The next one is 'B'.
+case: a digit
+in:
+  7
+out:
+  A character: '7' has the code 55.
+  The next one is '8'.
+case: a sign
+in:
+  +
+out:
+  A character: '+' has the code 43.
+  The next one is ','.

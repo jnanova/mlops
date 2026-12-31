@@ -1,0 +1,47 @@
+{
+  "name": "Programming in C: Session 21",
+  "image": "mcr.microsoft.com/devcontainers/base:ubuntu-24.04",
+  "hostRequirements": {
+    "cpus": 2,
+    "memory": "8gb",
+    "storage": "32gb"
+  },
+  "workspaceFolder": "/workspaces/mlops/labs/programming-in-c_lab/s21_sort",
+  "containerEnv": {
+    "LAB_APT": "build-essential gdb valgrind nano man-db manpages-dev",
+    "LAB_PIP": "",
+    "LAB_FOLDERS": "programming-in-c_lab",
+    "LAB_DIR": "labs/programming-in-c_lab/s21_sort"
+  },
+  "remoteEnv": {
+    "PATH": "/home/vscode/.venv/bin:${containerEnv:PATH}",
+    "VIRTUAL_ENV": "/home/vscode/.venv",
+    "PYTHONPATH": "/workspaces/mlops/labs/programming-in-c_lab/common"
+  },
+  "postCreateCommand": "bash /workspaces/mlops/.devcontainer/lab-setup.sh",
+  "customizations": {
+    "vscode": {
+      "settings": {
+        "python.defaultInterpreterPath": "/home/vscode/.venv/bin/python",
+        "terminal.integrated.cwd": "/workspaces/mlops/labs/programming-in-c_lab/s21_sort",
+        "git.openRepositoryInParentFolders": "always"
+      },
+      "extensions": [
+        "ms-python.python",
+        "ms-toolsai.jupyter"
+      ]
+    },
+    "codespaces": {
+      "openFiles": [
+        "labs/programming-in-c_lab/s21_sort/median.c",
+        "labs/programming-in-c_lab/s21_sort/search.c",
+        "labs/programming-in-c_lab/s21_sort/sort.c"
+      ]
+    }
+  },
+  "runArgs": [
+    "--cap-add=SYS_PTRACE",
+    "--security-opt",
+    "seccomp=unconfined"
+  ]
+}

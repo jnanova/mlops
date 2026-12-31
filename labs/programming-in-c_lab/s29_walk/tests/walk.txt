@@ -1,0 +1,6 @@
+case: the program
+out:
+  all six:       22
+  the last four: 18
+  11 characters
+  after the sign: "Asha"

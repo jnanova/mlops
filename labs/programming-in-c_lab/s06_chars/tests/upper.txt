@@ -1,0 +1,10 @@
+case: q
+in:
+  q
+out:
+  A small letter: Q
+case: the last letter
+in:
+  z
+out:
+  A small letter: Z

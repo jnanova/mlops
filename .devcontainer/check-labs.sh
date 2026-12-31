@@ -16,9 +16,13 @@ for config in "$repo/.devcontainer/$course"-{lab,session}-*/devcontainer.json; d
     if [ -n "$prepare" ] && ! out=$(timeout 300 bash -c "$prepare" 2>&1); then
         echo "FAULT $name: could not prepare"; echo "$out" | tail -5; faults=$((faults + 1)); continue
     fi
-    [ -f Makefile ] || { echo "ok    $name (no tests)"; continue; }
-    grep -qsE '^test:' Makefile ../common/lab.mk && target=test || target=sim
-    out=$(timeout 240 make "$target" 2>&1)
+    if [ -f check.py ]; then tests="python3 check.py"
+    elif [ -x check ]; then tests=./check
+    elif [ -f check_project.py ]; then tests="python3 check_project.py template"
+    elif [ ! -f Makefile ]; then echo "ok    $name (no tests)"; continue
+    elif grep -qsE '^test:' Makefile ../common/lab.mk; then tests="make test"
+    else tests="make sim"; fi
+    out=$(timeout 240 $tests 2>&1)
     if [ $? -eq 124 ]; then
         echo "slow  $name: the tests need more than 4 minutes"
     elif echo "$out" | grep -E 'ModuleNotFoundError|ImportError|command not found|not found$|cannot find|No such file|No rule to make' ; then

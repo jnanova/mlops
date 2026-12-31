@@ -1,0 +1,28 @@
+case: (3 + 4) x 2
+args: 3 4 + 2 x
+out:
+  14
+case: 10 - 2 / 4
+args: 10 2 4 / -
+out:
+  9.5
+case: the order of a difference
+args: 2 10 -
+out:
+  -8
+case: a negative number
+args: -5 1 +
+out:
+  -4
+case: a number is missing
+args: 3 +
+out:
+err:
+  calc: cannot use "+"
+status: 1
+case: an unknown word
+args: 3 four +
+out:
+err:
+  calc: cannot use "four"
+status: 1

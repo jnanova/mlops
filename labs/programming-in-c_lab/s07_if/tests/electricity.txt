@@ -1,0 +1,25 @@
+case: nothing used
+in:
+  0
+out:
+  Units used: 0 units cost 0.00 rupees
+case: the end of the first range
+in:
+  100
+out:
+  Units used: 100 units cost 350.00 rupees
+case: one unit more
+in:
+  101
+out:
+  Units used: 101 units cost 355.00 rupees
+case: the end of the second range
+in:
+  300
+out:
+  Units used: 300 units cost 1350.00 rupees
+case: above 300
+in:
+  420
+out:
+  Units used: 420 units cost 2220.00 rupees

@@ -1,0 +1,3 @@
+case: the line, spelled exactly
+out:
+  Hello, world!

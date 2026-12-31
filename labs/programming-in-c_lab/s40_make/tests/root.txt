@@ -1,0 +1,4 @@
+case: the root of 2, without messages
+args: 2
+out:
+  1.414213562

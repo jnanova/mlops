@@ -1,0 +1,12 @@
+case: n = 25
+in:
+  25
+out:
+  n: With the loop:   75025
+  By recursion:    75025
+  Calls of fib:    242785
+case: a large n, only with the loop
+in:
+  90
+out:
+  n: With the loop:   2880067194370816120

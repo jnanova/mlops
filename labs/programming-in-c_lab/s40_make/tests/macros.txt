@@ -1,0 +1,5 @@
+case: the three lines
+out:
+  SQUARE(n + 1) = 16
+  10 * DOUBLE(n) = 60
+  larger(i++, 4) = 5, and now i = 6

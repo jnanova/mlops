@@ -1,0 +1,5 @@
+case: the repaired program
+out:
+  Read the first message first.
+  Repair one mistake,
+  then compile again.

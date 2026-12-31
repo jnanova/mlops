@@ -1,0 +1,29 @@
+case: one disc
+in:
+  1
+out:
+  Number of discs:
+  disc 1 from A to C
+  1 moves
+case: two discs
+in:
+  2
+out:
+  Number of discs:
+  disc 1 from A to B
+  disc 2 from A to C
+  disc 1 from B to C
+  3 moves
+case: three discs
+in:
+  3
+out:
+  Number of discs:
+  disc 1 from A to C
+  disc 2 from A to B
+  disc 1 from C to B
+  disc 3 from A to C
+  disc 1 from B to A
+  disc 2 from B to C
+  disc 1 from A to C
+  7 moves

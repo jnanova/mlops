@@ -24,7 +24,7 @@ def notebook(path, folder):
     from nbclient.exceptions import CellTimeoutError
 
     nb = nbformat.read(path, 4)
-    start = folder if (folder / "pyproject.toml").is_file() else path.parent
+    start = folder if folder.resolve().name in ("snackcheck", "names-study") else path.parent      # their programs name the files from the main folder
     try:
         NotebookClient(nb, timeout=LIMIT, allow_errors=True, resources={"metadata": {"path": str(start)}}).execute()
     except CellTimeoutError:

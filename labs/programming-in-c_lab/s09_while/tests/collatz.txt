@@ -1,0 +1,20 @@
+case: six
+in:
+  6
+out:
+  Start: 8 steps, highest value 16
+case: one
+in:
+  1
+out:
+  Start: 0 steps, highest value 1
+case: twenty-seven
+in:
+  27
+out:
+  Start: 111 steps, highest value 9232
+case: values beyond an int
+in:
+  113383
+out:
+  Start: 247 steps, highest value 2482111348

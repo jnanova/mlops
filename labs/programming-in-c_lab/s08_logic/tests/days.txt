@@ -1,0 +1,20 @@
+case: February
+in:
+  2
+out:
+  Month from 1 to 12: 28 days
+case: June
+in:
+  6
+out:
+  Month from 1 to 12: 30 days
+case: December
+in:
+  12
+out:
+  Month from 1 to 12: 31 days
+case: no month
+in:
+  13
+out:
+  Month from 1 to 12: 0 days

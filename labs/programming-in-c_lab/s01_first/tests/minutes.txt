@@ -1,0 +1,3 @@
+case: computed, not typed
+out:
+  A year has 525600 minutes.

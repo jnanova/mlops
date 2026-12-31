@@ -1,0 +1,4 @@
+case: over the top and below zero
+out:
+  4294967295 + 1 = 0
+  0 - 1 = 4294967295

@@ -1,0 +1,3 @@
+case: the week of the program
+out:
+  Highest temperature: 37.2

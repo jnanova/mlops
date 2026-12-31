@@ -1,0 +1,4 @@
+case: a small matrix
+args: 10
+out:
+  sums:       450 and 450

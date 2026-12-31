@@ -1,0 +1,13 @@
+case: five values
+in:
+  5
+  1 2.5 4 8 16
+out:
+  16 8 4 2.5 1
+case: not a size
+in:
+  -3
+out:
+err:
+  values: no memory for -3 values
+status: 1

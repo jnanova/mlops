@@ -1,0 +1,15 @@
+case: none
+in:
+  0
+out:
+  Number of files: 0 files were copied
+case: one
+in:
+  1
+out:
+  Number of files: 1 file was copied
+case: several
+in:
+  3
+out:
+  Number of files: 3 files were copied

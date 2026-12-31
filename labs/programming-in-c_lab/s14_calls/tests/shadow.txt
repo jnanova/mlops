@@ -1,0 +1,3 @@
+case: the sum of 1 to 5
+out:
+  Sum: 15

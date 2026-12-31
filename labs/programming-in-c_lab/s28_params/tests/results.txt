@@ -1,0 +1,6 @@
+case: four values
+in:
+  21.5 19.0 24.5 20
+out:
+  4 values from 19.0 to 24.5
+  x^2 - 5x + 6 = 0 for x = 2 and x = 3

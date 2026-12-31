@@ -1,0 +1,20 @@
+case: five digits
+in:
+  90210
+out:
+  A number from 0 upwards: Digits: 5, sum: 12
+case: one digit
+in:
+  7
+out:
+  A number from 0 upwards: Digits: 1, sum: 7
+case: zero has one digit
+in:
+  0
+out:
+  A number from 0 upwards: Digits: 1, sum: 0
+case: the largest int
+in:
+  2147483647
+out:
+  A number from 0 upwards: Digits: 10, sum: 46

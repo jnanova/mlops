@@ -1,0 +1,20 @@
+case: a run in the middle
+in:
+  0 3.5 0 0 0 1 0 0
+out:
+  longest dry run: 3 days, days 3 to 5
+case: the longest run is at the end
+in:
+  1 0 2 0 0
+out:
+  longest dry run: 2 days, days 4 to 5
+case: two runs of the same length: the first counts
+in:
+  0 0 1 0 0
+out:
+  longest dry run: 2 days, days 1 to 2
+case: rain every day
+in:
+  1 2 3
+out:
+  it rained every day

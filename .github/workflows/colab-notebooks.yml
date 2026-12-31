@@ -38,6 +38,8 @@ jobs:
           - machine-learning
           - nlp-and-llms
           - operating-systems
+          - programming-in-c
+          - programming-in-python
           - reinforcement-learning
           - computing-tools-for-ai session-01 session-09 session-21
           - mlops lab-01 lab-02 lab-03
@@ -50,7 +52,7 @@ jobs:
           apt-get -qq update
           DEBIAN_FRONTEND=noninteractive apt-get -qq install -y git curl ca-certificates sudo make gcc g++ python3 python3-venv python3-pip > /dev/null
           python3 -m venv /opt/k
-          /opt/k/bin/pip install -q uv nbclient ipykernel nbformat
+          /opt/k/bin/pip install -q uv nbclient ipykernel nbformat pillow
       - uses: actions/checkout@v5
       - name: Run the notebooks
         run: |
@@ -88,6 +90,7 @@ jobs:
           - operating-systems
           - probability-and-statistics
           - reinforcement-learning
+          - research-methods-in-ai
           - responsible-ai
           - software-engineering
     steps:

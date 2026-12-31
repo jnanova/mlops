@@ -1,0 +1,15 @@
+case: 750
+in:
+  750
+out:
+  Access rights as an octal number: rwxr-x---
+case: 644
+in:
+  644
+out:
+  Access rights as an octal number: rw-r--r--
+case: 421
+in:
+  421
+out:
+  Access rights as an octal number: r---w---x

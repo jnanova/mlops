@@ -1,0 +1,11 @@
+case: two small numbers
+in:
+  15 27
+out:
+  Two whole numbers: 15 + 27 = 42
+case: on two lines, one negative
+in:
+  -8
+  3
+out:
+  Two whole numbers: -8 + 3 = -5

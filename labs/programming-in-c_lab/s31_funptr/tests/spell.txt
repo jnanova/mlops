@@ -1,0 +1,12 @@
+case: three words are not known
+in:
+  In the evenning the rain came. The children ran to the river,
+  and in the moning our vilage well was full of water.
+out:
+  evenning
+  moning
+  vilage
+case: all words are known
+in:
+  The well is dry
+out:

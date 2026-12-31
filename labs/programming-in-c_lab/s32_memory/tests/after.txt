@@ -1,0 +1,8 @@
+case: a telephone number
+in:
+  9440100200
+out:
+  10 digits, 5 of them zeros
+case: no digit
+out:
+  0 digits, 0 of them zeros

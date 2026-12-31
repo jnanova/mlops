@@ -1,0 +1,20 @@
+case: four numbers
+in:
+  4
+out:
+  n: 1 + 2 + ... + 4 = 10
+case: one number
+in:
+  1
+out:
+  n: 1 + 2 + ... + 1 = 1
+case: none
+in:
+  0
+out:
+  n: 1 + 2 + ... + 0 = 0
+case: a hundred
+in:
+  100
+out:
+  n: 1 + 2 + ... + 100 = 5050

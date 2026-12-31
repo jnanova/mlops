@@ -1,0 +1,10 @@
+case: three places
+args: 3
+out:
+  4 5 6 7 1 2 3
+case: too many places
+args: 8
+out:
+err:
+  usage: rotate PLACES    (0 to 7)
+status: 1

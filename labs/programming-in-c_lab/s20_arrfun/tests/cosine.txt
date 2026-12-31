@@ -1,0 +1,5 @@
+case: three persons
+out:
+  Asha and Ravi:  0.537
+  Asha and Meera: 0.960
+  Ravi and Meera: 0.373

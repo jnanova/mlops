@@ -1,0 +1,8 @@
+case: the loss of the model
+out:
+   0 steps: w = 0.0000, loss 29.7250
+   5 steps: w = 1.6555, loss 0.8632
+  10 steps: w = 1.9338, loss 0.0479
+  15 steps: w = 1.9806, loss 0.0249
+  20 steps: w = 1.9884, loss 0.0243
+  25 steps: w = 1.9897, loss 0.0243

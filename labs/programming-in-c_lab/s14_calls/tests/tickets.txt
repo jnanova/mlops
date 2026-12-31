@@ -1,0 +1,13 @@
+case: four marks
+in:
+  72 85 64 91
+out:
+  Marks, and Ctrl+D at the end:
+  ticket 1: 72.0, mean so far 72.00
+  ticket 2: 85.0, mean so far 78.50
+  ticket 3: 64.0, mean so far 73.67
+  ticket 4: 91.0, mean so far 78.00
+case: no marks
+in:
+out:
+  Marks, and Ctrl+D at the end:

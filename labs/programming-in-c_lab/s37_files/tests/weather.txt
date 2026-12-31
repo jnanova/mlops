@@ -1,0 +1,31 @@
+case: a table without mistakes
+args: ../data/weather.csv report.txt
+out:
+file report.txt:
+  Days:              30
+  Hottest day:       30 (40.1 degrees)
+  Mean of the highs: 36.7 degrees
+  Rain:              45.6 mm
+case: a table with two damaged lines
+args: ../data/weather_faulty.csv report.txt
+out:
+err:
+  weather: line 9 is left out: 8,38.x,26.1,0.0
+  weather: line 20 is left out: 19,,27.0
+file report.txt:
+  Days:              28
+  Hottest day:       30 (40.1 degrees)
+  Mean of the highs: 36.8 degrees
+  Rain:              45.6 mm
+case: the table does not exist
+args: nothing.csv report.txt
+out:
+err:
+  weather: nothing.csv: No such file or directory
+status: 1
+case: the report cannot be written
+args: ../data/weather.csv no_folder/report.txt
+out:
+err:
+  weather: no_folder/report.txt: No such file or directory
+status: 1

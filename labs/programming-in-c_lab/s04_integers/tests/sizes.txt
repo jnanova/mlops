@@ -1,0 +1,8 @@
+# These sizes are those of 64-bit Linux; another system may have a long of 4 bytes.
+case: five types
+out:
+  char:      1
+  short:     2
+  int:       4
+  long:      8
+  long long: 8

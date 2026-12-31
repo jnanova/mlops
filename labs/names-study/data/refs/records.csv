@@ -1,0 +1,18 @@
+doi,title,year,first_author,venue,retracted
+10.1007/bf02295996,Note on the Sampling Error of the Difference Between Correlated Proportions or Percentages,1947,Quinn McNemar,Psychometrika,no
+10.1007/bfb0026683,Text categorization with Support Vector Machines: Learning with many relevant features,1998,Thorsten Joachims,Lecture Notes in Computer Science,no
+10.1007/s00500-020-05209-8,RETRACTED ARTICLE: Automatic text classification using machine learning and optimization algorithms,2020,R. Janani,Soft Computing,yes
+10.1016/0306-4573(88)90021-0,Term-weighting approaches in automatic text retrieval,1988,Gerard Salton,Information Processing & Management,no
+10.1023/a:1024068626366,Inference for the Generalization Error,2003,Claude Nadeau,Machine Learning,no
+10.1073/pnas.1708274114,The preregistration revolution,2018,Brian A. Nosek,Proceedings of the National Academy of Sciences,no
+10.1109/access.2020.2968173,Evaluating Machine Learning Techniques for Detecting Offensive and Hate Speech in South African Tweets,2020,Oluwafemi Oriola,IEEE Access,no
+10.1145/505282.505283,Machine learning in automated text categorization,2002,Fabrizio Sebastiani,ACM Computing Surveys,no
+10.1162/089976698300017197,Approximate Statistical Tests for Comparing Supervised Classification Learning Algorithms,1998,Thomas G. Dietterich,Neural Computation,no
+10.1162/tacl_a_00051,Enriching Word Vectors with Subword Information,2017,Piotr Bojanowski,Transactions of the Association for Computational Linguistics,no
+10.1214/aos/1176344552,Bootstrap Methods: Another Look at the Jackknife,1979,Bradley Efron,The Annals of Statistics,no
+10.17185/duepublico/72267,The Influence of Spelling Errors on Content Scoring Performance,2017,Andrea Horbach,DuEPublico (University of Duisburg-Essen),no
+10.18653/v1/2020.emnlp-main.745,With Little Power Comes Great Responsibility,2020,Dallas Card,Conference on Empirical Methods in Natural Language Processing (EMNLP),no
+10.18653/v1/d19-1224,Show Your Work: Improved Reporting of Experimental Results,2019,Jesse Dodge,Conference on Empirical Methods in Natural Language Processing (EMNLP),no
+10.18653/v1/e17-2068,Bag of Tricks for Efficient Text Classification,2017,Armand Joulin,Conference of the European Chapter of the Association for Computational Linguistics,no
+10.18653/v1/p19-1561,Combating Adversarial Misspellings with Robust Word Recognition,2019,Danish Pruthi,Proceedings of the conference - Association for Computational Linguistics. Meeting,no
+10.64751/ijdim.2023.v2.n4.1584,A Comparative Study of Natural Language Processing Techniques for Text Classification with Fused Word and Character N-Gram Features for Small and Noisy Corpora,2023,B Veerandra Babu,International Journal of Data Science and IoT Management System,no

@@ -1,0 +1,4 @@
+case: the five numbers of the program
+out:
+  The largest is 12
+  Now the largest is 9

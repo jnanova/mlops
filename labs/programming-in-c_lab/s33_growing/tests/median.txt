@@ -1,0 +1,13 @@
+case: three values
+in:
+  5 1 9
+out:
+  3 values, median 5
+case: 13 values, so the array grows twice
+in:
+  7 3 9 1 5 11 2 8 10 4 13 6 12
+out:
+  13 values, median 7
+case: an empty input
+out:
+  no values

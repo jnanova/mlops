@@ -1,0 +1,25 @@
+case: a small letter
+in:
+  g
+out:
+  A character: G
+case: a capital letter
+in:
+  G
+out:
+  A character: G
+case: a digit
+in:
+  7
+out:
+  A character: 7
+case: the last small letter
+in:
+  z
+out:
+  A character: Z
+case: a character after z
+in:
+  ~
+out:
+  A character: ~

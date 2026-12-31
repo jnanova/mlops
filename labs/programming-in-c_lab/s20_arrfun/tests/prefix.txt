@@ -1,0 +1,7 @@
+case: two weeks
+in:
+  1 0 0 2.5 0 0 4   0 0 0 10 0 0 0.5   3
+out:
+  Rain of all 15 days: 21.0 mm
+  week 1:   7.5 mm
+  week 2:  10.5 mm

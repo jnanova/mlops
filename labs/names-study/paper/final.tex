@@ -1,0 +1,192 @@
+\documentclass[10pt,twocolumn,a4paper]{article}
+\usepackage[hmargin=16mm,top=16mm,bottom=19mm,columnsep=7mm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{mathptmx,booktabs,graphicx,microtype,array}
+\usepackage[numbers,sort&compress]{natbib}
+\usepackage[hidelinks]{hyperref}
+\setlength{\bibsep}{2pt plus 1pt}
+\setlength{\belowcaptionskip}{4pt}
+\title{\textbf{Characters or Words? Guessing the Food Group\\ of a Product from a Misspelt Name}}
+\author{Sample paper of the course Research Methods in AI (corrected version)}
+\date{December 2026}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+\noindent Shops and food databases sort packaged foods into groups, and often the only text they
+have is a short product name with typing errors. We ask whether a linear classifier does better
+with features built from characters or from words. On 759 names that were set aside before
+the study, a model of character n-grams was 9.0 percentage points more accurate than a tuned
+model of words and word pairs when one letter in ten was damaged (73.5\% against 64.6\%;
+95\% interval of the difference 5.8 to 12.1). On the same names without errors we
+found no reliable difference ($-1.1$ points; $-3.3$ to 1.2). The advantage of characters for
+product names is therefore mainly an advantage under typing errors. The hypotheses and the analysis
+were fixed in writing before the test names were used.
+\end{abstract}
+
+\section{Introduction}
+A shop that lists thousands of packaged foods needs each of them in the right group: beverages,
+salty snacks, fats and sauces, and so on. For many products the shop has only a name of about three
+words, typed in by a person. Such names are short, contain brand names that no dictionary knows,
+and are sometimes misspelt. A model that counts whole words sees ``bisuit'' as a new word and learns
+nothing from its likeness to ``biscuit''. A model that counts short pieces of words still finds
+most of the pieces that the two have in common.
+
+Earlier work suggests that features built from characters help when texts are short or contain spelling errors
+(Section~\ref{sec:related}). For the names of packaged foods we did not find a study that compares them
+with word features that were tuned with equal care, on clean and on misspelt names. This paper
+makes that comparison. Our contributions are:
+\begin{enumerate}\setlength{\itemsep}{0pt}
+\item a comparison of four simple classifiers over 30 runs in which each method had the same tuning
+budget (Section~\ref{sec:runs});
+\item a test of three hypotheses, fixed in advance, on names that no earlier experiment had used
+(Section~\ref{sec:confirm});
+\item the data, the code and the plan of the study, so that every number in this paper can be
+computed again.
+\end{enumerate}
+
+\section{Related work}\label{sec:related}
+\textbf{Linear models for text.} Linear classifiers on weighted word counts have been a strong
+starting point for text classification since the 1990s \cite{joachims1998,sebastiani2002}; the usual
+weighting favours words that are frequent in the text and rare in the collection
+\cite{salton1988}. A linear model on averaged word and n-gram vectors was often as accurate as deep
+networks \cite{joulin2017}.
+
+\textbf{Pieces of words.} Bojanowski et al.\ \cite{bojanowski2017} represent a word by the sum of
+the vectors of its character n-grams, so that rare and unseen words get useful vectors. In a
+comparison on South African tweets, a support vector machine with character n-grams found the
+largest share of the hate speech \cite{oriola2020}.
+
+\textbf{Spelling errors.} The study closest to ours added typing errors to a corpus of news-style texts: a support vector
+machine on words and character n-grams together kept 88.8\% when 40\% of the words were misspelt, against 83.9\% for naive
+Bayes on words \cite{veerandra2023}. Horbach et al.\ \cite{horbach2017} found that scoring methods which use both word
+and character n-grams stay reliable at the error rate of real student answers. Pruthi et al.\
+\cite{pruthi2019} showed that a few misspellings chosen by an adversary are enough to mislead
+large neural models.
+
+These studies differ in language, task and model. They let us expect an advantage of characters for misspelt names. They do not tell us
+how large it is for product names, or whether anything of it is left on clean names.
+
+\section{Data}
+The names come from Open Food Facts, a public database written by volunteers; we used products sold
+in India (snapshot of 28~November 2026) from seven food groups. The 4,764 products have 3,803
+different names, if capital letters and punctuation are ignored. We kept one product for each
+name, so that no name can appear both in training and in testing. The largest group, cereals and
+potatoes, holds 26\% of the open names.
+
+A fifth of the names (759), chosen by a rule that depends only on the name, was locked away before the first
+experiment. The remaining 3,044 names are called open. All decisions were taken on the open names.
+
+We do not know how many typing errors the names contain already. To study errors under control, we damaged each letter
+of the test names with a probability of 10\%: a damaged letter is dropped, doubled or replaced by a random
+letter, with equal chances. The training names were left as they are.
+
+\section{Methods}
+\textbf{Word model.} Counts of single words and pairs of neighbouring words, weighted by tf-idf and
+scaled to length one, followed by a linear support vector machine.
+
+\textbf{Character model.} The same, with n-grams of 2 to 5 characters inside words in place of
+words.
+
+\textbf{Other baselines.} The word model without pairs, and naive Bayes on word counts.
+
+\textbf{Tuning.} Each support vector machine has one setting that we tuned, the strength $C$. Each
+model tried the same six values (0.03 to 10) on validation names; the test names played no part in the choice.
+
+\textbf{Runs.} For seeds 0 to 29 we split the open names into 60\% training, 20\% validation and
+20\% test names, tuned, trained again on training and validation names, and tested once. In a run, all models see
+the same split and the same typing errors, so we analyse the paired differences. The runs share data, so the usual $t$ interval
+would be too narrow; we use the corrected variance of Nadeau and Bengio \cite{nadeau2003}.
+
+\textbf{Confirmatory test.} Before the locked names were used, we wrote down three hypotheses, the
+models, the measure and the tests, as recommended by Nosek et al.\ \cite{nosek2018}. Both models were
+trained once on all open names and tested once on the locked names. We report the difference in
+accuracy with a 95\% bootstrap interval over the names, and the exact McNemar test
+\cite{mcnemar1947} with Holm's correction for three tests.
+
+\section{Results on the open names}\label{sec:runs}
+\begin{table}[t]
+\caption{Accuracy (\%) over 30 runs on the open names: mean and standard deviation (SD) over the runs. The largest
+food group alone would give 26\%.}\label{tab:runs}
+\centering\small
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+& \multicolumn{2}{c}{clean names} & \multicolumn{2}{c}{10\% typing errors}\\
+\cmidrule(lr){2-3}\cmidrule(l){4-5}
+model & mean & SD & mean & SD\\
+\midrule
+naive Bayes & 77.3 & 1.2 & 63.3 & 2.1\\
+words & 79.8 & 1.2 & 65.1 & 2.4\\
+words and pairs & 80.6 & 1.4 & 65.4 & 2.3\\
+characters & 81.1 & 1.3 & 76.3 & 1.5\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Table~\ref{tab:runs} shows the mean accuracy. On clean names the character model is 1.3 points better than
+single words (95\% interval 0.2 to 2.5), but only 0.5 points better than words and pairs, and this
+interval contains zero ($-0.8$ to 1.9). On names with typing errors it is 10.8 points better than
+words and pairs (8.4 to 13.3), in all 30 runs.
+
+The gain grows with the damage. With 1,600 training names, the two models are within half a
+point of each other on clean names; when one letter in five is damaged, the word model falls to 50\% and the
+character model to 70\% (Figure~\ref{fig:main}a).
+
+\begin{figure*}[t]
+\centering\includegraphics[width=0.93\textwidth]{figure_final.pdf}
+\caption{The character model loses less accuracy when letters are damaged. (a)~Accuracy with 1,600 training names; the bars show
+one standard deviation over 10 runs. (b)~Difference between the character model and the model
+of words and pairs, with 95\% intervals. Open circles: 30 runs on the open names. Filled diamonds: the single test on the
+759 locked names.}\label{fig:main}
+\end{figure*}
+
+\section{Confirmatory test}\label{sec:confirm}
+\begin{table}[t]
+\caption{The three hypotheses on the locked names. Accuracy and difference (characters minus words and
+pairs, computed before rounding) in \% and points; $p$ after Holm's correction.}\label{tab:confirm}
+\centering\small\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+names & $n$ & char. & words & difference [95\%] & $p$\\
+\midrule
+typing errors & 759 & 73.5 & 64.6 & $9.0$ [5.8, 12.1] & $<$0.001\\
+clean & 759 & 79.8 & 80.9 & $-1.1$ [$-3.3$, 1.2] & 0.82\\
+clean, new word & 252 & 72.2 & 70.6 & $1.6$ [$-3.2$, 6.3] & 0.82\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The primary hypothesis is supported: with typing errors the character model is 9.0 points more
+accurate (Table~\ref{tab:confirm}). The two other questions are not decided. On clean names the
+small advantage of the open names did not return; the estimate even has the opposite sign. The plan
+had stated in advance that 759 names are too few to detect differences of this size.
+
+\section{Discussion}
+\textbf{What the results mean.} If names are typed by hand and not checked, features built from characters are the
+safer choice. If names are clean, our data give no reason to prefer them over words and word pairs;
+the choice can then depend on speed or size.
+
+\textbf{Limitations.} The typing errors are artificial and spread evenly; real errors gather
+in long words and near certain keys. We damaged the test names only, so a word model that is trained on damaged names, or
+that corrects spelling first, may do better than ours. The names come from one database and one country and are
+mostly in English letters. The food groups were entered by volunteers: 48 of the 3,803 names occur
+with more than one group. We compared linear models only.
+
+\section{Conclusion}
+For guessing the food group of a product from its name, character n-grams gave a clear gain
+over tuned word features when letters were damaged, and no reliable gain when they were not.
+
+\section*{Data, code and plan}
+The names, the programs, the results of every run and the plan written before the confirmatory
+test are in the course pack (folders \texttt{data}, \texttt{experiments}, \texttt{results} and
+\texttt{plan}). The data are shared under the Open Database License, the code under the MIT licence.
+
+\section*{Use of AI}
+This paper was written as teaching material. An AI assistant (Claude, Anthropic) wrote the
+programs and drafted the text; all experiments were really carried out, and the numbers
+come from their result files.
+
+\bibliographystyle{unsrtnat}
+{\small\bibliography{final}}
+\end{document}

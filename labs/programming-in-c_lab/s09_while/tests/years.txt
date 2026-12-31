@@ -1,0 +1,17 @@
+case: seven per cent
+in:
+  7
+out:
+  Interest in per cent a year: Years until doubled: 11
+case: a high rate
+in:
+  100
+out:
+  Interest in per cent a year: Years until doubled: 1
+case: no interest
+in:
+  0
+out:
+  Interest in per cent a year: It will never double.
+err:
+status: 1

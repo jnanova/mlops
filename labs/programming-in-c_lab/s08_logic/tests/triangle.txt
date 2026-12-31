@@ -1,0 +1,30 @@
+case: three equal sides
+in:
+  5 5 5
+out:
+  Three lengths: equilateral
+case: two equal sides, the first and the last
+in:
+  5 8 5
+out:
+  Three lengths: isosceles
+case: all different
+in:
+  3 4 5
+out:
+  Three lengths: scalene
+case: too long a side
+in:
+  1 2 3
+out:
+  Three lengths: not a triangle
+case: too long a side, first
+in:
+  9 4 4
+out:
+  Three lengths: not a triangle
+case: a length of zero
+in:
+  0 0 0
+out:
+  Three lengths: not a triangle

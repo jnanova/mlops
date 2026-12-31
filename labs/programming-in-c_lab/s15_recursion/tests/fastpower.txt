@@ -1,0 +1,12 @@
+case: 2 to the power 100
+in:
+  2 100
+out:
+  x and n: Power: 1.26765e+30
+  Multiplications: 10
+case: interest in very small steps
+in:
+  1.000000001 1000000000
+out:
+  x and n: Power: 2.71828
+  Multiplications: 43

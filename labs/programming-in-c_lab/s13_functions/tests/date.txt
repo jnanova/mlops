@@ -1,0 +1,5 @@
+case: a day in a leap year
+in:
+  15 8 2028
+out:
+  Date (day month year): Day 228 of the year; 138 days are left

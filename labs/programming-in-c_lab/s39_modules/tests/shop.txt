@@ -1,0 +1,4 @@
+build: shop.c sell.c shop.h
+case: two sales
+out:
+  5 items for 125 rupees

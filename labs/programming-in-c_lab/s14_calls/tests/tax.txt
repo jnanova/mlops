@@ -1,0 +1,5 @@
+case: 500 rupees
+out:
+    inside add_tax the price is 590.00
+  after add_tax the price is 500.00
+  after with_tax the price is 590.00

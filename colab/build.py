@@ -28,6 +28,8 @@ FIGURES = '''from pathlib import Path
 from IPython.display import Image, display
 for figure in sorted(Path("out").glob("*.png")):
     display(Image(str(figure)))'''
+CHECKS = {"programming-in-python": "check.py", "programming-in-c": "check"}      # courses whose sessions have a check of their own
+PICTURES = {("programming-in-python", 27): "charts/*.png", ("programming-in-c", 23): "*.pgm"}      # sessions whose programs save pictures
 NEWER = {("advanced-linear-algebra", "lecture-42"): "scipy==1.18.1"}      # this program fails with the older version of Colab
 MORE = {
     "operating-systems": [("Find memory errors", "!make -s asan"), ("The same with Valgrind", "!make -s valgrind")],
@@ -37,11 +39,11 @@ MORE = {
 }
 
 
-def files_to_write(folder):
+def files_to_write(folder, tests=False):
     """The files of a lab that have steps for the student, in the order of their first step."""
     found = []
     for path in folder.iterdir():
-        if path.is_file() and not path.name.startswith("test_"):
+        if path.is_file() and (tests or not path.name.startswith("test_")):
             steps = re.findall(r"TODO (\d+)\.(\d+)", path.read_text(errors="ignore"))
             if steps:
                 found.append((min((int(a), int(b)) for a, b in steps), path.name))
@@ -70,7 +72,7 @@ def start_cell(lab):
 
 def notebook(lab):
     folder = TOP / "labs" / lab["path"]
-    names = files_to_write(folder)
+    names = files_to_write(folder, lab["slug"] in CHECKS)      # in these courses students write tests too
     cells = [
         markdown(f"""# {lab["course"]}, {lab["label"]}: {lab["title"]}
 
@@ -96,7 +98,9 @@ This cell opens the files that you complete in this lab: {listed}. They open at 
         cells.append(markdown("""## 2. Write your code
 
 The files of the lab are in the **Files** panel at the left of the page (the folder icon). Double-click a file to open it, and press **Ctrl+S** to save. If a window **Save in GitHub** or **Save a copy** opens, press **Cancel**. Then click inside the file, and press **Ctrl+S** again."""))
-    if not (folder / "Makefile").exists():
+    if lab["slug"] in CHECKS:
+        cells += own_check(lab, folder, names)
+    elif not (folder / "Makefile").exists():
         pass            # the last session of a course: students choose what to run
     elif lab["slug"] == "cuda-programming":
         cells += [
@@ -153,6 +157,53 @@ else:
 
 The lab sheet may ask for other commands. Type them in the **Terminal** (the button at the bottom of the page), or add a code cell and write `!` before the command, for example `!ls`."""))
     return finish(cells, f'{lab["course"]}, {lab["label"]}')
+
+
+def own_check(lab, folder, names):
+    """The cells that test the programs of a session, and that show the pictures which they make."""
+    file, number = CHECKS[lab["slug"]], int(lab["file"].rpartition("-")[2])
+    python = file.endswith(".py")
+    command = "python3 check.py" if python else "./check"
+    if (folder / "check_project.py").exists():
+        return [markdown("""## 3. Check your project
+
+Write the name of the folder of your project in the box, and run this cell. It says which parts are still missing, and it prints READY when the form is complete."""),
+                code('#@title Check your project\nfolder = "template" #@param {type:"string"}\n!python3 check_project.py "{folder}"', True)]
+    if not (folder / file).exists():
+        return []       # the last session: students choose what to run
+    # The examples come from the lab sheet, so that both say the same
+    typed = [line for block in re.findall(r"<pre[^>]*>(.*?)</pre>", lab["sheet"], re.S)
+             for line in re.findall(r"(?m)^\$ (.+)$", html.unescape(re.sub(r"<[^>]+>", "", block)))]
+    if python:
+        one = f"`!{command} {number}.1` checks one step"
+        example = next((f", for example `{line}`" for line in typed if re.match(r"python3 (?!check)\w+\.py", line)), "")
+        more = " To use the interpreter, type `python3` there." if "&gt;&gt;&gt;" in lab["sheet"] else ""
+    else:
+        tested = {path.stem for path in (folder / "tests").glob("*.txt")}
+        one = f"`!{command} {next((s for s in (pathlib.Path(n).stem for n in names) if s in tested), min(tested))}` tests one program"
+        build, start = next(((a, b) for a, b in zip(typed, typed[1:]) if a.startswith("gcc ")), ("", ""))
+        example = f", for example `{build}` and then `{start}`" if start.startswith("./") else ""
+        more = ""
+    cells = [markdown(f"""## 3. Test your code
+
+Run this cell after each step. It says which {"steps are right" if python else "programs are finished"}, and what is still to write. In a new code cell, {one} only."""),
+             code("!" + command),
+             markdown(f"""## 4. Run your programs
+
+Open the **Terminal** with the button at the bottom of the page. It starts in the folder of this session. Type the commands of the lab sheet there{example}. A program that asks for something waits there for what you type.{more}""")]
+    if pattern := PICTURES.get((lab["slug"], number)):
+        cells += [markdown("## 5. See your pictures\n\nWhen your programs have made pictures, this cell shows them."),
+                  code(f'''#@title See your pictures
+from pathlib import Path
+from IPython.display import display
+from PIL import Image
+pictures = sorted(Path(".").glob("{pattern}"))
+for picture in pictures:
+    print(picture)
+    display(Image.open(picture).convert("RGB"))
+if not pictures:
+    print("There is no picture yet. First run the program that makes it.")''', True)]
+    return cells
 
 
 def see_your_app(folder, step):
@@ -253,11 +304,12 @@ def labs(portal):
             course = settings["name"].split(":")[0]
             yield slug, m[2], terminal_notebook(slug, course, int(m[4]), label, titles[slug][label])
             continue
-        lab = dict(slug=slug, file=m[2], label=label, course=settings["name"].split(":")[0], title=titles[slug][label],
+        sheet = pages[slug][label].read_text()
+        lab = dict(slug=slug, file=m[2], label=label, sheet=sheet, course=settings["name"].split(":")[0], title=titles[slug][label],
                    path=env["LAB_DIR"].removeprefix("labs/"),
                    folders=env["LAB_FOLDERS"].split() + (["machine-learning_reference_release"] if slug == "data-wrangling" else []), apt=env.get("LAB_APT", ""),
                    pip=env.get("LAB_PIP", ""), prepare=env.get("LAB_PREPARE", ""), postgres=bool(env.get("LAB_POSTGRES")),
-                   notes="notes.md" in pages[slug][label].read_text())
+                   notes="notes.md" in sheet)
         yield slug, m[2], notebook(lab)
 
 
@@ -434,9 +486,11 @@ def demo_start(week):
 
 def practice(course, start):
     """A notebook with the packages and the data of the course, for the short programs of the notes."""
-    return finish([markdown(f"# {course}: practice{START_FIRST}"), code(start, True),
-                   markdown("Paste a program from the notes into the cell below, and run it. For another program, add a cell with **+ Code**."), code("")],
-                  f"{course}, practice")
+    paste = [markdown("Paste a program from the notes into the cell below, and run it. For another program, add a cell with **+ Code**."), code("")]
+    if course == "Programming in C":
+        paste = [markdown("Paste a program from the notes into the cell below, under its first line. Run this cell to save the program, and the next cell to compile and run it. A program that asks for something waits in the box that opens."),
+                 code("%%writefile program.c\n"), code("!gcc -std=c11 -Wall -Wextra program.c -o program -lm && ./program")]
+    return finish([markdown(f"# {course}: practice{START_FIRST}"), code(start, True), *paste], f"{course}, practice")
 
 
 count, written = 0, {}

@@ -1,0 +1,141 @@
+pipeline,seed,rate,accuracy
+full pipeline,0,0.0,0.84072
+full pipeline,0,0.1,0.78325
+full pipeline,1,0.0,0.80131
+full pipeline,1,0.1,0.73563
+full pipeline,2,0.0,0.81609
+full pipeline,2,0.1,0.77833
+full pipeline,3,0.0,0.80788
+full pipeline,3,0.1,0.7619
+full pipeline,4,0.0,0.81281
+full pipeline,4,0.1,0.78161
+full pipeline,5,0.0,0.83744
+full pipeline,5,0.1,0.76355
+full pipeline,6,0.0,0.8358
+full pipeline,6,0.1,0.78982
+full pipeline,7,0.0,0.81117
+full pipeline,7,0.1,0.7734
+full pipeline,8,0.0,0.81117
+full pipeline,8,0.1,0.79146
+full pipeline,9,0.0,0.8046
+full pipeline,9,0.1,0.75041
+no weighting of rare n-grams (idf),0,0.0,0.83415
+no weighting of rare n-grams (idf),0,0.1,0.77504
+no weighting of rare n-grams (idf),1,0.0,0.78161
+no weighting of rare n-grams (idf),1,0.1,0.72906
+no weighting of rare n-grams (idf),2,0.0,0.79803
+no weighting of rare n-grams (idf),2,0.1,0.76355
+no weighting of rare n-grams (idf),3,0.0,0.78161
+no weighting of rare n-grams (idf),3,0.1,0.74056
+no weighting of rare n-grams (idf),4,0.0,0.8046
+no weighting of rare n-grams (idf),4,0.1,0.75205
+no weighting of rare n-grams (idf),5,0.0,0.81609
+no weighting of rare n-grams (idf),5,0.1,0.75862
+no weighting of rare n-grams (idf),6,0.0,0.82266
+no weighting of rare n-grams (idf),6,0.1,0.7619
+no weighting of rare n-grams (idf),7,0.0,0.7931
+no weighting of rare n-grams (idf),7,0.1,0.75534
+no weighting of rare n-grams (idf),8,0.0,0.80788
+no weighting of rare n-grams (idf),8,0.1,0.77504
+no weighting of rare n-grams (idf),9,0.0,0.79146
+no weighting of rare n-grams (idf),9,0.1,0.73892
+capital letters kept,0,0.0,0.81609
+capital letters kept,0,0.1,0.7734
+capital letters kept,1,0.0,0.79475
+capital letters kept,1,0.1,0.72906
+capital letters kept,2,0.0,0.79803
+capital letters kept,2,0.1,0.75698
+capital letters kept,3,0.0,0.79146
+capital letters kept,3,0.1,0.73727
+capital letters kept,4,0.0,0.79475
+capital letters kept,4,0.1,0.75862
+capital letters kept,5,0.0,0.81281
+capital letters kept,5,0.1,0.76026
+capital letters kept,6,0.0,0.82102
+capital letters kept,6,0.1,0.76519
+capital letters kept,7,0.0,0.78818
+capital letters kept,7,0.1,0.75041
+capital letters kept,8,0.0,0.78489
+capital letters kept,8,0.1,0.76847
+capital letters kept,9,0.0,0.78982
+capital letters kept,9,0.1,0.7422
+n-grams run over the spaces,0,0.0,0.8243
+n-grams run over the spaces,0,0.1,0.77997
+n-grams run over the spaces,1,0.0,0.79803
+n-grams run over the spaces,1,0.1,0.75041
+n-grams run over the spaces,2,0.0,0.80624
+n-grams run over the spaces,2,0.1,0.77833
+n-grams run over the spaces,3,0.0,0.8046
+n-grams run over the spaces,3,0.1,0.76683
+n-grams run over the spaces,4,0.0,0.7931
+n-grams run over the spaces,4,0.1,0.75862
+n-grams run over the spaces,5,0.0,0.83251
+n-grams run over the spaces,5,0.1,0.77011
+n-grams run over the spaces,6,0.0,0.82594
+n-grams run over the spaces,6,0.1,0.77833
+n-grams run over the spaces,7,0.0,0.80788
+n-grams run over the spaces,7,0.1,0.77504
+n-grams run over the spaces,8,0.0,0.79803
+n-grams run over the spaces,8,0.1,0.77176
+n-grams run over the spaces,9,0.0,0.79639
+n-grams run over the spaces,9,0.1,0.75041
+only n = 2 and 3,0,0.0,0.8243
+only n = 2 and 3,0,0.1,0.79146
+only n = 2 and 3,1,0.0,0.77176
+only n = 2 and 3,1,0.1,0.73892
+only n = 2 and 3,2,0.0,0.77997
+only n = 2 and 3,2,0.1,0.75698
+only n = 2 and 3,3,0.0,0.77668
+only n = 2 and 3,3,0.1,0.73727
+only n = 2 and 3,4,0.0,0.78818
+only n = 2 and 3,4,0.1,0.74548
+only n = 2 and 3,5,0.0,0.81445
+only n = 2 and 3,5,0.1,0.7422
+only n = 2 and 3,6,0.0,0.80624
+only n = 2 and 3,6,0.1,0.74877
+only n = 2 and 3,7,0.0,0.77833
+only n = 2 and 3,7,0.1,0.74877
+only n = 2 and 3,8,0.0,0.79639
+only n = 2 and 3,8,0.1,0.75862
+only n = 2 and 3,9,0.0,0.78982
+only n = 2 and 3,9,0.1,0.73399
+only n = 5,0,0.0,0.83908
+only n = 5,0,0.1,0.73563
+only n = 5,1,0.0,0.80624
+only n = 5,1,0.1,0.70608
+only n = 5,2,0.0,0.83087
+only n = 5,2,0.1,0.74713
+only n = 5,3,0.0,0.81445
+only n = 5,3,0.1,0.72414
+only n = 5,4,0.0,0.82102
+only n = 5,4,0.1,0.75369
+only n = 5,5,0.0,0.82594
+only n = 5,5,0.1,0.72906
+only n = 5,6,0.0,0.82594
+only n = 5,6,0.1,0.75205
+only n = 5,7,0.0,0.81117
+only n = 5,7,0.1,0.73892
+only n = 5,8,0.0,0.81117
+only n = 5,8,0.1,0.76683
+only n = 5,9,0.0,0.81445
+only n = 5,9,0.1,0.711
+only n = 2,0,0.0,0.74877
+only n = 2,0,0.1,0.68637
+only n = 2,1,0.0,0.70443
+only n = 2,1,0.1,0.64204
+only n = 2,2,0.0,0.69787
+only n = 2,2,0.1,0.63711
+only n = 2,3,0.0,0.66502
+only n = 2,3,0.1,0.62233
+only n = 2,4,0.0,0.71757
+only n = 2,4,0.1,0.63875
+only n = 2,5,0.0,0.72414
+only n = 2,5,0.1,0.64696
+only n = 2,6,0.0,0.72085
+only n = 2,6,0.1,0.64532
+only n = 2,7,0.0,0.68966
+only n = 2,7,0.1,0.62562
+only n = 2,8,0.0,0.71429
+only n = 2,8,0.1,0.6798
+only n = 2,9,0.0,0.68801
+only n = 2,9,0.1,0.64039

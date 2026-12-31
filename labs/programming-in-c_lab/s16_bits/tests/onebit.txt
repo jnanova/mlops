@@ -1,0 +1,5 @@
+case: three products
+out:
+  a with itself:       32
+  a with its opposite: -32
+  a with b:            24

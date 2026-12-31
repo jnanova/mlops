@@ -1,0 +1,14 @@
+case: two lines
+in:
+  one two  three
+  four
+out:
+  2 lines, 4 words, 20 characters
+case: spaces at both ends
+in:
+    a  b  
+out:
+  1 lines, 2 words, 9 characters
+case: nothing
+out:
+  0 lines, 0 words, 0 characters

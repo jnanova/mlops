@@ -1,0 +1,4 @@
+case: 12 cm by 7 cm
+out:
+  Area: 84 square cm
+  Perimeter: 38 cm

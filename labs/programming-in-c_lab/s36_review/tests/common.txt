@@ -1,0 +1,3 @@
+case: two lists
+out:
+  3 students take both: 104 112 120

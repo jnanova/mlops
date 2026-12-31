@@ -156,8 +156,18 @@ def connect_drive():
     raise SystemExit("Not connected to Google Drive")
 
 
+def manual_pages():
+    """A small machine leaves out the manual pages, and a message stands in the place of the command man. Both come back here."""
+    pathlib.Path("/etc/dpkg/dpkg.cfg.d/excludes").unlink(missing_ok=True)
+    if sh(["dpkg-divert", "--truename", "/usr/bin/man"]).strip() == "/usr/bin/man.REAL":
+        pathlib.Path("/usr/bin/man").unlink(missing_ok=True)
+        sh(["dpkg-divert", "--quiet", "--remove", "--rename", "/usr/bin/man"])
+
+
 def packages(apt, postgres):
     os.environ["DEBIAN_FRONTEND"] = "noninteractive"
+    if "man-db" in apt.split():
+        manual_pages()
     missing = [p for p in apt.split() if subprocess.run(["dpkg", "-s", p], capture_output=True).returncode]
     if postgres and not pathlib.Path("/usr/lib/postgresql/18/bin/initdb").exists():
         sh("apt-get -qq update && apt-get -qq install -y --no-install-recommends postgresql-common ca-certificates")

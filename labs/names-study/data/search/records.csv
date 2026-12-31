@@ -1,0 +1,172 @@
+query,rank,id,doi,year,type,language,title,abstract,characters,short
+Q1,1,W1488986792,10.1007/978-3-540-79721-0_68,2008,conference-paper,en,Feature Selection on Chinese Text Classification Using Character N-Grams,no,yes,no
+Q1,2,W234712689,,2008,article,en,Comparing different text representation and feature selection methods on Chinese text classification using Character n-grams,yes,yes,no
+Q1,3,W7254920363,10.64751/ijdim.2023.v2.n4.1584,2023,article,en,A Comparative Study of Natural Language Processing Techniques for Text Classification with Fused Word and Character N-Gram Features for Small and Noisy Corpora,yes,yes,yes
+Q1,4,W1501428270,,2012,conference-paper,en,Chinese text categorization using the character N-gram,yes,yes,no
+Q1,5,W2042368861,10.1109/vast.2012.6400484,2012,conference-paper,en,Relative N-gram signatures: Document visualization at the level of character N-grams,yes,yes,no
+Q1,6,W2911657363,10.1109/ialp.2018.8629235,2018,conference-paper,en,Use of Word and Character N-Grams for Low-Resourced Local Languages,yes,yes,no
+Q1,7,W3111752007,10.5455/jjcit.71-1597824949,2020,article,en,EFFICIENT DEEP FEATURES LEARNING FOR VULNERABILITY DETECTION USING CHARACTER N-GRAM EMBEDDING,yes,yes,no
+Q1,8,W3036800214,10.1007/978-3-030-50417-5_39,2020,conference-paper,en,Are n-gram Categories Helpful in Text Classification?,no,no,no
+Q1,9,W1586413166,10.3115/1118935.1118941,2003,conference-paper,en,Text classification in Asian languages without word segmentation,yes,yes,no
+Q1,10,W2786545192,10.1109/icemis.2017.8273037,2017,conference-paper,en,Arabic text classification: New study,yes,yes,no
+Q1,11,W2900680397,10.1109/bcd2018.2018.00019,2018,conference-paper,en,Thai Defamatory Text Classification on Social Media,yes,yes,yes
+Q1,12,W7116909401,10.5281/zenodo.18025694,2025,preprint,en,Encoder-Free Text Classification Using Hyperdimensional Computing,yes,yes,no
+Q1,13,W130792323,10.1007/978-3-319-10389-1_3,2014,book-chapter,en,Using Word N-Grams as Features in Arabic Text Classification,no,no,no
+Q1,14,W2766285488,10.48550/arxiv.1710.09589,2017,preprint,en,ALL-IN-1: Short Text Classification with One Model for All Languages,yes,yes,yes
+Q1,15,W3099742353,10.1038/s41598-023-42902-8,2023,article,en,Short text classification approach to identify child sexual exploitation material,yes,yes,yes
+Q1,16,W7140088925,10.18653/v1/2026.abjadnlp-1.58,2026,conference-paper,en,A Stylometric and Statistical Pipeline for Urdu AI-Generated Text Classification,yes,yes,no
+Q1,17,W2407284108,,2013,conference-paper,en,CNG Text Classification for Authorship Profiling Task Notebook for PAN at CLEF 2013.,yes,yes,no
+Q1,18,W7239471773,,2020,conference-paper,en,Using Linguistic Features for Improving Automatic Text Classification Tasks in Spanish,yes,yes,yes
+Q1,19,W4417472203,10.1109/apeie66761.2025.11289232,2025,conference-paper,en,"Uzbek Public-Sector Text Classification: Naive Bayes, Logistic Regression and SVM Benchmarks",yes,yes,no
+Q1,20,W2084868231,10.1541/ieejeiss.129.118,2009,article,en,Text Classification Using the Sum of Frequency Ratios of Word andN-gram Over Categories,yes,yes,no
+Q1,21,W7124705936,10.70023/sahd/25020301,2025,article,en,Hyperheuristic Pattern Recognition for Text Classification Using Snake Optimization Guided Feature Selection,yes,yes,yes
+Q1,22,W7240260048,10.3390/electronics15235550,2026,article,en,"Accuracy, CPU Time and Estimated Energy of Lightweight Models for Arabic Dialectal Text Classification: A Single-Core Benchmark",yes,yes,yes
+Q1,23,W7214972667,10.48550/arxiv.2609.37882,2026,preprint,en,How Many Labels Does a Language Need? Annotation Budgets and Cross-Lingual Pooling for African-Language Text Classification,yes,yes,yes
+Q1,24,W2741065173,10.18653/v1/w17-3013,2017,conference-paper,en,Using Convolutional Neural Networks to Classify Hate-Speech,yes,yes,yes
+Q1,25,W207645982,10.1007/978-1-4471-4739-8_16,2012,conference-paper,en,R U :-) or :-( ? Character- vs. Word-Gram Feature Selection for Sentiment Classification of OSN Corpora,no,yes,no
+Q1,26,W2798374729,10.18653/v1/p18-2080,2018,conference-paper,en,Automated essay scoring with string kernels and word embeddings,yes,yes,no
+Q1,27,W3097435393,,2020,dissertation,en,Evolving Text Classifier Using Genetic Programming,yes,yes,yes
+Q1,28,W3007520328,10.1109/iscmi47871.2019.9004298,2019,conference-paper,en,Automatic Detection of Toxic South African Tweets Using Support Vector Machines with N-Gram Features,yes,yes,yes
+Q1,29,W3174654545,,2020,conference-paper,en,Detecting conspiracy tweets using support vector machines,yes,yes,yes
+Q1,30,W3195607164,10.1007/978-3-030-85896-4_32,2021,conference-paper,en,Integrating RoBERTa Fine-Tuning and User Writing Styles for Authorship Attribution of Short Texts,no,no,yes
+Q1,31,W7161970683,10.4018/ijiit.410614,2026,article,en,Adaptive Hybrid-Kernel Multiple Kernel Learning Support Vector Machine for Text Categorization and Information Retrieval,yes,yes,no
+Q1,32,W3161132095,10.1016/j.csl.2021.101240,2021,article,en,Multi-level embeddings for processing Arabic social media contents,no,no,yes
+Q1,33,W2990190303,10.1109/icitacee.2019.8904425,2019,conference-paper,en,Hierarchical Multi-label Classification to Identify Hate Speech and Abusive Language on Indonesian Twitter,yes,yes,yes
+Q1,34,W4404783375,10.18653/v1/2022.aacl-short.29,2022,conference-paper,en,Improving Graph-Based Text Representations with Character and Word Level N-grams,yes,yes,no
+Q1,35,W1998812839,10.1109/cnsc.2014.6906646,2014,conference-paper,en,Syllable n-gram approach for identification and classification of genres in Telugu language,yes,yes,yes
+Q1,36,W2498634006,10.1007/978-81-322-2268-2_62,2015,book-chapter,en,Empirical Evaluations Using Character and Word N-Grams on Authorship Attribution for Telugu Text,no,yes,no
+Q1,37,W2900762778,10.1002/asi.24073,2018,article,en,A comparative assessment of the difficulty of authorship attribution in Greek and in English,yes,yes,no
+Q1,38,W3091172345,10.1109/access.2020.3028131,2020,article,en,ProSOUL: A Framework to Identify Propaganda From Online Urdu Content,yes,yes,yes
+Q1,39,W7244338394,10.65322/mt.732026.60,2026,article,en,"Oʻzbek tilidagi elektron taʼlimiy resurslarga intellektual ishlov berish: usullar, korpuslar va platformalarning qiyosiy tahlili",yes,yes,no
+Q1,40,W2970702953,10.18517/ijaseit.9.4.8123,2019,article,en,Translated vs Non-Translated Method for Multilingual Hate Speech Identification in Twitter,yes,yes,yes
+Q1,41,W3182635321,,2021,conference-paper,en,Exploring the Adaptability of Word Embeddings to Log Message Classification,yes,yes,yes
+Q1,42,W7204763278,10.1109/icera72709.2026.11666633,2026,conference-paper,en,Sentiment Analysis of YouTube Comments on Educational Content Using Dual TF-IDF and a K-Fold Cross-Validated Soft Voting Ensemble,yes,yes,yes
+Q1,43,W7166550346,10.63317/2kuc94aqpqj8,2026,conference-paper,en,Automated Detection of Dosing Errors in Clinical Trial Narratives: A Multi-Modal Feature Engineering Approach with LightGBM,yes,yes,yes
+Q1,44,W7160201373,10.63317/5i7acx7v348w,2026,conference-paper,en,LGSE: Lexically Grounded Subword Embedding Initialization for Low-Resource Language Adaptation,yes,yes,no
+Q1,45,W4407094964,10.5815/ijitcs.2025.01.05,2025,article,en,Modelling Misinformation in Swahili-English Code-switched Texts,yes,yes,yes
+Q1,46,W7223392429,10.6084/m9.figshare.34754235,2026,software,en,Source–Label Entanglement and Evaluation Validity in a Bengali Misinformation Benchmark: Reproducibility Code and Analysis Outputs,yes,yes,yes
+Q1,47,W7225998424,10.61336/cjmr.1604.36,2026,article,en,AI/NLP-Based Predictive Project Risk Analytics: The Contract Risk Analyzer for Energy EPC Contracts,yes,yes,no
+Q1,48,W2181673353,10.25949/19441427,2014,dissertation,en,Native language identification incorporating syntactic knowledge,yes,yes,no
+Q1,49,W7220851277,,2026,article,en,OPTIMASI MODEL KLASIFIKASI PESAN PENIPUAN DIGITAL BERBAHASA INDONESIA MENGGUNAKAN XGBOOST DENGAN BAYESIAN OPTIMIZATION DAN SMOTE,yes,yes,yes
+Q1,50,W7204768371,10.5281/zenodo.22182319,2026,software,en,Website Technology Evidence Classifier,yes,yes,yes
+Q1,51,W7137142000,10.5281/zenodo.19048125,2026,dataset,ar,MAGHREB-HOF: A Large-Scale Annotated Corpus for Hate and Offensive Language Detection in Maghrebi Arabic,yes,yes,yes
+Q2,1,W4312930205,10.1007/978-3-031-19496-2_13,2022,conference-paper,en,Evaluating the Impact of OCR Quality on Short Texts Classification Task,no,no,yes
+Q2,2,W4312805658,10.1109/access.2022.3225659,2022,article,en,Word-Level and Pinyin-Level Based Chinese Short Text Classification,yes,no,yes
+Q2,3,W2250676522,10.18653/v1/k15-1034,2015,conference-paper,en,Feature Selection for Short Text Classification using Wavelet Packet Transform,yes,no,yes
+Q2,4,W2969445519,10.1504/ijris.2019.102606,2019,article,en,Uyghur short-text classification based on reliable sub-word morphology,yes,yes,yes
+Q2,5,W7202122847,10.1007/s00521-026-12379-3,2026,article,en,LiteLLM: a lightweight transformer architecture for efficient short-text classification,no,no,yes
+Q2,6,W4385574092,10.18653/v1/2022.findings-emnlp.481,2022,conference-paper,en,Multi-View Active Learning for Short Text Classification in User-Generated Data,yes,no,yes
+Q2,7,W4413196625,10.1007/s12530-025-09735-4,2025,article,en,Dual attention-based hybrid deep learning framework for short text classification,no,no,yes
+Q2,8,W7162075351,10.18127/j20729472-202601-01,2026,article,en,A data-centric approach to short text classification under class imbalance,yes,no,yes
+Q2,9,W2888310236,10.1109/snpd.2018.8441072,2018,conference-paper,en,Improving Short Text Classification Using Fast Semantic Expansion on Multichannel Convolutional Neural Network,yes,no,yes
+Q2,10,W2981678163,10.1007/978-981-15-3412-6_20,2020,conference-paper,en,Combining Concept Graph with Improved Neural Networks for Chinese Short Text Classification,no,no,yes
+Q2,11,W4405483644,10.2139/ssrn.5049287,2024,preprint,en,EcrNet: An Improved Short Text Classification Method for Chinese Agricultural Technology Questions,no,no,yes
+Q2,12,W2994594001,10.3390/info10120387,2019,article,en,A Robust Morpheme Sequence and Convolutional Neural Network-Based Uyghur and Kazakh Short Text Classification,yes,yes,yes
+Q2,13,W4387842356,10.1016/j.datak.2023.102238,2023,article,en,User-generated short-text classification using cograph editing-based network clustering with an application in invoice categorization,no,no,yes
+Q2,14,W7212298836,10.3103/s0005105526700536,2026,article,en,Improving Short Text Classification Robustness to Stochastic Noise Based on Density-Driven Training Data Cleaning,yes,no,yes
+Q2,15,W7165164787,10.26907/1562-5419-2026-29-3-681-698,2026,article,en,Improving Short Text Classification Robustness to Stochastic Noise Based on Density-Driven Training Data Cleaning,yes,no,yes
+Q2,16,W4402714522,10.1016/j.neucom.2024.128617,2024,article,en,Weakly supervised text classification framework for noisy-labeled imbalanced samples,no,no,yes
+Q2,17,W4396805591,10.1007/s00521-024-09871-z,2024,article,en,Radical-attended and Pinyin-attended malicious long-tail keywords detection,no,no,no
+Q2,18,W7239448642,,2024,conference-paper,en,Towards Multi-Class Smishing Detection: A Novel Feature Vector Approach and the Smishing-4C Dataset,yes,no,yes
+Q2,19,W7250491062,,2026,article,en,Sentiment Analysis of TikTok User Comments on the Free Nutritious Meal Program Using an Emoji Aware Hybrid IndoBERT BiLSTM Attention Model,yes,no,yes
+Q2,20,W4214556405,10.3390/app12052544,2022,article,en,Mining the Frequent Patterns of Named Entities for Long Document Classification,yes,no,yes
+Q2,21,W2807158737,10.21427/d79n6t,2017,conference-paper,en,A Comparison on the Classification of Short-text Documents Using Latent Dirichlet Allocation and Formal Concept Analysis,yes,no,yes
+Q2,22,W7139986172,10.5281/zenodo.19154152,2022,report,en,A Study on Social Media Sentiment Analysis Using Twitter Data,yes,no,yes
+Q2,23,W2654330162,,2014,article,en,A Classification Mechanism To Avoid Useless Data From Osn Walls,yes,no,yes
+Q2,24,W3004836084,10.7544/issn1000-1239.2015.20140533,2015,article,en,Mass of Short Texts Clustering and Topic Extraction Based on Frequent Itemsets,yes,no,yes
+Q2,25,W7217163502,,2026,article,en,A Real-Time Speech-to-Speech Multilingual Translation System Using Python with Integrated Text-to-Speech and Graphical User Interface,yes,no,yes
+Q2,26,W7223903412,10.33395/sinkron.v10i4.16720,2026,article,en,Sentiment Analysis of Flip Application Reviews Using DBSCAN Outlier Removal and SVM,yes,no,yes
+Q2,27,W7252728709,10.1371/journal.pone.0364690,2026,article,en,A comparative analysis of SVM and Naive Bayes for text classification using LDA topic modelling,yes,no,yes
+Q3,1,W2769830580,10.1109/isc2.2017.8090812,2017,conference-paper,en,Character-Level neural networks for short text classification,yes,yes,yes
+Q3,2,W3001268866,10.1007/978-3-030-37429-7_57,2019,conference-paper,en,Character-Level Attention Convolutional Neural Networks for Short-Text Classification,no,yes,yes
+Q3,3,W4385484881,10.1109/ijcnn54540.2023.10191963,2023,conference-paper,en,A Character-level Short Text Classification Model Based On Spiking Neural Networks,yes,yes,yes
+Q3,4,W2964602756,10.1109/compcomm.2018.8780948,2018,conference-paper,en,Word-Level and Character-Level Mixed Features for Chinese Short Text Classification,yes,yes,yes
+Q3,5,W2741271950,10.24963/ijcai.2017/406,2017,conference-paper,en,Combining Knowledge with Deep Convolutional Neural Networks for Short Text Classification,yes,yes,yes
+Q3,6,W2577986889,10.1109/wi.2016.0029,2016,conference-paper,en,Compositional Recurrent Neural Networks for Chinese Short Text Classification,yes,yes,yes
+Q3,7,W2782115513,10.13053/cys-21-4-2847,2018,article,en,Hybrid Attention Networks for Chinese Short Text Classiﬁcation,yes,yes,yes
+Q3,8,W3040779069,10.1145/3388970,2020,article,en,Chinese Short Text Classification with Mutual-Attention Convolutional Neural Networks,yes,yes,yes
+Q3,9,W7131238158,10.71448/bcds2453-4,2024,article,en,Improving Vietnamese Short Text Classification with Pretrained Transformers,yes,yes,yes
+Q3,10,W4414272401,10.1109/ccsb66722.2025.11154172,2025,conference-paper,en,Chinese Short Text Classification Based on Semantic Fusion and Syntactic Analysis,yes,yes,yes
+Q3,11,W4403427371,10.4018/joeuc.356500,2024,article,en,Application of Short Text Classification Model Based on GPT-3.5 in E-Commerce,yes,yes,yes
+Q3,12,W4404765568,10.3390/app142311009,2024,article,en,Deep Learning Classification of Traffic-Related Tweets: An Advanced Framework Using Deep Learning for Contextual Understanding and Traffic-Related Short Text Classification,yes,yes,yes
+Q3,13,W3009481995,10.1007/s13042-020-01084-9,2020,article,en,Character-level text classification via convolutional neural network and gated recurrent unit,no,yes,no
+Q3,14,W2954315061,10.1007/978-3-030-23307-5_12,2019,conference-paper,en,Character-Level Hybrid Convolutional and Recurrent Neural Network for Fast Text Categorization,no,yes,no
+Q3,15,W7168579504,10.1109/icsccc69031.2026.11600357,2026,conference-paper,en,Smishing Detection: A Lightweight FastText-Based Architecture with Character-Level N-gram Analysis,yes,yes,yes
+Q3,16,W4411343563,10.3390/app15126746,2025,article,en,Section Recommendation of Online Medical Platform Based on Keyword Expansion with Self-Adaptive-Attention-Prompt-BERT-RCNN Modeling,yes,yes,yes
+Q3,17,W4407268836,10.1080/09540091.2025.2461092,2025,article,en,Password region attribute classification based on multi-granularity cascade fusion,yes,yes,yes
+Q3,18,W3014990298,10.5220/0009154802280234,2020,conference-paper,en,File Name Classification Approach to Identify Child Sexual Abuse,yes,yes,yes
+Q4,1,W2498634006,10.1007/978-81-322-2268-2_62,2015,book-chapter,en,Empirical Evaluations Using Character and Word N-Grams on Authorship Attribution for Telugu Text,no,yes,no
+Q4,2,W2250638862,10.18653/v1/d15-1048,2015,conference-paper,en,More Features Are Not Always Better: Evaluating Generalizing Models in Incident Type Classification of Tweets,yes,yes,yes
+Q4,3,W2250330541,,2013,article,en,A Comparison of Approaches for Sentiment Classification on Lithuanian Internet Comments,yes,yes,yes
+Q4,4,W3195607164,10.1007/978-3-030-85896-4_32,2021,conference-paper,en,Integrating RoBERTa Fine-Tuning and User Writing Styles for Authorship Attribution of Short Texts,no,no,yes
+Q4,5,W3002426859,10.1109/access.2020.2968173,2020,article,en,Evaluating Machine Learning Techniques for Detecting Offensive and Hate Speech in South African Tweets,yes,yes,yes
+Q4,6,W2991402558,10.26615/978-954-452-056-4_062,2019,conference-paper,en,Classification of Micro-Texts Using Sub-Word Embeddings,yes,yes,yes
+Q4,7,W2611009786,,2015,conference-paper,fr,"ADVANSE : Analyse du sentiment, de l’opinion et de l’émotion sur des Tweets Français",yes,yes,yes
+Q4,8,W4408277241,10.1049/icp.2025.0081,2025,conference-paper,en,Evaluating machine learning techniques for detecting offensive and hate speech in Iraqi tweets,yes,yes,yes
+Q4,9,W4205973286,10.1109/access.2022.3143819,2022,article,en,Multi-Label Emotion Classification on Code-Mixed Text: Data and Methods,yes,yes,yes
+Q4,10,W2900680397,10.1109/bcd2018.2018.00019,2018,conference-paper,en,Thai Defamatory Text Classification on Social Media,yes,yes,yes
+Q4,11,W207645982,10.1007/978-1-4471-4739-8_16,2012,conference-paper,en,R U :-) or :-( ? Character- vs. Word-Gram Feature Selection for Sentiment Classification of OSN Corpora,no,yes,no
+Q4,12,W7204763278,10.1109/icera72709.2026.11666633,2026,conference-paper,en,Sentiment Analysis of YouTube Comments on Educational Content Using Dual TF-IDF and a K-Fold Cross-Validated Soft Voting Ensemble,yes,yes,yes
+Q4,13,W4406424729,10.1017/nlp.2024.62,2025,article,en,Multiclass hate speech detection with an aggregated dataset,yes,no,yes
+Q5,1,W1970652161,10.1016/j.ipm.2010.08.004,2010,article,en,Managing misspelled queries in IR applications,no,no,yes
+Q5,2,W2623100364,10.1007/978-3-319-58967-1_10,2017,conference-paper,en,Correcting Misspelled Words in Twitter Text,no,no,yes
+Q5,3,W2238301691,10.1016/j.ipm.2015.12.010,2016,article,en,Studying the effect and treatment of misspelled queries in Cross-Language Information Retrieval,no,no,yes
+Q5,4,W2067831340,10.1016/j.ipm.2014.06.005,2014,article,en,Character n-gram application for automatic new topic identification,no,yes,no
+Q5,5,W3012400748,10.1109/iccit48885.2019.9038604,2019,conference-paper,en,Unsupervised Context-Sensitive Bangla Spelling Correction with Character N-gram,yes,yes,yes
+Q5,6,W2741908291,10.18653/v1/w17-2317,2017,conference-paper,en,Unsupervised Context-Sensitive Spelling Correction of Clinical Free-Text with Word and Character N-Gram Embeddings,yes,yes,yes
+Q5,7,W2741141164,10.18653/v1/p17-2086,2017,conference-paper,en,Improving Native Language Identification by Using Spelling Errors,yes,yes,yes
+Q5,8,W2060025295,10.1109/mis.2007.4,2007,article,en,Automatic Word Spacing Using Probabilistic Models Based on Character n-grams,yes,yes,yes
+Q5,9,W2787715834,10.17185/duepublico/72267,2017,article,en,The Influence of Spelling Errors on Content Scoring Performance,yes,yes,yes
+Q5,10,W2765755636,10.48550/arxiv.1710.07045,2017,article,en,Unsupervised Context-Sensitive Spelling Correction of English and Dutch Clinical Free-Text with Word and Character N-Gram Embeddings,yes,yes,yes
+Q5,11,W2236665615,10.1016/j.bone.2014.12.041,2016,conference-abstract,en,Development of a method for remediation of water with excessive content of fluoride using eggshell,no,no,no
+Q5,12,W2760380084,10.18653/v1/w17-5042,2017,conference-paper,en,CIC-FBK Approach to Native Language Identification,yes,yes,yes
+Q5,13,W1653505924,10.1007/978-3-540-88309-8_37,2009,conference-paper,en,Text Retrieval through Corrupted Queries,no,no,yes
+Q5,14,W1848810392,10.1007/978-3-540-30222-3_63,2004,conference-paper,en,N-Grams for Translation and Retrieval in CL-SDR,no,no,no
+Q5,15,W4416302807,10.21203/rs.3.rs-7138610/v1,2025,preprint,en,Examine the Impact of Normalizing and Using Amharic Informal Opinionated Features in Sentiment Analysis,yes,yes,yes
+Q5,16,W175100101,,2013,article,en,A Deep Graphical Model for Spelling Correction,yes,yes,yes
+Q5,17,W2991050064,,2019,dissertation,en,Compromised Tweet Detection Using weighted sub-word embeddings,yes,yes,yes
+Q5,18,W2991402558,10.26615/978-954-452-056-4_062,2019,conference-paper,en,Classification of Micro-Texts Using Sub-Word Embeddings,yes,yes,yes
+Q5,19,W7236119458,10.47772/ijriss.2026.101000785,2026,article,en,A Comparative Study of Metadata and Text-Based Features Using Stacked SVMs for Telegram Spam Detection,yes,yes,yes
+Q5,20,W7166934331,,2026,article,uk,МЕТОД КЛАСИФІКАЦІЇ ТОКСИЧНОГО КОНТЕНТУ НА ОСНОВІ ГІБРИДНОГО TF-IDF ПРЕДСТАВЛЕННЯ ТА ПОРІВНЯЛЬНОГО АНАЛІЗУ МОДЕЛЕЙ МАШИННОГО НАВЧАННЯ,yes,yes,yes
+Q5,21,W7223144811,10.1109/icnccom69117.2026.11736285,2026,conference-paper,en,CGH-QA: Confidence Gated Hybrid Fine Tuning and Retrieval for Simulated University 5G Laboratory Question Answering,yes,yes,yes
+Q5,22,W7204917838,10.48550/arxiv.2608.28965,2026,preprint,en,From Location Phrases to Geographic Entities: Task-Adapted Retrieval for People Search,yes,yes,yes
+Q5,23,W7236591713,10.54097/navkme51,2026,article,en,A Comparative Study of Linguistic Bias and Fairness in Large Language Models for Automated Essay Scoring,yes,yes,yes
+Q5,24,W4410946571,10.1016/j.eij.2025.100707,2025,article,en,Analysis of social networks content to identify fake news using stacked combination of deep neural networks,yes,yes,yes
+Q5,25,W7224796143,,2026,article,en,Automated Drug Name Mapping Using Weighted Ensemble Natural Language Processing and Machine Learning Reranker,yes,yes,yes
+Q5,26,W7233582099,10.63544/0mn3qq49,2026,article,en,"Impact of Generative AI on Cybersecurity Risks, Phishing, and Digital Defense in the US",yes,yes,yes
+Q6,1,W3183211599,10.1007/978-3-030-83014-4_11,2021,conference-paper,en,"Product Classification Using Partially Abbreviated Product Names, Brands and Dimensions",no,no,yes
+Q6,2,W3158343399,10.1080/08874417.2021.1910880,2021,article,en,Machine Learning Based Product Classification for eCommerce,yes,no,yes
+Q6,3,W4285163232,10.18653/v1/2022.ecnlp-1.20,2022,conference-paper,en,Robust Product Classification with Instance-Dependent Noise,yes,no,yes
+Q6,4,W4312908884,10.37861/2618-8252-2022-11-42-45,2022,article,en,Poultry meat product classification by types,yes,no,yes
+Q6,5,W4317104867,10.1007/978-3-031-21678-7_1,2023,conference-paper,en,Pretrained E-commerce Knowledge Graph Model for Product Classification,no,no,no
+Q6,6,W7167930617,10.5281/zenodo.21297036,2026,dataset,en,Product classification mappings to BONSAI climate footprint database,yes,no,yes
+Q6,7,W7241977009,10.36074/logos-04.12.2026.038,2026,conference-paper,en,A COMPARATIVE ANALYSIS OF SVM AND KNN FOR E-COMMERCE PRODUCT CLASSIFICATION,yes,no,yes
+Q6,8,W2941707082,10.14419/ijet.v7i3.33.21008,2018,article,en,Deep Neural Network for Product Classification System with Korean Character Image,yes,no,yes
+Q6,9,W4391423763,10.1109/itaic58329.2023.10409091,2023,conference-paper,en,E-Commerce Product Classification in the Era of Big Data: Leveraging Advanced Algorithms for Precision,yes,no,yes
+Q6,10,W7225634587,10.36253/979-12-215-1062-1.30,2026,book-chapter,en,From web to code: AI-driven product classification for smarter business surveys,yes,no,yes
+Q6,11,W4412119757,10.1145/3719384.3719445,2024,conference-paper,en,Application of PCA-Whitening Enhanced BERT for Chinese Semantic Understanding in Short Text Product Name Classification,yes,no,yes
+Q6,12,W4391423804,10.1109/itaic58329.2023.10408859,2023,conference-paper,en,Enhancing E-Commerce Retail Product Classification Based on Big Data Analysis and Natural Language Processing,yes,no,yes
+Q6,13,W7131242564,10.1109/iciss66954.2025.11389502,2025,conference-paper,en,A Smart Mobile Waste Sorting App Based on Clean Architecture with Product Classification using Random Forest and KNN,yes,no,yes
+Q6,14,W4394994908,10.1109/nnice61279.2024.10498887,2024,conference-paper,en,Product selection method based on feature level fusion of heterogeneous product data,yes,no,yes
+Q6,15,W2904818199,10.1109/ictai.2018.00041,2018,conference-paper,en,Effective Products Categorization with Importance Scores and Morphological Analysis of the Titles,yes,no,yes
+Q6,16,W4385750242,10.48550/arxiv.2308.04913,2023,preprint,en,LLaMA-E: Empowering E-commerce Authoring with Object-Interleaved Instruction Following,yes,no,yes
+Q6,17,W3013782982,10.1109/icnc47757.2020.9049751,2020,conference-paper,en,A Deep Forest Method for Classifying E-Commerce Products by Using Title Information,yes,no,yes
+Q6,18,W7166540309,10.63317/4t8cfnk4ki9a,2026,conference-paper,en,SHEINfer: Implicit Product Category Inference from Arabic E-commerce Reviews,yes,no,yes
+Q6,19,W4407757461,10.1007/978-981-96-0695-5_7,2025,conference-paper,en,Leveraging OCR-Driven Information Extraction for Accurate Product Type Classification from Thai Receipt Data: An Ensemble Learning Approach,no,no,no
+Q6,20,W3133797172,10.1541/ieejeiss.141.471,2021,article,en,Purchasing Behavior Prediction Model for Real Stores Considering Product Cluster and Time-series Patterns,yes,no,yes
+Q6,21,W7218921333,,2026,article,en,Sales Performance Classification of Promotional Products Using Data Mining,yes,no,yes
+Q6,22,W3022195440,10.22059/jibm.2018.259481.3085,2020,article,en,The Analysis of Factors Affecting New Product Categorization (Case Study: Lactivia Drinking-Yogurt),yes,no,yes
+Q6,23,W7247626923,10.17632/d99cjbhzcr,2026,dataset,en,A harmonized dataset of EN15804+A2 environmental product declarations for construction and demolition waste assessment,yes,no,yes
+Q6,24,W7213223400,10.5281/zenodo.22761565,2026,dataset,en,"HealthyHey Magnesium Range Lab Testing Dataset (v2.2): potency, heavy metals, microbiology, physical and nutritional characterisation — interpretation correction",yes,no,yes
+Q6,25,W4393791176,10.5281/zenodo.7875104,2023,dataset,en,ESA WorldCereal 10 m 2021 v100,yes,no,no
+Q6,26,W7225423294,,2026,other,en,"HYPER-OPSEC Sovereign Cortex — Sovereign Industrial Cybersecurity Software, Defence Architecture and Intellectual Property Asset Package",yes,no,yes
+Q6,27,W7124681355,10.5281/zenodo.18302388,2026,software,en,"U.L.T.R.A.V.O.X.™ — Ultimate Legacy Transcendence Regenerative Authority Vector Omni-Architecture: Terminal Executive–Civilizational Hegemony | Extended Proprietary Commercial Enterprise Software Platform for Intellectual Property Licensing, Contractual Rights Administration, Deterministic Royalty Computation, Financial Governance, and Enterprise Technology Integration",yes,no,yes
+Q7,1,W4352981614,10.1109/incit56086.2022.10067707,2022,conference-paper,en,Linguistic Resources Construction for Food and Beverages in Thai Texts for Product Storytelling Text Generation,yes,no,no
+Q7,2,W4414852461,10.23889/ijpds.v10i5.3336,2025,article,en,Digital footprints as a tool to evaluate the spatiotemporal environmental impacts of grocery shopping across Great Britain,yes,no,yes
+Q7,3,W2599745988,10.1093/nutrit/nuw064,2017,article,en,Relationship between shifts in food system dynamics and acceleration of the global nutrition transition,yes,no,no
+Q7,4,W7164341684,10.5281/zenodo.20644906,2026,dataset,en,"A structured dataset of food recall records published by the Hellenic Food Authority (EFET), Greece, 2010–2025",yes,no,yes
+Q7,5,W4416343670,10.32493/ljlal.v7i1.45936,2025,article,en,A Semiotic Analysis of Fast-Food Restaurant Advertisements,yes,no,yes
+Q7,6,W3094866297,,2020,dissertation,en,Product Similarity Matching for Food Retail using Machine Learning,yes,no,yes
+Q7,7,W4414240223,10.6007/ijarbss/v15-i9/26458,2025,article,en,Identifying Customer Preference Factors in Front-Warehouse Fresh E-commerce: A BERTopic and Sentiment Analysis Approach,yes,no,no
+Q7,8,W4406776495,10.29408/edumatic.v8i2.27959,2024,article,en,Klasifikasi Kategori Produk untuk Manajemen Keuangan Remaja menggunakan Algoritma Long Short-Term Memory,yes,no,yes
+Q7,9,W3011567648,10.5220/0009155108730880,2020,conference-paper,en,The k Closest Resemblance Classifier for Amazon Products Recommender System,yes,no,yes

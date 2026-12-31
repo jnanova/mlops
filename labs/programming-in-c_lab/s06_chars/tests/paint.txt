@@ -1,0 +1,27 @@
+case: the room worked by hand
+in:
+  5 4 3
+  6
+out:
+  Length, width and height of the room in m: Area of doors and windows in square m: Area to paint:     48.0 square m
+  Paint needed:       9.6 litres
+  Tins:               3
+  Cost:            3450.00 rupees
+case: a small room without openings
+in:
+  2 2 2.5
+  0
+out:
+  Length, width and height of the room in m: Area of doors and windows in square m: Area to paint:     20.0 square m
+  Paint needed:       4.0 litres
+  Tins:               1
+  Cost:            1150.00 rupees
+case: exactly two tins
+in:
+  5 3 2.75
+  4
+out:
+  Length, width and height of the room in m: Area of doors and windows in square m: Area to paint:     40.0 square m
+  Paint needed:       8.0 litres
+  Tins:               2
+  Cost:            2300.00 rupees

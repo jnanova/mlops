@@ -1,0 +1,8 @@
+case: a note of three words
+args: read chapter 22
+out:
+file notes.txt:
+  read chapter 22
+case: no notes yet
+out:
+  There are no notes yet.

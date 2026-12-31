@@ -18,7 +18,7 @@ for config in "$repo/.devcontainer/$course"-{lab,session}-*/devcontainer.json; d
     fi
     if [ -f check.py ]; then tests="python3 check.py"
     elif [ -x check ]; then tests=./check
-    elif [ -f check_project.py ]; then tests="python3 check_project.py template"
+    elif [ -f check_project.py ] && [ ! -f Makefile ]; then tests="python3 check_project.py template"
     elif [ ! -f Makefile ]; then echo "ok    $name (no tests)"; continue
     elif grep -qsE '^test:' Makefile ../common/lab.mk; then tests="make test"
     else tests="make sim"; fi

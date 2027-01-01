@@ -1,0 +1,47 @@
+case: no option
+in:
+  one two
+  three
+out:
+  2 lines
+  3 words
+  14 characters
+case: lines only
+args: -l
+in:
+  one two
+  three
+out:
+  2 lines
+case: two options
+args: -w -c
+in:
+  one two
+  three
+out:
+  3 words
+  14 characters
+case: two letters after one minus sign
+args: -lw
+in:
+  one two
+  three
+out:
+  2 lines
+  3 words
+case: an unknown option
+args: -x
+in:
+  one
+out:
+err:
+  count: unknown option -x
+status: 1
+case: a word that is no option
+args: words
+in:
+  one
+out:
+err:
+  count: unknown argument words
+status: 1

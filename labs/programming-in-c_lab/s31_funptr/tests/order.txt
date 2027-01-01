@@ -1,0 +1,4 @@
+case: eight numbers in two orders
+out:
+  7 9 25 34 43 52 81 110
+  9 81 7 25 34 43 52 110

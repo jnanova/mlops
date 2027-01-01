@@ -1,0 +1,4 @@
+case: the weather
+out:
+  It rains today. Tomorrow:  sun 0.200, cloud 0.400, rain 0.400
+  In 16 days:                sun 0.462, cloud 0.308, rain 0.231

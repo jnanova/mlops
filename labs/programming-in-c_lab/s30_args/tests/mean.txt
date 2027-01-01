@@ -1,0 +1,25 @@
+case: three numbers
+args: 3 4.5 6
+out:
+  4.5
+case: a negative number
+args: -2 2
+out:
+  0
+case: no number at all
+out:
+err:
+  usage: mean NUMBER...
+status: 1
+case: a word that is no number
+args: 3 four 5
+out:
+err:
+  mean: four is not a number
+status: 1
+case: something after the number
+args: 3 4kg
+out:
+err:
+  mean: 4kg is not a number
+status: 1

@@ -1,0 +1,25 @@
+case: found in four tries
+in:
+  50 25 40 37
+out:
+  I think of a number from 1 to 100.
+  Your guess: too large
+  Your guess: too small
+  Your guess: too large
+  Your guess: Right. Tries: 4
+case: found at once
+in:
+  37
+out:
+  I think of a number from 1 to 100.
+  Your guess: Right. Tries: 1
+case: the player gives up
+in:
+  50 stop
+out:
+  I think of a number from 1 to 100.
+  Your guess: too large
+  Your guess:
+  No number: the game is over.
+err:
+status: 1

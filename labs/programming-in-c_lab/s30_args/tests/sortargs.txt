@@ -1,0 +1,17 @@
+case: four words
+args: pear apple fig banana
+out:
+  apple
+  banana
+  fig
+  pear
+case: capitals come before small letters
+args: apple Zebra Apple
+out:
+  Apple
+  Zebra
+  apple
+case: one word
+args: alone
+out:
+  alone

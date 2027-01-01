@@ -1,0 +1,5 @@
+case: three lines
+out:
+  C was written at Bell Labs
+  by Dennis Ritchie
+  in 1972.

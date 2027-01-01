@@ -1,0 +1,17 @@
+case: five marks
+in:
+  40 90 60 70 100
+out:
+  Marks, and Ctrl+D at the end:
+  5 marks, mean 72.00, above the mean: 2
+case: all equal
+in:
+  50 50 50
+out:
+  Marks, and Ctrl+D at the end:
+  3 marks, mean 50.00, above the mean: 0
+case: no marks at all
+in:
+out:
+  Marks, and Ctrl+D at the end:
+  0 marks, mean 0.00, above the mean: 0

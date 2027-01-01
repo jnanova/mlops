@@ -1,0 +1,5 @@
+case: one third, and a large float
+out:
+  float:  0.33333334326744079590, about 6 digits
+  double: 0.33333333333333331483, about 15 digits
+  16777216 + 1 as a float: 16777216

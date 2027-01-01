@@ -1,0 +1,8 @@
+case: ten numbers
+in:
+  3 1 4 6 9 2 6 5 3 8
+out:
+  longest rise: 4
+case: no number
+out:
+  longest rise: 0

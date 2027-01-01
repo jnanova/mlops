@@ -1,0 +1,9 @@
+case: from -10 to 50 degrees
+out:
+   -10 degrees: 0.00
+     0 degrees: 0.00
+    10 degrees: 0.25
+    20 degrees: 0.50
+    30 degrees: 0.75
+    40 degrees: 1.00
+    50 degrees: 1.00

@@ -1,0 +1,12 @@
+case: three different digits
+in:
+  472
+out:
+  A number from 100 to 999: Sum of the digits: 13
+  Reversed: 274
+case: a zero at the end
+in:
+  130
+out:
+  A number from 100 to 999: Sum of the digits: 4
+  Reversed: 031

@@ -1,0 +1,12 @@
+case: a loan for a laptop computer
+in:
+  60000 12 12
+out:
+  Loan, interest in per cent a year, months: Instalment: 5330.93 a month
+  Interest paid in all: 3971.13
+case: a loan for a house
+in:
+  2500000 8.5 240
+out:
+  Loan, interest in per cent a year, months: Instalment: 21695.58 a month
+  Interest paid in all: 2706939.40

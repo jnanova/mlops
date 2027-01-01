@@ -1,0 +1,356 @@
+{
+"s01_first/box.py": {
+"1.4": "# TODO 1.4: Print the box with five print statements, using * to repeat a character\n\u0000"
+},
+"s01_first/hello.py": {
+"1.1": "# TODO 1.1: Print \"Hello, Python.\" and, on the next line, one sentence of your own\n\u0000"
+},
+"s01_first/layer.py": {
+"1.6": "# TODO 1.6: Compute weights, biases and parameters, and print the three numbers\n\n",
+"1.7": "# TODO 1.7: Print the memory of the parameters in kilobytes, at 4 bytes for each\n\u0000"
+},
+"s01_first/room.py": {
+"1.3": "# TODO 1.3: Find and correct the three errors below, one at a time\nprnt(\"A room of 6 m by 4 m\")\nprint(\"has an area, in square metres, of)\nprint(6 + 4)\n\u0000"
+},
+"s01_first/seconds.py": {
+"1.2": "# TODO 1.2: Let Python work out the product and print it\n\u0000"
+},
+"s01_first/speed.py": {
+"1.5": "# TODO 1.5: Compute the time in hours, then the speed, and print the speed\n\u0000"
+},
+"s02_numbers/accuracy.py": {
+"2.6": "# TODO 2.6: Read the number of right answers and the number of questions, and print the accuracy\n\u0000"
+},
+"s02_numbers/bill.py": {
+"2.1": "# TODO 2.1: Read the total and the number of people, and print what each one pays, with 2 decimals\n\u0000"
+},
+"s02_numbers/clock.py": {
+"2.2": "# TODO 2.2: Read a whole number of minutes and print it as hours and minutes, such as 3 h 20 min\n\u0000"
+},
+"s02_numbers/distance.py": {
+"2.4": "# TODO 2.4: Read x1, y1, x2 and y2, and print the distance with 3 decimals\n\u0000"
+},
+"s02_numbers/interest.py": {
+"2.5": "# TODO 2.5: Read the deposit, the rate in per cent and the years, and print the final amount\n\u0000"
+},
+"s02_numbers/notes.py": {
+"2.3": "# TODO 2.3: Read the amount and print the number of notes of 500, of 200 and of 100\n\u0000"
+},
+"s02_numbers/tenths.py": {
+"2.7": "# TODO 2.7: Read a, b and c; print whether a + b == c, then whether the two are close\n\u0000"
+},
+"s03_decide/calculator.py": {
+"3.7": "# TODO 3.7: Read a number, one of + - * / and a number; print the result, or a message when there is none\n\u0000"
+},
+"s03_decide/electricity.py": {
+"3.5": "# TODO 3.5: Read the units; 3 rupees each up to 100, 5 each for the next 200, 8 each above 300; print the bill\n\u0000"
+},
+"s03_decide/even.py": {
+"3.1": "# TODO 3.1: Read a whole number and print even or odd\n\u0000"
+},
+"s03_decide/grade.py": {
+"3.2": "# TODO 3.2: Read the mark and print the grade: A from 90, B from 75, C from 60, D from 40, and F below\n\u0000"
+},
+"s03_decide/iris.py": {
+"3.6": "# TODO 3.6: Read the length and the width of a petal and print setosa, versicolor or virginica\n\u0000"
+},
+"s03_decide/leap.py": {
+"3.3": "# TODO 3.3: Read a year and print leap year or common year, with one condition made with and, or, not\n\u0000"
+},
+"s03_decide/triangle.py": {
+"3.4": "# TODO 3.4: Read three lengths and print: not a triangle, equilateral, isosceles or scalene\n\u0000"
+},
+"s04_while/collatz.py": {
+"4.4": "# TODO 4.4: Read n; print the number of steps to reach 1, and the largest number met on the way\n\u0000"
+},
+"s04_while/countdown.py": {
+"4.1": "# TODO 4.1: Read n, print n, n - 1, and so on down to 1, each on its line, then Go\n\u0000"
+},
+"s04_while/digits.py": {
+"4.2": "# TODO 4.2: Read a whole number, not negative, and print the sum of its digits\n\u0000"
+},
+"s04_while/doubling.py": {
+"4.6": "# TODO 4.6: Read the rate in per cent; let 1 rupee grow year by year; print the first year with 2 or more\n\u0000"
+},
+"s04_while/guess.py": {
+"4.3": "# TODO 4.3: Ask for guesses until one is right; print low or high after a wrong one, and count the guesses\n\u0000"
+},
+"s04_while/mean.py": {
+"4.7": "# TODO 4.7: Read numbers up to an empty line and print their mean, or a message if there were none\n\u0000"
+},
+"s04_while/root.py": {
+"4.5": "# TODO 4.5: Read a > 0; start from x = a; replace x by (x + a / x) / 2 until x * x is close to a; print x\n\u0000"
+},
+"s05_for/descent.py": {
+"5.7": "# TODO 5.7: Do 25 steps x = x - rate * slope, where slope = 2 * (x - 3); print the step, x and (x - 3)**2\n\u0000"
+},
+"s05_for/disc.py": {
+"5.5": "# TODO 5.5: For every row r and column c print # if the point is in the disc, else a dot, with no spaces\n\u0000"
+},
+"s05_for/pi.py": {
+"5.6": "# TODO 5.6: Read n; count the random points (x, y) with x*x + y*y <= 1; print 4 times their share of n\n\u0000"
+},
+"s05_for/prime.py": {
+"5.3": "# TODO 5.3: Read n >= 2; look for a divisor from 2 on; stop at the first one; print it, or prime\n\u0000"
+},
+"s05_for/staircase.py": {
+"5.4": "# TODO 5.4: Read n and print n lines; line k holds the numbers 1 to k with one space between them\n\u0000"
+},
+"s05_for/table.py": {
+"5.1": "# TODO 5.1: Read n and print the lines n x 1 = ... to n x 10 = ..., with the numbers lined up on the right\n\u0000"
+},
+"s05_for/total.py": {
+"5.2": "# TODO 5.2: Read n; print the sum 1 + 2 + ... + n and the sum 1*1 + 2*2 + ... + n*n, found with one loop\n\u0000"
+},
+"s06_strings/caesar.py": {
+"6.4": "# TODO 6.4: Read a text and k; print the text in small letters with every letter from a to z moved k places\n\u0000"
+},
+"s06_strings/date.py": {
+"6.1": "# TODO 6.1: Read a date written as year-month-day and print it as day/month/year, such as 30/12/2026\n\u0000"
+},
+"s06_strings/initials.py": {
+"6.5": "# TODO 6.5: Read a full name and print it in the form C. V. Raman\n\u0000"
+},
+"s06_strings/letters.py": {
+"6.7": "# TODO 6.7: Read a text; for each character print it, its code point, and its number of bytes in UTF-8\n\u0000"
+},
+"s06_strings/palindrome.py": {
+"6.3": "# TODO 6.3: Read a text, keep its letters in small case, and print palindrome or not a palindrome\n\u0000"
+},
+"s06_strings/runs.py": {
+"6.6": "# TODO 6.6: Read a text and print each character followed by how many times it stands in a row\n\u0000"
+},
+"s06_strings/vowels.py": {
+"6.2": "# TODO 6.2: Read a text and print how many of its characters are vowels, in capital or small letters\n\u0000"
+},
+"s07_functions/functions.py": {
+"7.1": "    # TODO 7.1: Return 1.8 times celsius, plus 32\n    raise NotImplementedError(\"TODO 7.1\")\n\n",
+"7.2": "    # TODO 7.2: Return the condition of Session 3 itself, without if\n    raise NotImplementedError(\"TODO 7.2\")\n\n",
+"7.3": "    # TODO 7.3: Add the digits of n in a loop, and return the sum\n    raise NotImplementedError(\"TODO 7.3\")\n\n",
+"7.4": "    # TODO 7.4: Try the divisors d while d * d <= n, and return as soon as the answer is known\n    raise NotImplementedError(\"TODO 7.4\")\n\n",
+"7.5": "    # TODO 7.5: Go through the numbers from a to b and call is_prime for each\n    raise NotImplementedError(\"TODO 7.5\")\n\n",
+"7.6": "    # TODO 7.6: Return the value of the sigmoid function, with math.exp\n    raise NotImplementedError(\"TODO 7.6\")\n\n",
+"7.7": "    # TODO 7.7: Compute the weighted sum of the inputs, and return its sigmoid\n    raise NotImplementedError(\"TODO 7.7\")\n\u0000"
+},
+"s08_design/month.py": {
+"8.3": "    # TODO 8.3: February has 28 or 29 days; April, June, September and November have 30; the others 31\n    raise NotImplementedError(\"TODO 8.3\")\n\n",
+"8.4": "    # TODO 8.4: Days of the full years (with one more for every leap year), of the full months, and of this month\n    raise NotImplementedError(\"TODO 8.4\")\n\n",
+"8.5": "    # TODO 8.5: 1 January of the year 1 is a Monday in this calendar: use the remainder by 7\n    raise NotImplementedError(\"TODO 8.5\")\n\n",
+"8.6": "    # TODO 8.6: The name and year; the line Mo Tu We Th Fr Sa Su; then the days, 3 characters each, in weeks\n    raise NotImplementedError(\"TODO 8.6\")\n\n",
+"8.7": "# TODO 8.7: If this file is run as a program, print the month and year given on the command line\n# (nothing yet: the program prints nothing)\n\u0000"
+},
+"s08_design/shapes.py": {
+"8.1": "# TODO 8.1: Define line(width, char=\"*\") : return a string of width times char\ndef line(width, char=\"*\"):\n    \"\"\"A line of width equal characters.\"\"\"\n    raise NotImplementedError(\"TODO 8.1\")\n\n",
+"8.2": "    # TODO 8.2: Print the box with line: a full line, height - 2 lines with one char at each end, a full line\n    raise NotImplementedError(\"TODO 8.2\")\n\n"
+},
+"s09_testing/roman.py": {
+"9.3": "    # TODO 9.3: 9 is one ten, 4 is one five; the others are a five from 5 on, followed by the right number of ones\n    raise NotImplementedError(\"TODO 9.3\")\n\n",
+"9.4": "    # TODO 9.4: Join the thousands (M repeated), the hundreds (C, D, M), the tens (X, L, C) and the ones (I, V, X)\n    raise NotImplementedError(\"TODO 9.4\")\n\n",
+"9.5": "    # TODO 9.5: Add the value of each sign, but subtract it if the sign after it has a larger value\n    raise NotImplementedError(\"TODO 9.5\")\n\u0000"
+},
+"s09_testing/test_both_ways.py": {
+"9.6": "# TODO 9.6: For every n from 1 to 3999, from_roman(to_roman(n)) must be n\n\u0000"
+},
+"s09_testing/test_grade.py": {
+"9.2": "# TODO 9.2: Test grade at every limit and just below it: 90 and 89, 75 and 74, 60 and 59, 40 and 39\n\u0000"
+},
+"s09_testing/test_leap.py": {
+"9.1": "# TODO 9.1: Write two test functions: one for usual years, one for the full centuries 1900 and 2000\n\u0000"
+},
+"s09_testing/test_prime.py": {
+"9.7": "# TODO 9.7: Write slow_is_prime(n), which counts all divisors of n from 1 to n; compare it with is_prime for 0 to 500\n\u0000"
+},
+"s10_debug/average.py": {
+"10.2": "# TODO 10.2: When no number is typed, print \"No numbers were typed.\" instead of stopping with an error\ndef report(total, count):\n    print(f\"Mean of {count} numbers: {mean(total, count):.2f}\")\n\n"
+},
+"s10_debug/coldest.py": {
+"10.4": "# TODO 10.4: For 31, 28.5 and 30 the program prints 0; correct it so that it prints the lowest temperature typed\nlowest = 0\ntext = input(\"Temperature (empty to stop): \")\nwhile text != \"\":\n    t = float(text)\n    if t < lowest:\n        lowest = t\n    text = input(\"Temperature (empty to stop): \")\nprint(\"Lowest:\", lowest)\n\u0000"
+},
+"s10_debug/digits.py": {
+"10.3": "# TODO 10.3: Print n and total in every round, find the wrong line, correct it, and remove the print\ndef digit_sum(n):\n    \"\"\"The sum of the digits of a whole number n >= 0.\"\"\"\n    total = 0\n    while n > 0:\n        total = total + n % 10\n        n = n / 10\n    return total\n\n"
+},
+"s10_debug/interest.py": {
+"10.6": "# TODO 10.6: Follow the loop with the debugger, count its rounds, and correct the function\ndef value_after(deposit, rate, years):\n    \"\"\"The value of a deposit after some years at a rate in per cent.\"\"\"\n    amount = deposit\n    for year in range(1, years):\n        amount = amount + amount * rate / 100\n    return amount\n\n"
+},
+"s10_debug/primes.py": {
+"10.5": "# TODO 10.5: Correct the function; first say in one sentence why is_prime(9) is True\ndef is_prime(n):\n    \"\"\"True if the whole number n >= 2 is prime.\"\"\"\n    for d in range(2, n):\n        if n % d == 0:\n            return False\n        else:\n            return True\n    return True\n\n"
+},
+"s10_debug/shares.py": {
+"10.1": "# TODO 10.1: Correct the program so that it prints what each person pays\ntotal = float(input(\"Total of the bill in rupees: \"))\npeople = input(\"Number of people: \")\nshare = total / people\nprint(f\"Each person pays {share:.2f} rupees.\")\n\u0000"
+},
+"s10_debug/test_mended.py": {
+"10.7": "# TODO 10.7: Write three test functions, each of which would have failed before the correction\n\u0000"
+},
+"s11_recursion/recursion.py": {
+"11.1": "    # TODO 11.1: The case n == 0 needs no call; every other n uses the factorial of n - 1\n    raise NotImplementedError(\"TODO 11.1\")\n\n",
+"11.2": "    # TODO 11.2: Compute the power for n // 2 once and square it; for an odd n multiply by x once more\n    raise NotImplementedError(\"TODO 11.2\")\n\n",
+"11.3": "    # TODO 11.3: If b is 0 the answer is a; else it is the greatest common divisor of b and a % b\n    raise NotImplementedError(\"TODO 11.3\")\n\n",
+"11.4": "    # TODO 11.4: The last digit is n % 2; the digits before it are the binary form of n // 2\n    raise NotImplementedError(\"TODO 11.4\")\n\n",
+"11.5": "    # TODO 11.5: Move n - 1 discs out of the way, move the largest disc and print it, move the n - 1 discs onto it\n    raise NotImplementedError(\"TODO 11.5\")\n\n",
+"11.6": "    # TODO 11.6: One call for n < 2; else one, plus the calls for n - 1, plus the calls for n - 2\n    raise NotImplementedError(\"TODO 11.6\")\n\n",
+"11.7": "    # TODO 11.7: The middle of a 3 by 3 block is a hole; else ask the same question about r // 3 and c // 3\n    raise NotImplementedError(\"TODO 11.7\")\n\u0000"
+},
+"s12_review/review.py": {
+"12.1": "    # TODO 12.1: Go over the 13 positions; even positions count once, odd positions three times\n    raise NotImplementedError(\"TODO 12.1\")\n\n",
+"12.2": "    # TODO 12.2: Split with // and %; two digits for the seconds, and for the minutes when there are hours\n    raise NotImplementedError(\"TODO 12.2\")\n\n",
+"12.4": "    # TODO 12.4: The last stride was of one step or of two; add the ways for the two cases\n    raise NotImplementedError(\"TODO 12.4\")\n\u0000"
+},
+"s12_review/test_fare.py": {
+"12.3": "# TODO 12.3: Test each case of the description, the values where one case ends and the next begins, and the error\n\u0000"
+},
+"s13_lists/lists.py": {
+"13.1": "    # TODO 13.1: Add the numbers in a loop, and divide by how many there are\n    raise NotImplementedError(\"TODO 13.1\")\n\n",
+"13.2": "    # TODO 13.2: Remember the index of the largest value so far, not the value\n    raise NotImplementedError(\"TODO 13.2\")\n\n",
+"13.3": "    # TODO 13.3: Start with an empty list and append the total after each value\n    raise NotImplementedError(\"TODO 13.3\")\n\n",
+"13.4": "    # TODO 13.4: Fill a new list with append\n    raise NotImplementedError(\"TODO 13.4\")\n\n",
+"13.5": "    # TODO 13.5: Give each element its new value, by its index\n    raise NotImplementedError(\"TODO 13.5\")\n\n",
+"13.6": "    # TODO 13.6: Take the slices of length k and use mean\n    raise NotImplementedError(\"TODO 13.6\")\n\n",
+"13.7": "    # TODO 13.7: Add the products of the values at the same index\n    raise NotImplementedError(\"TODO 13.7\")\n\u0000"
+},
+"s14_sorting/grid.py": {
+"14.5": "    # TODO 14.5: Append rows, each of them a new list\n    raise NotImplementedError(\"TODO 14.5\")\n\n",
+"14.6": "    # TODO 14.6: Two loops over the rows r-1 to r+1 and the columns c-1 to c+1; skip the cell itself and the outside\n    raise NotImplementedError(\"TODO 14.6\")\n\n",
+"14.7": "    # TODO 14.7: Fill a new grid; do not change the old one while you count\n    raise NotImplementedError(\"TODO 14.7\")\n\u0000"
+},
+"s14_sorting/sorting.py": {
+"14.1": "    # TODO 14.1: Look at the elements one after the other\n    raise NotImplementedError(\"TODO 14.1\")\n\n",
+"14.2": "    # TODO 14.2: Keep a first and a last index; compare x with the element in the middle; leave one half out\n    raise NotImplementedError(\"TODO 14.2\")\n\n",
+"14.3": "    # TODO 14.3: For each place i, find the smallest element from i on and exchange it with the element at i\n    raise NotImplementedError(\"TODO 14.3\")\n\n",
+"14.4": "    # TODO 14.4: From the last place down to 1: exchange the element with one at a random place from 0 to it\n    raise NotImplementedError(\"TODO 14.4\")\n\u0000"
+},
+"s15_tuples_sets/tuples_sets.py": {
+"15.1": "    # TODO 15.1: One loop, two names; return both with a comma between them\n    raise NotImplementedError(\"TODO 15.1\")\n\n",
+"15.2": "    # TODO 15.2: Go over the pairs of coordinates with zip and add the squares of their differences\n    raise NotImplementedError(\"TODO 15.2\")\n\n",
+"15.3": "    # TODO 15.3: Go over the points with enumerate and remember the index of the nearest so far\n    raise NotImplementedError(\"TODO 15.3\")\n\n",
+"15.4": "    # TODO 15.4: Make a set of the words of each text; take what is in both; sort it\n    raise NotImplementedError(\"TODO 15.4\")\n\n",
+"15.5": "    # TODO 15.5: Use & and |\n    raise NotImplementedError(\"TODO 15.5\")\n\n",
+"15.6": "    # TODO 15.6: Keep a set of the items seen so far\n    raise NotImplementedError(\"TODO 15.6\")\n\n",
+"15.7": "    # TODO 15.7: Shuffle a copy with random.Random(seed).shuffle and cut it with two slices\n    raise NotImplementedError(\"TODO 15.7\")\n\u0000"
+},
+"s16_dicts/dicts.py": {
+"16.1": "    # TODO 16.1: Add 1 to the count of each word; a word that is new starts at 0\n    raise NotImplementedError(\"TODO 16.1\")\n\n",
+"16.2": "    # TODO 16.2: Make a list of the pairs (-count, word), sort it, and take the first n\n    raise NotImplementedError(\"TODO 16.2\")\n\n",
+"16.3": "    # TODO 16.3: The value for each key is a list; append a word that is not in it yet\n    raise NotImplementedError(\"TODO 16.3\")\n\n",
+"16.4": "    # TODO 16.4: Go over d.items(); the old value is the new key\n    raise NotImplementedError(\"TODO 16.4\")\n\n",
+"16.5": "    # TODO 16.5: Look up each item; if it has no price, put it on the list\n    raise NotImplementedError(\"TODO 16.5\")\n\n",
+"16.6": "    # TODO 16.6: If n is in known, return its value; else compute it, keep it in known, and return it\n    raise NotImplementedError(\"TODO 16.6\")\n\n",
+"16.7": "    # TODO 16.7: Count the labels, then look for the largest count\n    raise NotImplementedError(\"TODO 16.7\")\n\u0000"
+},
+"s17_comprehend/comprehend.py": {
+"17.1": "    # TODO 17.1: One list comprehension with a condition\n    raise NotImplementedError(\"TODO 17.1\")\n\n",
+"17.2": "    # TODO 17.2: One new row for each column c: the elements row[c] of all rows\n    raise NotImplementedError(\"TODO 17.2\")\n\n",
+"17.3": "    # TODO 17.3: Use the rows of transpose(b) as the columns of b, and sum(x * y for ...) for the dot product\n    raise NotImplementedError(\"TODO 17.3\")\n\n",
+"17.4": "    # TODO 17.4: Use sorted with a key: a lambda that gives the tuple (-points, name)\n    raise NotImplementedError(\"TODO 17.4\")\n\n",
+"17.5": "    # TODO 17.5: Yield the slices that start at 0, size, 2 * size, ...\n    raise NotImplementedError(\"TODO 17.5\")\n\n",
+"17.6": "    # TODO 17.6: Keep the primes found so far; n is prime if none of them with p * p <= n divides it\n    raise NotImplementedError(\"TODO 17.6\")\n\n",
+"17.7": "    # TODO 17.7: Halve the interval; keep the half at whose ends f has different signs\n    raise NotImplementedError(\"TODO 17.7\")\n\u0000"
+},
+"s18_bigrams/bigrams.py": {
+"18.1": "    # TODO 18.1: Join three lists with +\n    raise NotImplementedError(\"TODO 18.1\")\n\n",
+"18.2": "    # TODO 18.2: A dictionary of dictionaries: for every sentence, go over the pairs of neighbours in its tokens\n    raise NotImplementedError(\"TODO 18.2\")\n\n",
+"18.3": "    # TODO 18.3: The count of the pair, divided by the sum of all counts after a\n    raise NotImplementedError(\"TODO 18.3\")\n\n",
+"18.4": "    # TODO 18.4: Use min over the tokens after a, with a key as in step 17.4\n    raise NotImplementedError(\"TODO 18.4\")\n\n",
+"18.5": "    # TODO 18.5: Add up the probabilities until the sum is larger than u\n    raise NotImplementedError(\"TODO 18.5\")\n\n",
+"18.6": "    # TODO 18.6: A loop with draw\n    raise NotImplementedError(\"TODO 18.6\")\n\n",
+"18.7": "    # TODO 18.7: Add -math.log(p) for every pair; divide by the number of pairs; take math.exp\n    raise NotImplementedError(\"TODO 18.7\")\n\u0000"
+},
+"s19_files/textfiles.py": {
+"19.1": "    # TODO 19.1: Open the file with with; go through its lines; cut the \"\\n\" off with rstrip\n    raise NotImplementedError(\"TODO 19.1\")\n\n",
+"19.2": "    # TODO 19.2: Use read_lines, and split each line at the tab, \"\\t\"\n    raise NotImplementedError(\"TODO 19.2\")\n\n",
+"19.3": "    # TODO 19.3: The words of a verse are re.findall(r\"[a-z']+\", verse.lower())\n    raise NotImplementedError(\"TODO 19.3\")\n\n",
+"19.4": "    # TODO 19.4: Open the file with the mode \"w\"; write each line with its \"\\n\"\n    raise NotImplementedError(\"TODO 19.4\")\n\n",
+"19.5": "    # TODO 19.5: The words of a line are, in turn, a name and its value\n    raise NotImplementedError(\"TODO 19.5\")\n\n",
+"19.6": "    # TODO 19.6: Use max with a key\n    raise NotImplementedError(\"TODO 19.6\")\n\n",
+"19.7": "    # TODO 19.7: Path(folder).glob(\"*.txt\") gives the paths; a path has a name\n    raise NotImplementedError(\"TODO 19.7\")\n\u0000"
+},
+"s20_csv/ask.py": {
+"20.7": "    # TODO 20.7: In an endless loop: try to convert; except ValueError, say what is wrong; return a number in the range\n    raise NotImplementedError(\"TODO 20.7\")\n\n"
+},
+"s20_csv/weather.py": {
+"20.1": "    # TODO 20.1: An empty text becomes None and not 0\n    raise NotImplementedError(\"TODO 20.1\")\n\n",
+"20.2": "    # TODO 20.2: Go through csv.DictReader(f), keep the rows of the city, convert with to_number\n    raise NotImplementedError(\"TODO 20.2\")\n\n",
+"20.3": "    # TODO 20.3: Make a list of the known values first\n    raise NotImplementedError(\"TODO 20.3\")\n\n",
+"20.4": "    # TODO 20.4: max with a key, over the days whose tmax is not None\n    raise NotImplementedError(\"TODO 20.4\")\n\n",
+"20.5": "    # TODO 20.5: Group the values by month; the month is int(date[5:7]); then use mean_known\n    raise NotImplementedError(\"TODO 20.5\")\n\n",
+"20.6": "    # TODO 20.6: csv.writer(f) has a method writerow, which takes a list\n    raise NotImplementedError(\"TODO 20.6\")\n\u0000"
+},
+"s21_modules/flashcards.py": {
+"21.6": "    # TODO 21.6: Make a parser, add the three arguments, return parser.parse_args()\n    raise NotImplementedError(\"TODO 21.6\")\n\n",
+"21.7": "    # TODO 21.7: Load the cards; ask args.number of them with choose and check_answer; print the result; save the cards\n    raise NotImplementedError(\"TODO 21.7\")\n\n"
+},
+"s21_modules/quiz.py": {
+"21.3": "    # TODO 21.3: Compare strip().lower() of both; then change the two counts of the card\n    raise NotImplementedError(\"TODO 21.3\")\n\n",
+"21.4": "    # TODO 21.4: Wrong answers are asked - right\n    raise NotImplementedError(\"TODO 21.4\")\n\n",
+"21.5": "    # TODO 21.5: rng.choices(cards, weights) returns a list with one card\n    raise NotImplementedError(\"TODO 21.5\")\n\u0000"
+},
+"s21_modules/store.py": {
+"21.1": "    # TODO 21.1: json.load(f) reads the whole list; catch the FileNotFoundError\n    raise NotImplementedError(\"TODO 21.1\")\n\n",
+"21.2": "    # TODO 21.2: json.dump with ensure_ascii=False and indent=2\n    raise NotImplementedError(\"TODO 21.2\")\n\u0000"
+},
+"s22_classes/running.py": {
+"22.6": "        # TODO 22.6: With d = x - old mean: the mean grows by d / count, the squares by d * (x - new mean)\n        raise NotImplementedError(\"TODO 22.6\")\n\n",
+"22.7": "        # TODO 22.7: Refuse an empty sample; then one line\n        raise NotImplementedError(\"TODO 22.7\")\n\u0000"
+},
+"s22_classes/wallet.py": {
+"22.1": "    # TODO 22.1: Write __init__(self, owner, balance=0): keep the owner and the balance, and an empty list history\n    def __init__(self, owner, balance=0):\n        raise NotImplementedError(\"TODO 22.1\")\n\n",
+"22.2": "        # TODO 22.2: First refuse a wrong amount, then change the wallet\n        raise NotImplementedError(\"TODO 22.2\")\n\n",
+"22.3": "        # TODO 22.3: Two reasons to refuse\n        raise NotImplementedError(\"TODO 22.3\")\n\n",
+"22.4": "        # TODO 22.4: Return the text, with !r for the owner\n        raise NotImplementedError(\"TODO 22.4\")\n\n",
+"22.5": "        # TODO 22.5: Use pay and receive, in the right order\n        raise NotImplementedError(\"TODO 22.5\")\n\u0000"
+},
+"s23_objects/flowers.py": {
+"23.4": "# TODO 23.4: Write the data class Flower with four floats and the string species, and the method point\nclass Flower:\n    \"\"\"The four measurements of a flower in cm, and its species.\"\"\"\n\n    def __init__(self, *values):\n        raise NotImplementedError(\"TODO 23.4\")\n\n"
+},
+"s23_objects/models.py": {
+"23.5": "        # TODO 23.5: Count with self.predict: it works for every model that has a predict\n        raise NotImplementedError(\"TODO 23.5\")\n\n",
+"23.6": "    # TODO 23.6: fit keeps the points and the labels; predict looks for the nearest point with math.dist\n    def fit(self, points, labels):\n        raise NotImplementedError(\"TODO 23.6\")\n    \n    def predict(self, point):\n        raise NotImplementedError(\"TODO 23.6\")\n\n",
+"23.7": "        # TODO 23.7: Two loops; for a wrong answer, sign = 1 or -1; weight + sign * x for every weight\n        raise NotImplementedError(\"TODO 23.7\")\n\u0000"
+},
+"s23_objects/vector.py": {
+"23.1": "        # TODO 23.1: Return a new Vector with the sums of the coordinates\n        raise NotImplementedError(\"TODO 23.1\")\n\n",
+"23.2": "        # TODO 23.2: Multiply every coordinate by the number\n        raise NotImplementedError(\"TODO 23.2\")\n\n",
+"23.3": "        # TODO 23.3: abs(v) calls this method\n        raise NotImplementedError(\"TODO 23.3\")\n\u0000"
+},
+"s24_review/library.py": {
+"24.1": "    # TODO 24.1: csv.DictReader; treat the empty field before int\n    raise NotImplementedError(\"TODO 24.1\")\n\n",
+"24.2": "    # TODO 24.2: One dictionary, one loop with unpacking\n    raise NotImplementedError(\"TODO 24.2\")\n\n",
+"24.3": "    # TODO 24.3: A comprehension with a condition, and sorted with a key\n    raise NotImplementedError(\"TODO 24.3\")\n\n",
+"24.4": "    # TODO 24.4: Write __init__(self, book), join(self, member), next(self) and __len__(self)\n    def __init__(self, book):\n        \"\"\"Keeps the title of the book; at the start nobody waits.\"\"\"\n        raise NotImplementedError(\"TODO 24.4\")\n    \n    def join(self, member):\n        \"\"\"Puts a member at the end. ValueError if the member is waiting already.\"\"\"\n        raise NotImplementedError(\"TODO 24.4\")\n    \n    def next(self):\n        \"\"\"Takes the first member off and returns the name; None if nobody waits.\"\"\"\n        raise NotImplementedError(\"TODO 24.4\")\n    \n    def __len__(self):\n        \"\"\"How many members wait: len(w).\"\"\"\n        raise NotImplementedError(\"TODO 24.4\")\n\u0000"
+},
+"s25_numpy/arrays.py": {
+"25.1": "    # TODO 25.1: The same formula as for one number; no loop\n    raise NotImplementedError(\"TODO 25.1\")\n\n",
+"25.2": "    # TODO 25.2: The method mean with the right axis\n    raise NotImplementedError(\"TODO 25.2\")\n\n",
+"25.3": "    # TODO 25.3: A comparison gives an array of True and False; sum counts the True ones\n    raise NotImplementedError(\"TODO 25.3\")\n\n",
+"25.4": "    # TODO 25.4: A copy, a mask of the missing places, and an assignment through the mask\n    raise NotImplementedError(\"TODO 25.4\")\n\n",
+"25.5": "    # TODO 25.5: Two reductions along the rows, and broadcasting\n    raise NotImplementedError(\"TODO 25.5\")\n\n",
+"25.6": "    # TODO 25.6: The mean of an array of True and False\n    raise NotImplementedError(\"TODO 25.6\")\n\n",
+"25.7": "    # TODO 25.7: Subtract the largest, then np.exp, then divide by the sum\n    raise NotImplementedError(\"TODO 25.7\")\n\n",
+"25.8": "    # TODO 25.8: Broadcasting, squares, a sum along each row, a square root\n    raise NotImplementedError(\"TODO 25.8\")\n\u0000"
+},
+"s26_images/images.py": {
+"26.1": "    # TODO 26.1: np.loadtxt with delimiter=\",\" and dtype=int; then slices and reshape\n    raise NotImplementedError(\"TODO 26.1\")\n\n",
+"26.2": "    # TODO 26.2: 16 minus every value\n    raise NotImplementedError(\"TODO 26.2\")\n\n",
+"26.3": "    # TODO 26.3: A slice that takes the columns backwards\n    raise NotImplementedError(\"TODO 26.3\")\n\n",
+"26.4": "    # TODO 26.4: An addition, and np.clip\n    raise NotImplementedError(\"TODO 26.4\")\n\n",
+"26.5": "    # TODO 26.5: For each digit: a mask, the images that it chooses, their mean\n    raise NotImplementedError(\"TODO 26.5\")\n\n",
+"26.6": "    # TODO 26.6: The squared distance to each of the ten means, and argmin\n    raise NotImplementedError(\"TODO 26.6\")\n\n",
+"26.7": "    # TODO 26.7: The squared distances, the first k places of argsort, the votes with np.bincount\n    raise NotImplementedError(\"TODO 26.7\")\n\n",
+"26.8": "    # TODO 26.8: Start with zeros, and count the pairs\n    raise NotImplementedError(\"TODO 26.8\")\n\u0000"
+},
+"s27_charts/charts.py": {
+"27.1": "    # TODO 27.1: A line with a label for each city; the names of the axes; a legend\n    return fig\n",
+"27.2": "    # TODO 27.2: ax.barh, the first word at the top, the name of the x axis\n    return fig\n",
+"27.3": "    # TODO 27.3: A table of random whole numbers from 1 to 6 with n rows and 2 columns; its sums along the rows\n    raise NotImplementedError(\"TODO 27.3\")\n\n",
+"27.4": "    # TODO 27.4: A histogram with one bar for each sum, in shares; the points; names and legend\n    return fig\n",
+"27.5": "    # TODO 27.5: For each species a mask and a scatter; names and legend\n    return fig\n",
+"27.6": "    # TODO 27.6: rng.choice for the steps, np.cumsum for the places, and the 0 in front\n    raise NotImplementedError(\"TODO 27.6\")\n\n",
+"27.7": "    # TODO 27.7: The last place of each walk, squared; the mean; the square root\n    raise NotImplementedError(\"TODO 27.7\")\n\n"
+},
+"s29_review/cricket.py": {
+"29.1": "    # TODO 29.1: This function has two errors: find them and mend them\n    overs = balls / 6\n    rest = balls % 10\n    return f\"{overs}.{rest}\"\n\n",
+"29.2": "    # TODO 29.2: csv.DictReader, and a dictionary of lists\n    raise NotImplementedError(\"TODO 29.2\")\n\n",
+"29.3": "    # TODO 29.3: Two sums and a test\n    raise NotImplementedError(\"TODO 29.3\")\n\n",
+"29.4": "    # TODO 29.4: The methods __init__, add and __repr__\n    def __init__(self):\n        raise NotImplementedError(\"TODO 29.4\")\n\n",
+"29.5": "    # TODO 29.5: An array of zeros, a mask, and one division\n    raise NotImplementedError(\"TODO 29.5\")\n\u0000"
+}
+}

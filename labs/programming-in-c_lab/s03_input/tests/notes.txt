@@ -1,0 +1,24 @@
+case: every kind is needed
+in:
+  2768
+out:
+  Amount in rupees: 500: 5
+  100: 2
+   10: 6
+    1: 8
+case: less than ten rupees
+in:
+  9
+out:
+  Amount in rupees: 500: 0
+  100: 0
+   10: 0
+    1: 9
+case: exactly one note
+in:
+  500
+out:
+  Amount in rupees: 500: 1
+  100: 0
+   10: 0
+    1: 0

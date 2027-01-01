@@ -1,0 +1,35 @@
+case: eight numbers with mean 5 and standard deviation 2
+in:
+  2 4 4 4 5 5 7 9
+out:
+  numbers                    8
+  mean                   5.000
+  smallest               2.000
+  largest                9.000
+  mean (Welford)         5.000
+  standard deviation     2.000
+case: all negative
+in:
+  -3 -1 -2
+out:
+  numbers                    3
+  mean                  -2.000
+  smallest              -3.000
+  largest               -1.000
+  mean (Welford)        -2.000
+  standard deviation     0.816
+case: one number
+in:
+  6.5
+out:
+  numbers                    1
+  mean                   6.500
+  smallest               6.500
+  largest                6.500
+  mean (Welford)         6.500
+  standard deviation     0.000
+case: an empty file
+out:
+  no numbers
+err:
+status: 1

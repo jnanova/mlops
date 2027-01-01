@@ -1,0 +1,6 @@
+case: three shapes
+out:
+  circle     3.1416
+  rectangle  7.5000
+  triangle   6.0000
+  32 bytes for each shape

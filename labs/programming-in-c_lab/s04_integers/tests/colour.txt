@@ -1,0 +1,18 @@
+case: the dark blue of these notes
+in:
+  27 42 74
+out:
+  Red, green and blue, each from 0 to 255: #1B2A4A
+  1780298
+case: white
+in:
+  255 255 255
+out:
+  Red, green and blue, each from 0 to 255: #FFFFFF
+  16777215
+case: a zero in front
+in:
+  5 128 0
+out:
+  Red, green and blue, each from 0 to 255: #058000
+  360448

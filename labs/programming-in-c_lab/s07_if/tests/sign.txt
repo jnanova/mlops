@@ -1,0 +1,15 @@
+case: positive
+in:
+  12
+out:
+  A whole number: positive
+case: negative
+in:
+  -3
+out:
+  A whole number: negative
+case: zero
+in:
+  0
+out:
+  A whole number: zero

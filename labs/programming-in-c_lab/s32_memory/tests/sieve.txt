@@ -1,0 +1,17 @@
+case: up to 100
+args: 100
+out:
+  primes up to 100: 25, the largest is 97
+case: up to a million
+args: 1000000
+out:
+  primes up to 1000000: 78498, the largest is 999983
+case: the smallest limit
+args: 2
+out:
+  primes up to 2: 1, the largest is 2
+case: no limit
+out:
+err:
+  usage: sieve LIMIT
+status: 1

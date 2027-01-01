@@ -1,0 +1,121 @@
+varied,seed,accuracy
+start values,0,0.81938
+start values,1,0.81938
+start values,2,0.81938
+start values,3,0.81609
+start values,4,0.81773
+start values,5,0.81938
+start values,6,0.81938
+start values,7,0.82102
+start values,8,0.82102
+start values,9,0.81609
+start values,10,0.82266
+start values,11,0.81938
+start values,12,0.81281
+start values,13,0.82266
+start values,14,0.81609
+start values,15,0.8243
+start values,16,0.82102
+start values,17,0.81117
+start values,18,0.81609
+start values,19,0.81938
+start values,20,0.82266
+start values,21,0.82594
+start values,22,0.82102
+start values,23,0.81609
+start values,24,0.81773
+start values,25,0.81609
+start values,26,0.82266
+start values,27,0.81445
+start values,28,0.8243
+start values,29,0.82102
+order,0,0.81938
+order,1,0.82102
+order,2,0.81609
+order,3,0.81773
+order,4,0.81773
+order,5,0.82102
+order,6,0.81281
+order,7,0.81609
+order,8,0.81117
+order,9,0.81609
+order,10,0.81938
+order,11,0.81609
+order,12,0.81445
+order,13,0.81773
+order,14,0.81445
+order,15,0.81609
+order,16,0.82266
+order,17,0.81609
+order,18,0.8243
+order,19,0.81773
+order,20,0.81609
+order,21,0.81773
+order,22,0.82102
+order,23,0.81609
+order,24,0.82102
+order,25,0.81938
+order,26,0.81938
+order,27,0.81609
+order,28,0.82102
+order,29,0.82266
+split,0,0.81938
+split,1,0.77668
+split,2,0.78982
+split,3,0.78654
+split,4,0.79803
+split,5,0.7931
+split,6,0.8046
+split,7,0.78161
+split,8,0.79639
+split,9,0.78325
+split,10,0.78325
+split,11,0.7734
+split,12,0.77997
+split,13,0.79803
+split,14,0.80788
+split,15,0.78161
+split,16,0.78161
+split,17,0.79639
+split,18,0.77504
+split,19,0.77833
+split,20,0.81445
+split,21,0.78325
+split,22,0.78489
+split,23,0.79146
+split,24,0.77833
+split,25,0.79475
+split,26,0.79967
+split,27,0.77833
+split,28,0.77997
+split,29,0.7931
+all three,0,0.81938
+all three,1,0.77668
+all three,2,0.7931
+all three,3,0.78489
+all three,4,0.79475
+all three,5,0.8046
+all three,6,0.80952
+all three,7,0.78161
+all three,8,0.79475
+all three,9,0.78489
+all three,10,0.78161
+all three,11,0.77833
+all three,12,0.77504
+all three,13,0.79967
+all three,14,0.80952
+all three,15,0.77997
+all three,16,0.77668
+all three,17,0.79146
+all three,18,0.77176
+all three,19,0.77668
+all three,20,0.81445
+all three,21,0.78325
+all three,22,0.78161
+all three,23,0.78982
+all three,24,0.78818
+all three,25,0.79475
+all three,26,0.79967
+all three,27,0.78325
+all three,28,0.78489
+all three,29,0.79475

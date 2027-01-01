@@ -1,0 +1,3 @@
+case: the program
+out:
+  gain rainbow

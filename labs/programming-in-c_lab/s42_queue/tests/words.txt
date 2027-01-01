@@ -1,0 +1,13 @@
+case: a short text
+args: 3
+in:
+  The rain came, and the well was full.
+  After the rain the children came to the well.
+out:
+  17 words, 10 different
+     5 the
+     2 came
+     2 rain
+case: no word
+out:
+  0 words, 0 different

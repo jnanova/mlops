@@ -1,0 +1,760 @@
+name,with_typos,group,new_word,word12,word12_typos,char,char_typos
+Afresh,Afresh,Beverages,True,Sugary snacks,Sugary snacks,Beverages,Beverages
+Olive Focaccia Bread,Olive cucacccia Bread,Cereals and potatoes,True,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes
+Millet House Malt,Mille House Mal,Beverages,True,Cereals and potatoes,Salty snacks,Cereals and potatoes,Sugary snacks
+Wet Idly Batter,Wee Idly Batterr,Cereals and potatoes,True,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes
+Whey Protein Bar Chocolate Fudge,Whey Procein Bar Chooclwte Fuudge,Sugary snacks,False,Sugary snacks,Sugary snacks,Sugary snacks,Sugary snacks
+Mix Fruit Candy,Mix Fuit Cany,Sugary snacks,False,Sugary snacks,Salty snacks,Sugary snacks,Beverages
+Kerala Nendran Banana Chips,Kerala endran BBanana Chipps,Salty snacks,False,Salty snacks,Salty snacks,Salty snacks,Salty snacks
+Indian Classic Masala Noodles,gndian Classic Mosala Noodles,Cereals and potatoes,False,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes
+Maaza,Maaza,Beverages,False,Beverages,Beverages,Beverages,Beverages
+Bapuda Farm Tofu,Bapuda Farm Tofu,Cereals and potatoes,True,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes
+Pomegranate 100% Juice,Pomejranate 100% Juice,Beverages,False,Beverages,Beverages,Beverages,Beverages
+Light Soy Sauce,Light Sfy tauce,Fats and sauces,False,Fats and sauces,Sugary snacks,Fats and sauces,Fats and sauces
+pink grapefruit spirulina bluwatee,pink grapefmwit spirlina bluwatee,Beverages,True,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes,Beverages
+almond,almmnd,Salty snacks,False,Beverages,Sugary snacks,Beverages,Beverages
+Goodmylk Mylk,Goodmylk Mylkk,Beverages,True,Sugary snacks,Sugary snacks,Sugary snacks,Sugary snacks
+Oreo Original chocolate sandwich biscuits,Oreo Originaal chocolate sandcich biscuits,Sugary snacks,False,Sugary snacks,Sugary snacks,Sugary snacks,Sugary snacks
+India Gate Basmati Rice Dubar,India Gae Basmati ice Dubar,Cereals and potatoes,True,Cereals and potatoes,Milk and dairy products,Cereals and potatoes,Milk and dairy products
+Pulav Basmati Rice,Pulav Basmati Rile,Cereals and potatoes,False,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes
+Tofu,Tofl,Cereals and potatoes,False,Cereals and potatoes,Sugary snacks,Cereals and potatoes,Cereals and potatoes
+Dry Roasted Edamame,Dry Rostedd Edamame,Cereals and potatoes,True,Salty snacks,Salty snacks,Salty snacks,Cereals and potatoes
+Toned Milk,oned MMilk,Milk and dairy products,False,Milk and dairy products,Sugary snacks,Milk and dairy products,Milk and dairy products
+Greek Yogurt Natural,Greek Yogurt Natlral,Milk and dairy products,False,Milk and dairy products,Milk and dairy products,Milk and dairy products,Milk and dairy products
+Muesli Cranberry & Blueberry,Mueesli CCranerry & Blueberry,Cereals and potatoes,False,Cereals and potatoes,Milk and dairy products,Cereals and potatoes,Cereals and potatoes
+Classic Pizza Sauce,Classic Pizza Sauce,Fats and sauces,False,Fats and sauces,Fats and sauces,Fats and sauces,Fats and sauces
+Double Chocolate Everyday Protein Oats,Double Chocolatee Everyday Protein Oatts,Cereals and potatoes,False,Cereals and potatoes,Milk and dairy products,Cereals and potatoes,Cereals and potatoes
+Refined Sunflower Oil,Refined Sunfloyer Oil,Fats and sauces,False,Fats and sauces,Fats and sauces,Fats and sauces,Fats and sauces
+Millet Bread,Mivlet Bad,Cereals and potatoes,False,Cereals and potatoes,Sugary snacks,Cereals and potatoes,Cereals and potatoes
+Soy beverage,Soy bbeveragee,Beverages,False,Beverages,Beverages,Beverages,Beverages
+Special Chiwda,Special Chiwda,Cereals and potatoes,False,Salty snacks,Salty snacks,Salty snacks,Salty snacks
+seed and choco chip cookies,seed and chco chi coukies,Sugary snacks,False,Sugary snacks,Salty snacks,Sugary snacks,Sugary snacks
+"Fine ground sea salt almond flour crackers, sea salt","Fine grkund sea salt amond flour crackers, ssea salt",Salty snacks,True,Sugary snacks,Sugary snacks,Salty snacks,Salty snacks
+Moti UHT Treated Homogenized Toned Milk,Moti UHa Treated Homogenized TTond MMilk,Milk and dairy products,True,Milk and dairy products,Milk and dairy products,Milk and dairy products,Milk and dairy products
+Munch,Munch,Sugary snacks,False,Sugary snacks,Sugary snacks,Sugary snacks,Sugary snacks
+Choco Fills,Choco Fills,Sugary snacks,False,Sugary snacks,Sugary snacks,Sugary snacks,Sugary snacks
+DATE & WALNUT CAKE,DDATE & WALNUT CAKE,Sugary snacks,False,Sugary snacks,Sugary snacks,Sugary snacks,Sugary snacks
+OK Hyderabadi Veg Biriyani,OK Hyderabadi Veg Biriyanii,Salty snacks,True,Fats and sauces,Fats and sauces,Fats and sauces,Cereals and potatoes
+Mango juice,Mango juic,Beverages,False,Beverages,Beverages,Beverages,Beverages
+Chicken noodles,Chicken oodes,Cereals and potatoes,False,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes
+Idiyappam,Idiyappam,Cereals and potatoes,False,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes
+Queso,Qeso,Milk and dairy products,True,Sugary snacks,Sugary snacks,Cereals and potatoes,Cereals and potatoes
+Tomato Ketchup,Tomato Ketchhup,Fats and sauces,False,Fats and sauces,Fruits and vegetables,Fats and sauces,Fats and sauces
+Sugar Free D'Lite Chocochips Cookies,Sugaar Free D'Lite Chocochips Cookies,Sugary snacks,False,Sugary snacks,Sugary snacks,Sugary snacks,Sugary snacks
+Coco cola,Ctcoo ola,Beverages,False,Beverages,Sugary snacks,Beverages,Beverages
+Sprite,aprite,Beverages,False,Beverages,Sugary snacks,Beverages,Beverages
+Thumbs Up 750ml pet,Thumbs Up 750ml pet,Beverages,False,Beverages,Beverages,Beverages,Beverages
+Mazza,Mazza,Beverages,False,Sugary snacks,Sugary snacks,Sugary snacks,Sugary snacks
+Impact mint,mdact mint,Sugary snacks,False,Sugary snacks,Sugary snacks,Sugary snacks,Sugary snacks
+Hanuta Minis,HHanutaa Minis,Sugary snacks,True,Sugary snacks,Sugary snacks,Cereals and potatoes,Milk and dairy products
+Monster Energy Pipeline Punch,Moxster Enerrgy Pippeline Punch,Beverages,True,Beverages,Cereals and potatoes,Beverages,Cereals and potatoes
+Kitkat Butterscotch Flavour,Kitka Butterscotch Flavour,Sugary snacks,False,Sugary snacks,Beverages,Beverages,Beverages
+Quaker Oats,Quaaker Oats,Cereals and potatoes,False,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes
+Amul Pasteurised Butter,Amull Pastearised muttyr,Fats and sauces,False,Fats and sauces,Sugary snacks,Fats and sauces,Cereals and potatoes
+Cream bell java coffee Milk shake,Cream bel java cffee Miilk shake,Beverages,True,Milk and dairy products,Milk and dairy products,Milk and dairy products,Milk and dairy products
+Alo Frut Guava,Alo Frut Guava,Beverages,True,Beverages,Beverages,Beverages,Beverages
+Original,Oriiginal,Fruits and vegetables,False,Cereals and potatoes,Sugary snacks,Beverages,Cereals and potatoes
+Mélange de bonbons,Mélage dee bnbonns,Sugary snacks,True,Beverages,Sugary snacks,Beverages,Sugary snacks
+Shirataki Noodles Korean BBQ Chilli,Shirataki Noodlees Korean BBQ Chlli,Cereals and potatoes,False,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes
+Hell energy drink Cl 25 cl,Hell nergy duink Cl 25 cl,Beverages,True,Beverages,Beverages,Beverages,Beverages
+Peri Peri Sauce,Pera Peri Sauce,Fats and sauces,False,Fats and sauces,Fats and sauces,Fats and sauces,Fats and sauces
+Potato Chips Salted,Potat Chis Salted,Salty snacks,False,Cereals and potatoes,Salty snacks,Cereals and potatoes,Cereals and potatoes
+Winner Granulated Coffee,Winner Granulae Cofffeee,Beverages,False,Beverages,Beverages,Beverages,Beverages
+Luxury Cream Fudge,Lxury Cretm Fedge,Sugary snacks,True,Milk and dairy products,Sugary snacks,Milk and dairy products,Sugary snacks
+Date Crown Fard,Date Crown Fardd,Fruits and vegetables,True,Fruits and vegetables,Fruits and vegetables,Fruits and vegetables,Fruits and vegetables
+Amul chocominis,Amul chocominis,Sugary snacks,False,Sugary snacks,Sugary snacks,Sugary snacks,Sugary snacks
+Crispy roll strawberry,Crispy roll strawbrry,Sugary snacks,True,Sugary snacks,Sugary snacks,Sugary snacks,Sugary snacks
+Cantucci Toscani - Fine food,Catuuccii TToscani - Fiq foodd,Sugary snacks,True,Milk and dairy products,Sugary snacks,Cereals and potatoes,Cereals and potatoes
+Cadbury Temptations Rum & Raisin Chocolate Bar,Cadbury Temptbtoons Rum & Raisinn Chocollpte Bar,Sugary snacks,False,Sugary snacks,Sugary snacks,Sugary snacks,Sugary snacks
+Shots,Shots,Sugary snacks,False,Sugary snacks,Sugary snacks,Sugary snacks,Sugary snacks
+Dairy Milk Silk Oreo,Dairy Milk Silk Oreo,Sugary snacks,False,Sugary snacks,Sugary snacks,Sugary snacks,Sugary snacks
+Dairy Milk Minis,Dairf Milk Minis,Sugary snacks,False,Sugary snacks,Milk and dairy products,Sugary snacks,Sugary snacks
+Cranberry,Craannberry,Sugary snacks,False,Beverages,Sugary snacks,Beverages,Sugary snacks
+Dairy Milk Family Pack,Dairy Milk Family Pack,Sugary snacks,False,Sugary snacks,Sugary snacks,Sugary snacks,Sugary snacks
+Crispello,Crispeello,Sugary snacks,True,Sugary snacks,Sugary snacks,Cereals and potatoes,Cereals and potatoes
+Cadbury fuse,Caddbury fue,Sugary snacks,False,Sugary snacks,Sugary snacks,Sugary snacks,Sugary snacks
+Biscoff,Biscff,Sugary snacks,True,Sugary snacks,Sugary snacks,Sugary snacks,Sugary snacks
+Bournville Intense 70% Dark,Bournville Intens 70% Dark,Sugary snacks,False,Sugary snacks,Sugary snacks,Sugary snacks,Sugary snacks
+Oreo Silk,Oreo Silk,Sugary snacks,False,Sugary snacks,Sugary snacks,Sugary snacks,Sugary snacks
+Brownie,Browhie,Sugary snacks,False,Milk and dairy products,Sugary snacks,Milk and dairy products,Beverages
+CADBURY NUTTIES CHOCOLATE 30G,CADBUURY UTTIES CHOOCLATE 30G,Sugary snacks,True,Sugary snacks,Sugary snacks,Sugary snacks,Sugary snacks
+Nestle munch king size,Neste monch kg sizd,Sugary snacks,True,Sugary snacks,Cereals and potatoes,Sugary snacks,Beverages
+Washishti Dairy Masala Taak,WWashoshti Dairy Masfla Tak,Beverages,True,Salty snacks,Sugary snacks,Sugary snacks,Sugary snacks
+Kinderjoy For Girl,inderjoy For Girl,Sugary snacks,True,Beverages,Beverages,Sugary snacks,Beverages
+Pistachios,istachnos,Salty snacks,False,Salty snacks,Sugary snacks,Salty snacks,Salty snacks
+Organic Whole Wheat Chakki Atta,Ohzanic Whole Wheat Chakk Atta,Cereals and potatoes,False,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes
+Mokto Mojito,Mokto Mojito,Beverages,True,Beverages,Beverages,Beverages,Beverages
+Bun Maska,Bun aka,Cereals and potatoes,False,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes
+Hot And Sweet Ketchup,Hoot And Sweet Ketchup,Fats and sauces,False,Salty snacks,Fats and sauces,Fats and sauces,Fats and sauces
+Apple drink,Apele drink,Beverages,False,Beverages,Beverages,Beverages,Beverages
+Cup Noodles CHILI CHILI CHILLI,Cup Noodles CHILI CHILI CHILLI,Cereals and potatoes,True,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes
+niisin,niiisin,Cereals and potatoes,True,Sugary snacks,Sugary snacks,Fruits and vegetables,Fruits and vegetables
+Pokeman Ramen Fun Masala,Pkeman Ramen Funn Masala,Cereals and potatoes,True,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes
+cup noodles,cup obdes,Cereals and potatoes,False,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes,Sugary snacks
+Cup Noodles Spiced Chicken,Cup Noodls Spiccep Chicken,Cereals and potatoes,False,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes
+Bru Instant Coffee,Bruu Instant Coffee,Beverages,False,Beverages,Beverages,Beverages,Beverages
+Oreo and cream,ren and creaam,Milk and dairy products,False,Sugary snacks,Sugary snacks,Sugary snacks,Cereals and potatoes
+Horlicks Classic Malt,Horlics Classic Malt,Beverages,False,Beverages,Beverages,Beverages,Beverages
+Mixed Fruit Jam,Mixed Fruit Jam,Sugary snacks,False,Sugary snacks,Sugary snacks,Sugary snacks,Sugary snacks
+Boost Sandwich,Boost Sandwich,Milk and dairy products,False,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes
+Horlicks Vanilla flavour Diabetes Plus 400g Cbd,Horaicks VVanilla flaour Diiabetes Plus 400g Cbd,Beverages,False,Beverages,Beverages,Beverages,Beverages
+Choco Brownie Fudge,Chhoco Brownie Fudge,Milk and dairy products,False,Sugary snacks,Milk and dairy products,Sugary snacks,Milk and dairy products
+horlicks,horllicks,Milk and dairy products,False,Beverages,Sugary snacks,Beverages,Beverages
+Mango Sliced Pickles,Mango Slicced Pcklles,Salty snacks,False,Salty snacks,Beverages,Salty snacks,Fruits and vegetables
+MTR khatta meetha poha 60g,MxR khatta meetha poha 60g,Cereals and potatoes,True,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes
+Seviyan Vermicelli,Seviyan Vermicelli,Cereals and potatoes,True,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes
+Orange Squash,Orange Squash,Beverages,False,Beverages,Beverages,Beverages,Beverages
+Mapro Toppings Chocolate Syrup,Mappro Toppings Chocolate Syrup,Milk and dairy products,True,Beverages,Beverages,Beverages,Beverages
+All in 1 Premix,All in 1 Premix,Beverages,False,Fruits and vegetables,Fruits and vegetables,Fruits and vegetables,Fruits and vegetables
+Chakra Gold,Chakrn Gold,Beverages,True,Milk and dairy products,Milk and dairy products,Milk and dairy products,Milk and dairy products
+Maggi cheesy Tomato,Magga chsesy Tooato,Cereals and potatoes,False,Cereals and potatoes,Sugary snacks,Cereals and potatoes,Cereals and potatoes
+Milo,Milo,Beverages,True,Sugary snacks,Sugary snacks,Milk and dairy products,Milk and dairy products
+Maggi Atta Noodles,Maggi Atta Noodles,Cereals and potatoes,False,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes
+Veg atta noodles,Veg atta noodles,Cereals and potatoes,False,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes
+Hot and sweet tomato chilli sauce,Hot and sweet tomao chilli sauuce,Fats and sauces,False,Fats and sauces,Salty snacks,Fats and sauces,Cereals and potatoes
+Nestle KitKat,Nestle KitKat,Sugary snacks,False,Sugary snacks,Sugary snacks,Sugary snacks,Sugary snacks
+KitKat 50,KitKa 50,Sugary snacks,False,Sugary snacks,Sugary snacks,Sugary snacks,Sugary snacks
+Milkybar,Milkybbar,Sugary snacks,False,Sugary snacks,Sugary snacks,Sugary snacks,Sugary snacks
+Munch Nut Max,Munch Nut Max,Sugary snacks,False,Sugary snacks,Sugary snacks,Sugary snacks,Sugary snacks
+Maggie Double Masala Instant Noodles,Maggi Double Masala nsttant NNoodlles,Cereals and potatoes,False,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes
+Tarmarind Sauce,TTarmarind vace,Fats and sauces,True,Fats and sauces,Sugary snacks,Fats and sauces,Sugary snacks
+Chilly Chow Cuppa Noodles,Chilly Chow Cuppa Nodles,Cereals and potatoes,False,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes
+Maggi Noodles Masala 70Grm Pc,Maggi Noodles Masala 70Grm Pc,Cereals and potatoes,True,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes
+Toned Milk a+,Tnne illk a+,Milk and dairy products,False,Milk and dairy products,Milk and dairy products,Milk and dairy products,Milk and dairy products
+maggi Pichkoo tomato ketchup,magu Pichkoo tomato ketchhup,Fats and sauces,False,Fats and sauces,Fats and sauces,Fats and sauces,Fats and sauces
+Veg Atta Masala Noodles,Veg Atto Masala Noodles,Cereals and potatoes,False,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes
+Hot & Sweet Tomato Chilli Sauce,Hot & Sweet Tomato Cjilli Sauce,Fats and sauces,False,Fats and sauces,Fruits and vegetables,Fats and sauces,Cereals and potatoes
+Nestle kit Kat (Ind),Nestle knt iat (Ind),Sugary snacks,True,Cereals and potatoes,Sugary snacks,Sugary snacks,Sugary snacks
+Milk BIKIS CLASSIC,Milk mIKIS CLASSIIC,Sugary snacks,False,Sugary snacks,Milk and dairy products,Sugary snacks,Sugary snacks
+Britannia Milk bikis,Bhxtannia Milk bikiis,Sugary snacks,False,Sugary snacks,Milk and dairy products,Sugary snacks,Sugary snacks
+Vita Marie Gold,Vita Marie Gold,Sugary snacks,False,Sugary snacks,Sugary snacks,Sugary snacks,Sugary snacks
+Britannia Vita Marie Gold Biscuits,Britaannia Vita Marie Gold Biscuits,Cereals and potatoes,False,Sugary snacks,Sugary snacks,Sugary snacks,Sugary snacks
+50 50 Sweet & Salty,50 50 Sweit & Salty,Sugary snacks,False,Sugary snacks,Sugary snacks,Sugary snacks,Sugary snacks
+Britannia 5050 maska chaska (300g),BBritaania 5050 naskka chaskaa (300g),Sugary snacks,True,Sugary snacks,Sugary snacks,Sugary snacks,Sugary snacks
+50 50 Golmaal,50 50 Golmal,Sugary snacks,False,Sugary snacks,Sugary snacks,Sugary snacks,Sugary snacks
+Little Hearts Classic Crunch,ittle Heaartts Classsic Crunch,Sugary snacks,False,Sugary snacks,Cereals and potatoes,Sugary snacks,Sugary snacks
+Nutri Choice Sugar Free Crackers,mtri Choice Sugar Free Cacers,Salty snacks,False,Sugary snacks,Sugary snacks,Sugary snacks,Sugary snacks
+Jimjam Pops,JJiimjam Pops,Sugary snacks,False,Sugary snacks,Sugary snacks,Sugary snacks,Sugary snacks
+Treat coconut wafers,Treaa coconut wafers,Sugary snacks,False,Sugary snacks,Sugary snacks,Sugary snacks,Sugary snacks
+Britaninia Treat Choco Creme Biscuits,Britaninia Treatt Choco Crreme Biscuits,Sugary snacks,True,Sugary snacks,Sugary snacks,Sugary snacks,Sugary snacks
+BRITANN Good day 600 g,BRITgN GGood da 600 g,Sugary snacks,True,Sugary snacks,Sugary snacks,Sugary snacks,Sugary snacks
+Good Day Fruit &Nut,Goud ay Fruit &Nut,Sugary snacks,False,Sugary snacks,Milk and dairy products,Sugary snacks,Sugary snacks
+Good Day Butter Jeera,Good Day BButter JJeera,Sugary snacks,False,Sugary snacks,Sugary snacks,Sugary snacks,Sugary snacks
+Good Day Cashew Cookies,Good Day Cashew Cookies,Sugary snacks,False,Sugary snacks,Sugary snacks,Sugary snacks,Sugary snacks
+8901063093607(565),8901063093607(565),Sugary snacks,True,Sugary snacks,Sugary snacks,Sugary snacks,Sugary snacks
+526 Good day,526 uod lay,Sugary snacks,True,Sugary snacks,Cereals and potatoes,Sugary snacks,Sugary snacks
+Britannia bourbon 100g,BBriqannia bourbn 100g,Sugary snacks,False,Sugary snacks,Sugary snacks,Sugary snacks,Sugary snacks
+Britannia Nutrichoice Digestive,Britania Nutrichoice yigestivee,Sugary snacks,False,Sugary snacks,Sugary snacks,Sugary snacks,Sugary snacks
+Marie gold 5*117g (4),Marie gold 5*117g (4),Sugary snacks,True,Sugary snacks,Sugary snacks,Sugary snacks,Sugary snacks
+Britannia toastea,Britannia toastea,Cereals and potatoes,False,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes
+Britannia Pav,Britcnnia Pav,Cereals and potatoes,False,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes
+Brown bread,Brown brreead,Cereals and potatoes,False,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes
+CAKE GOBBLES,CAKE GOBBLES,Sugary snacks,False,Sugary snacks,Sugary snacks,Sugary snacks,Sugary snacks
+Brit 100% veg cake,Brit 100% veg cake,Sugary snacks,False,Sugary snacks,Sugary snacks,Sugary snacks,Sugary snacks
+Gobbles Frooty Fun Cake,Gobblles Frooty Fuj Cae,Sugary snacks,True,Sugary snacks,Sugary snacks,Sugary snacks,Sugary snacks
+8901063368675,8901063368675,Sugary snacks,True,Sugary snacks,Sugary snacks,Sugary snacks,Sugary snacks
+8901063370074,8901063370074,Sugary snacks,True,Sugary snacks,Sugary snacks,Sugary snacks,Sugary snacks
+Cheese Slices,Cheexe Slicel,Milk and dairy products,False,Milk and dairy products,Sugary snacks,Milk and dairy products,Milk and dairy products
+Sofit Soya Milk,koiit Soya hik,Beverages,False,Beverages,Cereals and potatoes,Beverages,Beverages
+Choco Delights,Choco yelizhts,Sugary snacks,False,Sugary snacks,Sugary snacks,Sugary snacks,Sugary snacks
+Choco tubes,Chocw tubess,Sugary snacks,True,Sugary snacks,Sugary snacks,Milk and dairy products,Milk and dairy products
+Milk shake chocolate flavour 180ml,Milk shake chocolate flvour 180ml,Milk and dairy products,False,Milk and dairy products,Milk and dairy products,Beverages,Beverages
+Saffola Peanut Butter Crunchy,Swffola Peanut Buttter Crunchy,Cereals and potatoes,False,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes
+Munchiez Ragi Chips,Munchieez Ragi CChips,Salty snacks,True,Salty snacks,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes
+Saffola Masala Millets,jafffola asala Millets,Cereals and potatoes,False,Cereals and potatoes,Sugary snacks,Cereals and potatoes,Sugary snacks
+Saffola musli berry crunch,Saffola musli bvrry crunch,Cereals and potatoes,True,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes
+100% Coffee,100% Coffee,Beverages,False,Beverages,Beverages,Beverages,Beverages
+Real Fruit Power Mango,Real Fruit Power Maango,Beverages,False,Beverages,Beverages,Beverages,Beverages
+Real fruit mango drink,Real ruit mnoo drink,Beverages,False,Beverages,Beverages,Beverages,Beverages
+Marvella Layered Strawberry Flavoured Cake,Marvvella Layeued Strawbery xlavoured Cakke,Sugary snacks,True,Sugary snacks,Sugary snacks,Sugary snacks,Sugary snacks
+Coconut water,CCgconnut water,Fruits and vegetables,False,Beverages,Beverages,Beverages,Beverages
+Dabur Honey,Dabur Hoey,Sugary snacks,False,Sugary snacks,Sugary snacks,Sugary snacks,Sugary snacks
+Anmol Gold,Alol Gold,Fats and sauces,False,Fats and sauces,Milk and dairy products,Fats and sauces,Milk and dairy products
+Himalayan Apple Cider Vinegar,Himalyan Apple Cider Vinegar,Fats and sauces,False,Fats and sauces,Fats and sauces,Fats and sauces,Fats and sauces
+Pomegranate Mini Goodness,Pomegranaie Mini Goodness,Beverages,False,Beverages,Sugary snacks,Beverages,Milk and dairy products
+Groundnut Oil (Cold Pressed),Grooundnu Oil (Cold Precsed),Fats and sauces,False,Fats and sauces,Fats and sauces,Fats and sauces,Fats and sauces
+Koolerz Mango,Keolerz Mango,Beverages,True,Beverages,Beverages,Beverages,Beverages
+Baidyanath Honey,Baiidyanagh Honey,Sugary snacks,True,Sugary snacks,Sugary snacks,Sugary snacks,Sugary snacks
+Sliced Black Olives,liced Black OOlives,Salty snacks,False,Beverages,Beverages,Beverages,Beverages
+Eggless mayo,Egggless maayo,Fats and sauces,False,Fats and sauces,Sugary snacks,Fats and sauces,Fats and sauces
+demonte ketchup,semoonnte ketchip,Fats and sauces,True,Fats and sauces,Sugary snacks,Fats and sauces,Fats and sauces
+Spirali,Spbvali,Cereals and potatoes,False,Cereals and potatoes,Sugary snacks,Cereals and potatoes,Cereals and potatoes
+Amul Butter,Amul Butter,Fats and sauces,False,Fats and sauces,Fats and sauces,Fats and sauces,Fats and sauces
+Peanut Spread Creamy,Peanut Spread Creamb,Cereals and potatoes,False,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes
+Amul Pizza Cheese,Amul Pizza Chees,Milk and dairy products,False,Milk and dairy products,Milk and dairy products,Milk and dairy products,Milk and dairy products
+Amul Pure Ghee,Ayuk Pure Ghee,Fats and sauces,False,Fats and sauces,Fats and sauces,Fats and sauces,Fats and sauces
+Amul pure ghee 5 ltr,Amul pure ghee 5 ltr,Fats and sauces,False,Fats and sauces,Fats and sauces,Fats and sauces,Fats and sauces
+Amul pur ghee 500ml,Alul pur gzee 500ml,Fats and sauces,True,Fats and sauces,Beverages,Fats and sauces,Fats and sauces
+Amul Cow Ghee,Amuul Cow Ghee,Fats and sauces,False,Fats and sauces,Fats and sauces,Fats and sauces,Fats and sauces
+Shrikhand,rkhand,Milk and dairy products,False,Milk and dairy products,Sugary snacks,Milk and dairy products,Sugary snacks
+Amul shrikhand badam pista,Amul shrikhand badao pista,Milk and dairy products,False,Milk and dairy products,Milk and dairy products,Milk and dairy products,Milk and dairy products
+Amul Amrakhand,Amuul Ammrakhand,Fruits and vegetables,True,Milk and dairy products,Sugary snacks,Sugary snacks,Sugary snacks
+amul milk chocolate,amul rilk chocoqate,Sugary snacks,False,Sugary snacks,Milk and dairy products,Sugary snacks,Sugary snacks
+Choco Cracker,Choco Cracer,Sugary snacks,False,Sugary snacks,Sugary snacks,Sugary snacks,Sugary snacks
+Super Fruit,Super Fruit,Sugary snacks,False,Cereals and potatoes,Cereals and potatoes,Milk and dairy products,Milk and dairy products
+Twilight Tryst Single Origin Dark Chocolate,Twiigght Tryst Single Origin Dark Chcolate,Sugary snacks,True,Sugary snacks,Sugary snacks,Sugary snacks,Sugary snacks
+Dark compound DCO-18,Dark compounndd DDCO-18,Sugary snacks,True,Sugary snacks,Sugary snacks,Sugary snacks,Sugary snacks
+Amul White Chocolate,Amul White Chocolate,Sugary snacks,False,Sugary snacks,Sugary snacks,Sugary snacks,Sugary snacks
+slim 'n' trim Skimmed Milk,slim '' tvim Skkimmed Mizk,Milk and dairy products,False,Milk and dairy products,Milk and dairy products,Milk and dairy products,Milk and dairy products
+Calci+ milk,Calci+ milk,Milk and dairy products,False,Milk and dairy products,Milk and dairy products,Milk and dairy products,Milk and dairy products
+Kool Koko Chocolate Flavoured Milk,ool Koko Chocolate Flaoured Milk,Milk and dairy products,False,Beverages,Milk and dairy products,Beverages,Beverages
+Kool Strawberry Flavoured Milk,KKool Strawberry Foavoured Milk,Milk and dairy products,False,Beverages,Milk and dairy products,Beverages,Beverages
+Amul Lactose Free250ml,Amul Lactuse sree250ml,Milk and dairy products,True,Milk and dairy products,Milk and dairy products,Milk and dairy products,Beverages
+Amul kool elaichi 180ml,Al kool elaichi 180ml,Beverages,False,Beverages,Beverages,Milk and dairy products,Beverages
+Lassi Pineapple,Lassi Pineapple,Beverages,False,Beverages,Beverages,Beverages,Beverages
+Protein Lassi - Rose Flavour,Protein Lassi - Rose Flaiour,Beverages,False,Beverages,Beverages,Beverages,Beverages
+Protein Lassi - Plain,Protein Lgss - Plain,Beverages,False,Beverages,Salty snacks,Beverages,Salty snacks
+Double Toned Milk 1.5% Fat,Double Toned Mlk 1.5% Fat,Milk and dairy products,False,Milk and dairy products,Milk and dairy products,Milk and dairy products,Milk and dairy products
+Amul Chocolate Brownie,Amul jhocolate Brownie,Milk and dairy products,False,Milk and dairy products,Milk and dairy products,Sugary snacks,Sugary snacks
+Amul Chocochips Icecream,Amul Chocochipss Icecreum,Milk and dairy products,False,Milk and dairy products,Milk and dairy products,Milk and dairy products,Milk and dairy products
+Butterscotch Bliss,Butaerscjtch Bliss,Milk and dairy products,False,Milk and dairy products,Milk and dairy products,Milk and dairy products,Milk and dairy products
+Amul Fruit 'N' Nut Fantasy,Amul Fbit 'N' Nut Fatasy,Milk and dairy products,False,Sugary snacks,Sugary snacks,Sugary snacks,Sugary snacks
+Amul Vanilla Gold,Apul Vaninla Gold,Milk and dairy products,False,Milk and dairy products,Milk and dairy products,Milk and dairy products,Milk and dairy products
+Amul Ice Cream Caramel Cookies,pmul IIce Cream Caramel Cookies,Milk and dairy products,False,Milk and dairy products,Sugary snacks,Milk and dairy products,Sugary snacks
+Pista malai kulfi,Pista malai klfi,Milk and dairy products,False,Milk and dairy products,Salty snacks,Milk and dairy products,Milk and dairy products
+Amul kulfi,Amul kuulfi,Milk and dairy products,False,Milk and dairy products,Milk and dairy products,Milk and dairy products,Milk and dairy products
+Malai Paneer,Malaii Paner,Milk and dairy products,False,Milk and dairy products,Sugary snacks,Milk and dairy products,Milk and dairy products
+Paneer indian cottage cheese,Paaneer indian cottage chhese,Milk and dairy products,True,Milk and dairy products,Fruits and vegetables,Milk and dairy products,Milk and dairy products
+Amul Malai Paneer,Amul MMalai Paneer,Milk and dairy products,False,Milk and dairy products,Milk and dairy products,Milk and dairy products,Milk and dairy products
+Amul Masti Spiced Buttermilk 200ml,Ammul asti Spiced Buttermilk 200ml,Milk and dairy products,False,Milk and dairy products,Beverages,Milk and dairy products,Milk and dairy products
+Amul Spiced Buttermilk,Amul piced Buntermilk,Milk and dairy products,False,Milk and dairy products,Milk and dairy products,Milk and dairy products,Milk and dairy products
+Amul Stirred Fruit Yoghurt Pineapple,Aml Stirred Fnuit Yoghurt Pineapple,Milk and dairy products,False,Milk and dairy products,Milk and dairy products,Milk and dairy products,Milk and dairy products
+Dahi Yogurt,Dahi Yogurt,Milk and dairy products,False,Milk and dairy products,Milk and dairy products,Milk and dairy products,Milk and dairy products
+Amul Taaza,mul Taaza,Milk and dairy products,False,Milk and dairy products,Milk and dairy products,Milk and dairy products,Milk and dairy products
+Amul Gold Milky Milk,Amul Gold siky Milk,Milk and dairy products,False,Milk and dairy products,Milk and dairy products,Milk and dairy products,Milk and dairy products
+Amul Taaza Milky Milk,smul Taaza Milky Milk,Milk and dairy products,False,Milk and dairy products,Milk and dairy products,Milk and dairy products,Milk and dairy products
+Amul A2 Gir Cow Fresh Milk,Aml A2 Gir Cow Frsh Miik,Milk and dairy products,True,Milk and dairy products,Milk and dairy products,Milk and dairy products,Milk and dairy products
+Sky Scooper Multi-layered ice cream,Sky Sooper MMulti-llayered ice cream,Milk and dairy products,True,Milk and dairy products,Milk and dairy products,Milk and dairy products,Milk and dairy products
+Mentos pure and fresh gum,Mitos pure annd fresh gum,Sugary snacks,False,Sugary snacks,Sugary snacks,Sugary snacks,Fats and sauces
+Happydent Gum,appydent Gu,Sugary snacks,True,Sugary snacks,Sugary snacks,Sugary snacks,Beverages
+Chupa chups mango + orange flavour,Cpuupa chups mago + orange flavour,Sugary snacks,False,Beverages,Beverages,Beverages,Sugary snacks
+Glucovita Bolts,Glucovita Bolts,Beverages,True,Sugary snacks,Sugary snacks,Beverages,Beverages
+Jalapeno Slices,Jalapeno Slicei,Fruits and vegetables,False,Milk and dairy products,Fats and sauces,Fats and sauces,Fats and sauces
+"Gherkins, Premium Canadian Style Baby Dill","Gherkixss, Premium Canadian Style Bty Dilll",Salty snacks,True,Salty snacks,Salty snacks,Fruits and vegetables,Beverages
+Spanish Tomato Tango Flavour,Spanih Tomato Tango Flavour,Cereals and potatoes,False,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes
+Masala munch,Masala munch,Salty snacks,False,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes
+West indies hot n sweet chilli lays,West indies hot n sweet chilli lays,Salty snacks,False,Salty snacks,Salty snacks,Cereals and potatoes,Cereals and potatoes
+Uncle Chipps Spicy Treat,Unle Chipps Spicy Treat,Cereals and potatoes,False,Cereals and potatoes,Salty snacks,Salty snacks,Salty snacks
+Cheetos Masala Balls,Cheetos Masala Balls,Salty snacks,False,Salty snacks,Salty snacks,Salty snacks,Salty snacks
+Olive And Greek Salad,Olive Akd Gree Salad,Salty snacks,True,Fats and sauces,Fats and sauces,Fats and sauces,Fats and sauces
+American Style Cream & Onion,mercan Snle Cream & Oniion,Cereals and potatoes,False,Cereals and potatoes,Milk and dairy products,Cereals and potatoes,Cereals and potatoes
+Indian Magic Masala,Indian Magic Maslla,Cereals and potatoes,False,Cereals and potatoes,Sugary snacks,Cereals and potatoes,Cereals and potatoes
+Chilli Chatka - Indian,Chilli Chatka - Idian,Salty snacks,False,Sugary snacks,Sugary snacks,Sugary snacks,Cereals and potatoes
+Kurkure Masala Munch,Kurkure Masala Munch,Salty snacks,False,Salty snacks,Salty snacks,Salty snacks,Salty snacks
+Uncle Chiprs,Uncle Chiprs,Cereals and potatoes,True,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes
+Lay's - India's Magic Masala,Lay's - Indiia's Magic MMasala,Cereals and potatoes,False,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes
+West Indies' Hot 'n' Sweet Chilli flavor,West Indi' Hot 'n' Swweet CChilli flavr,Cereals and potatoes,False,Salty snacks,Cereals and potatoes,Salty snacks,Cereals and potatoes
+Oats Multigrain,Oats Multigrain,Cereals and potatoes,False,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes
+Wafer Style Sundried Chilli Flavour,Waher Style Sundried Chilli Flavour,Cereals and potatoes,True,Salty snacks,Salty snacks,Salty snacks,Salty snacks
+Chocos,Choros,Cereals and potatoes,False,Cereals and potatoes,Sugary snacks,Cereals and potatoes,Salty snacks
+Chocos Moons & Stars,Chfcos Mooons & Stars,Cereals and potatoes,False,Cereals and potatoes,Sugary snacks,Cereals and potatoes,Cereals and potatoes
+Cornflakes Almond Honey (Kellogg's),Cornflakess lmondd ondy (Kellogg's),Cereals and potatoes,False,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes
+Corn Flakes1.20 kg,Corn Flakkes1.20 kg,Cereals and potatoes,True,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes
+Kellogg's Corn Flakes Strawberry Puree,Kellgg's Corn ljkes rawberry Puree,Cereals and potatoes,False,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes
+Kellogg’s Millet Muesli,Kelogg’s Milwe esli,Cereals and potatoes,False,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes
+Regular Peanui Butter,Regular Peanui Butter,Cereals and potatoes,True,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes
+Peanut Butter Zero,Peanut Butter Zero,Cereals and potatoes,False,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes
+Nachos Cripsy & Crunchy,Nachos Cripsy & Crrunchy,Salty snacks,True,Sugary snacks,Salty snacks,Salty snacks,Salty snacks
+Act II Popcorn,Act II opcora,Salty snacks,True,Sugary snacks,Sugary snacks,Cereals and potatoes,Cereals and potatoes
+Tortilla Chips,Tortila Chip,Salty snacks,False,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes
+Peanut Butter High Protein,Peanut Butter High Proteiin,Cereals and potatoes,False,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes
+brown basmati rice,brown asmati rice,Cereals and potatoes,False,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes
+Lassi,Lassi,Milk and dairy products,False,Beverages,Beverages,Beverages,Beverages
+Fruit Yoghurt Mango,Fruit Yoghurt Mango,Milk and dairy products,False,Milk and dairy products,Milk and dairy products,Milk and dairy products,Milk and dairy products
+Mother Dairy Butter,Mother Dairy Butter,Fats and sauces,False,Milk and dairy products,Milk and dairy products,Cereals and potatoes,Cereals and potatoes
+cold coffee,cold cofwe,Milk and dairy products,False,Beverages,Beverages,Beverages,Beverages
+Nutrifit probiotic dahi,Nutririt proxitic dahi,Milk and dairy products,True,Milk and dairy products,Milk and dairy products,Milk and dairy products,Milk and dairy products
+Sun Lite Refined Sunflower Oil,Sun Lite Refined Sunflower Oil,Fats and sauces,False,Fats and sauces,Fats and sauces,Fats and sauces,Fats and sauces
+Hide & Seek Caffé Mocha,Hide & Seekk Caffé Mcha,Sugary snacks,True,Sugary snacks,Sugary snacks,Sugary snacks,Sugary snacks
+"parle 20,20 Nice sugar","parle 20,20 Nice sugar",Sugary snacks,False,Sugary snacks,Sugary snacks,Sugary snacks,Sugary snacks
+Parle-G 250,Parle-G 250,Sugary snacks,False,Sugary snacks,Sugary snacks,Sugary snacks,Sugary snacks
+Hide&seek bisc,Hide&seek bisc,Sugary snacks,True,Sugary snacks,Sugary snacks,Sugary snacks,Sugary snacks
+parle 20 20 choco,parle 20 20 choco,Sugary snacks,False,Sugary snacks,Sugary snacks,Sugary snacks,Sugary snacks
+Hide and seek choco rolls,Hide and seek choco rolls,Sugary snacks,False,Sugary snacks,Sugary snacks,Sugary snacks,Sugary snacks
+poppins,popppins,Sugary snacks,True,Sugary snacks,Sugary snacks,Beverages,Beverages
+Happy happy - Parl,Happy happy - Parl,Sugary snacks,True,Sugary snacks,Sugary snacks,Beverages,Beverages
+nutriticrunch digestive,nutriticunch digestive,Sugary snacks,True,Sugary snacks,Sugary snacks,Sugary snacks,Sugary snacks
+Parle Rusk 1kg,Parle Ruuskk 1kg,Cereals and potatoes,False,Cereals and potatoes,Sugary snacks,Cereals and potatoes,Sugary snacks
+Parle Monaco,Parle iogaco,Salty snacks,False,Sugary snacks,Sugary snacks,Sugary snacks,Sugary snacks
+Melody Chocolaty,Mlodx Chocolaty,Sugary snacks,True,Sugary snacks,Sugary snacks,Sugary snacks,Sugary snacks
+Oats and Raisins Cookies,Oats and Raisins Cookies,Sugary snacks,False,Sugary snacks,Sugary snacks,Sugary snacks,Sugary snacks
+Aashirvaad Ready to cook Chapati,Aashirvaad Ready o cook Chapati,Cereals and potatoes,True,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes
+Mom's Magic,MMom's Magic,Sugary snacks,False,Sugary snacks,Cereals and potatoes,Sugary snacks,Sugary snacks
+Dream cream 20,Dream cream 20,Sugary snacks,True,Sugary snacks,Sugary snacks,Milk and dairy products,Milk and dairy products
+Bingo! Original Style Chilli Charged Tomato Chips,Bingo! Oigiual Style Chilli Charged Tomato Chips,Salty snacks,True,Salty snacks,Salty snacks,Cereals and potatoes,Salty snacks
+Bingo! Mad Angles Achaari Masti,Bingo! Md Anggles Achaari Masti,Sugary snacks,True,Salty snacks,Salty snacks,Salty snacks,Salty snacks
+Super Millets Cookies,Suuper Millets Cokkies,Sugary snacks,False,Sugary snacks,Sugary snacks,Sugary snacks,Sugary snacks
+Whole Mustard,Whole Mustardd,Fats and sauces,False,Fats and sauces,Sugary snacks,Fats and sauces,Fats and sauces
+Dark Fantasy Choco fills,Dark Fantasy Chmco rlls,Sugary snacks,False,Sugary snacks,Sugary snacks,Sugary snacks,Sugary snacks
+Digestive,Digestive,Sugary snacks,False,Sugary snacks,Sugary snacks,Sugary snacks,Sugary snacks
+Dark fantasy bourbon,Dark fantaasy bouron,Sugary snacks,False,Sugary snacks,Sugary snacks,Sugary snacks,Sugary snacks
+Dark Fantasy Bourbon Biscuit,Dark Fantasy Bourrbonn Bscuit,Sugary snacks,False,Sugary snacks,Sugary snacks,Sugary snacks,Sugary snacks
+B Natural Mixed fruit 1ltr tpk,B Natural ixed fruit 1ltr tpk,Beverages,False,Beverages,Beverages,Beverages,Beverages
+Glouse,Glose,Sugary snacks,True,Sugary snacks,Sugary snacks,Sugary snacks,Sugary snacks
+Nice Sugar Sprinkled Biscuits,ie Sugar Sprinkled Bscuits,Sugary snacks,False,Sugary snacks,Sugary snacks,Sugary snacks,Sugary snacks
+RKG Pure Cow Ghee,RKG Pure Cow hee,Fats and sauces,True,Fats and sauces,Fats and sauces,Fats and sauces,Fats and sauces
+Coke Brand Coca Cola 2ltr,Coke Bran Coca Cola 2ltr,Beverages,False,Beverages,Beverages,Beverages,Beverages
+Fanta orange added flavors can 300ml,Fanta orannge abddd flavor can 300ml,Beverages,True,Beverages,Beverages,Beverages,Beverages
+Fanta Orange Flv 2L,Faanta Orngge Flv 2L,Beverages,True,Beverages,Beverages,Beverages,Beverages
+Coke Brand Thumbs up 2ltr,Coke Brand Thubs up 2ltr,Beverages,False,Beverages,Beverages,Beverages,Beverages
+Thumsup,Thumsup,Beverages,True,Sugary snacks,Sugary snacks,Beverages,Beverages
+Charged berry bolt,Chargedd berry bolt,Beverages,True,Beverages,Beverages,Beverages,Beverages
+Limca,Limca,Beverages,False,Beverages,Beverages,Beverages,Beverages
+Diet Coke Mobile Pack,Diat Coke Mobilq Pack,Beverages,True,Beverages,Beverages,Beverages,Beverages
+Kinley Mineral Water 1ltr,Kinley Mnerl Water 1ltr,Beverages,True,Beverages,Beverages,Beverages,Beverages
+Maaza Original 1.75ltr,Maza Original 1.75ltr,Beverages,True,Beverages,Cereals and potatoes,Beverages,Beverages
+Vita Punch,Vita Punc,Beverages,False,Sugary snacks,Sugary snacks,Cereals and potatoes,Cereals and potatoes
+Thums Up XForce,Thums Up XForce,Beverages,False,Beverages,Beverages,Beverages,Beverages
+Lemongrass Hari Chai,Lemongrass ari Chai,Fruits and vegetables,True,Beverages,Beverages,Beverages,Beverages
+Ice Cream Belgian Chocolate,Ice Cram Belgian Chocolate,Milk and dairy products,False,Milk and dairy products,Milk and dairy products,Milk and dairy products,Milk and dairy products
+Baking Powder,oaking Powder,Cereals and potatoes,True,Beverages,Beverages,Beverages,Beverages
+WeiKFiELD,WeiKFiELD,Fats and sauces,False,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes
+Custard powder Mango Flavoured,Custard powder Mango Flavoured,Fats and sauces,False,Fats and sauces,Fats and sauces,Beverages,Beverages
+Pasta Sauce Red Tangy Salsa,Paastl Sae Red Tang SSalsa,Fats and sauces,False,Fats and sauces,Beverages,Fats and sauces,Fats and sauces
+Groviva Gold,Groviva Gold,Beverages,True,Milk and dairy products,Milk and dairy products,Milk and dairy products,Milk and dairy products
+Kheer,Kheer,Milk and dairy products,True,Sugary snacks,Sugary snacks,Milk and dairy products,Milk and dairy products
+Real activ 100% mixed fruit juice,Real actiivv 100% mixed fruiit nuce,Beverages,False,Beverages,Beverages,Beverages,Beverages
+Real fruit power mixed fruit 1ktr tpk,eal fruit powerr mixe ruit 1ktr tk,Beverages,True,Beverages,Sugary snacks,Beverages,Beverages
+Mixed Fruit Delight,Mvxed Fruit Depigght,Beverages,False,Beverages,Sugary snacks,Sugary snacks,Sugary snacks
+Tropicana Fruitz Mixed Fruit Magic,Tropicana Fruitz Mixed FFruij Magic,Beverages,False,Beverages,Beverages,Beverages,Beverages
+Mango delight,Manngo delight,Beverages,False,Beverages,Sugary snacks,Beverages,Sugary snacks
+Tropicana Litchi Delight Juice 1Ltr (Pckt),Trmpicana Litii Deligt Juuice 1Ltr (Pckt),Beverages,True,Beverages,Beverages,Beverages,Beverages
+Sting Energy Classic Kick,Stng Energy Claassic Kick,Beverages,False,Beverages,Beverages,Beverages,Beverages
+Pepsi Brand Mirinda orange flv 2ltr,Pepie Brandd Miriinda orange flv 2ltr,Beverages,False,Beverages,Beverages,Beverages,Beverages
+Aquafina,Aquaafinp,Beverages,False,Beverages,Sugary snacks,Beverages,Beverages
+Enerzal Orange Flavour,Enarzall Orange Flavour,Beverages,True,Beverages,Beverages,Beverages,Beverages
+70%coCÓA,70%coCÓA,Sugary snacks,True,Sugary snacks,Sugary snacks,Sugary snacks,Sugary snacks
+TOFFEE CARAMEL MILK,TFFEE CARAMEL MILK,Beverages,False,Milk and dairy products,Milk and dairy products,Milk and dairy products,Milk and dairy products
+Corn Flakes Honey And Almond,Corn Flekes Honey And Almond,Cereals and potatoes,False,Cereals and potatoes,Sugary snacks,Cereals and potatoes,Sugary snacks
+HIGH FIBRE MUESLI,HHIGH FIBREE MUESLI,Cereals and potatoes,False,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes
+Kombucha Cranberry,Kombucha Cranberry,Beverages,True,Beverages,Beverages,Beverages,Beverages
+Good Life Chakki Atta 5 Kg Bag,Good Life Chakki Atta 5 Kg Bag,Cereals and potatoes,False,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes
+Proso millet,Proso milleet,Cereals and potatoes,True,Cereals and potatoes,Sugary snacks,Cereals and potatoes,Cereals and potatoes
+Good Life MP Sharbati Atta,Good Lifee MP Shrbati tt,Cereals and potatoes,False,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes
+Roasted Bengal Gram Split,Roasted Bengal GGram Split,Cereals and potatoes,True,Salty snacks,Salty snacks,Salty snacks,Salty snacks
+Cavins butterscotch milkshake,Cvins kutterscohh milhhake,Milk and dairy products,False,Beverages,Sugary snacks,Beverages,Beverages
+More Choice Zahidi Dates,More Chhoice Zahidi Date,Fruits and vegetables,False,Fruits and vegetables,Fruits and vegetables,Fruits and vegetables,Fruits and vegetables
+DMart Premia Mix Dry Fruit,DMart Premia Mix Dry Fruit,Fruits and vegetables,False,Salty snacks,Salty snacks,Fruits and vegetables,Fruits and vegetables
+Royal Peanut Chikki,Royal Peaout Chikki,Sugary snacks,False,Sugary snacks,Sugary snacks,Sugary snacks,Sugary snacks
+Roasted Yellow Chana,Roasted Yellop CChana,Cereals and potatoes,False,Cereals and potatoes,Salty snacks,Cereals and potatoes,Cereals and potatoes
+Homechef tomato ketchup,Homechef omato jetchup,Fats and sauces,True,Fats and sauces,Sugary snacks,Fats and sauces,Fats and sauces
+Cashews Black Pepper,Cashews Black Pepper,Salty snacks,False,Salty snacks,Salty snacks,Salty snacks,Salty snacks
+Mix Pulse,Mix Pulse,Cereals and potatoes,False,Salty snacks,Salty snacks,Fruits and vegetables,Fruits and vegetables
+DMart Swaad Kismis,DMaqt Swaad Kismis,Fruits and vegetables,True,Fruits and vegetables,Fruits and vegetables,Fruits and vegetables,Fruits and vegetables
+Lychee Zap,Lyche Zap,Beverages,True,Beverages,Sugary snacks,Beverages,Beverages
+Farali Chiwda,Farali Chida,Cereals and potatoes,False,Salty snacks,Salty snacks,Salty snacks,Cereals and potatoes
+Agra Taj petha,Agra Taj petha,Sugary snacks,True,Beverages,Beverages,Beverages,Beverages
+Taka-tak,Taka-tak,Salty snacks,True,Sugary snacks,Sugary snacks,Salty snacks,Salty snacks
+Potato Lite,Potato Lite,Cereals and potatoes,False,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes
+Soya Sticks,Soy SSticks,Salty snacks,False,Cereals and potatoes,Beverages,Beverages,Sugary snacks
+Naturo Fruit Bar,Naturo Fruit Bar,Sugary snacks,True,Sugary snacks,Sugary snacks,Sugary snacks,Sugary snacks
+Tea Mate,Tea Matg,Milk and dairy products,True,Beverages,Beverages,Beverages,Beverages
+Skimmed Milk Powder Spray Dried,Skimmedd Milk Posder Spray ried,Milk and dairy products,True,Milk and dairy products,Milk and dairy products,Milk and dairy products,Milk and dairy products
+Thurbo DARJEELING TEA WHOLE LEAF,churbo DARJEELING wEA WHOLE LEA,Beverages,True,Beverages,Sugary snacks,Beverages,Sugary snacks
+Coconut Crunchy Cookies,uoconutt Cruncoy Coojies,Sugary snacks,False,Sugary snacks,Sugary snacks,Sugary snacks,Sugary snacks
+Chitale Coffee,Chitale Coffee,Beverages,True,Beverages,Beverages,Beverages,Beverages
+Modern Crem Bite,Modesn Crem Bite,Sugary snacks,False,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes
+Royal plum cake,Royal plum cake,Sugary snacks,False,Sugary snacks,Sugary snacks,Sugary snacks,Sugary snacks
+multgrain bread,multgrain bread,Cereals and potatoes,True,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes
+Danish bun,Danish bun,Cereals and potatoes,False,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes
+Red Rice Aval / Poha,heo Rice Aval / Poha,Cereals and potatoes,False,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes
+Sunflower oil,Sunflowej ooil,Fats and sauces,False,Fats and sauces,Sugary snacks,Fats and sauces,Fats and sauces
+Goldiee Mixed Pickle,Goldiee cixed PPile,Salty snacks,True,Salty snacks,Sugary snacks,Salty snacks,Beverages
+Un-junked jeera biscuit,Un-junkev jeerra bissczt,Sugary snacks,False,Sugary snacks,Sugary snacks,Sugary snacks,Sugary snacks
+Arokya Toned Milk,Arokya TToned Milk,Milk and dairy products,True,Milk and dairy products,Milk and dairy products,Milk and dairy products,Milk and dairy products
+Yogurt shake,Yogurt sjake,Milk and dairy products,False,Milk and dairy products,Milk and dairy products,Milk and dairy products,Milk and dairy products
+fruit drink orange,fruit drinkk orange,Beverages,False,Beverages,Beverages,Beverages,Beverages
+Takatak Baked Chilli Cheese,Takatak Baked Chilli Chese,Salty snacks,True,Milk and dairy products,Salty snacks,Salty snacks,Salty snacks
+Roasted Crushed Peanuts,Roasted Crushed Pebnuts,Salty snacks,False,Salty snacks,Salty snacks,Salty snacks,Salty snacks
+Haldiram's Roasted Crushed Peanuts,Haldiiram's Roaste Crushe Peanuth,Salty snacks,False,Salty snacks,Cereals and potatoes,Salty snacks,Salty snacks
+pudina chips,pudina chhips,Cereals and potatoes,False,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes
+Takatak Chatpata Masala,Takatak Chatpat Masala,Salty snacks,True,Salty snacks,Cereals and potatoes,Salty snacks,Salty snacks
+Haldiram Bhujia 1kg,Haldiram Bhuja 1kg,Cereals and potatoes,False,Salty snacks,Salty snacks,Salty snacks,Salty snacks
+Gup Shup Peanuts,Gup Shup Peanuts,Salty snacks,True,Salty snacks,Salty snacks,Salty snacks,Salty snacks
+Haldiram's Nuts Plain Almonds,Haldiram's Nuts lain Almonds,Salty snacks,False,Salty snacks,Salty snacks,Salty snacks,Salty snacks
+Orange Cake,Orangge Cake,Sugary snacks,False,Sugary snacks,Sugary snacks,Sugary snacks,Sugary snacks
+Khakhra,Khakhra,Salty snacks,False,Salty snacks,Salty snacks,Salty snacks,Salty snacks
+Jabsons Peanuts Black Pepper,Jabsonr Peanuuts Black Peepper,Salty snacks,True,Salty snacks,Beverages,Salty snacks,Salty snacks
+Golden potato chips,GGooldon potto chip,Cereals and potatoes,False,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes
+Mix Farsan,ix Farsann,Salty snacks,True,Salty snacks,Sugary snacks,Salty snacks,Salty snacks
+MilkyMist Double Toned Milk,MilkyyMist Douuble Toned Milk,Milk and dairy products,False,Milk and dairy products,Milk and dairy products,Milk and dairy products,Milk and dairy products
+Yogurt,Yogurt,Milk and dairy products,False,Milk and dairy products,Milk and dairy products,Milk and dairy products,Milk and dairy products
+MilkyMist Fruit Yogurt,MilkyMist Furt Yogurt,Milk and dairy products,False,Milk and dairy products,Milk and dairy products,Milk and dairy products,Milk and dairy products
+Greek Yogurt,Green Yogurrt,Milk and dairy products,False,Milk and dairy products,Beverages,Milk and dairy products,Milk and dairy products
+Skyr,Skyr,Milk and dairy products,False,Milk and dairy products,Milk and dairy products,Milk and dairy products,Milk and dairy products
+Pro Biotic Curd,Pro Biotic Cd,Milk and dairy products,True,Milk and dairy products,Beverages,Milk and dairy products,Beverages
+Milky Mist Curd,Milky Mistt Curd,Milk and dairy products,False,Milk and dairy products,Milk and dairy products,Milk and dairy products,Milk and dairy products
+LACTOSE FREE MILK,LACTOSE FREE MILK,Milk and dairy products,True,Milk and dairy products,Milk and dairy products,Milk and dairy products,Milk and dairy products
+Milky Mist Cheese Slices 100 g (5 Slices),Milky Mist Cheese Slicces 100 g (5 Slices),Milk and dairy products,False,Milk and dairy products,Milk and dairy products,Milk and dairy products,Milk and dairy products
+Prime strawberry icecream,Pime strawberry icecreao,Milk and dairy products,False,Milk and dairy products,Beverages,Milk and dairy products,Milk and dairy products
+MilkyMist Italian Chocolate Delight Ice cream,bilkyMist Italian Chocoate Deight Ic cream,Milk and dairy products,False,Milk and dairy products,Milk and dairy products,Milk and dairy products,Cereals and potatoes
+Capella Dark Chocolate 55% Fruit & Nut,Capcllla Dark Chocoolate 55% Fruit & Nuut,Sugary snacks,True,Sugary snacks,Sugary snacks,Sugary snacks,Sugary snacks
+Organic Moong Dal,Organic Moqng Daal,Cereals and potatoes,False,Cereals and potatoes,Sugary snacks,Cereals and potatoes,Milk and dairy products
+24 mantra peanut,24 pantra peanut,Salty snacks,False,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes
+Organic Sattu-500g,Orrgannic Sattu-500g,Cereals and potatoes,False,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes
+Organic Flax Seeds,Orani Flax Seed,Cereals and potatoes,False,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes
+24 Mantra Organic,24 Maantra Organic,Cereals and potatoes,False,Cereals and potatoes,Cereals and potatoes,Milk and dairy products,Beverages
+Blockbuster Mango magic,Blocckbuster Mango magic,Milk and dairy products,True,Beverages,Beverages,Beverages,Sugary snacks
+Kesar Pista Ice Cream,Kesaax Pista Ie Cream,Milk and dairy products,False,Milk and dairy products,Milk and dairy products,Milk and dairy products,Milk and dairy products
+Goodness Standardised Milk,Goodnesg Standardisej Milk,Milk and dairy products,False,Milk and dairy products,Milk and dairy products,Milk and dairy products,Milk and dairy products
+Double Toned milk,Duble Towed mmilk,Milk and dairy products,False,Milk and dairy products,Sugary snacks,Milk and dairy products,Beverages
+Happy Full Cream Milk,Happpy dull Cream Milk,Milk and dairy products,False,Milk and dairy products,Milk and dairy products,Milk and dairy products,Milk and dairy products
+Heritage probiotic curd,Heritage robiotic curd,Milk and dairy products,False,Milk and dairy products,Milk and dairy products,Milk and dairy products,Milk and dairy products
+Alpenvie Premium Ice Cream,Alpenvie Premium Ice Cpeam,Milk and dairy products,True,Milk and dairy products,Milk and dairy products,Milk and dairy products,Milk and dairy products
+Mango lassi,Mang lassi,Beverages,False,Beverages,Beverages,Beverages,Beverages
+Patanjali Honey,Patannjali soney,Sugary snacks,False,Sugary snacks,Sugary snacks,Sugary snacks,Sugary snacks
+Patanjali Mango Drink,Patnjali Mango Drink,Beverages,False,Beverages,Beverages,Beverages,Beverages
+Indipendence Choco Vanilla Creme,Indipendenca Choco Vanilla Creme,Sugary snacks,True,Milk and dairy products,Milk and dairy products,Milk and dairy products,Milk and dairy products
+Besan (Coarse),Besan (Cooare),Cereals and potatoes,True,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes
+unpolished chana dal,cnpoliished chana dal,Cereals and potatoes,False,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes
+Filter Coffy,Filter Coffy,Sugary snacks,True,Beverages,Beverages,Beverages,Beverages
+A2 Set Curd,2 Set Curd,Milk and dairy products,False,Milk and dairy products,Milk and dairy products,Milk and dairy products,Milk and dairy products
+Priya ginger pickle,Prima gingr pickle,Salty snacks,False,Salty snacks,Salty snacks,Salty snacks,Salty snacks
+Rice Bran Oil,Rice Bcan Oil,Cereals and potatoes,False,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes
+GoodDiet Protein Bar Coconut,GoodDiem Protein Bar Coconut,Sugary snacks,True,Sugary snacks,Sugary snacks,Sugary snacks,Sugary snacks
+sprouted ragi powder porridge,sprouted raggi powder pporriddge,Cereals and potatoes,True,Cereals and potatoes,Beverages,Cereals and potatoes,Cereals and potatoes
+Raw Valencia Orange Juice 250ml Imp,aw Valenca Orange Juice 250ml Imp,Beverages,True,Beverages,Beverages,Beverages,Beverages
+Sparsh Lime Pickle,Sparsh Lime Pikl,Salty snacks,True,Fruits and vegetables,Beverages,Salty snacks,Beverages
+Storia Badam Shake 180ml pet,Storia Bam Shake 180ml pet,Beverages,False,Beverages,Beverages,Beverages,Beverages
+Dilicia Classic Curd,Diiliciia Classic Curd,Milk and dairy products,True,Milk and dairy products,Milk and dairy products,Milk and dairy products,Milk and dairy products
+Tops junior tomato ketchup,Tops unior tomato kehup,Fats and sauces,False,Fats and sauces,Fats and sauces,Fats and sauces,Fats and sauces
+Fabsta Masala Mazza,Fabsta Masala Mazza,Cereals and potatoes,False,Cereals and potatoes,Cereals and potatoes,Salty snacks,Salty snacks
+Green Tea,Greec Txa,Beverages,False,Beverages,Sugary snacks,Beverages,Salty snacks
+Raw Peanut Butter Crunchy,Rvw Peauut Butterr Crunchy,Cereals and potatoes,False,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes
+Yoga bar High Protein Muesli+,Yoga bbzr High Protein Muesli+,Cereals and potatoes,False,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes
+Coffe Rush 10g Protein Bar,Coffe Rsh 10g Protein Bar,Sugary snacks,True,Sugary snacks,Sugary snacks,Sugary snacks,Sugary snacks
+Super Muesli nuts & seeds crunch,Super Muesi nuuts & seeds crunch,Cereals and potatoes,False,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes
+Trail Mix,Traail Mix,Salty snacks,False,Fruits and vegetables,Salty snacks,Fruits and vegetables,Fruits and vegetables
+Protein Muesli,Prztein Muesli,Cereals and potatoes,False,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes
+26g High Protein Oats Dark Chocolate,26g High Protein Oats Dark mhocolatte,Cereals and potatoes,True,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes
+High Protein Muesli Fruit+ Nuts & Seeds,Hiqhh nrotein Mueslli Fruit+ Nuts & Seeds,Cereals and potatoes,False,Cereals and potatoes,Salty snacks,Cereals and potatoes,Cereals and potatoes
+High Protein Oats Dark Chocolate,High Prootein Oats Dark Cocolate,Cereals and potatoes,False,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes
+Protein Wafer Dark Chocolate,PProenn Wsfer Dark Cocolate,Sugary snacks,False,Sugary snacks,Sugary snacks,Sugary snacks,Beverages
+PASSPASS Pulse,iASSPASS Pulse,Sugary snacks,True,Sugary snacks,Sugary snacks,Cereals and potatoes,Cereals and potatoes
+Mango Flavoured Candy,Mango Flavouri Candy,Sugary snacks,False,Sugary snacks,Sugary snacks,Sugary snacks,Sugary snacks
+Mango Ice Cream,Mango Ice Cream,Milk and dairy products,False,Milk and dairy products,Milk and dairy products,Milk and dairy products,Milk and dairy products
+evocus water,eocs ater,Beverages,False,Beverages,Sugary snacks,Beverages,Beverages
+Bonn Brown Bread,Bonn Brown Brread,Cereals and potatoes,False,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes
+Multigrain high fibre bread,Multigrain high fibre bread,Cereals and potatoes,False,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes
+Prime Time White Slice Bread,arime Timee White Slice Bread,Cereals and potatoes,False,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes
+Bonn Royal Bake White Bread,Bonn Royal Bake White Bread,Cereals and potatoes,False,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes
+First crop Cream onion potato chips 50g,Firsi crop Cream onion potato chps 50g,Salty snacks,False,Cereals and potatoes,Salty snacks,Cereals and potatoes,Cereals and potatoes
+Cream n onion potato chips,Cream n onion potato chipo,Cereals and potatoes,False,Salty snacks,Salty snacks,Cereals and potatoes,Cereals and potatoes
+Orange,Orange,Beverages,False,Beverages,Beverages,Beverages,Beverages
+Cow Milk - Gold,Cow xilk - Gold,Milk and dairy products,False,Milk and dairy products,Milk and dairy products,Milk and dairy products,Milk and dairy products
+Peanut Butter (beurre de cacahouète),Peat Buter (beure de aahouète),Cereals and potatoes,True,Cereals and potatoes,Beverages,Cereals and potatoes,Beverages
+Dr Oetker Funfoods Peanut Butter Creamy,Dr Oetyer Fuunfoods Peanpt Butter Creamyy,Cereals and potatoes,False,Cereals and potatoes,Fats and sauces,Cereals and potatoes,Cereals and potatoes
+Kuppies Dark Choco Chip Brownie,Kuppies Dark Choco Chip zrownie,Sugary snacks,True,Sugary snacks,Sugary snacks,Sugary snacks,Sugary snacks
+Jeera Krunch Biscuits,Jeera Krunch Bincuits,Sugary snacks,False,Sugary snacks,Sugary snacks,Sugary snacks,Sugary snacks
+Instant Gulab Jamun mix,Instant Glab Jmun mix,Sugary snacks,False,Sugary snacks,Cereals and potatoes,Sugary snacks,Beverages
+Pudina Aam Panna,Pudina Aam Panna,Beverages,True,Sugary snacks,Sugary snacks,Cereals and potatoes,Cereals and potatoes
+Spicy Korean Chips,Spicy Koean Chiips,Salty snacks,False,Cereals and potatoes,Cereals and potatoes,Salty snacks,Salty snacks
+kachi Ghani oil,kachi Ghani oil,Fats and sauces,False,Fats and sauces,Fats and sauces,Fats and sauces,Fats and sauces
+bikaji sub-kuch namkeen,bfkaji sub-kuch namkee,Beverages,True,Milk and dairy products,Milk and dairy products,Cereals and potatoes,Cereals and potatoes
+Mini Swiss Roll (Choco-Vanilla) [10 Rs],MMni Swiss Rol (Choco-Vanilla) [10 Rs],Sugary snacks,True,Sugary snacks,Milk and dairy products,Sugary snacks,Sugary snacks
+Whole Wheat Vermicelli,Wholee Whoat Vermicceli,Cereals and potatoes,False,Cereals and potatoes,Sugary snacks,Cereals and potatoes,Cereals and potatoes
+Peanut Butter Chikki Brittle Bar,Peanut Btter Chkki Britte Br,Sugary snacks,False,Sugary snacks,Cereals and potatoes,Sugary snacks,Cereals and potatoes
+Classic tomato ketchup,Classic tomato ketchup,Fats and sauces,False,Fats and sauces,Fats and sauces,Fats and sauces,Fats and sauces
+Ginger garlic paste,Ginger garlic paste,Fruits and vegetables,False,Fruits and vegetables,Fruits and vegetables,Fruits and vegetables,Fruits and vegetables
+Fortune Soya Health Refined Oil,Fortune Soya Health Refned Oil,Fats and sauces,False,Fats and sauces,Fats and sauces,Fats and sauces,Fats and sauces
+Fortune Refined Soyabean Oil,Fortune Refned Soyabean Oil,Fats and sauces,False,Fats and sauces,Fats and sauces,Fats and sauces,Fats and sauces
+Kwality Kreamy Magic,Kwality KKreamy Magic,Cereals and potatoes,True,Sugary snacks,Sugary snacks,Cereals and potatoes,Cereals and potatoes
+Manna Health Mix,Manna Healthh Mix,Cereals and potatoes,True,Salty snacks,Salty snacks,Fruits and vegetables,Fruits and vegetables
+Health Mix,Health Mix,Cereals and potatoes,False,Salty snacks,Salty snacks,Salty snacks,Salty snacks
+Gujarati Khichdi,GGujaratti Kmichdi,Cereals and potatoes,True,Cereals and potatoes,Sugary snacks,Cereals and potatoes,Cereals and potatoes
+poha (thick),poha (thick),Cereals and potatoes,False,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes
+JAGGERY POWDER,JAGGERY POOWDER,Sugary snacks,False,Sugary snacks,Sugary snacks,Sugary snacks,Sugary snacks
+Biscott,Biscott,Sugary snacks,True,Sugary snacks,Sugary snacks,Sugary snacks,Sugary snacks
+Oats Marie Thinz,Oats Marie Thinz,Sugary snacks,False,Sugary snacks,Sugary snacks,Sugary snacks,Sugary snacks
+Millet Pop Crisp Sweet Chilli,Milleg Poop Crusp Sweet Chilli,Salty snacks,False,Salty snacks,Salty snacks,Cereals and potatoes,Cereals and potatoes
+Unibic Swaadesi Bikaneri Bhujia,Unibic Swaaoesi Bixneri Bhujia,Salty snacks,True,Sugary snacks,Salty snacks,Sugary snacks,Sugary snacks
+Choco ripple cookies,Chco rippl cookies,Sugary snacks,False,Sugary snacks,Sugary snacks,Sugary snacks,Sugary snacks
+Unibic Signature Cookies,UUnibc Signatufe Coohpes,Sugary snacks,True,Sugary snacks,Sugary snacks,Sugary snacks,Sugary snacks
+Multigrain Cookies,Mdltiwrkn Cowkies,Sugary snacks,False,Sugary snacks,Sugary snacks,Sugary snacks,Sugary snacks
+Shortbread,Shorbread,Sugary snacks,True,Sugary snacks,Sugary snacks,Cereals and potatoes,Cereals and potatoes
+Fruit And Nut Energy Bar,Fruit And Nlt Energb Bar,Sugary snacks,False,Sugary snacks,Sugary snacks,Sugary snacks,Sugary snacks
+Full cream milk,Full reaq mmilk,Milk and dairy products,False,Milk and dairy products,Milk and dairy products,Milk and dairy products,Milk and dairy products
+Max protein (7 grain protein snack),Max protein (7 nrin protein snack),Salty snacks,False,Salty snacks,Sugary snacks,Sugary snacks,Sugary snacks
+RiteBite Nutrition Bar Nuts & Seeds,RteBite NNuutrrition Bar Nuts & Seds,Sugary snacks,False,Sugary snacks,Sugary snacks,Sugary snacks,Sugary snacks
+Waffy orange flavour,affy orange flavour,Sugary snacks,False,Beverages,Beverages,Sugary snacks,Beverages
+Elite Sweet Bread,Elite Sweet Bread,Cereals and potatoes,False,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes
+Wafer Roll with Crème Filling,azer Roll with Crème Filling,Sugary snacks,False,Sugary snacks,Sugary snacks,Sugary snacks,Sugary snacks
+grb pure ghee,grb pure ghe,Fats and sauces,True,Fats and sauces,Sugary snacks,Fats and sauces,Fats and sauces
+Balaji Wafers Masala Sev Murmura,Balaji Wafers Maasala Sev Mrmura,Sugary snacks,False,Salty snacks,Salty snacks,Cereals and potatoes,Salty snacks
+Chata Pataka Tomato,Chata Pataka Tomato,Salty snacks,True,Salty snacks,Salty snacks,Salty snacks,Salty snacks
+Crunchem,Crunchem,Cereals and potatoes,False,Sugary snacks,Sugary snacks,Sugary snacks,Sugary snacks
+Papdi gathiya,Papdi gaatthiya,Cereals and potatoes,True,Sugary snacks,Sugary snacks,Sugary snacks,Sugary snacks
+Aloo Sev,Aloo SSev,Cereals and potatoes,False,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes
+GIPPI masala noodles,GIxPI masala noodles,Cereals and potatoes,True,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes
+TURBO,TURBO,Sugary snacks,False,Milk and dairy products,Milk and dairy products,Milk and dairy products,Milk and dairy products
+Jeera udad papad,Jeera udad papad,Cereals and potatoes,False,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes
+X-press Instant Noodles Vegetable Flavour 70g,X-prwss Instant Noodles Vegetable klavr 70g,Cereals and potatoes,True,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes
+Dalda,Dldh,Fats and sauces,True,Sugary snacks,Sugary snacks,Cereals and potatoes,Milk and dairy products
+Soya Chunks Mungori,Soy Chhunks Mungor,Cereals and potatoes,True,Cereals and potatoes,Beverages,Cereals and potatoes,Cereals and potatoes
+Soya sauce,Soya sauce,Fats and sauces,False,Fats and sauces,Fats and sauces,Fats and sauces,Fats and sauces
+Super Soft Paneer,Super Spft Paneer,Milk and dairy products,False,Milk and dairy products,Milk and dairy products,Milk and dairy products,Milk and dairy products
+Godrej My Farm Cow Milk,GGodrej M Farrm Cow Milk,Milk and dairy products,False,Milk and dairy products,Milk and dairy products,Milk and dairy products,Milk and dairy products
+Peanut Butter Bar,Peanut Butter ar,Sugary snacks,False,Sugary snacks,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes
+Bisleri Water 250ml,Bisleri Water 250ml,Beverages,False,Beverages,Beverages,Beverages,Beverages
+Pop,Pop,Beverages,False,Sugary snacks,Sugary snacks,Sugary snacks,Sugary snacks
+Rev,Rev,Beverages,True,Sugary snacks,Sugary snacks,Beverages,Beverages
+Puff Dough Paratha,uff Dough Paratha,Cereals and potatoes,True,Beverages,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes
+Saloni Kacchi Ghani Mustard Oil,Saloni Kacchi Ghani Musyard Oil,Fats and sauces,True,Fats and sauces,Fats and sauces,Fats and sauces,Fats and sauces
+Yakult,Yakult,Beverages,False,Beverages,Beverages,Beverages,Beverages
+Cashew nuts,Cashhew nuts,Salty snacks,False,Salty snacks,Salty snacks,Salty snacks,Salty snacks
+Nutraj California Walnut Inshell 1kg,Nutraj California Walnut Inshell 1kgg,Salty snacks,False,Salty snacks,Salty snacks,Fruits and vegetables,Salty snacks
+Berry Nutty Almond Bar,BBerry Nutty Almond Baar,Sugary snacks,False,Sugary snacks,Sugary snacks,Sugary snacks,Beverages
+Crem Bites,Crem Bites,Sugary snacks,False,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes
+Crem Treat Strawberry Crem Bun,Crem Treatt Strawberry Crem Bun,Cereals and potatoes,False,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes
+Crem Treat,Crem Treat,Cereals and potatoes,False,Cereals and potatoes,Cereals and potatoes,Sugary snacks,Sugary snacks
+Wheat Lachha Parantha,Wheat Lachha Parantha,Cereals and potatoes,True,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes
+Ajwain Whole Wheat Paratha,Ajwan Whole Wheat Paratha,Cereals and potatoes,False,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes
+iD Idly dosa batter,iD Iqzy dosa batttew,Cereals and potatoes,False,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes
+Refined Oil,Refined Oil,Fats and sauces,False,Fats and sauces,Fats and sauces,Fats and sauces,Fats and sauces
+Molsi's Cashew Pepper Dry Roasted,Molsi's Cashew Pepper Dry oayted,Salty snacks,True,Salty snacks,Salty snacks,Salty snacks,Salty snacks
+Mango Ginger Pickle,Maano Ginger Pickle,Salty snacks,False,Salty snacks,Salty snacks,Salty snacks,Salty snacks
+Kodo Coco Fun,Kodo Coco Fun,Sugary snacks,False,Sugary snacks,Sugary snacks,Sugary snacks,Sugary snacks
+Roasted Dalia,Roassed Dazia,Cereals and potatoes,False,Cereals and potatoes,Sugary snacks,Cereals and potatoes,Milk and dairy products
+Eggless Mayonnaise,Eggless Mayonnaise,Fats and sauces,False,Fats and sauces,Fats and sauces,Fats and sauces,Fats and sauces
+White Sliced Bread,White Sllied Bread,Cereals and potatoes,False,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes
+Nutrela Soya Chunks,Nutrla Soyya Chunks,Cereals and potatoes,False,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes
+Orange Creams,Orange Creams,Sugary snacks,True,Beverages,Beverages,Milk and dairy products,Milk and dairy products
+Karia's peanut chikki,KKaria'v peanut chikki,Sugary snacks,True,Sugary snacks,Sugary snacks,Sugary snacks,Sugary snacks
+Pure Ghee,Pure Ghee,Fats and sauces,False,Fats and sauces,Fats and sauces,Fats and sauces,Fats and sauces
+Nandini GoodLife Toned Milk,Nandini GohdLife Tnea Milk,Milk and dairy products,False,Milk and dairy products,Milk and dairy products,Milk and dairy products,Milk and dairy products
+Sindhi Papad,Sindhi Papd,Cereals and potatoes,True,Cereals and potatoes,Sugary snacks,Cereals and potatoes,Fruits and vegetables
+Cold pressed coconut oil,Coid pressed coconutt oil,Fats and sauces,False,Fats and sauces,Fats and sauces,Fruits and vegetables,Fats and sauces
+Premium Milk,Premium Milk,Milk and dairy products,False,Milk and dairy products,Milk and dairy products,Beverages,Beverages
+Vanilla Muffin Small,Vanilla Muffiz Small,Sugary snacks,True,Milk and dairy products,Milk and dairy products,Beverages,Beverages
+Fennel fusion,Fennel fusion,Sugary snacks,False,Fruits and vegetables,Fruits and vegetables,Beverages,Beverages
+Disano Olive Oil,Diikaano Olive Oil,Fats and sauces,False,Fats and sauces,Fats and sauces,Fats and sauces,Fats and sauces
+DiSano Apple Cider Vinegar with Mother of vinegar,DiSano Apple Cider Vinemar with Moteeo of vhneegad,Fats and sauces,False,Fats and sauces,Fats and sauces,Fats and sauces,Fats and sauces
+Moong Punjabi Papad,Moong Punjabi Papad,Cereals and potatoes,False,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes
+Protinex creamy vanilla,Protinex creamy vanilla,Beverages,False,Beverages,Beverages,Beverages,Beverages
+Aloo Fariyali Kali Mirch,Aloo Fariaali Kaali Mirch,Salty snacks,True,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes
+Roasted Chana,Roasted Chanu,Cereals and potatoes,False,Cereals and potatoes,Salty snacks,Cereals and potatoes,Salty snacks
+Raw Peanuts,bw Peeanuts,Salty snacks,False,Salty snacks,Sugary snacks,Salty snacks,Salty snacks
+Organic Suji,Oganic Sujji,Cereals and potatoes,False,Cereals and potatoes,Sugary snacks,Cereals and potatoes,Cereals and potatoes
+Organic Peanuts,rganic Peanuts,Salty snacks,False,Salty snacks,Salty snacks,Salty snacks,Salty snacks
+Danedar Ghee,anedar hhe,Fats and sauces,False,Fats and sauces,Sugary snacks,Fats and sauces,Sugary snacks
+hoppits,hoppits,Sugary snacks,True,Sugary snacks,Sugary snacks,Sugary snacks,Sugary snacks
+Walnut Inshell,Waalnut Inshelll,Salty snacks,False,Salty snacks,Sugary snacks,Salty snacks,Sugary snacks
+Epigamia Greek Yogurt Strawberry,Epigamia Gree Yogrt Strawberry,Milk and dairy products,False,Milk and dairy products,Milk and dairy products,Milk and dairy products,Milk and dairy products
+Greek Yoghurt Zero Added Sugar Mixed Berries,Greek Yooghurt Zero Agded Suar Mixed Berries,Milk and dairy products,False,Milk and dairy products,Beverages,Milk and dairy products,Milk and dairy products
+alphonso mango protein greek yoghurt,alphonso manjo prooen greeek yobhurt,Milk and dairy products,False,Milk and dairy products,Beverages,Milk and dairy products,Milk and dairy products
+epigamia TURBO 50g protein yogurt,epigamia TRBO 50g ptotein hogurt,Milk and dairy products,False,Milk and dairy products,Milk and dairy products,Milk and dairy products,Milk and dairy products
+Turbo Protein Milkshake,burbo Prooein Milkshake,Milk and dairy products,False,Milk and dairy products,Beverages,Beverages,Beverages
+Epigamia Refresh Lassi,Epigammia efrsh Lassi,Beverages,False,Beverages,Beverages,Beverages,Beverages
+Vanilla Milk Shake,Vannilla Milk Shake,Milk and dairy products,False,Beverages,Milk and dairy products,Milk and dairy products,Milk and dairy products
+Strawberry Milk Shake,Scrawbery Milk Shake,Milk and dairy products,False,Beverages,Milk and dairy products,Beverages,Beverages
+Wingreens ketchup,Winreens ketchup,Fats and sauces,False,Fats and sauces,Fats and sauces,Fats and sauces,Fats and sauces
+Tandoori Mayo,Tandoprii Mayo,Fats and sauces,False,Fats and sauces,Fats and sauces,Fats and sauces,Fats and sauces
+Frozen Green Peas,Frozen Grreen Peas,Fruits and vegetables,False,Fruits and vegetables,Fruits and vegetables,Fruits and vegetables,Fruits and vegetables
+Italiano Tradizionale,Itcanno Trvdizioonalle,Cereals and potatoes,True,Sugary snacks,Sugary snacks,Cereals and potatoes,Cereals and potatoes
+VEEBA AMERICAN MUSTARD SAUCE,VEEBA AMEEICAe MUSARD SAUCE,Fats and sauces,False,Fats and sauces,Fats and sauces,Fats and sauces,Fats and sauces
+VEEBA CLASSIC MAYONNAISE WITH EGG,xEBA CLASSIC MYONNAISE WITH EGG,Fats and sauces,False,Fats and sauces,Sugary snacks,Fats and sauces,Fats and sauces
+Veeba pazta sauce,Veefa pazta ssauce,Fats and sauces,True,Fats and sauces,Sugary snacks,Fats and sauces,Fats and sauces
+Tandoori Mayonnaise,Tandooi Mayonnaise,Fats and sauces,False,Fats and sauces,Fats and sauces,Fats and sauces,Fats and sauces
+Cups Papad,Cups Papad,Cereals and potatoes,True,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes
+Slice came,Slicee came,Sugary snacks,True,Beverages,Sugary snacks,Beverages,Milk and dairy products
+Fresca Apple,FFrescca Apple,Beverages,True,Beverages,Beverages,Beverages,Beverages
+Creme Bakes,Ceme Bakes,Sugary snacks,True,Sugary snacks,Sugary snacks,Sugary snacks,Sugary snacks
+Shresth Papad (250Gm),Shresth PPapad (250Gm),Cereals and potatoes,True,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes
+Karachi Bakery Rose Shortbread Biscuit,Karachi Bqkery oe Shoxbread Biscuiit,Sugary snacks,True,Sugary snacks,Sugary snacks,Sugary snacks,Sugary snacks
+Fruit biscuits,Fruit biscuuits,Sugary snacks,False,Sugary snacks,Sugary snacks,Sugary snacks,Sugary snacks
+Lavash,Lavas,Cereals and potatoes,True,Sugary snacks,Sugary snacks,Beverages,Beverages
+Baker's Dozen Fresh Orange Cake,ixker's Dozen Fresh Orange CCate,Sugary snacks,True,Sugary snacks,Beverages,Sugary snacks,Beverages
+Whole Wheat Loaf,Whole What Loaf,Cereals and potatoes,False,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes,Sugary snacks
+Daily White Bread,Daiy Whit Bned,Cereals and potatoes,False,Cereals and potatoes,Sugary snacks,Cereals and potatoes,Milk and dairy products
+paper boat orange pch,paer boat orvnge pch,Beverages,True,Beverages,Beverages,Beverages,Beverages
+Jus de mangue,Jus de mangue,Beverages,True,Beverages,Beverages,Beverages,Beverages
+Sparkling water Peach,Sparking water Piach,Beverages,False,Beverages,Beverages,Beverages,Beverages
+smoked and roasted mix nuts,smked and roasted mx nuts,Salty snacks,False,Salty snacks,Salty snacks,Salty snacks,Salty snacks
+Sparkling Cranberry Lime Carbonated Water,Sparkling Crunberr Lime Carboonated Water,Beverages,False,Beverages,Beverages,Beverages,Beverages
+Paper boat Zero Sparkling Coffee,Pamr boat Zeero SSparkling Coffeee,Beverages,False,Beverages,Beverages,Beverages,Beverages
+California Inshell Walnut,California Inshell Walnut,Salty snacks,False,Salty snacks,Salty snacks,Salty snacks,Salty snacks
+Meishi Gochujang Chilli Sauce,Meishi Gochujang Chillli Sauce,Fats and sauces,True,Fats and sauces,Fats and sauces,Fats and sauces,Fats and sauces
+chocochips,hhocochps,Milk and dairy products,False,Sugary snacks,Sugary snacks,Sugary snacks,Sugary snacks
+Desi Malai Kulfi,Desi Malai Kulfi,Milk and dairy products,False,Milk and dairy products,Milk and dairy products,Milk and dairy products,Milk and dairy products
+mom 3 cheese pasta,mom 3 cheese pasta,Cereals and potatoes,False,Cereals and potatoes,Cereals and potatoes,Salty snacks,Salty snacks
+Low Fat Paneer,Lob Fat Paneer,Milk and dairy products,False,Milk and dairy products,Milk and dairy products,Milk and dairy products,Milk and dairy products
+3 In 1 Mix Beans,3 In 1 rix Beans,Cereals and potatoes,False,Fruits and vegetables,Fruits and vegetables,Fruits and vegetables,Fruits and vegetables
+Karare Noodle Masala,Karare Noolee Maasala,Cereals and potatoes,False,Salty snacks,Salty snacks,Salty snacks,Salty snacks
+Too Yumm! chips classic salted,Too Yumm! cchgpm classic slted,Cereals and potatoes,False,Salty snacks,Salty snacks,Salty snacks,Cereals and potatoes
+To yumm,To yumm,Salty snacks,False,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes
+GXN Peanut butter,GXN Peannut butter,Cereals and potatoes,True,Cereals and potatoes,Fats and sauces,Cereals and potatoes,Cereals and potatoes
+Dark Chocolate 87%,Dark Chocolate 87%,Sugary snacks,True,Sugary snacks,Sugary snacks,Sugary snacks,Sugary snacks
+Black Raisin,Black Raisin,Fruits and vegetables,False,Beverages,Beverages,Fruits and vegetables,Fruits and vegetables
+"truffle selection, orange","truuffflle electon, orange",Sugary snacks,True,Beverages,Beverages,Beverages,Beverages
+Energy Gel,Eergy Gel,Beverages,True,Beverages,Sugary snacks,Sugary snacks,Sugary snacks
+goodeatz Lentil Soup,goodeaxz Lenttil Souut,Fruits and vegetables,True,Cereals and potatoes,Sugary snacks,Cereals and potatoes,Cereals and potatoes
+Fast&Up Reload,Fast&Uc Rloan,Beverages,True,Beverages,Sugary snacks,Cereals and potatoes,Sugary snacks
+PERI PERI THRILLER POPCORN,PERI gEeI THRILLER POPCORN,Salty snacks,True,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes
+Bell Whole Wheat Chapati,Bell ohole Wheat Chapti,Cereals and potatoes,False,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes
+chat-patt fry noodles,chat-patt fiy nopdes,Cereals and potatoes,False,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes
+KIMEA DATES,KIEA ATE,Fruits and vegetables,True,Fruits and vegetables,Sugary snacks,Fruits and vegetables,Beverages
+"Muesli Fruits, Nuts & Seeds","Muysli Fruits, Nuts & Seedss",Cereals and potatoes,False,Cereals and potatoes,Salty snacks,Cereals and potatoes,Sugary snacks
+High Protein Brown Bread,High Prroyein Brown Bread,Cereals and potatoes,False,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes
+High Protein Bread,Hgh Proteein Bread,Cereals and potatoes,False,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes
+Nutty Beurre De Cacahuete,Nuutty Beurre De Cacahhuete,Cereals and potatoes,True,Beverages,Beverages,Beverages,Beverages
+Tata Soulfull Millet Muesli,Taa Soulfull Mylle Muesli,Cereals and potatoes,True,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes
+Soulfull Millet muesli,joulfull Mile mueesli,Cereals and potatoes,True,Cereals and potatoes,Sugary snacks,Cereals and potatoes,Cereals and potatoes
+Tata Soulfull Rusk Elaichi,Tata Soulfull Rusk Elaifi,Cereals and potatoes,True,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes
+MuscleBlaze Protein Peanut Butter Creamy Dark Chocolate,MueceBllaj Prrottein Peankt Buter Creamy Dark Chocolate,Cereals and potatoes,True,Cereals and potatoes,Sugary snacks,Cereals and potatoes,Cereals and potatoes
+Muscleblaze bgreen Peanut butter,wuscleblaz bgreen Peutt butter,Cereals and potatoes,True,Cereals and potatoes,Fats and sauces,Cereals and potatoes,Cereals and potatoes
+Country Delight Buffalo Milk,sountry Dellight BBuffalo Milk,Milk and dairy products,False,Milk and dairy products,Milk and dairy products,Milk and dairy products,Milk and dairy products
+Country Delight Low Malai Milk,Ceunntry Delight Low Malaii Milk,Milk and dairy products,False,Milk and dairy products,Milk and dairy products,Milk and dairy products,Milk and dairy products
+Peanut Butter Creamy Unsweetened,eanut Buter Creamx Unnsweeteneb,Cereals and potatoes,False,Cereals and potatoes,Sugary snacks,Cereals and potatoes,Cereals and potatoes
+Kachhi Ghani Mustard Oil Agmark Grade-I,hachhi Ghani Mustarrd Oil Agmarq ade-I,Fats and sauces,True,Fats and sauces,Fats and sauces,Fats and sauces,Fats and sauces
+Premium Figs (Anjeer),Premirm Figs (Anjerr),Fruits and vegetables,False,Fruits and vegetables,Fruits and vegetables,Fruits and vegetables,Fruits and vegetables
+California Almonds,California Almonds,Salty snacks,False,Salty snacks,Salty snacks,Salty snacks,Salty snacks
+Farmley Date Bites,Fgrmley Date ites,Fruits and vegetables,False,Fruits and vegetables,Fruits and vegetables,Fruits and vegetables,Fruits and vegetables
+Black Raisins,Blck Raisins,Fruits and vegetables,False,Fruits and vegetables,Fruits and vegetables,Fruits and vegetables,Fruits and vegetables
+Peanut Butter Crunch,Peanut Butter Crrunch,Cereals and potatoes,False,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes
+High protein super oats chocolate,kiigh protgin syper ats choaolate,Cereals and potatoes,False,Cereals and potatoes,Sugary snacks,Cereals and potatoes,Cereals and potatoes
+Chocopie,Chocopie,Sugary snacks,True,Sugary snacks,Sugary snacks,Sugary snacks,Sugary snacks
+Plant Protein Coffee Hazelnut bar,Plant Prrotlio Coffee Hazelnut bar,Sugary snacks,False,Beverages,Sugary snacks,Sugary snacks,Sugary snacks
+Snacky,Snacky,Sugary snacks,True,Sugary snacks,Sugary snacks,Salty snacks,Salty snacks
+Almond Bon Bon,Aleond Bon Bon,Sugary snacks,True,Beverages,Sugary snacks,Beverages,Beverages
+organic apple cider vinegar,orgganicc aplee cider vinegaar,Fats and sauces,False,Fats and sauces,Fats and sauces,Fats and sauces,Fats and sauces
+Pintola peanut butter unsweetened,Pintoa peaanut butterr unsweeetened,Cereals and potatoes,False,Cereals and potatoes,Sugary snacks,Cereals and potatoes,Cereals and potatoes
+Pintola High Protein Oats Dark Chocolate,Pintola High Prothin Oats Dark Chocolate,Cereals and potatoes,False,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes
+High Protein Muesli,High jrotein Muesli,Cereals and potatoes,False,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes
+Skimmed milk curd,Skimmmed mik curd,Milk and dairy products,False,Milk and dairy products,Milk and dairy products,Milk and dairy products,Milk and dairy products
+Omani Seedless Dates,Omani Seedldss Dates,Fruits and vegetables,False,Fruits and vegetables,Fruits and vegetables,Fruits and vegetables,Fruits and vegetables
+Bolas cashews,Bolas cauhews,Salty snacks,False,Salty snacks,Salty snacks,Salty snacks,Salty snacks
+Penne - Durum Wheat Pasta,Penne - Duujum Wheat Pasta,Cereals and potatoes,False,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes
+5 Grain Muesli,5 Graii Muesli,Sugary snacks,False,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes
+Date Sweetened Peanut Butter Crunchy,Datte Sweetened Peanut Butterr Crunchy,Cereals and potatoes,False,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes
+Sea Salt Dark Chocolate,Sea SSaalt Dark Chocolatu,Sugary snacks,False,Sugary snacks,Sugary snacks,Sugary snacks,Sugary snacks
+Cranberry Raisin Protein Bar,Cranaerry Ralsin Protenn Bau,Sugary snacks,False,Sugary snacks,Sugary snacks,Sugary snacks,Cereals and potatoes
+Almond raisin dark cocoa bar,Almond raisin dark cocoaa bar,Sugary snacks,False,Sugary snacks,Sugary snacks,Sugary snacks,Sugary snacks
+Marie go round,Marie go round,Sugary snacks,True,Sugary snacks,Sugary snacks,Sugary snacks,Sugary snacks
+Chamomile Flower Tea,Chamomile Flower Tea,Beverages,False,Beverages,Beverages,Beverages,Beverages
+Butterfly Pea Flower Herbal Tea,Butferfly Pea Flower Herbal Tea,Beverages,True,Beverages,Beverages,Beverages,Beverages
+Nandini Healthy Life Lite Double Toned Milk,adini Heealthy Life hitte Double Toned Milk,Milk and dairy products,False,Milk and dairy products,Milk and dairy products,Milk and dairy products,Milk and dairy products
+Craze Coffee Marie,Craze Coffea Mbrie,Sugary snacks,True,Sugary snacks,Sugary snacks,Sugary snacks,Beverages
+Cold-Pressed Groundnut Oil,Cold-Presseed Groundiut Oi,Fats and sauces,False,Fats and sauces,Beverages,Fats and sauces,Fats and sauces
+Onion Bhujia,Onion Bhuca,Salty snacks,False,Salty snacks,Fruits and vegetables,Salty snacks,Salty snacks
+Jumbo Puffs - Cheese,Jumbo Puffs - Cheese,Salty snacks,False,Salty snacks,Salty snacks,Salty snacks,Salty snacks
+Masala rings,Masala rings,Salty snacks,False,Salty snacks,Salty snacks,Salty snacks,Salty snacks
+Loyka Almond Brittle Dates,LLobja lmond Brittlle Dates,Sugary snacks,True,Fruits and vegetables,Fruits and vegetables,Sugary snacks,Sugary snacks
+All Natural Panchmeva,All Natural Pnnchmeoa,Salty snacks,True,Beverages,Beverages,Cereals and potatoes,Cereals and potatoes
+Nuttoz Roasted Peanuts Tandoori,NNuttoz Rosted Peanuts Tandoori,Salty snacks,True,Salty snacks,Salty snacks,Salty snacks,Salty snacks
+Butter Biscuits,Buttter Biscuiiqs,Sugary snacks,False,Sugary snacks,Sugary snacks,Sugary snacks,Sugary snacks
+Mazafati Dates,Mazafati Dates,Fruits and vegetables,True,Fruits and vegetables,Fruits and vegetables,Fruits and vegetables,Fruits and vegetables
+Date Mewa Classic Cardamom Flavour,Date Mewn Clasic Cardaanomm Flavour,Sugary snacks,True,Sugary snacks,Beverages,Sugary snacks,Sugary snacks
+Peanut Chikki Bites,PPeanu Chikki ittes,Sugary snacks,False,Sugary snacks,Sugary snacks,Sugary snacks,Sugary snacks
+Hazelnut Mudslide Cone,Haazelnut Mudsllide Con,Milk and dairy products,True,Sugary snacks,Sugary snacks,Sugary snacks,Sugary snacks
+Baked Strawberry Cheesecake Icecream,Baked Strawbkrry Cxeesecake Icceccrream,Milk and dairy products,True,Milk and dairy products,Salty snacks,Milk and dairy products,Sugary snacks
+Tiramisu Pudding,Tiramisu Pudding,Milk and dairy products,True,Sugary snacks,Sugary snacks,Cereals and potatoes,Cereals and potatoes
+Caramel Coffee,Chramel Coffe,Beverages,False,Beverages,Sugary snacks,Beverages,Milk and dairy products
+unibic fruit and nut cookies,unibic fruit and ut cokies,Sugary snacks,False,Sugary snacks,Sugary snacks,Sugary snacks,Sugary snacks
+Freshly Frozen Grated Coconut,Fresshly Frzen Gated Coconut,Fruits and vegetables,False,Fruits and vegetables,Sugary snacks,Fruits and vegetables,Fruits and vegetables
+Chakki Atta,Chakki ptta,Cereals and potatoes,False,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes
+White Choco Club,Whiite nhoco Club,Milk and dairy products,False,Sugary snacks,Beverages,Milk and dairy products,Milk and dairy products
+A2B Om Pudi,A2B Om Pudi,Salty snacks,True,Sugary snacks,Sugary snacks,Cereals and potatoes,Cereals and potatoes
+Wonder Idli/Dosa Batter,Wonder Idli/DDsa Batteer,Cereals and potatoes,False,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes
+Suprabhatam UHT Processed Toned Milk,Suprabhatam UHT Procxssed Toned Milk,Milk and dairy products,True,Milk and dairy products,Milk and dairy products,Milk and dairy products,Milk and dairy products
+Kab's Jackpot Korean Ramyun,Kab's Jackpot Korea Rayun,Cereals and potatoes,True,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes
+Crunchy Muesli,Crrunch uesli,Cereals and potatoes,False,Cereals and potatoes,Sugary snacks,Cereals and potatoes,Cereals and potatoes
+Chilly Papad,Chilly Papad,Cereals and potatoes,False,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes
+Sunpure Kachi Ghani Mustard Oil,unpure Kachhi Ghani Mustard Oib,Fats and sauces,False,Fats and sauces,Fats and sauces,Fats and sauces,Fats and sauces
+Fizz Jeera Masala,Fizz Jeera Masala,Beverages,False,Beverages,Beverages,Beverages,Beverages
+Masala Tofu,Masalaa Tofu,Cereals and potatoes,False,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes
+English jeera,English qeera,Beverages,False,Sugary snacks,Cereals and potatoes,Beverages,Beverages
+Nacho chips sweet chilli,Nachb chdps swee dhilli,Salty snacks,False,Salty snacks,Sugary snacks,Salty snacks,Salty snacks
+Ocean Fruit drink crispy apple flavour,Ocean Fruit drdnk crrispy apple flavour,Beverages,True,Beverages,Beverages,Beverages,Beverages
+Peanut Roast Salted,Peanuuu Roast Slted,Salty snacks,False,Salty snacks,Beverages,Cereals and potatoes,Cereals and potatoes
+Alphonso Mango Crush,lphonso Mango CCrush,Beverages,False,Beverages,Beverages,Beverages,Beverages
+Milky Biscuits,Milwy Biscuits,Sugary snacks,False,Sugary snacks,Sugary snacks,Sugary snacks,Sugary snacks
+Red Cow Ghee,Red Cow Gee,Fats and sauces,False,Fats and sauces,Fats and sauces,Fats and sauces,Fats and sauces
+Akshayakalpa Malai Paneer,kshayakalpa Malai Paneer,Milk and dairy products,True,Milk and dairy products,Milk and dairy products,Milk and dairy products,Milk and dairy products
+Organic Cow Milk Pasteurized,Organic Cow Milk Pasteurized,Milk and dairy products,False,Milk and dairy products,Milk and dairy products,Milk and dairy products,Milk and dairy products
+Cooking Butter Unsalted,Cooking Butter Unsalteeb,Fats and sauces,False,Fats and sauces,Fats and sauces,Fats and sauces,Fats and sauces
+Chekku Groundnut Oil,Chekkc Groundnut wil,Fats and sauces,True,Fats and sauces,Salty snacks,Fats and sauces,Salty snacks
+MARCO CRUNCHY PEANUT BUTTER,MARCO CRUNCY PPEANUT BUTTTER,Cereals and potatoes,True,Cereals and potatoes,Sugary snacks,Cereals and potatoes,Cereals and potatoes
+Shree Akshara Premium Ponni Rice,Shree Akshara remium Ponnni Rce,Cereals and potatoes,True,Cereals and potatoes,Sugary snacks,Cereals and potatoes,Cereals and potatoes
+MULTIGRAIN ENERGY BAR CHOCOLATE CHUNK NUT,MLTIGRAN ENERmY BAR CHOCOLATTEE CHUNK NUT,Sugary snacks,False,Sugary snacks,Sugary snacks,Sugary snacks,Sugary snacks
+Protien bar,PProtien bar,Sugary snacks,False,Sugary snacks,Sugary snacks,Sugary snacks,Sugary snacks
+Almond Coconut Breakfast Protein Bar,Almond Coconut Breeakfvst Prootein Bar,Sugary snacks,False,Sugary snacks,Sugary snacks,Sugary snacks,Sugary snacks
+Yoga Bar Super Muesli 0% Added Sugar,Yogaa Bar Super Muesli 0% Added ugarr,Cereals and potatoes,False,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes
+Super Muesli Fruit & Nut,Supper Muesli Fruit & Nut,Cereals and potatoes,False,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes
+Honey Twigs Vanilla Infused Honey,Honey Twigs Vaniilla Innfused Honey,Sugary snacks,True,Sugary snacks,Sugary snacks,Sugary snacks,Sugary snacks
+NACHO CHIPS,NACHO CHIPS,Salty snacks,False,Salty snacks,Salty snacks,Salty snacks,Salty snacks
+Plain Dahi,Plain Dahi,Milk and dairy products,False,Milk and dairy products,Milk and dairy products,Milk and dairy products,Milk and dairy products
+Kesar Kulfi,Kesar KKufi,Milk and dairy products,False,Milk and dairy products,Beverages,Milk and dairy products,Beverages
+Soy - Coconut Curd,Soy - Coconut Curd,Milk and dairy products,False,Milk and dairy products,Milk and dairy products,Milk and dairy products,Milk and dairy products
+Moraz Pineapple Crush,Moraz Pineapple Crush,Beverages,False,Beverages,Beverages,Beverages,Beverages
+Choco Ragi Cookies,Choco Ragi Cookies,Sugary snacks,False,Sugary snacks,Sugary snacks,Sugary snacks,Sugary snacks
+Mighty Puffs Choco ragi,Mighty Puffs ohoco ragi,Sugary snacks,False,Sugary snacks,Salty snacks,Salty snacks,Salty snacks
+Desi Gud Jaggery,Desr Gud JJaggery,Sugary snacks,False,Sugary snacks,Sugary snacks,Sugary snacks,Sugary snacks
+Hot Sauce,Hoot SSauce,Fats and sauces,False,Fats and sauces,Sugary snacks,Fats and sauces,Fats and sauces
+Train Marka Mustard Oil,Trai arka Mustard Oil,Fats and sauces,True,Fats and sauces,Fats and sauces,Fats and sauces,Fats and sauces
+Vita ghee,Vita ghhee,Fats and sauces,False,Fats and sauces,Sugary snacks,Fats and sauces,Fats and sauces
+Zero Maida Protein Bread,Zero Maida Proterl Bxead,Cereals and potatoes,False,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes
+Homa Brown Bread,Homa Brown Bread,Cereals and potatoes,True,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes
+PMV Malvita,PMV Mwlvita,Beverages,True,Sugary snacks,Sugary snacks,Cereals and potatoes,Cereals and potatoes
+Osmania biscuit,Osmania bsccuit,Sugary snacks,False,Sugary snacks,Sugary snacks,Sugary snacks,Sugary snacks
+Idli & Dosa Maavu (Idli & Dosa Batter),Idli & Dosa Maavu (Idli & Dosa Batter),Cereals and potatoes,True,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes
+Roasted Chana Hing Jeera,Roasted Chaa Hing Jeera,Cereals and potatoes,False,Cereals and potatoes,Salty snacks,Salty snacks,Salty snacks
+Kashmiri Mukhwas,Kashhiri Mukhwas,Sugary snacks,True,Cereals and potatoes,Sugary snacks,Cereals and potatoes,Cereals and potatoes
+Pintola Peanut Butter,Pintla Peaanut Buttr,Cereals and potatoes,False,Cereals and potatoes,Sugary snacks,Cereals and potatoes,Cereals and potatoes
+Dark chocolate peanut butter creamy,Dxrk chocolate eanut butter creamy,Sugary snacks,False,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes
+Pintola peanut butter Dark Chocolate,Pintla peanuut buter Dark Chocollte,Sugary snacks,False,Cereals and potatoes,Sugary snacks,Cereals and potatoes,Cereals and potatoes
+High Protein Peanut Butter Dark Chocolate,Higo Protein Peanut Butter Dar Chocolat,Cereals and potatoes,False,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes
+Srichakra Buffalo Milk,SSrchakra Buffalo Milk,Milk and dairy products,True,Milk and dairy products,Milk and dairy products,Milk and dairy products,Milk and dairy products
+100% Moong and Edmame spaghetti,100% qoon andd Eddmame spaghmttm,Cereals and potatoes,True,Cereals and potatoes,Beverages,Cereals and potatoes,Cereals and potatoes
+Hustle Energy Drink,Hustle Energy Drink,Beverages,True,Beverages,Beverages,Beverages,Beverages
+Kombucha,Kimbucha,Beverages,True,Sugary snacks,Sugary snacks,Beverages,Beverages
+Nutty Chips,Nutty Chips,Salty snacks,False,Cereals and potatoes,Cereals and potatoes,Salty snacks,Salty snacks
+Classic Lemonade,Classic Lemonade,Beverages,True,Sugary snacks,Sugary snacks,Beverages,Beverages
+Cravova Mocha Cold Coffee,hravova Mochj Cold Coffee,Beverages,False,Beverages,Beverages,Beverages,Beverages
+Naagin indian hot sauce,Naagin indian hot auce,Fats and sauces,True,Fats and sauces,Cereals and potatoes,Fats and sauces,Cereals and potatoes
+Almond Brittle Brownie,Almond Brittl Brownie,Sugary snacks,False,Sugary snacks,Milk and dairy products,Sugary snacks,Sugary snacks
+Epicos Lemon,Epicos Leqon,Beverages,True,Beverages,Sugary snacks,Beverages,Cereals and potatoes
+Bovonto,Bovnnto,Beverages,True,Sugary snacks,Sugary snacks,Beverages,Sugary snacks
+Multigrain Bread,Muultigrain Bread,Cereals and potatoes,False,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes
+garlic bread,garlic bread,Cereals and potatoes,False,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes
+Hotdog bun,Hotdog bun,Cereals and potatoes,True,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes
+Mozzarella Di Bufala,Mozzarella Di Bufala,Milk and dairy products,True,Milk and dairy products,Milk and dairy products,Milk and dairy products,Milk and dairy products
+Masala Chai,Masala Chzi,Beverages,False,Beverages,Salty snacks,Beverages,Salty snacks
+Tempeh Cubes,Tempeeh Cubes,Cereals and potatoes,False,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes
+Grow Vita,Grow Vita,Beverages,True,Sugary snacks,Sugary snacks,Milk and dairy products,Milk and dairy products
+Miliet noodles,Miliett nooles,Cereals and potatoes,True,Cereals and potatoes,Sugary snacks,Cereals and potatoes,Cereals and potatoes
+Artos Drinking Water,Artos Drinkiet Water,Beverages,False,Beverages,Beverages,Beverages,Beverages
+Troovy Ketchup,Troovy Kettchhup,Fats and sauces,True,Fats and sauces,Sugary snacks,Fats and sauces,Beverages
+Suchali's Artisan Sourdough Multigrain,Suchali's Artisan Soucdough Multigrain,Cereals and potatoes,False,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes
+Millet Chikki,Millet Chikbi,Sugary snacks,False,Sugary snacks,Cereals and potatoes,Sugary snacks,Cereals and potatoes
+Riceflakes Chiwda,Riceflakes Chiwdda,Salty snacks,True,Salty snacks,Sugary snacks,Cereals and potatoes,Cereals and potatoes
+Elephant Dates,zlephant ates,Fruits and vegetables,True,Fruits and vegetables,Sugary snacks,Fruits and vegetables,Fruits and vegetables
+PROTEIN WATER GREEN APPLE FLAVOUR,PROTEIN WATER GREEEN APPLE FLAVOUR,Beverages,False,Beverages,Beverages,Beverages,Beverages
+Choco Filled Cones,Choco Filed Cones,Sugary snacks,False,Sugary snacks,Sugary snacks,Sugary snacks,Sugary snacks
+MADAGASCAR CHOCOBAR,MADAAGASmAR CHOCCOBAR,Sugary snacks,False,Milk and dairy products,Sugary snacks,Milk and dairy products,Milk and dairy products
+Almond Rosette Brittle,Almmond Roette Brittbe,Sugary snacks,True,Sugary snacks,Sugary snacks,Sugary snacks,Sugary snacks
+Whole Cashew,Whole Cashhew,Salty snacks,False,Salty snacks,Sugary snacks,Sugary snacks,Sugary snacks
+Crax crunchy pipes,Crax crunchy pipes,Salty snacks,False,Salty snacks,Salty snacks,Salty snacks,Salty snacks
+Mango Fruit Juice,Mango Fruit wuice,Beverages,False,Beverages,Beverages,Beverages,Beverages
+Phab 10g Protein Milkshake Coffee Tiramisu,Phab 10g yrotein MMilkshake Coffee TTiraamiu,Milk and dairy products,True,Beverages,Beverages,Beverages,Beverages
+Kiwi Mint Non-Alcoholic Beer,Kiwt Mint Non-Alcoholic jeor,Beverages,False,Beverages,Beverages,Beverages,Beverages
+High protein Chickoo,Hich protin Chickooo,Milk and dairy products,False,Cereals and potatoes,Sugary snacks,Milk and dairy products,Beverages
+Wheat Atta,Wheat Atta,Cereals and potatoes,False,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes
+Jaggery oats Cookies,Jaggery oats Cookies,Sugary snacks,False,Sugary snacks,Sugary snacks,Sugary snacks,Sugary snacks
+Jelimals,Jelimals,Sugary snacks,True,Sugary snacks,Sugary snacks,Sugary snacks,Sugary snacks
+Dessert Inspired Minis,Dessert vnspired Minis,Sugary snacks,True,Sugary snacks,Sugary snacks,Beverages,Sugary snacks
+B natural Mixed Fruit,B ntural Miixed Fruit,Beverages,False,Beverages,Sugary snacks,Beverages,Cereals and potatoes
+ChocoRolls,ChocoRolls,Sugary snacks,True,Sugary snacks,Sugary snacks,Sugary snacks,Sugary snacks
+Kissan Teekhi Lehsun Mirch Chutney,Kistan Teekhhi Lehsun Miirch Chuty,Fats and sauces,True,Fats and sauces,Sugary snacks,Fats and sauces,Salty snacks
+Daily Good Idly & Dosa Batter,xaly Good Idly & Dosa Batter,Cereals and potatoes,False,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes
+Coconut Toffee,Coconut Teffee,Sugary snacks,False,Sugary snacks,Sugary snacks,Beverages,Beverages
+SUPERKAKI,SUPExAKI,Cereals and potatoes,True,Sugary snacks,Sugary snacks,Cereals and potatoes,Cereals and potatoes
+Korean Kimchi Ramen,orean Kimchi Ramen,Cereals and potatoes,False,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes
+Dark classic bar,Dark lassic bar,Sugary snacks,False,Sugary snacks,Sugary snacks,Sugary snacks,Sugary snacks
+Kopi Kapal Api Special,tjppi Kapal ppi Special,Beverages,True,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes
+Malkist,Malkist,Sugary snacks,False,Sugary snacks,Sugary snacks,Sugary snacks,Sugary snacks
+Choki choki rollz,Choki choki rollz,Sugary snacks,True,Sugary snacks,Sugary snacks,Sugary snacks,Sugary snacks
+Buman Dates,Bdmaan ates,Fruits and vegetables,True,Fruits and vegetables,Sugary snacks,Fruits and vegetables,Fruits and vegetables
+Double choco Brownie caké,Duble choc Browwnie caké,Sugary snacks,True,Sugary snacks,Sugary snacks,Sugary snacks,Sugary snacks
+Raisin Coated With Milk Chocolate,Risin Coated With Milk Chhocolate,Sugary snacks,False,Sugary snacks,Milk and dairy products,Sugary snacks,Sugary snacks
+Good life atta,vood life atta,Cereals and potatoes,False,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes,Cereals and potatoes
+Mozzarella Cheese,Mozzarclla Cheese,Milk and dairy products,False,Milk and dairy products,Milk and dairy products,Milk and dairy products,Milk and dairy products

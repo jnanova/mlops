@@ -1,0 +1,30 @@
+case: a product
+in:
+  12 * 7
+out:
+  Two numbers with an operator between them: 84
+case: a difference
+in:
+  2.5 - 4
+out:
+  Two numbers with an operator between them: -1.5
+case: a sum without spaces
+in:
+  3+4
+out:
+  Two numbers with an operator between them: 7
+case: a quotient
+in:
+  1 / 8
+out:
+  Two numbers with an operator between them: 0.125
+case: division by zero
+in:
+  5 / 0
+out:
+  Two numbers with an operator between them: division by zero
+case: an unknown operator
+in:
+  5 ? 3
+out:
+  Two numbers with an operator between them: unknown operator ?

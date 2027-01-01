@@ -1,0 +1,17 @@
+case: four numbers on two lines
+in:
+  12.50 3
+  0.75 100
+out:
+  Numbers, and Ctrl+D at the end:
+  4 numbers, total 116.25
+case: nothing
+out:
+  Numbers, and Ctrl+D at the end:
+  0 numbers, total 0.00
+case: a word stops the reading
+in:
+  5 6 seven 8
+out:
+  Numbers, and Ctrl+D at the end:
+  2 numbers, total 11.00

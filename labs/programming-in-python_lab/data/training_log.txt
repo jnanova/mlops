@@ -1,0 +1,22 @@
+# training log: softmax regression on digits.csv, 1500 images to train, 297 to test
+# learning rate 0.5, batches of 50
+epoch 1 loss 0.8536 accuracy 0.9027 test_accuracy 0.8451
+epoch 2 loss 0.5358 accuracy 0.9347 test_accuracy 0.8620
+epoch 3 loss 0.4065 accuracy 0.9527 test_accuracy 0.8721
+epoch 4 loss 0.3426 accuracy 0.9547 test_accuracy 0.8620
+epoch 5 loss 0.2920 accuracy 0.9560 test_accuracy 0.8754
+epoch 6 loss 0.2617 accuracy 0.9580 test_accuracy 0.8822
+epoch 7 loss 0.2400 accuracy 0.9560 test_accuracy 0.8923
+epoch 8 loss 0.2204 accuracy 0.9600 test_accuracy 0.8923
+epoch 9 loss 0.2055 accuracy 0.9627 test_accuracy 0.8923
+epoch 10 loss 0.1979 accuracy 0.9633 test_accuracy 0.8889
+epoch 11 loss 0.1844 accuracy 0.9660 test_accuracy 0.8923
+epoch 12 loss 0.1756 accuracy 0.9660 test_accuracy 0.8956
+epoch 13 loss 0.1683 accuracy 0.9707 test_accuracy 0.8990
+epoch 14 loss 0.1613 accuracy 0.9687 test_accuracy 0.8889
+epoch 15 loss 0.1545 accuracy 0.9707 test_accuracy 0.8990
+epoch 16 loss 0.1496 accuracy 0.9707 test_accuracy 0.8956
+epoch 17 loss 0.1449 accuracy 0.9733 test_accuracy 0.8889
+epoch 18 loss 0.1406 accuracy 0.9733 test_accuracy 0.8956
+epoch 19 loss 0.1361 accuracy 0.9733 test_accuracy 0.8923
+epoch 20 loss 0.1327 accuracy 0.9733 test_accuracy 0.8956

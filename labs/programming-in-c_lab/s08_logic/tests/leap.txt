@@ -1,0 +1,20 @@
+case: divisible by 4
+in:
+  2028
+out:
+  Year: 2028 is a leap year
+case: an odd year
+in:
+  2027
+out:
+  Year: 2027 is not a leap year
+case: divisible by 100
+in:
+  2100
+out:
+  Year: 2100 is not a leap year
+case: divisible by 400
+in:
+  2000
+out:
+  Year: 2000 is a leap year

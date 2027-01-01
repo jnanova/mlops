@@ -1,0 +1,3 @@
+case: 71 and 64
+out:
+  Total: 135

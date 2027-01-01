@@ -1,0 +1,18 @@
+case: 200
+in:
+  200
+out:
+  Number: Sum of the digits: 2
+  Binary: 11001000
+case: 0
+in:
+  0
+out:
+  Number: Sum of the digits: 0
+  Binary: 0
+case: 1023
+in:
+  1023
+out:
+  Number: Sum of the digits: 6
+  Binary: 1111111111

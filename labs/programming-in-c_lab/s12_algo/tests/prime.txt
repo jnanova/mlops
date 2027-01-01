@@ -1,0 +1,30 @@
+case: two
+in:
+  2
+out:
+  A whole number: 2 is a prime number
+case: one
+in:
+  1
+out:
+  A whole number: 1 is not a prime number
+case: a square
+in:
+  49
+out:
+  A whole number: 49 = 7 x 7
+case: a prime number
+in:
+  97
+out:
+  A whole number: 97 is a prime number
+case: the largest int
+in:
+  2147483647
+out:
+  A whole number: 2147483647 is a prime number
+case: a product of two large primes
+in:
+  1022117
+out:
+  A whole number: 1022117 = 1009 x 1013

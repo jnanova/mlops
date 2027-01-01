@@ -1,0 +1,3 @@
+#!/bin/sh
+# compiles and tests the programs of this folder: ./check, or ./check NAME for one program
+exec python3 ../common/check.py "$@"

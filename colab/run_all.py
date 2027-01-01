@@ -23,6 +23,7 @@ HERE = pathlib.Path(__file__).resolve().parent
 NEEDS_A_STEP = {"database-systems": {"lecture-29"}}       # its program uses the file that the student writes in Lab 11
 BRANCH = os.environ.get("GITHUB_REF_NAME", "main")          # the notebooks take their files from main; a test takes them from its branch
 LOADED = "import numpy, pandas"
+TESTS = ["!make -s test", "!make -s sim", "!python3 check.py", "!./check", "#@title Check your project"]       # the cell that tests a lab
 STUB = {
     "google/__init__.py": "",
     "google/colab/__init__.py": "from . import drive, files, output\n",
@@ -136,13 +137,14 @@ def main():
         t = time.time()
         if course in FOLDERS:
             new_machine(course, path.stem, work, root)
-        out = run(path, root, ["#@title Start the lab", "#@title Open the files", "!make -s test", "!make -s sim", "#@title See your page", "#@title See the page", "#@title Open your notes"])
+        out = run(path, root, ["#@title Start the lab", "#@title Open the files", *TESTS, "#@title See your page", "#@title See the page", "#@title See your pictures", "#@title Open your notes"])
         start, files = out["#@title Start the lab"], out.get("#@title Open the files", "") + out.get("#@title Open your notes", "FOUND notes.md")
-        test = out.get("!make -s test", out.get("!make -s sim"))
+        test = next((out[t] for t in TESTS if t in out), None)
         # Some labs show an unwritten step as a failed check or a failed call, and two begin with "make fetch" by the student
-        step = re.search(r"TODO \d+\.\d+|CHECK failed|checks? FAILED|invalid configuration argument|CU\w+_STATUS_BAD_PARAM|run make fetch", test or "")
+        step = re.search(r"TODO \d+\.\d+|still to write: steps? \d+\.\d+|NOT READY|CHECK failed|checks? FAILED|invalid configuration argument|CU\w+_STATUS_BAD_PARAM|run make fetch", test or "")
         ok = "4/4  Ready. " in start and "Error" not in start and "MISSING" not in files and "FOUND notes.md" in files and (test is None or step or "passed" in test)
         page = out.get("#@title See your page", "PAGE 200") + out.get("#@title See the page", "Nothing answers")      # no program runs yet in the Terminal
+        page += out.get("#@title See your pictures", "")
         ok = ok and "PAGE 200" in page and "Nothing answers" in page and "Traceback" not in page
         bad += not ok
         print(f"{'ok  ' if ok else 'FAIL'} {path.stem} {time.time() - t:.0f}s  {step[0] if step else (test or 'no tests')[-60:].strip()!r}", flush=True)

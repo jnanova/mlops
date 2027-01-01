@@ -1,0 +1,15 @@
+case: height 4
+in:
+  4
+out:
+  Height:
+     *
+    ***
+   *****
+  *******
+case: height 1
+in:
+  1
+out:
+  Height:
+  *

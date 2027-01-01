@@ -1,0 +1,35 @@
+{
+  "name": "Research Methods in AI",
+  "image": "mcr.microsoft.com/devcontainers/base:ubuntu-24.04",
+  "hostRequirements": {
+    "cpus": 2,
+    "memory": "8gb",
+    "storage": "32gb"
+  },
+  "workspaceFolder": "/workspaces/mlops/labs/names-study",
+  "containerEnv": {
+    "LAB_APT": "",
+    "LAB_PIP": "",
+    "LAB_FOLDERS": "names-study"
+  },
+  "remoteEnv": {
+    "PATH": "/home/vscode/.venv/bin:${containerEnv:PATH}",
+    "VIRTUAL_ENV": "/home/vscode/.venv",
+    "PYTHONPATH": "/workspaces/mlops/labs/names-study"
+  },
+  "postCreateCommand": "bash /workspaces/mlops/.devcontainer/lab-setup.sh",
+  "customizations": {
+    "vscode": {
+      "settings": {
+        "python.defaultInterpreterPath": "/home/vscode/.venv/bin/python",
+        "terminal.integrated.cwd": "/workspaces/mlops/labs/names-study",
+        "git.openRepositoryInParentFolders": "always",
+        "jupyter.notebookFileRoot": "/workspaces/mlops/labs/names-study"
+      },
+      "extensions": [
+        "ms-python.python",
+        "ms-toolsai.jupyter"
+      ]
+    }
+  }
+}

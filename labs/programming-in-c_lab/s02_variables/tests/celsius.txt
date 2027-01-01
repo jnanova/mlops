@@ -1,0 +1,3 @@
+case: 36.6 degrees
+out:
+  36.6 degrees Celsius are 97.9 degrees Fahrenheit.

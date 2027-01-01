@@ -1,0 +1,15 @@
+case: the sum is even
+in:
+  4 10
+out:
+  Two whole numbers: The average is 7.0
+case: the sum is odd
+in:
+  7 8
+out:
+  Two whole numbers: The average is 7.5
+case: a negative sum
+in:
+  -4 1
+out:
+  Two whole numbers: The average is -1.5

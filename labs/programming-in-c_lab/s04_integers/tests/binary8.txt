@@ -1,0 +1,20 @@
+case: thirteen
+in:
+  13
+out:
+  A number from 0 to 255: 13 = 00001101 in binary, 0D in hexadecimal
+case: two hundred
+in:
+  200
+out:
+  A number from 0 to 255: 200 = 11001000 in binary, C8 in hexadecimal
+case: the largest
+in:
+  255
+out:
+  A number from 0 to 255: 255 = 11111111 in binary, FF in hexadecimal
+case: zero
+in:
+  0
+out:
+  A number from 0 to 255: 0 = 00000000 in binary, 00 in hexadecimal

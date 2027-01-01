@@ -1,0 +1,6 @@
+case: 7 1 4
+in:
+  7 1 4
+out:
+  Three whole numbers: 4 1 7
+  1 4 7

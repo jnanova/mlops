@@ -1,0 +1,12 @@
+case: four runners
+in:
+  Asha 5 31.8
+  Ravi 10 71.1
+  Meera 5 33.9
+  Divya 10 46.1
+out:
+  4 runners, mean pace over 10 km: 5.86 minutes per km
+  Asha          5.0 km    31.8 min   6.36
+  Meera         5.0 km    33.9 min   6.78
+  Divya        10.0 km    46.1 min   4.61
+  Ravi         10.0 km    71.1 min   7.11

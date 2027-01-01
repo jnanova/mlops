@@ -1,0 +1,1198 @@
+id,year,title
+W100623710,2006,Neural Probabilistic Language Models
+W104703790,2006,Comparative experiments on sentiment classification for online product reviews
+W122553268,2005,Customizing Sentiment Classifiers to New Domains: a Case Study
+W142730124,2004,Sentiment Analysis using Support Vector Machines with Diverse Information Sources
+W1481666845,2004,Support Vector Machine in Chemistry
+W148837159,2014,The NCHLT Speech Corpus of the South African languages
+W1513398909,2007,Identifying Expressions of Emotion in Text
+W1553187123,1999,"Text Classification by Bootstrapping with Keywords, EM and Shrinkage"
+W1572186050,2004,Multi-label Text Classification Using Multinomial Models
+W1614298861,2013,Efficient Estimation of Word Representations in Vector Space
+W1638659076,1997,Smokey: automatic recognition of hostile messages
+W169743331,2012,Tuning and evolution of support vector kernels
+W1747652674,2007,Text-based language identification for south african languages
+W1832693441,2014,Convolutional Neural Networks for Sentence Classification
+W1966475819,2011,Twitter for Sentiment Analysis: When Language Resources are Not Available
+W1969138419,2003,Retrieving topical sentiments from online document collections
+W1970593207,2014,Trolls just want to have fun
+W1970689298,2006,Continuous space language models
+W1975781661,2014,Predicting Party Group from the Lithuanian Parliamentary Speeches
+W1988585844,2009,Weakly supervised techniques for domain-independent sentiment classification
+W1997326096,2011,Automatic identification of personal insults on social news sites
+W1999085092,2014,1.1 Computing's energy problem (and what we can do about it)
+W2002555321,2009,Roofline: an insightful visual performance model for multicore architectures
+W2025310850,2007,Integration of Support Vector Machine with Naïve Bayesian Classifier for Spam Classification
+W2029677459,2013,Cost-sensitive three-way email spam filtering
+W2034090215,2008,A machine learning approach to sentiment analysis in multilingual Web texts
+W2047449974,2012,Detecting offensive tweets via topical feature discovery over a large scale twitter corpus
+W2050794965,2007,Morphological annotation of the Lithuanian corpus
+W2052935438,2007,The utility of linguistic rules in opinion mining
+W2053154970,1960,A Coefficient of Agreement for Nominal Scales
+W2064230935,2014,"Sentiment, emotion, purpose, and style in electoral tweets"
+W2064675550,1997,Long Short-Term Memory
+W2084046180,2011,Lexicon-Based Methods for Sentiment Analysis
+W2084413241,1947,Note on the Sampling Error of the Difference Between Correlated Proportions or Percentages
+W2096473075,2014,Performance analysis of different keyword extraction algorithms for emotion recognition from Uyghur text
+W2096765155,2005,Incorporating non-local information into information extraction systems by Gibbs sampling
+W2097726431,2008,Opinion Mining and Sentiment Analysis
+W2101234009,2012,Scikit-learn: Machine Learning in Python
+W2104210067,2006,Topic modeling: beyond bag-of-words
+W2105468141,2007,SemEval-2007 task 14: affective text
+W2112796928,1998,Gradient-based learning applied to document recognition
+W2113459411,2011,Learning Word Vectors for Sentiment Analysis
+W2115023510,2003,Mining the peanut gallery: opinion extraction and semantic classification of product reviews
+W2117225622,2001,Hierarchical text classification and evaluation
+W2118020653,2002,Machine learning in automated text categorization
+W2118978333,2009,Learning from Imbalanced Data
+W2119769989,2009,Detection of Harassment on Web 2.0
+W2121182317,2009,An Acoustic Parametric Database for Uyghur Language
+W2131571251,2014,word2vec Explained: deriving Mikolov et al.'s negative-sampling word-embedding method
+W2133990480,2009,The WEKA data mining software: an update
+W2138954094,2005,Narrative text classification for automatic key phrase extraction in web document corpora
+W2142175015,1995,An Integrative Model of Organizational Trust
+W2148143831,2002,SMOTE: Synthetic Minority Over-sampling Technique
+W2149706766,1986,Induction of Decision Trees
+W2150766729,2010,A survey of hierarchical classification across different application domains
+W2156580264,2004,Classifying racist texts using a support vector machine
+W2158428778,2011,What Determines Inter-Coder Agreement in Manual Annotations? A Meta-Analytic Investigation
+W2160052288,2008,Learning with compositional semantics as structural inference for subsentential sentiment analysis
+W2160660844,2004,Mining and summarizing customer reviews
+W2160685721,2012,Detecting Offensive Language in Social Media to Protect Adolescent Online Safety
+W2161415693,2004,A survey of fault localization techniques in computer networks
+W2162358253,2009,Acquisition of gender agreement in Lithuanian: Exploring the effect of diminutive usage in an elicited production task
+W2165571577,2012,A System for Real-time Twitter Sentiment Analysis of 2012 U.S. Presidential Election Cycle
+W2166706824,2002,Thumbs up? sentiment classification using machine learning techniques
+W2168493061,2005,Emotions from text: machine learning for text-based emotion prediction
+W2168625136,2003,Measuring praise and criticism: Inference of semantic orientation from association
+W2170590637,2009,Polarity Classification of Blog TREC 2008 Data with a Geodesic Kernel
+W2179519966,2016,Named Entity Recognition with Bidirectional LSTM-CNNs
+W2182096631,2015,Detecting Emotion Stimuli in Emotion-Bearing Sentences
+W2185595134,2012,On the early detection of threats in the real world based on open-source information on the internet
+W2189271176,2013,Creating an Annotated Corpus for Sentiment Analysis of German Product Reviews
+W2236768661,2015,Automatic Emotion Identification from Text
+W2250330541,2013,A Comparison of Approaches for Sentiment Classification on Lithuanian Internet Comments
+W2250594687,2015,ASTD: Arabic Sentiment Tweets Dataset
+W2250812182,2014,Semantic Role Labeling of Emotions in Tweets
+W2251031731,2012,A System for Multilingual Sentiment Learning On Large Data Sets
+W2251103205,2015,Semantic Clustering and Convolutional Neural Network for Short Text Categorization
+W2252256452,2012,Sentiment Analysis in Twitter with Lightweight Discourse Analysis
+W2265846598,2015,Recurrent Convolutional Neural Networks for Text Classification
+W2278629362,2016,Multilingual Twitter Sentiment Classification: The Role of Human Annotators
+W2293633461,2007,Sentiment Analysis: Adjectives and Adverbs are better than Adjectives Alone
+W2294703018,2012,Emotional Tweets
+W2311430799,2016,Us and them: identifying cyber hate on Twitter across multiple protected characteristics
+W2312187985,2012,Study on Image Multiple Classification Based on Boosting Method
+W2317786407,2016,Stem-Affix based Uyghur Morphological Analyzer
+W2325921061,2018,The Role of Disgust in Posttraumatic Stress: A Critical Review of the Empirical Literature
+W2331787763,2013,Research on the Application of an Improved TFIDF Algorithm in Text Classification
+W2340954483,2016,Abusive Language Detection in Online User Content
+W2396428952,2014,Language identification of individual words with joint sequence models
+W2398136829,2015,Identification of Author Personality Traits using Stylistic Features Notebook for PAN at CLEF 2015
+W2406552012,2016,Recent Advances in Fault Localization in Computer Networks
+W2460474657,2016,SemEval-2016 Task 4: Sentiment Analysis in Twitter
+W2468328197,2017,Bag of Tricks for Efficient Text Classification
+W2468684362,2005,Sentiment Classification of Movie and Product Reviews Using Contextual Valence Shifters
+W2473555522,2016,Hateful Symbols or Hateful People? Predictive Features for Hate Speech Detection on Twitter
+W2489638252,2016,Opinion Mining in Latvian Text Using Semantic Polarity Analysis and Machine Learning Approach
+W2493916176,2017,Enriching Word Vectors with Subword Information
+W2525332836,2016,Pointer Sentinel Mixture Models
+W2563351168,2016,FastText.zip: Compressing text classification models
+W2563826943,2016,Are You a Racist or Am I Seeing Things? Annotator Influence on Hate Speech Detection on Twitter
+W2564933006,2016,Do Characters Abuse More Than Words?
+W2584424117,2016,Gated Recurrent Unit (GRU) for Emotion Classification from Noisy Speech
+W2585712495,2016,Measuring the Reliability of Hate Speech Annotations: The Case of the European Refugee Crisis
+W2588319948,2015,The KNN based Uyghur Text Classification and its Performance Analysis
+W2589296164,2015,Evaluation of the performance of a machine learning lemmatiser for isiXhosa
+W2591922431,2017,Text classification method based on self-training and LDA topic models
+W2595653137,2017,Automated Hate Speech Detection and the Problem of Offensive Language
+W2606066802,2017,Multilingual author profiling on Facebook
+W2621199241,2017,Arabic Tweets Sentimental Analysis Using Machine Learning
+W2622349515,2017,One-step and Two-step Classification for Abusive Language Detection on Twitter
+W2735086472,2017,Ontology-Based Sentiment Analysis of Kazakh Sentences
+W2740540254,2017,Emotion Intensities in Tweets
+W2741065173,2017,Using Convolutional Neural Networks to Classify Hate-Speech
+W2751674858,2017,Hash Embeddings for Efficient Word Representations
+W2758435862,2017,"Annotation, Modelling and Analysis of Fine-Grained Emotions on a Stance and Sentiment Detection Corpus"
+W2761590056,2017,DailyDialog: A Manually Labelled Multi-turn Dialogue Dataset
+W2765861749,2017,Exposure to hate speech increases prejudice through desensitization
+W2773126195,2017,Challenges in discriminating profanity from hate speech
+W2777406049,2018,Quantization and Training of Neural Networks for Efficient Integer-Arithmetic-Only Inference
+W2785615365,2018,Large Scale Crowdsourcing and Characterization of Twitter Abusive Behavior
+W2786149404,2017,"A multilingual language processing tool for Uyghur, Kazak and Kirghiz"
+W2786315637,2019,A Unified Deep Learning Architecture for Abuse Detection
+W2787560479,2018,Deep Contextualized Word Representations
+W2792441346,2018,Hate Speech on Twitter: A Pragmatic Approach to Collect Hateful and Offensive Expressions and Perform Hate Speech Detection
+W2797630160,2018,Hate Lingo: A Target-Based Linguistic Analysis of Hate Speech in Social Media
+W2798132978,2018,NTUA-SLP at SemEval-2018 Task 1: Predicting Affective Content in Tweets with Deep Attentive RNNs and Transfer Learning
+W2798812533,2018,Universal Language Model Fine-tuning for Text Classification
+W2799462250,2018,MLxtend: Providing machine learning and data science utilities and extensions to Python’s scientific computing stack
+W2800030089,2018,Ensemble Method for Indonesian Twitter Hate Speech Detection
+W2800170985,2018,Examining a hate speech corpus for hate speech detection and popularity prediction
+W2801887493,2017,Hate speech detection in the Indonesian language: A dataset and preliminary study
+W2805236789,2017,Abusive Text Detection Using Neural Networks
+W2805705517,2018,Improving Hate Speech Detection with Deep Learning Ensembles
+W2805744755,2018,SemEval-2018 Task 1: Affect in Tweets
+W2806872289,2018,Detecting Hate Speech on Twitter Using a Convolution-GRU Based Deep Neural Network
+W2807074613,2012,Sentimentor: Sentiment Analysis of Twitter Data.
+W2810436815,2018,Multilingual SMS-based author profiling: Data and methods
+W2812315852,2018,Fine-Grained Arabic Dialect Identification
+W2883957017,2018,Bridging the Gaps: Multi Task Learning for Domain Transfer of Hate Speech Detection
+W2885170888,2018,Hate Speech Detection on Twitter: Feature Engineering v.s. Feature Selection
+W2885205901,2018,Detecting Offensive Tweets in Hindi-English Code-Switched Language
+W2887782043,2018,A Survey on Automatic Detection of Hate Speech in Text
+W2888902897,2018,Sentiment Analysis of Lithuanian Texts Using Deep Learning Methods
+W2889061473,2018,A Multi-Tier Stacked Ensemble Algorithm to Reduce the Regret of Incremental Learning for Streaming Data
+W2889839819,2018,Multilingual Cross-domain Perspectives on Online Hate Speech
+W2890040866,2018,Automatic Classification of Online Doctor Reviews: Evaluation of Text Classifier Algorithms
+W2890059736,2018,Challenges for Toxic Comment Classification: An In-Depth Error Analysis
+W2890149277,2018,Detecting Hate Speech and Offensive Language on Twitter using Machine Learning: An N-gram and TFIDF based Approach
+W2890727387,2018,Hate Speech Dataset from a White Supremacy Forum
+W2891636837,2018,A Classifier Ensemble for Offensive Text Detection
+W2891961174,2018,A Comparison of Classical Versus Deep Learning Techniques for Abusive Content Detection on Social Media Sites
+W2892090722,2018,Domestic Violence Crisis Identification From Facebook Posts Based on Deep Learning
+W2895645998,2018,Aggressive Language Identification Using Word Embeddings and Sentiment Features.
+W2898284751,2018,A Multitier Stacked Ensemble Algorithm for Improving Classification Accuracy
+W2899082763,2018,Decipherment for Adversarial Offensive Language Detection
+W2901768350,2018,Employing sentiment analysis for gauging perceptions of minorities in multicultural societies: An analysis of Twitter feeds on the Afrikaner community of Orania in South Africa
+W2903279939,2018,Detecting Offensive Content in Open-domain Conversations using Two Stage Semi-supervision
+W2904304441,2018,Aspie96 at IronITA (EVALITA 2018): Irony Detection in Italian Tweets with Character-Level Convolutional RNN
+W2906822531,2018,Hate Speech Detection using Attention-based LSTM
+W2906928036,2018,Aspect-based Sentiment Analysis: X2Check at ABSITA 2018
+W2907177214,2018,A Markovian Kernel-based Approach for itaLIan Speech acT labEliNg
+W2907310141,2018,ItVENSES - A Symbolic System for Aspect-Based Sentiment Analysis
+W2907719305,2018,Computer challenges guillotine: how an artificial player can solve a complex language TV game with web data analysis
+W2907750764,2018,"The Perfect Recipe: Add SUGAR, Add Data"
+W2907973983,2018,Merging datasets for hate speech classification in Italian
+W2908092214,2019,Sentiment Analysis of Lithuanian Texts Using Traditional and Deep Learning Approaches
+W2908323419,2018,Overview of the EVALITA 2018 Hate Speech Detection Task
+W2908401243,2018,Understanding User Behavior in Social Networks Using Quantiﬁed Moral Foundations
+W2908737122,2019,A Fuzzy Approach to Text Classification With Two-Stage Training for Ambiguous Instances
+W2911489562,2019,BioBERT: a pre-trained biomedical language representation model for biomedical text mining
+W2912102236,2018,Benchmarking Aggression Identification in Social Media.
+W2912123473,2018,"Aggression Detection in Social Media: Using Deep Neural Networks, Data Augmentation, and Pseudo Labeling"
+W2912248199,2018,Fully Connected Neural Network with Advance Preprocessor to Identify Aggression over Facebook and Twitter
+W2912994242,2018,Aggression Detection in Social Media using Deep Neural Networks.
+W2913698966,2019,Fuzzy Multi-task Learning for Hate Speech Type Identification
+W2913757088,2018,Delete or not Delete? Semi-Automatic Comment Moderation for the Newsroom
+W2914034656,2018,Combining Shallow and Deep Learning for Aggressive Text Detection
+W2914576932,2019,"""And We Will Fight For Our Race!"" A Measurement Study of Genetic Testing Conversations on Reddit and 4chan"
+W2916719435,2019,Predicting the Type and Target of Offensive Posts in Social Media
+W2918780560,2018,RuG at GermEval: Detecting Offensive Speech in German Social Media
+W2919234748,2019,DETECTION OF HATE SPEECH IN SOCIAL NETWORKS: A SURVEY ON MULTILINGUAL CORPUS
+W2920144543,2018,Behavioural Compliance and Law Enforcement in Online Hate Speech.
+W2920406644,2019,A large-scale crowdsourced analysis of abuse against women journalists and politicians on Twitter
+W2920904574,2018,"EVALITA Evaluation of NLP and Speech Tools for Italian: Proceedings of the Final Workshop 12-13 December 2018, Naples"
+W2922580172,2019,SemEval-2019 Task 6: Identifying and Categorizing Offensive Language in Social Media (OffensEval)
+W2924223118,2019,Studi Algoritma Linear Support Vector Machine pada Deteksi Ujaran Kebencian Berbahasa Indonesia
+W2924730373,2019,Author profiling for age and gender using combinations of features of various types
+W2933780303,2019,Detecting Toxic Content Online and the Effect of Training Data on Classification Performance
+W2936331919,2019,Deep Learning for Multi-Class Identification From Domestic Violence Online Posts
+W2937925769,2019,UTFPR at SemEval-2019 Task 5: Hate Speech Identification with Recurrent Neural Networks
+W2938278629,2019,"Computer-assisted understanding of stance in social media: formalizations, data creation, and prediction models"
+W2942556165,2018,spMMMP at GermEval 2018 shared task : classification of offensive content in tweets using convolutional neural networks and gated recurrent units
+W2946206115,2019,Online Hate Speech against Women: Automatic Identification of Misogyny and Sexism on Twitter
+W2946235526,2019,Chinese Texts Classification System
+W2948077522,2019,On Transfer Learning for Detecting Abusive Language Online
+W2948223045,2019,Energy and Policy Considerations for Deep Learning in NLP
+W2949089361,2016,Ex Machina: Personal Attacks Seen at Scale
+W2949340035,2019,CONAN - COunter NArratives through Nichesourcing: a Multilingual Dataset of Responses to Fight Online Hate Speech
+W2949899947,2018,Tweetaneuse @ AMI EVALITA2018: Character-based Models for the Automatic Misogyny Identification Task
+W2951911250,1994,A Sequential Algorithm for Training Text Classifiers
+W2952230511,2011,Natural Language Processing (almost) from Scratch
+W2952357537,2019,BERT Post-Training for Review Reading Comprehension and Aspect-based Sentiment Analysis
+W2953407370,2019,Amrita School of Engineering - CSE at SemEval-2019 Task 6: Manipulating Attention with Temporal Convolutional Neural Network for Offense Identification and Classification
+W2953415847,2019,NLP at SemEval-2019 Task 6: Detecting Offensive language using Neural Networks
+W2953455428,2019,"The Titans at SemEval-2019 Task 6: Offensive Language Identification, Categorization and Target Identification"
+W2953484861,2018,Boosting Text Classification Performance on Sexist Tweets by Text Augmentation and Text Generation Using a Combination of Knowledge Graphs
+W2953646920,2019,FERMI at SemEval-2019 Task 5: Using Sentence embeddings to Identify Hate Speech Against Immigrants and Women in Twitter
+W2953693501,2019,Zeyad at SemEval-2019 Task 6: That’s Offensive! An All-Out Search For An Ensemble To Identify And Categorize Offense in Tweets.
+W2954034987,2018,Cross-Domain Detection of Abusive Language Online
+W2954086794,2019,Stop PropagHate at SemEval-2019 Tasks 5 and 6: Are abusive language classification results reproducible?
+W2954118985,2019,DeepAnalyzer at SemEval-2019 Task 6: A deep learning-based ensemble method for identifying offensive tweets
+W2954189785,2018,Aggressive language in an online hacking forum
+W2954226438,2019,SemEval-2019 Task 5: Multilingual Detection of Hate Speech Against Immigrants and Women in Twitter
+W2954278700,2019,Utilizing BERT for Aspect-Based Sentiment Analysis via Constructing Auxiliary Sentence
+W2954311367,2019,YNUWB at SemEval-2019 Task 6: K-max pooling CNN with average meta-embedding for identifying offensive language
+W2954333481,2019,YNU-HPCC at SemEval-2019 Task 6: Identifying and Categorising Offensive Language on Twitter
+W2954479967,2019,Hate Speech Detection is Not as Easy as You May Think: A Closer Look at Model Validation
+W2954536051,2019,"CIC at SemEval-2019 Task 5: Simple Yet Very Efficient Approach to Hate Speech Detection, Aggressive Behavior Detection, and Target Classification in Twitter"
+W2954617874,2019,UVA Wahoos at SemEval-2019 Task 6: Hate Speech Identification using Ensemble Machine Learning
+W2954638414,2019,NIT_Agartala_NLP_Team at SemEval-2019 Task 6: An Ensemble Approach to Identifying and Categorizing Offensive Language in Twitter Social Media Corpora
+W2954640195,2019,Tw-StAR at SemEval-2019 Task 5: N-gram embeddings for Hate Speech Detection in Multilingual Tweets
+W2954643340,2019,ConvAI at SemEval-2019 Task 6: Offensive Language Identification and Categorization with Perspective and BERT
+W2954674327,2019,The Titans at SemEval-2019 Task 5: Detection of hate speech against immigrants and women in Twitter
+W2954709811,2019,Prevalence and Psychological Effects of Hateful Speech in Online College Communities
+W2954751573,2019,NLP@UIOWA at SemEval-2019 Task 6: Classifying the Crass using Multi-windowed CNNs
+W2954771947,2019,LaSTUS/TALN at SemEval-2019 Task 6: Identification and Categorization of Offensive Language in Social Media with Attention-based Bi-LSTM model
+W2954775299,2019,nlpUP at SemEval-2019 Task 6: A Deep Neural Language Model for Offensive Language Detection
+W2954782892,2019,SSN_NLP at SemEval-2019 Task 6: Offensive Language Identification in Social Media using Traditional and Deep Machine Learning Approaches
+W2954793188,2018,Did you offend me? Classification of Offensive Tweets in Hinglish Language
+W2954814038,2019,MIDAS at SemEval-2019 Task 6: Identifying Offensive Posts and Targeted Offense from Twitter
+W2954858824,2018,The Effects of User Features on Twitter Hate Speech Detection
+W2954938346,2019,The Use of Deep Learning Distributed Representations in the Identification of Abusive Text
+W2955358972,2018,Interpreting Neural Network Hate Speech Classifiers
+W2955549617,2018,A Review of Standard Text Classification Practices for Multi-label Toxicity Identification of Online Content
+W2955660984,2019,CAMsterdam at SemEval-2019 Task 6: Neural and graph-based feature extraction for the identification of offensive tweets
+W2955705948,2019,Emad at SemEval-2019 Task 6: Offensive Language Identification using Traditional Machine Learning and Deep Learning approaches
+W2955800005,2019,INF-HatEval at SemEval-2019 Task 5: Convolutional Neural Networks for Hate Speech Detection Against Women and Immigrants on Twitter
+W2955993373,2019,Ghmerti at SemEval-2019 Task 6: A Deep Word- and Character-based Approach to Offensive Language Identification
+W2956040109,2019,USF at SemEval-2019 Task 6: Offensive Language Detection Using LSTM With Word Embeddings
+W2956043463,2019,ABARUAH at SemEval-2019 Task 5 : Bi-directional LSTM for Hate Speech Detection
+W2956092663,2019,bhanodaig at SemEval-2019 Task 6: Categorizing Offensive Language in social media
+W2960240452,2019,Multimodal Hate Speech Detection in Memes
+W2962993339,2017,Detecting Hate Speech in Social Media
+W2963297649,2019,Nikolov-Radivchev at SemEval-2019 Task 6: Offensive Tweet Classification with BERT and Ensembles
+W2963341956,2019,BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding
+W2963790884,2018,Hate speech detection: A solved problem? The challenging case of long tail on Twitter
+W2963921497,2015,Effective Use of Word Order for Text Categorization with Convolutional Neural Networks
+W2963955897,2018,Conversations Gone Awry: Detecting Early Signs of Conversational Failure
+W2964400763,2019,Identifying Extremism in Text Using Deep Learning
+W2966103152,2019,Bots and Gender Profiling on Twitter.
+W2966244612,2019,“The Enemy Among Us”: Detecting Cyber Hate Speech with Threats-based Othering Language Embeddings
+W2969662548,2019,Hate speech detection: Challenges and solutions
+W2970014349,2019,Human-grounded Evaluations of Explanation Methods for Text Classification
+W2970269073,2019,Multilingual and Multi-Aspect Hate Speech Analysis
+W2970294103,2019,Arabic Tweet-Act: Speech Act Recognition for Arabic Asynchronous Conversations
+W2970443729,2019,DENS: A Dataset for Multi-class Emotion Analysis
+W2970764870,2019,Human-grounded Evaluations of Explanation Methods for Text Classification
+W2970971581,2019,"PyTorch: An Imperative Style, High-Performance Deep Learning Library"
+W2971275259,2019,Aggressive Analysis in Twitter using a Combination of Models.
+W2972243075,2020,Attending the Emotions to Detect Online Abusive Language
+W2972401993,2019,A Platform Agnostic Dual-Strand Hate Speech Detector
+W2972463128,2019,L-HSAB: A Levantine Twitter Dataset for Hate Speech and Abusive Language
+W2972657613,2019,Preemptive Toxic Language Detection in Wikipedia Comments Using Thread-Level Context
+W2972710875,2019,"The Second Cross-Lingual Challenge on Recognition, Normalization, Classification, and Linking of Named Entities across Slavic Languages"
+W2972740340,2019,A Hierarchically-Labeled Portuguese Hate Speech Dataset
+W2972858693,2019,Detecting Aggression and Toxicity using a Multi Dimension Capsule Network
+W2973089652,2019,Multi-label Hate Speech and Abusive Language Detection in Indonesian Twitter
+W2973212832,2019,Improving Sentiment Classification in Slovak Language
+W2976731213,2019,HateMonitors: Language Agnostic Abuse Detection in Social Media
+W2977292537,2019,Hate Speech Detection using Fusion Approach
+W2979826702,2020,Transformers: State-of-the-Art Natural Language Processing
+W2980304849,2019,VAIS Hate Speech Detection System: A Deep Learning based Approach for System Combination
+W2980536865,2019,Quarantining online hate speech: technical and ethical perspectives
+W2980968886,2019,Combating the challenges of social media hate speech in a polarized society: A Twitter ego lexalytics approach
+W2981258168,2019,NLP AND MACHINE LEARNING TECHNIQUES TO DETECT ONLINE HARASSMENT ON SOCIAL NETWORKING PLATFORMS
+W2981478815,2019,A BERT-Based Transfer Learning Approach for Hate Speech Detection in Online Social Media
+W2982222442,2019,Detecting and Monitoring Hate Speech in Twitter
+W2982299617,2019,A Multi-Column CNN Model for Emotion Recognition from EEG Signals
+W2983149555,2019,Augment to Prevent: Short-Text Data Augmentation in Deep Learning for Hate-Speech Classification
+W2983342160,2019,Studying Generalisability across Abusive Language Detection Datasets
+W2984134878,2019,Seq2Emo for Multi-label Emotion Classification Based on Latent Variable Chains Transformation
+W2990190303,2019,Hierarchical Multi-label Classification to Identify Hate Speech and Abusive Language on Indonesian Twitter
+W2994594001,2019,A Robust Morpheme Sequence and Convolutional Neural Network-Based Uyghur and Kazakh Short Text Classification
+W2995689887,2019,Text-mining and Analysis of the Doctors’ Meta-data and Text-reviews using Topic-modeling (LDA) Technique
+W2996116632,2019,Detecting Offensive Language on Arabic Social Media Using Deep Learning
+W2997591727,2011,Scikit-learn: Machine Learning in Python
+W2997866026,2020,Semi-Automatic Corpus Expansion and Extraction of Uyghur-Named Entities and Relations Based on a Hybrid Method
+W2998366771,2020,FuzzE: Fuzzy Fairness Evaluation of Offensive Language Classifiers on African-American English
+W2998425307,2020,Job Prediction: From Deep Neural Network Models to Applications
+W2999353049,2020,Recognition of Negative Emotion Using Long Short-Term Memory with Bio-Signal Feature Compression
+W2999469879,2019,Detecting weak and strong Islamophobic hate speech on social media
+W3000537391,2019,Topic enhanced word embedding for toxic content detection in Q&A sites
+W3001639638,2020,Toxic Comment Detection in Online Discussions
+W3002426859,2020,Evaluating Machine Learning Techniques for Detecting Offensive and Hate Speech in South African Tweets
+W3003412086,2019,IIITG-ADBU at HASOC 2019: Automated Hate Speech and Offensive Content Detection in English and Code-Mixed Hindi Text.
+W3003850617,2019,DA Master at HASOC 2019: Identification of Hate Speech using Machine Learning and Deep Learning approaches for social media post.
+W3004295906,2019,RALIGRAPH at HASOC 2019: VGCN-BERT: Augmenting BERT with Graph Embedding for Offensive Language Detection.
+W3005299068,2019,An Efficient Model for Text Sentiment Analysis
+W3005957694,2020,Towards the Systematic Reporting of the Energy and Carbon Footprints of Machine Learning
+W3007520328,2019,Automatic Detection of Toxic South African Tweets Using Support Vector Machines with N-Gram Features
+W3007805994,2019,Hateful Speech Detection in Public Facebook Pages for the Bengali Language
+W3008110149,2020,AraBERT: Transformer-based Model for Arabic Language Understanding
+W3008158392,2019,On Online Hate Speech Detection. Effects of Negated Data Construction
+W3009118286,2020,MANDOLA: A Big-Data Processing and Visualization Platform for Monitoring and Detecting Online Hate Speech
+W3009799308,2020,Detection of Hate Speech and Offensive Language in Twitter Data Using LSTM Model
+W3009874600,2020,Enhancing BERT Representation With Context-Aware Embedding for Aspect-Based Sentiment Analysis
+W3011385529,2020,A Multilingual Evaluation for Online Hate Speech Detection
+W3011866552,2019,Classificação de Texto para Categorização de Crimes Contra a Honra
+W3012959565,2020,Learning to Detect Online Harassment on Twitter with the Transformer
+W3013327531,2019,Hatred behind the screens: A report on the rise of online hate speech
+W3013671366,2020,Detection of Harassment on Twitter with Deep Learning Techniques
+W3013776424,2020,Categorizing Online Harassment on Twitter
+W3014736928,2020,Hate Speech Detection on Multilingual Twitter Using Convolutional Neural Networks
+W3015118414,2020,Comparing automatically extracted topics from online suicidal ideation and the responses they invoke
+W3015779319,2020,Towards countering hate speech against journalists on social media
+W3015945589,2019,Fruit Leaf Pests and Diseases Identification Based on Data Enhancement and Transfer Learning
+W3016050002,2023,Classifying constructive comments
+W3020878096,2020,Social Media Dark Side Content Detection using Transfer Learning Emphasis on Hate and Conflict
+W3024531461,2018,The Ongoing Challenge to Define Free Speech
+W3024950738,2020,Measuring and Characterizing Hate Speech on News Websites
+W3025313450,2020,Understanding and Detecting Dangerous Speech in Social Media
+W3028677133,2020,Scmhl5 at TRAC-2 shared task on aggression identification: bert based ensemble learning approach
+W3029136450,2020,FlorUniTo@TRAC-2: Retrofitting Word Embeddings on an Abusive Lexicon for Aggressive Language Detection.
+W3029245643,2020,Aggression and Misogyny Detection using BERT: A Multi-Task Approach
+W3030785830,2020,The Classification of Chinese Sensitive Information Based on BERT-CNN
+W3030806121,2020,Lexicon-Enhancement of Embedding-based Approaches Towards the Detection of Abusive Language
+W3031255909,2020,TOCP: A Dataset for Chinese Profanity Processing
+W3032096471,2020,Multi-Class Text Classification of Uzbek News Articles using Machine Learning
+W3032153863,2020,Investigating Deep Learning Approaches for Hate Speech Detection in Social Media
+W3032574806,2020,Toxicity Detection: Does Context Really Matter?
+W3035232373,2020,Author profiling on bi-lingual tweets
+W3036686450,2020,Not All Swear Words Are Used Equal: Attention over Word n-grams for Abusive Language Identification
+W3037316620,2020,A deep learning model for Twitter spam detection
+W3037822982,2020,DeepHate: Hate Speech Detection via Multi-Faceted Text Representations
+W3038170334,2020,Hate speech detection is not as easy as you may think: A closer look at model validation (extended version)
+W3040889950,2020,Do Linguistic Features Help Deep Learning? The Case of Aggressiveness in Mexican Tweets
+W3043684480,2020,Deep Learning Based Fusion Approach for Hate Speech Detection
+W3045081979,2020,Aggression detection through deep neural model on Twitter
+W3045210825,2020,KUISAIL at SemEval-2020 Task 12: BERT-CNN for Offensive Speech Identification in Social Media
+W3046111954,2020,GUIR at SemEval-2020 Task 12: Domain-Tuned Contextualized Models for Offensive Language Detection
+W3046236286,2020,Abusive Comments Classification in Social Media Using Neural Networks
+W3046277416,2020,Content Classification Using Active Learning Approach
+W3046283370,2020,Toxic Text Classification
+W3046446180,2020,Research Journey of Hate Content Detection From Cyberspace
+W3046878418,2020,Error Detection for Arabic Text Using Neural Sequence Labeling
+W3047077604,2020,LT@Helsinki at SemEval-2020 Task 12: Multilingual or Language-specific BERT?
+W3047326904,2020,Detecting hate speech against politicians in Arabic community on social media
+W3048038755,2018,Implementasi Metode Backpropagation Neural Network Berbasis Lexicon Based Features Dan Bag Of Words Untuk Identifikasi Ujaran Kebencian Pada Twitter
+W3049049513,2020,ANDES at SemEval-2020 Task 12: A Jointly-trained BERT Multilingual Model for Offensive Language Detection
+W3049565363,2020,Hate speech detection and racial bias mitigation in social media based on BERT model
+W3081199443,2020,TIES: Temporal Interaction Embeddings for Enhancing Social Media Integrity at Facebook
+W3081866152,2020,Garain at SemEval-2020 Task 12: Sequence Based Deep Learning for Categorizing Offensive Language in Social Media
+W3083258776,2020,Hate Speech Detection Using Transformer Ensembles on the HASOC Dataset
+W3084351484,2018,The role of sarcasm in hate speech.A multilingual perspective
+W3085051942,2020,Secure mmWave-Radar-Based Speaker Verification for IoT Smart Home
+W3087096149,2020,Hate and offensive speech detection on Arabic social media
+W3087432510,2020,ALBERT-based fine-tuning model for cyberbullying analysis
+W3087613136,2020,TheNorth at SemEval-2020 Task 12: Hate Speech Detection Using RoBERTa
+W3087847807,2020,OSACT4 Shared Tasks: Ensembled Stacked Classification for Offensive and Hate Speech in Arabic Tweets
+W3087980525,2020,A study of Hate Speech in Social Media during the COVID-19 outbreak
+W3087984428,2020,Arabic Offensive Language Detection with Attention-based Deep Neural Networks
+W3088784738,2020,"Measuring a hate speech spectrum with faceted Rasch item response theory and perspective-aware, explainable-by-design deep learning"
+W3088965381,2020,Author Profiling Using Texts in Social Networks
+W3089190054,2020,Overview of OSACT4 Arabic Offensive Language Detection Shared Task
+W3089379592,2020,Multi-modal cyberbullying detection on social networks
+W3090815510,2021,Detecting White Supremacist Hate Speech Using Domain Specific Word Embedding With Deep Learning and BERT
+W3091085709,2020,Probabilistic Modeling for Frequency Vectors Using a Flexible Shifted-Scaled Dirichlet Distribution Prior
+W3091338440,2020,LSHWE: Improving Similarity-Based Word Embedding with Locality Sensitive Hashing for Cyberbullying Detection
+W3091568182,2020,Abusive Language Detection and Characterization of Twitter Behavior
+W3092462689,2020,FIND: Human-in-the-Loop Debugging Deep Text Classifiers
+W3092495111,2020,CNN based Hate-o-Meter: A Hate Speech Detecting Tool
+W3092571060,2020,A deep neural network based multi-task learning approach to hate speech detection
+W3092747808,2020,HABERTOR: An Efficient and Effective Deep Hatespeech Detector
+W3093198074,2020,Comparing pre-trained language models for Spanish hate speech detection
+W3093476298,2020,CRAB: Class Representation Attentive BERT for Hate Speech Identification in Social Media
+W3093590206,2020,Neural Network Based Bengali News Headline Multi Classification System: Selection of Features describes Comparative Performance
+W3093859549,2020,Sentiment analysis of tweets using a unified convolutional neural network‐long short‐term memory network model
+W3094411615,2020,SWE2: SubWord Enriched and Significant Word Emphasized Framework for Hate Speech Detection
+W3094713174,2020,Aggressive Language Detection with Joint Text Normalization via Adversarial Multi-task Learning
+W3095536082,2020,Multi-label Emotion Classification using Content-Based Features in Twitter
+W3095661918,2020,Detecting Aggressiveness in Mexican Spanish Social Media Content by Fine-Tuning Transformer-Based Models.
+W3096252612,2020,Deep Learning for Multi-Class Antisocial Behavior Identification From Twitter
+W3096319335,2020,Deteksi Emosi Wicara pada Media On-Demand menggunakan SVM dan LSTM
+W3096542564,2020,Machine Learning Performance Comparison for Toxic Speech Classification : Online Payday Loan Scams in Indonesia
+W3098252703,2020,A Framework for Hate Speech Detection Using Deep Convolutional Neural Network
+W3098347881,2020,Hate and Toxic Speech Detection in the Context of Covid-19 Pandemic using XAI: Ongoing Applied Research
+W3100294814,2020,Towards a Framework for Acquisition and Analysis of Speeches to Identify Suspicious Contents through Machine Learning
+W3100910918,2020,Using Transfer-based Language Models to Detect Hateful and Offensive Language Online
+W3101323333,2020,TOXIC COMMENTS DETECTION IN RUSSIAN
+W3102344334,2020,NIT_COVID-19 at WNUT-2020 Task 2: Deep Learning Model RoBERTa for Identify Informative COVID-19 English Tweets
+W3102485856,2020,Characteristics of viral messages on Telegram; The world’s largest hybrid public and private messenger
+W3102684260,2020,FIND: Human-in-the-Loop Debugging Deep Text Classifiers
+W3103602928,2020,Abusive Language Detection using Syntactic Dependency Graphs
+W3105113320,2018,Effective hate-speech detection in Twitter data using recurrent neural networks
+W3106580412,2020,A Deep Learning Approach for Automatic Hate Speech Detection in the Saudi Twittersphere
+W3107025682,2020,Online Xenophobic Behavior Amid the COVID-19 Pandemic: A Commentary
+W3107246894,2021,It’s a Thin Line Between Love and Hate: Using the Echo in Modeling Dynamics of Racist Online Communities
+W3108118690,2020,Racist and Sexist Hate Speech Detection: Literature Review
+W3109435280,2020,Leveraging Social Data for Hate Speech Classification
+W3111436990,2021,Hate Speech Detection in the Bengali Language: A Dataset and Its Baseline Evaluation
+W3111837824,2020,Learning to combine classifiers outputs with the transformer for text classification
+W3113251565,2020,A Systematic Literature Review of Different Machine Learning Methods on Hate Speech Detection
+W3113424104,2020,Roman Urdu Multi-Class Offensive Text Detection using Hybrid Features and SVM
+W3114453204,2020,From Universal Language Model to Downstream Task: Improving RoBERTa-Based Vietnamese Hate Speech Detection
+W3114561490,2020,"SSN_NLP_MLRG at SemEval-2020 Task 12: Offensive Language Identification in English, Danish, Greek Using BERT and Machine Learning Approach"
+W3114968871,2020,XHate-999: Analyzing and Detecting Abusive Language Across Domains and Languages
+W3115008475,2020,UPB at SemEval-2020 Task 12: Multilingual Offensive Language Detection on Social Media by Fine-tuning a Variety of BERT-based Models
+W3115320986,2021,Confronting Abusive Language Online: A Survey from the Ethical and Human Rights Perspective
+W3115373593,2020,Ferryman at SemEval-2020 Task 12: BERT-Based Model with Advanced Improvement Methods for Multilingual Offensive Language Identification
+W3115453555,2021,HateXplain: A Benchmark Dataset for Explainable Hate Speech Detection
+W3115879158,2020,Kungfupanda at SemEval-2020 Task 12: BERT-Based Multi-TaskLearning for Offensive Language Detection
+W3116004231,2020,Effect of Word Embedding Models on Hate and Offensive Speech Detection
+W3117233398,2020,UO @ HaSpeeDe2: Ensemble Model for Italian Hate Speech Detection (short paper).
+W3117427620,2020,Sonal.kumari at SemEval-2020 Task 12: Social Media Multilingual Offensive Text Identification and Categorization Using Neural Network Models
+W3117471781,2020,IITP-AINLPML at SemEval-2020 Task 12: Offensive Tweet Identification and Target Categorization in a Multitask Environment
+W3117664071,2020,Domain Adaptation for Text Classification with Weird Embeddings
+W3117825923,2020,DoTheMath at SemEval-2020 Task 12 : Deep Neural Networks with Self Attention for Arabic Offensive Language Detection
+W3117879275,2020,XD at SemEval-2020 Task 12: Ensemble Approach to Offensive Language Identification in Social Media Using Transformer Encoders
+W3118001131,2020,"Ontology, neural networks, and the social sciences"
+W3118142489,2020,HateGAN: Adversarial Generative-Based Data Augmentation for Hate Speech Detection
+W3118297119,2021,Sentimental analysis over twitter data using clustering based machine learning algorithm
+W3118413379,2020,Classification of Hate Speech Using Deep Neural Networks
+W3119315499,2021,"Cyber-aggression, Cyberbullying, and Cyber-grooming: A Survey and Research Challenges"
+W3119574818,2020,Towards Code-switched Classification Exploiting Constituent Language Resources
+W3121384227,2021,Detection of hate speech in Arabic tweets using deep learning
+W3121424932,2021,HASOCOne@FIRE-HASOC2020: Using BERT and Multilingual BERT models for Hate Speech Detection
+W3124649777,2020,"Artificial Intelligence to Extract, Analyze and Generate Knowledge and Arguments from Texts to Support Informed Interaction and Decision Making"
+W3126181281,2021,A Deep Learning Framework for Automatic Detection of Hate Speech Embedded in Arabic Tweets
+W3126453372,2020,Systematic Literature Review Of Hate Speech Detection With Text Mining
+W3126840644,2021,Roman Urdu toxic comment classification
+W3127686364,2021,Civil Rephrases Of Toxic Texts With Self-Supervised Transformers
+W3127800603,2021,Automated Classification of Evidence of Respect in the Communication through Twitter
+W3128376221,2020,"Comparative Analyses of Bert, Roberta, Distilbert, and Xlnet for Text-Based Emotion Recognition"
+W3129361063,2021,"Challenges of Hate Speech Detection in Social Media: Data Scarcity, and Leveraging External Resources"
+W3130435708,2021,ToxCCIn: Toxic Content Classification with Interpretability
+W3131862600,2020,Misogyny Detection in Social Media on the Twitter Platform
+W3131893189,2020,Novel Approach for Generating Hybrid Features Set to Effectively Identify Hate Speech
+W3133575378,2020,Uzbek News Categorization using Word Embeddings and Convolutional Neural Networks
+W3138772985,2021,"Leveraging Multi-domain, Heterogeneous Data using Deep Multitask Learning for Hate Speech Detection"
+W3140649021,2021,Sexism detection: The first corpus in Algerian dialect with a code-switching in Arabic/ French and English
+W3142348814,2021,"Internet, social media and online hate speech. Systematic review"
+W3144309453,2021,IIITG-ADBU@HASOC-Dravidian-CodeMix-FIRE2020: Offensive Content Detection in Code-Mixed Dravidian Text
+W3146306708,2002,Thumbs Up or Thumbs Down? Semantic Orientation Applied to Unsupervised Classification of Reviews
+W3146541449,2021,Smart detection of offensive words in social media using the soundex algorithm and permuterm index
+W3147292827,2005,Using Emoticons to reduce Dependency in Machine Learning Techniques for Sentiment Classification
+W3151769833,2022,Comparing Different Approaches for Detecting Hate Speech in Online Portuguese Comments
+W3152969415,2020,VGCN-BERT : augmenting BERT with graph embedding for text classification : application to offensive language detection
+W3153591253,2021,“Subverting the Jewtocracy”: Online Antisemitism Detection Using Multimodal Deep Learning
+W3154076971,2021,Evaluating Automated System Interventions Against Email Harassment
+W3154302539,2021,Multi-label Arabic text classification in Online Social Networks
+W3154897785,2021,WLV-RIT at SemEval-2021 Task 5: A Neural Transformer Framework for Detecting Toxic Spans
+W3155053993,2021,"The Interplay of Variant, Size, and Task Type in Arabic Pre-trained Language Models"
+W3155560123,2021,Identifying Offensive Content in Social Media Posts
+W3156031254,2021,Text Based Hate-Speech Analysis
+W3157647684,2021,Verbal Abuse Classification Using Multiple Deep Neural Networks
+W3158335200,2021,Hate Speech Classification in Indonesian Language Tweets by Using Convolutional Neural Network
+W3158480977,2021,Bilingual Cyber-aggression detection on social media using LSTM autoencoder
+W3159630436,2021,Hate Tweet Extraction from Social Media Text Using Autoencoder Wrapped Multinomial Naive Bayes Classifier
+W3160429334,2020,UO @ HaSpeeDe2: Ensemble Model for Italian Hate Speech Detection
+W3161247566,2021,Hate Speech Detection in Indonesian Twitter using Contextual Embedding Approach
+W3163763835,2021,‘Unmochon’: A Tool to Combat Online Sexual Harassment over Facebook Messenger
+W3164079775,2020,Emotion annotation: Rethinking emotion categorization
+W3164947024,2021,Impact of SMOTE on Imbalanced Text Features for Toxic Comments Classification Using RVVC Model
+W3165863879,2021,Modified Fuzzy Approach to Automatic Classification of Cyber Hate Speech from the Online Social Networks (OSN’s)
+W3167421947,2021,Análise e reconhecimento de padrões em feixes vasculares vegetais
+W3168046200,2021,Self-Contextualized Attention for Abusive Language Identification
+W3170233553,2021,Classifying Hate Speeches Shared in Twitter
+W3172414534,2021,Advances in Machine Learning Algorithms for Hate Speech Detection in Social Media: A Review
+W3172456674,2021,An Efficient Subjective Sentiment Classification of Hate Speech Using Tri-Model Approach
+W3172688839,2021,Data expansion using back translation and paraphrasing for hate speech detection
+W3172822801,2021,An Empirical Study of Offensive Language in Online Interactions
+W3173628907,2021,SOLID: A Large-Scale Semi-Supervised Dataset for Offensive Language Identification
+W3173935901,2021,Hate Speech Detection Using Natural Language Processing: Applications and Challenges
+W3174661351,2021,Deciphering Implicit Hate: Evaluating Automated Detection Algorithms for Multimodal Hate
+W3174835980,2021,Change Point Detection in Terrorism-Related Online Content Using Deep Learning Derived Indicators
+W3175298012,2021,Prediction based on social media dataset using CNN-LSTM to classify the accurate Aggression level
+W3175870320,2021,Achieving Hate Speech Detection in a Low Resource Setting
+W3176169354,2021,ARBERT & MARBERT: Deep Bidirectional Transformers for Arabic
+W3176632303,2021,Emotionally Informed Hate Speech Detection: A Multi-target Perspective
+W3177083341,2021,Efficient Detection of Multilingual Hate Speech by Using Interactive Attention Network with Minimal Human Feedback
+W3177971705,2021,Audio-based Toxic Language Classification using Self-attentive Convolutional Neural Network
+W3180945046,2021,Desenvolvimento de um conjunto de dados com comentários extraídos da plataforma Twitch sobre o jogo League of Legends
+W3182049309,2020,User behavior modeling: Towards solving the duality of interpretability and precision
+W3182635321,2021,Exploring the Adaptability of Word Embeddings to Log Message Classification
+W3183458966,2021,Offensive Language Detection in Nepali Social Media
+W3185667514,2021,Deep Learning for predicting neutralities in Offensive Language Identification Dataset
+W3185676108,2021,NLPIITR at SemEval-2021 Task 6: RoBERTa Model with Data Augmentation for Persuasion Techniques Detection
+W3186267703,2021,DETEKSI UJARAN KEBENCIAN PADA TWITTER BAHASA INDONESIA MENGGUNAKAN MACHINE LEARNING: REVIU LITERATUR
+W3186641415,2021,ArCAR: A Novel Deep Learning Computer-Aided Recognition for Character-Level Arabic Text Representation and Recognition
+W3187277406,2021,Un-Compromised Credibility: Social Media Based Multi-Class Hate Speech Classification for Text
+W3189012540,2021,Progressive domain adaptation for detecting hate speech on social media with small training set and its application to COVID-19 concerned posts
+W3189374329,2021,A Multi-Task Learning Approach to Hate Speech Detection Leveraging Sentiment Analysis
+W3190705690,2021,Morphological Analysis Corpus Construction of Uyghur
+W3193450957,2021,Automatic detection of cyberbullying and threatening in Saudi tweets using machine learning
+W3195130895,2021,Disentangling Hate in Online Memes
+W3196498632,2021,Problematic Content in Spanish Language Comments in YouTube Videos about Venezuelan Refugees and Migrants
+W3196851571,2021,Hate speech spreader detection using contextualized word embeddings.
+W3197822764,2021,Overview of DETOXIS at IberLEF 2021: DEtection of TOXicity in comments In Spanish
+W3197986154,2021,Towards multidomain and multilingual abusive language detection: a survey
+W3198379394,2021,Hate in Word and Deed: The Temporal Association Between Online and Offline Islamophobia
+W3198726114,2021,Rumor Identification and Verification for Text in Social Media Content
+W3199016221,2021,Extracting Human Behaviour and Personality Traits from Social Media
+W3199143684,2020,Detecting and Classifying Toxic Language in Twitter using Machine Learning
+W3200170420,2021,Automatic Hate Speech Detection in English-Odia Code Mixed Social Media Data Using Machine Learning Techniques
+W3203414769,2022,Towards Automated Moderation: Enabling Toxic Language Detection with Transfer Learning and Attention-Based Models
+W3204215111,2021,YNU qyc at MeOffendEs@IberLEF 2021: The XLM-RoBERTa and LSTM for Identifying Offensive Tweets.
+W3204230863,2021,Detection of Hate Speech Text in Afan Oromo Social Media using Machine Learning Approach
+W3204775905,2021,Arabic Offensive and Hate Speech Detection Using a Cross-Corpora Multi-Task Learning Model
+W3208133676,2021,Performance Analysis of Various Classifiers for Social Intimidating Activities Detection
+W3208463727,2021,A Multichannel Deep Learning Framework for Cyberbullying Detection on Social Media
+W3208485285,2021,Reader comment analysis on online news platforms
+W3209870634,2021,"Offensive Language Detection with BERT-based models, By Customizing Attention Probabilities"
+W3210610489,2023,Detection of Hate Speech using BERT and Hate Speech Word Embedding with Deep Model
+W3210712343,2021,"Automatic Identification of Harmful, Aggressive, Abusive, and Offensive Language on the Web: A Survey of Technical Biases Informed by Psychology Literature"
+W3210841046,2021,Deep Learning for Hate Speech Detection in social media
+W3211864559,2021,Ceasing hate with MoH: Hate Speech Detection in Hindi–English code-switched language
+W3212418241,2021,"ConvAbuse: Data, Analysis, and Benchmarks for Nuanced Detection in Conversational AI"
+W3213101878,2021,Evaluating the carbon footprint of NLP methods: a survey and analysis of existing tools
+W3213267934,2021,Bengali Words Classification by Its Prefix Using Machine Learning Classifiers
+W3213426144,2021,Understanding and identifying the use of emotes in toxic chat on Twitch
+W3214202638,2021,Impact of Deep Learning Models On Hate Speech Detection
+W3214897310,2020,Green AI
+W3215624557,2021,The Web of Data’s Role in Legal Ecosystems to Address Violent Extremism Fuelled by Hate Speech in Social Media
+W3215650559,2021,TOCAB: A Dataset for Chinese Abusive Language Processing
+W3215744982,2021,Detection of Hate Speech by Employing Support Vector Machine with Word2Vec Model
+W3216083642,2021,Cross-lingual Hate Speech Detection using Transformer Models
+W3216974065,2021,Identifying wildlife observations on twitter
+W3217588746,2021,Analyzing Newspaper Articles for Text-Related Data for Finding Vulnerable Posts Over the Internet That Are Linked to Terrorist Activities
+W38739846,2006,SENTIWORDNET: A Publicly Available Lexical Resource for Opinion Mining
+W4200125711,2021,Multi-label Classification for Hate Speech and Abusive Language in Indonesian-Local Languages
+W4200139372,2021,TM‐HOL: Topic memory model for detection of hate speech and offensive language
+W4200154464,2021,Intelligent Models for Mining Social Media Data
+W4200594668,2021,Uncovering Cybercrimes in Social Media through Natural Language Processing
+W4205332997,2021,Early Prediction of Hate Speech Propagation
+W4205415902,2022,HCovBi-Caps: Hate Speech Detection Using Convolutional and Bi-Directional Gated Recurrent Unit With Capsule Network
+W4205725351,2021,Detecting Hate Speech Contents Using Embedding Models
+W4205750677,2022,Multi-channel Convolutional Neural Network for Hate Speech Detection in Social Media
+W4205767597,2022,A Fine-Tuned BERT-Based Transfer Learning Approach for Text Classification
+W4205973286,2022,Multi-Label Emotion Classification on Code-Mixed Text: Data and Methods
+W4206000553,2021,Detecting Hate Speech in Cross-Lingual and Multi-lingual Settings Using Language Agnostic Representations
+W4206044030,2021,A comparative study of deep learning algorithms for hate speech detection on Twitter
+W4206271285,2021,Understanding Facial Expression Expressing Hate from Online Short-form Videos
+W4206293458,2021,"An Effective, Robust and Fairness-aware Hate Speech Detection Framework"
+W4206466533,2022,Offensive-Language Detection on Multi-Semantic Fusion Based on Data Augmentation
+W4206500717,2022,ETHOS: a multi-label hate speech detection dataset
+W4206557209,2021,Am I Being Bullied on Social Media? An Ensemble Approach to Categorize Cyberbullying
+W4210268094,2021,Hate Speech Detection using Text and Image Tweets Based On Bi-directional Long Short-Term Memory
+W4210348660,2022,Syntax and prejudice: ethically-charged biases of a syntax-based hate speech recognizer unveiled
+W4210410782,2022,MGEL: Multigrained Representation Analysis and Ensemble Learning for Text Moderation
+W4210849174,2022,"Peer Review #1 of ""Syntax and prejudice: ethically-charged biases of a syntax-based hate speech recognizer unveiled (v0.2)"""
+W4210867015,2021,A Comprehensive Study and Detailed Review On Hate Speech Classification : A Systematic Analysis
+W4210926174,2022,"Peer Review #4 of ""Syntax and prejudice: ethically-charged biases of a syntax-based hate speech recognizer unveiled (v0.1)"""
+W4210927021,2022,"Peer Review #3 of ""Syntax and prejudice: ethically-charged biases of a syntax-based hate speech recognizer unveiled (v0.2)"""
+W4210936337,2022,"Peer Review #2 of ""Syntax and prejudice: ethically-charged biases of a syntax-based hate speech recognizer unveiled (v0.1)"""
+W4210943509,2022,"Peer Review #1 of ""Syntax and prejudice: ethically-charged biases of a syntax-based hate speech recognizer unveiled (v0.1)"""
+W4211221027,2019,Cultural Pessimism: Narratives of Decline in the Postmodern World
+W4214559792,2022,Large Comparative Study of Recent Computational Approach in Automatic Hate Speech Detection
+W4220881048,2022,Performance of Text Classification Methods in Detection of Hate Speech in Media
+W4220987042,2022,Exploring Bioinspired Feature Engineering Technique for Online Hate Speech Detection
+W4221150141,2022,Going Extreme: Comparative Analysis of Hate Speech in Parler and Gab
+W4223895293,2022,Hate speech and offensive language detection in Dravidian languages using deep ensemble framework
+W4224121874,2022,Forward feature selection for toxic speech classification using support vector machine and random forest
+W4224935345,2022,Hate Me Not: Detecting Hate Inducing Memes in Code Switched Languages
+W4224982662,2022,‘ShishuShurokkha’: A Transformative Justice Approach for Combating Child Sexual Abuse in Bangladesh
+W4225104563,2022,Semantic sentiment analysis based on a combination of CNN and LSTM model
+W4225370027,2022,Semantic analysis of offensive language categories from existing annotated corpora
+W4225737511,2021,Comprehensive Exploration of Machine Learning based models in Digital Forensics – A plunge into Hate Speech Detection
+W4225930656,2021,Research on Classification of Kazakh Questions Integrate with Multi-feature Embedding
+W4226068799,2022,Machine Learning Identification of Self-reported COVID-19 Symptoms from Tweets in Canada
+W4226147275,2022,Large-Scale Hate Speech Detection with Cross-Domain Transfer
+W4226217429,2021,Bangla News Headline Categorization
+W4226336755,2021,“Stronger than Hate”: On the Dissemination of Hate Speech during the 2020 Vienna Terrorist Attack
+W4226450814,2022,Emotion Based Hate Speech Detection using Multimodal Learning
+W4229025484,2022,Leveraging external resources for offensive content detection in social media
+W4229363606,2022,Research Journey of Hate Content Detection From Cyberspace
+W4231144051,2019,Proceedings of the 7th Workshop on Balto-Slavic Natural Language Processing
+W4231859362,2019,Proceedings of the Fourth Arabic Natural Language Processing Workshop
+W4232220997,2019,Computer Science & Information Technology(CS & IT)
+W4233906183,2015,"Sentiment Analysis: Mining Opinions, Sentiments, and Emotions"
+W4234208591,2021,Proceedings of the 5th Workshop on Online Abuse and Harms (WOAH 2021)
+W4236122429,2012,Mining Text Data
+W4238421047,2020,Ssn_nlp at SemEval 2020 Task 12: Offense Target Identification in Social Media Using Traditional and Deep Machine Learning Approaches
+W4239510810,1995,Support-Vector Networks
+W4242076805,2018,Proceedings of the 2nd Workshop on Abusive Language Online (ALW2)
+W4243695588,2018,Squadbox: A Tool to Combat Email Harassment Using Friendsourced Moderation
+W4248491679,2019,Proceedings of the Third Workshop on Abusive Language Online
+W4280508117,2022,Aggression Detection in Social Media from Textual Data Using Deep Learning Models
+W4280616805,2022,Design and Implementation of a Multichannel Convolutional Neural Network for Hate Speech Detection in Social Networks
+W4281263235,2022,Leveraging fusion of sequence tagging models for toxic spans detection
+W4281491555,2022,Identification of Multiword Expressions in Tweets for Hate Speech Detection
+W4281555843,2022,Using Twitter to Detect Hate Crimes and Their Motivations: The HateMotiv Corpus
+W4281621698,2022,An intelligent approach for Arabic handwritten letter recognition using convolutional neural network
+W4281889937,2022,A Literature Review of Textual Hate Speech Detection Methods and Datasets
+W4281958034,2022,Comparative analysis of deep learning based Afaan Oromo hate speech detection
+W4282837590,2022,Arabic Hate Speech Detection Using Deep Recurrent Neural Networks
+W4282961510,2022,"PROTOCOL: Hate online and in traditional media: A systematic review of the evidence for associations or impacts on individuals, audiences, and communities"
+W4283268182,2022,Transformer based Ensemble Learning to Hate Speech Detection Leveraging Sentiment and Emotion Knowledge Sharing
+W4283317907,2022,Identification of Multilingual Offense and Troll from Social Media Memes Using Weighted Ensemble of Multimodal Features
+W4283329347,2022,Homophobic and Hate Speech Detection Using Multilingual-BERT Model on Turkish Social Media
+W4283455941,2022,Multimodal Zero-Shot Hateful Meme Detection
+W4283647318,2022,Multi-Label Classification of Hate Speech Severity on Social Media using BERT Model
+W4283733223,2022,Novel Hate Speech Detection Using Word Cloud Visualization and Ensemble Learning Coupled with Count Vectorizer
+W4283736494,2022,Detection of toxicity in social media based on Natural Language Processing methods
+W4283739314,2022,Abusive comment identification on Indonesian social media data using hybrid deep learning
+W4283739917,2022,How can we manage Offensive Text in Social Media - A Text Classification Approach using LSTM-BOOST
+W4283765440,2022,Detection of Racist Language in French Tweets
+W4283817401,2022,Spans Detection of Toxic Phrases in Arabic Tweets
+W4284663685,2022,Exploration of Multi-corpus Learning for Hate Speech Classification in Low Resource Scenarios
+W4284878731,2022,Using Machine Learning to Enhance Archival Processing of Social Media Archives
+W4285042116,2022,Sarcasm and Implicitness in Abusive Language Detection: A Multilingual Perspective
+W4285114014,2022,Scoping natural language processing in Indonesian and Malay for education applications
+W4285138490,2022,An Efficient Deep Learning-Based Hybrid Architecture for Hate Speech Detection in Social Media
+W4285203433,2022,Hate speech: a systematic review of scientific production and educational considerations.
+W4285240123,2022,"A Holistic Assessment of the Carbon Footprint of Noor, a Very Large Arabic Language Model"
+W4285272262,2022,BERT-based Approach to Arabic Hate Speech and Offensive Language Detection in Twitter: Exploiting Emojis and Sentiment Analysis
+W4285322356,2021,"Social Network Analysis Algorithms, Techniques and Methods"
+W4285351264,2021,Computational Analysis of Online Hate Content using Cognitive -AI
+W4285412531,2022,Exploring Neural Embeddings and Transformers for Isolation of Offensive and Hate Speech in South African Social Media Space
+W4285778808,2022,Investigating Multimodal Predictors of Peer Satisfaction for Collaborative Coding in Middle School
+W4285815291,2022,Deep Learning Based Hybrid Word Representation for Detection of Hate Speech
+W4287121686,2021,Deciphering Implicit Hate: Evaluating Automated Detection Algorithms for Multimodal Hate
+W4287855069,2022,SemEval-2022 Task 5: Multimedia Automatic Misogyny Identification
+W4287887299,2022,Free speech or Free Hate Speech? Analyzing the Proliferation of Hate Speech in Parler
+W4287888902,2022,Proceedings of the Sixth Workshop on Online Abuse and Harms (WOAH)
+W4287890978,2022,Targeted Identity Group Prediction in Hate Speech Corpora
+W4289523473,2022,Performance analysis of transformer-based architectures and their ensembles to detect trait-based cyberbullying
+W4289936799,2023,Emotion Detection in Code-Mixed Roman Urdu - English Text
+W4290997256,2022,Hate Speech and Abusive Laungage Detection In Twitter and Challenges: Review
+W4293192748,2022,Political Hate Speech Detection and Lexicon Building: A Study in Taiwan
+W4293208140,2022,SEHC: A Benchmark Setup to Identify Online Hate Speech in English
+W4293262073,2022,Making Adversarially-Trained Language Models Forget with Model Retraining: A Case Study on Hate Speech Detection
+W4293436862,2018,Large Scale Crowdsourcing and Characterization of Twitter Abusive Behavior
+W4294653793,2022,Detection and moderation of detrimental content on social media platforms: current status and future directions
+W4294685900,2022,A New Hate Speech Detection System based on Textual and Psychological Features
+W4295296320,2022,Multi-label emotion classification in texts using transfer learning
+W4295991189,2022,Automatic Emotion Recognition of Text Stories Based on Deep Learning
+W4296202385,2022,Detecting twitter hate speech in COVID-19 era using machine learning and ensemble learning techniques
+W4296498722,2022,Towards Automatic Detection of Inappropriate Content in Multi-dialectic Arabic Text
+W4296688643,2022,The Evaluation on the Credit Risk of Enterprises with the CNN-LSTM-ATT Model
+W4296964112,2022,Comparing Bag of Words and TF-IDF with different models for hate speech detection from live tweets
+W4296991119,2022,A Deep Learning for Alzheimer’s Stages Detection Using Brain Images
+W4300818570,2022,Multi-label emotion classification based on adversarial multi-task learning
+W4301017865,2022,Classifying Speech into Offensive and Hate Categories along with Targeted Communities using Machine Learning
+W4306983693,2022,Research on the Uyghur morphological segmentation model with an attention mechanism
+W4307106109,2022,Hate and Aggression Analysis in NLP with Explainable AI
+W4307263762,2022,Audio Feature and Correlation Function-Based Speech Recognition in FM Radio Broadcasting
+W4307802307,2019,"""And We Will Fight For Our Race!"" A Measurement Study of Genetic Testing Conversations on Reddit and 4chan"
+W4307913268,2022,Identification of Political Hate Speech Using Machine Learning-Based Text Toxicity Analysis
+W4307959803,2022,A survey of multi-label classification based on supervised and semi-supervised learning
+W4308760184,2022,Efficiently Scaling Transformer Inference
+W4309124436,2022,The truth below the surface: towards quantifying and understanding the evaluation of German and Danish hate speech with EEG biosignals
+W4309129269,2022,Bandits for Online Calibration: An Application to Content Moderation on Social Media Platforms
+W4309618892,2022,Proactive Moderation of Online Discussions: Existing Practices and the Potential for Algorithmic Support
+W4310123629,2022,A Survey of Current Machine Learning Approaches to Student Free-Text Evaluation for Intelligent Tutoring
+W4310638915,2022,TRANSFORMATÖR-TABANLI EVRİŞİMLİ SİNİR AĞI MODELİ KULLANARAK TWITTER VERİSİNDE SALDIRGANLIK TESPİTİ
+W4311260222,2022,Sentiment Analysis of Twitter
+W4311271601,2022,Tarımda Kaliteli Tohum Üretimi için Kuru Fasulye Türlerinin Yapay Zekâ Tabanlı Sınıflandırılması
+W4311922112,2022,SocialHaterBERT: A dichotomous approach for automatically detecting hate speech on Twitter through textual analysis and user profiles
+W4312221641,2022,"Online offensive behaviour in socialmedia: Detection approaches, comprehensive review and future directions"
+W4312366499,2020,“And We Will Fight for Our Race!” A Measurement Study of Genetic Testing Conversations on Reddit and 4chan
+W4312367369,2022,A Multimodal Hate Speech Classification Process Using Dual Feature Extraction Techniques
+W4312441209,2022,Anti-Asian Hate Speech Detection via Data Augmented Semantic Relation Inference
+W4312750750,2022,Combining FastText and Glove Word Embedding for Offensive and Hate speech Text Detection
+W4312795042,2022,Classification of Hate Tweets Using Hybrid Deep Belief Network Algorithm
+W4312836360,2022,Toxic Speech and Speech Emotions: Investigations of Audio-based Modeling and Intercorrelations
+W4312917472,2022,Frustration Level in Customer Support Tweets: Towards a Language-Independent Model
+W4313028924,2022,CNO-LSTM: A Chaotic Neural Oscillatory Long Short-Term Memory Model for Text Classification
+W4313056976,2022,Comparison of Deep Learning Approaches for Lithuanian Sentiment Analysis
+W4313146460,2021,Identifikasi Ujaran Kebencian Multilabel Pada Teks Twitter Berbahasa Indonesia Menggunakan Convolution Neural Network
+W4313201185,2022,Social media content classification and community detection using deep learning and graph analytics
+W4313269869,2022,Deep Neural Networks for Detecting Hate Speech
+W4313328806,2022,A Review of Machine Learning Techniques in Cyberbullying Detection
+W4313459200,2022,Text-Based Emotion Detection and Applications: A Literature Review
+W4316087358,2022,A Survey on Identification of Hate Speech on Social Media Post
+W4316659577,2022,Online Hate Classifier For Social Media Platform
+W4316669706,2024,Deteksi Ujaran Kebencian dengan Metode Klasifikasi Naïve Bayes dan Metode N-Gram pada Dataset Multi-Label Twitter Berbahasa Indonesia
+W4317496106,2023,BiCapsHate: Attention to the Linguistic Context of Hate via Bidirectional Capsules and Hatebase
+W4317502704,2023,Detection of Offensive Language and ITS Severity for Low Resource Language
+W4317566631,2023,A literature survey on multimodal and multilingual automatic hate speech identification
+W4319317191,2023,"Detection of Cyberbullying Patterns in Low Resource Colloquial Roman Urdu Microtext using Natural Language Processing, Machine Learning, and Ensemble Techniques"
+W4319349346,2023,"Down the Rabbit Hole: Detecting Online Extremism, Radicalisation, and Politicised Hate Speech"
+W4319430559,2022,Twitter Sentiment Analysis with Machine Learning
+W4319986111,2022,Improved two-stage hate speech classification for twitter based on Deep Neural Networks
+W4320736749,2023,Automatic Detection and Monitoring of Hate Speech in Online Multi-social Media
+W4321021968,2023,Attentional Multi-Channel Convolution With Bidirectional LSTM Cell Toward Hate Speech Prediction
+W4321248116,2023,A transfer learning approach for detecting offensive and hate speech on social media platforms
+W4321499714,2023,Leveraging posts’ and authors’ metadata to spot several forms of abusive comments in Twitter
+W4321605011,2023,Hate Speech Detection in Social Media (Twitter) Using Neural Network
+W4321636106,2022,A Neuro-NLP Induced Deep Learning Model Developed Towards Comment Based Toxicity Prediction
+W4322153971,2023,Trends in AI inference energy consumption: Beyond the performance-vs-parameter laws of deep learning
+W4322625975,2023,Deep learning models used for accuracy and loss detection on twitter dataset by setting tuning parameters
+W4322765588,2023,A multimodal sentiment analysis system for recognizing person aggressiveness in pain based on textual and visual information
+W4323341596,2023,Public Response to the Legalization of The Criminal Code Bill with Twitter Data Sentiment Analysis
+W4324056187,2023,Exposure to hate speech deteriorates neurocognitive mechanisms of the ability to understand others’ pain
+W4328008031,2023,Assessing the Impact of Contextual Information in Hate Speech Detection
+W4328091026,2023,Cyberbullying detection through deep learning: A case study of Turkish celebrities on Twitter
+W4360888914,2023,"PACO: Provocation Involving Action, Culture, and Oppression"
+W4360975131,2023,The massive increase in online social interaction activities such as socia
+W4360978451,2023,Indonesian Hate Speech Detection Using Bidirectional Long Short-Term Memory (Bi-LSTM)
+W4361288051,2023,The problem of varying annotations to identify abusive language in social media content
+W4361981699,2023,BiDETECT: BiLSTM with BERT for hate speech detection in tweets
+W4362496961,2023,Hate Speech Detection Network Using LSTM
+W4362500966,2022,Deep Learning based Multilabel Hateful Speech Text Comments Recognition and Classification Model for Resource Scarce Ethiopian Language: The case of Afaan Oromo
+W4362664227,2023,Zero-Shot Relation Triple Extraction with Prompts for Low-Resource Languages
+W4366087566,2023,Detection of Hateful Social Media Content for Arabic Language
+W4366198224,2023,Classification of social media Toxic comments using Machine learning models
+W4366830328,2023,Detecting Dravidian Offensive Posts in MIoT: A Hybrid Deep Learning Framework
+W4367679629,2023,FAEO-ECNN: cyberbullying detection in social media platforms using topic modelling and deep learning
+W4372215781,2022,Tackling Hate Speech in Low-resource Languages with Context Experts
+W4372215914,2022,"Toleration Factors: The Expectations of Decorum, Civility, and Certainty on Rural Social Media"
+W4377704683,2023,Feature Extraction in Hierarchical Multi-Label Classification for Dangerous Speech Identification on Twitter Texts
+W4377836970,2023,A Performance Study of Applications of AI in Toxic Comments Classification
+W4377864453,2023,ToxBuster: In-game Chat Toxicity Buster with BERT
+W4377970627,2023,Text Analysis On Twitter Data Using LSA and LDA
+W4378363731,2023,Combating Hate: How Multilingual Transformers Can Help Detect Topical Hate Speech
+W4378907299,2023,Emotion Classification in Texts Over Graph Neural Networks: Semantic Representation is Better Than Syntactic
+W4379251596,2023,Explaining Hate Speech Classification with Model Agnostic Methods
+W4379260878,2023,"Aspect Based Sentiment Analysis Marketplace Product Reviews Using BERT, LSTM, and CNN"
+W4379390687,2023,Predicting hate intensity of twitter conversation threads
+W4379418165,2023,"Trolling, Cyber-Stalking, Cyber-Bullying, and Identity Theft in OSNs: Methods, Issues, and Challenges"
+W4379874970,2023,"Bi-LSTM Neural Network Approach to Detect and Recognize Cyberthreats, Cyberstalking and Extremist Tweets in Twitter"
+W4380079950,2023,Hate Speech in Perception Management Campaigns: New Opportunities of Sentiment Analysis and Affective Computing
+W4380633215,2023,Job Offers Classifier Using Neural Networks and Oversampling Methods
+W4381390011,2023,A Framework for Actor-Oriented Automated Hate Speech Detection
+W4381426182,2023,Uyghur–Kazakh–Kirghiz Text Keyword Extraction Based on Morpheme Segmentation
+W4382119486,2023,Analysis of Fake News Detection Methods
+W4382201599,2022,Hate Speech Detection on Indonesian Social Media: A Preliminary Study on Code-Mixed Language Issue
+W4382301295,2023,Hateful Sentiment Detection in Real-Time Tweets: An LSTM-Based Comparative Approach
+W4383501345,2023,A Comparative Study and Analysis on Toxic Comment Classification
+W4383892373,2023,User-aware multilingual abusive content detection in social media
+W4383911311,2023,Multi-Abnormality Attention Diagnosis Model Using One-vs-Rest Classifier in a Nuclear Power Plant
+W4384209937,2023,ACDNet: Abusive Content Detection on Social Media with an Effective Deep Neural Network Using Code-Mixed Hinglish Data
+W4384211302,2023,Efficient Methods for Natural Language Processing: A Survey
+W4384520880,2023,Cyberbullying detection for low-resource languages and dialects: Review of the state of the art
+W4385201142,2023,A Supervised Classification Approach for Detecting Hate Speech in English Tweets
+W4385261436,2023,Multi-Modal Machine Learning for Assessing Gaming Skills in Online Streaming: A Case Study with CS:GO
+W4385336434,2023,Hate speech and abusive language detection in Indonesian social media: Progress and challenges
+W4385412489,2023,"SoK: Content Moderation in Social Media, from Guidelines to Enforcement, and Research to Practice"
+W4385569867,2023,Towards Safer Communities: Detecting Aggression and Offensive Language in Code-Mixed Tweets to Combat Cyberbullying
+W4385570278,2023,JudithJeyafreeda at SemEval-2023 Task 10: Machine Learning for Explainable Detection of Online Sexism
+W4385570932,2023,Playing the Part of the Sharp Bully: Generating Adversarial Examples for Implicit Hate Speech Detection
+W4385571619,2023,SemEval-2023 Task 10: Explainable Detection of Online Sexism
+W4385573228,2022,A Multi-Modal Dataset for Hate Speech Detection on Social Media: Case-study of Russia-Ukraine Conflict
+W4385573816,2022,Leveraging time-dependent lexical features for offensive language detection
+W4385574323,2022,Proceedings of the First Workshop on Ever Evolving NLP (EvoNLP)
+W4385627921,2022,Automatic and Advance Techniques for Hate Speech Detection on Social Media: A Review
+W4385632219,2023,HATE SPEECH ON SOCIAL MEDIA: A CASE STUDY OF BLASPHEMY IN INDONESIAN CONTEXT
+W4385717970,2023,Generative Pretrained Transformers for Emotion Detection in a Code-Switching Setting
+W4385718008,2023,BpHigh at WASSA 2023: Using Contrastive Learning to build Sentence Transformer models for Multi-Class Emotion Classification in Code-mixed Urdu
+W4385718026,2023,PrecogIIITH@WASSA2023: Emotion Detection for Urdu-English Code-mixed Text
+W4385718053,2023,Modelling Political Aggression on Social Media Platforms
+W4385718069,2023,Emotion classification on code-mixed text messages via soft prompt tuning
+W4385718119,2023,Findings of WASSA 2023 Shared Task: Multi-Label and Multi-Class Emotion Classification on Code-Mixed Text Messages
+W4385718325,2023,YNU-HPCC at WASSA 2023: Using Text-Mixed Data Augmentation for Emotion Classification on Code-Mixed Text Message
+W4385875838,2023,Enhancing hate speech detection with user characteristics
+W4386219923,2023,EnML: Multi-label Ensemble Learning for Urdu Text Classification
+W4386307540,2023,Demographical Based Sentiment Analysis for Detection of Hate Speech Tweets for Low Resource Language
+W4386462154,2023,Anatomy of Hate Speech Datasets: Composition Analysis and Cross-dataset Classification
+W4386463261,2023,Deep learning based fusion strategies for hate speech detection to combine the classifiers to improve classification performance
+W4386576626,2023,Language Generation Models Can Cause Harm: So What Can We Do About It? An Actionable Survey
+W4386621171,2023,Mixed emotion extraction analysis and visualisation of social media text
+W4386897488,2023,Improving spam email classification accuracy using ensemble techniques: a stacking approach
+W4386919947,2023,GUI: An Interface for Hate Speech Detection using NLP Technique
+W4386960399,2023,"T5 for Hate Speech, Augmented Data, and Ensemble"
+W4386980892,2023,Integrated content-network analysis to discover influential collectives for studying social cyber-threats from online social movements
+W4387021727,2023,"Hate speech, toxicity detection in online social media: a recent survey of state of the art and opportunities"
+W4387042344,2023,TEmoX: Classification of Textual Emotion Using Ensemble of Transformers
+W4387097824,2023,Impounding behavioural connotations for hate speech analysis – a view towards criminal investigation using machine learning
+W4387113480,2023,Sentimental analysis & Hate speech detection on English and German text collected from social media platforms using optimal feature extraction and hybrid diagonal gated recurrent neural network
+W4387131705,2023,A Comparative Analysis of Signature Recognition Methods
+W4387191549,2023,Comparative Analysis of CNN and LSTM Performance for Hate Speech Detection on Twitter
+W4387220126,2024,Negative Stances Detection from Multilingual Data Streams in Low-Resource Languages on Social Media Using BERT and CNN-Based Transfer Learning Model
+W4387366190,2023,Comparison of SVM and Naïve Bayes Algorithms with InNER enriched to Predict Hate Speech
+W4387451643,2023,The Impact of Data Pre-Processing on Hate Speech Detection in a Mix of English and Hindi–English (Code-Mixed) Tweets
+W4387499810,2023,Indonesian Hate Speech Detection Using IndoBERTweet and BiLSTM on Twitter
+W4387506573,2023,Hate Speech Detection in Multi-social Media Using Deep Learning
+W4387831846,2023,Cyberhate Dissemination: A Systematic Literature Map
+W4387870946,2023,An Analysis of Hate Speech Detection Techniques
+W4388133667,2023,HateDetector: Multilingual technique for the analysis and detection of online hate speech in social networks
+W4388183517,2023,Cyberbullying Detection using Machine Learning and Deep Learning
+W4388294535,2023,Recent advances in the discipline of text based affect recognition
+W4388405718,2023,Machine Learning-Based Categorization of Racism in Amharic Text Using Multi-Class Classification
+W4388609825,2023,Hate Speech Detection based on Word Embedding and Linguistic Features
+W4388692523,2023,Hate Speech Recognition in Chilean Tweets
+W4388843584,2023,Detection and Analysis of Offensive Online Content in Hausa Language
+W4388855757,2023,Hate speech detection by classic machine learning
+W4388937229,2023,HSDH: Detection of Hate Speech on social media with an effective deep neural network for code-mixed Hinglish data
+W4388975618,2023,Comparing Machine Learning and Deep Learning Techniques for Text Analytics: Detecting the Severity of Hate Comments Online
+W4389068544,2020,Identifying misinformation on Twitter with a support vector machine
+W4389115136,2023,Emotion-Oriented Behavior Model Using Deep Learning
+W4389232711,2023,A comparison of text preprocessing techniques for hate and offensive speech detection in Twitter
+W4389383976,2023,NDDSM: Novel Deep Decision-Support Model for Hate Speech Detection
+W4389389467,2023,OffensEval 2023: Offensive language identification in the age of Large Language Models
+W4389399388,2023,Countering hate speech: modeling user-generated web content using natural language processing
+W4389518922,2023,Unmasking the Hidden Meaning: Bridging Implicit and Explicit Hate Speech Embedding Representations
+W4389519218,2023,Proceedings of the 3rd Workshop for Natural Language Processing Open Source Software (NLP-OSS 2023)
+W4389520040,2023,Towards Agile Text Classifiers for Everyone
+W4389520247,2023,Towards Detecting Contextual Real-Time Toxicity for In-Game Chat
+W4389520280,2023,ConPrompt: Pre-training a Language Model with Machine-Generated Data for Implicit Hate Speech Detection
+W4389523975,2023,AWARE-TEXT: An Android Package for Mobile Phone Based Text Collection and On-Device Processing
+W4389683230,2023,An approach of data augmentation to improve the performance of BERTology models for Vietnamese hate speech detection
+W4389983181,2024,"Cross-Linguistic Offensive Language Detection: BERT-Based Analysis of Bengali, Assamese, & Bodo Conversational Hateful Content from Social Media"
+W4390244963,2023,Short Text Classification Based on Hybrid Semantic Expansion and Bidirectional GRU (BiGRU) based Method to Improve Hate Speech Detection
+W4390317701,2024,Improving the Detection of Multilingual South African Abusive Language via Skip-gram Using Joint Multilevel Domain Adaptation
+W4390402753,2023,Hate Speech Recognition: The Role of Empathy and Awareness of Social Media Influence
+W4390486036,2023,"Predictive Analysis of Optimal Automated Teller Machine Site Selection Using Machine Learning and Deep Learning: A Comprehensive Study on Variables, Challenges, and Opportunities"
+W4390750140,2024,Domain-Enhanced Prompt Learning for Chinese Implicit Hate Speech Detection
+W4390825439,2024,Semi-meta-supervised hate speech detection
+W4390840789,2024,Toxic comment classification and rationale extraction in code-mixed text leveraging co-attentive multi-task learning
+W4390891777,2024,Adapting to Change: Assessing the Longevity and Resilience of Adversarially Trained NLP Models in Dynamic Spam Detection Environments
+W4390946725,2024,On the Influence and Political Leaning of Overlap between Propaganda Communities
+W4390981605,2024,Machine Intelligence in Africa: a survey
+W4391089715,2024,Racists spreader is narcissistic; sexists is Machiavellian Influence of Psycho-Sociological Facets in hate-speech diffusion prediction
+W4391122867,2024,Dimensionality Reduction for Hierarchical Multi-Label Classification: A Systematic Mapping Study
+W4391153884,2024,The Urgency of Restorative Justice Regulation on Hate Speech
+W4391175853,2024,Reimagining Literary Analysis: Utilizing Artificial Intelligence to Classify Modernist French Poetry
+W4391249926,2023,Ensemble Text Classification with TF-IDF Vectorization for Hate Speech Detection in Social Media
+W4391350564,2024,Development of an Automated Moderator for Deliberative Events
+W4391382295,2023,Feature Attribution-Guided Contrastive Learning: Mitigating Lexical Bias in Toxic Speech Detection
+W4391382641,2023,A Study of Machine Learning Models for Predicting Mental Health Through Text Analysis
+W4391420880,2024,Deep Learning for Multi-Label Learning: A Comprehensive Survey
+W4391473457,2024,"“HOT” ChatGPT: The Promise of ChatGPT in Detecting and Discriminating Hateful, Offensive, and Toxic Comments on Social Media"
+W4391476460,2024,Classification of Code-Mixed Tamil Text Using Deep Learning Algorithms
+W4391494515,2024,Hate speech detection using LSTM and explanation by LIME (local interpretable model-agnostic explanations)
+W4391547671,2024,Detection of Hate Speech and Offensive Language CodeMix Text in Dravidian Languages Using Cost-Sensitive Learning Approach
+W4391692708,2024,Comparison of Machine Learning Approaches for Sentiment Analysis in Slovak
+W4391725285,2024,Understanding and Analyzing Appraisal Systems in the Underground Marketplaces
+W4391846446,2024,A survey and comparative study on negative sentiment analysis in social media data
+W4391947766,2024,Enhancing Hate Speech Detection in the Digital Age: A Novel Model Fusion Approach Leveraging a Comprehensive Dataset
+W4392108773,2024,Empowering hate speech detection: leveraging linguistic richness and deep learning
+W4392198842,2024,"Blocking Dangerous Content in Electronic Communications Networks: Evidence from Netherlands, United States and Singapore"
+W4392228172,2022,Expanding the training data for neural network based hate speech classification
+W4392254191,2023,Offensive Text Classification based on Ernie??s Dual Channel Composite Model
+W4392408955,2023,Enhancing Hate Speech Detection through Emoji-based Classification using Bi-LSTM and GloVe Embeddings
+W4392487611,2024,A comprehensive cross-language framework for harmful content detection with the aid of sentiment analysis
+W4392728800,2024,"Hate speech detection in social media: Techniques, recent trends, and future challenges"
+W4392773400,2024,Hate speech detection: A comprehensive review of recent works
+W4392943110,2023,A Survey on Multi-Modal Hate Speech Detection
+W4392980780,2024,The Automatic Detection of Abusive Language in Dota 2 Chat Messages
+W4393028229,2024,Manifestations of xenophobia in AI systems
+W4393160356,2024,Hierarchical Text Classification and Its Foundations: A Review of Current Research
+W4393278749,2024,Natural Language Processing for Detecting Brand Hate Speech
+W4393381183,2024,Technical Challenges to Automated Detection of Toxic Language
+W4393439728,2024,A systematic literature review of hate speech identification on Arabic Twitter data: research challenges and future directions
+W4393620614,2024,BERT and LLM-Based Multivariate Hate Speech Detection on Twitter: Comparative Analysis and Superior Performance
+W4393767512,2024,Combinaison des graphes et du texte pour la modélisation de conversations : Application à la détection d'abus en ligne
+W4394064923,2024,Social sensing with big data: Detecting hate speech in social media
+W4394626017,2024,Automated Offensive Comment Detection for the Romanian Language
+W4394691775,2024,"On the Keyword Extraction and Bias Analysis, Graph-based Exploration and Data Augmentation for Abusive Language Detection in Low-Resource Settings"
+W4394910894,2023,Comparison of Hate Speech Identification in Kannada Language Using ML and DL Models
+W4395704702,2024,Detection and Analysis of Offensive Online Content in Hausa Language
+W4396233916,2024,Hate Speech Detection in Social Media Using Ensemble Method in Classifiers
+W4396522375,2024,A HYBRID FEATURE SELECTION APPROACH FOR ROMAN URDU TEXT CLASSIFICATION
+W4396671072,2024,A Hybrid Deep BiLSTM-CNN for Hate Speech Detection in Multi-social media
+W4396760140,2024,SIDU-TXT: An XAI algorithm for NLP with a holistic assessment approach
+W4398148200,2024,"POEM ""RUANG HIJAU"" BY NATASHA RIZKY AND EMOTIONAL EXPRESSION: THE PSYCHOLOGY OF LITERATURE STUDY"
+W4398225220,2024,Evaluating Machine Learning Models for Hate Speech Detection in ODIA Language
+W4398794860,2024,Unveiling Social Media Comments with a Novel Named Entity Recognition System for Identity Groups
+W4399014957,2024,Ensemble Approach for Hostile Discourse Detection
+W4399018812,2024,Automatic detection of hate speech in code-mixed Indian languages in twitter social media interaction using DConvBLSTM-MuRIL ensemble method
+W4399044228,2024,Hate Speech Detection
+W4399079664,2024,Methods and Datasets for Detecting Hate Speech in Textual Content
+W4399109909,2024,Analyzing Abusive Comments in Bangla: Machine Learning Study of Feminism on Social Media
+W4399205213,2024,MultiFOLD: Multi-source Domain Adaption for Offensive Language Detection
+W4399205678,2024,CPL-NoViD: Context-Aware Prompt-Based Learning for Norm Violation Detection in Online Communities
+W4399250555,2024,Recognition of Hate Speech using Advanced Learning Model-based Multi-Layered Approach (MLA)
+W4399260010,2024,Elevating Offensive Language Detection: CNN-GRU and BERT for Enhanced Hate Speech Identification
+W4399290793,2024,Automatic Hate Speech Detection and the hassle of Offensive Language
+W4399304465,2024,Multi-label Emotion Classification on Social Media Comments using Deep learning
+W4399426764,2024,Text Emotion Multi-Label Classification with Vectoring and Deep Learning
+W4399434580,2024,Detection of twitter hate tweets leading to crime using multiseries bert model
+W4399450035,2024,Power Hungry Processing: Watts Driving the Cost of AI Deployment?
+W4399738198,2024,Multi-Label Classification of Pure Code
+W4399778255,2024,Multi-label text classification on unbalanced Twitter with monolingual model and hyperparameter optimization for hate speech and abusive language detection
+W4399837211,2024,QueerBench: Quantifying Discrimination in Language Models Toward Queer Identities
+W4399907508,2024,Offensive language detection in low resource languages: A use case of Persian language
+W4399908622,2024,Research on Online Hate Speech Detection from Popper and Kuhn's Philosophical Perspective
+W4399914151,2024,HA-GCEN: Hyperedge-abundant graph convolutional enhanced network for hate speech detection
+W4400009736,2024,A Technical Review on Emotion Detection from Informal Text for Indian Regional Languages: Approaches and Challenges
+W4400047675,2024,Automatic hate speech detection in audio using machine learning algorithms
+W4400071533,2024,Toward Multi-Modal Approach for Identification and Detection of Cyberbullying in Social Networks
+W4400123646,2024,"Game On, Hate Off: A Study of Toxicity in Online Multiplayer Environments"
+W4400315442,2024,Hate Speech and NSFW Image Classification using BERT and ResNet-34 model
+W4400444790,2024,On and off line hate speech and academic performance in secondary education in Cameroon
+W4400571088,2024,Hate Speech in Indian Cyber Space at the Intersection of Law and Technology: An Exploratory Study
+W4400577848,2024,Enhancing Positivity on Social Media: A Review of Offensive Comment Classification
+W4400658819,2024,Reading Between the Lines: Machine Learning Ensemble and Deep Learning for Implied Threat Detection in Textual Data
+W4400721570,2024,Investigating the Limitations of Adversarial Training for Language Models in Realistic Spam Filter Deployment Scenarios
+W4400733669,2024,Insights of learning approach towards determination of potentially objectional communication in social networking
+W4400760981,2024,Code-mixing unveiled: Enhancing the hate speech detection in Arabic dialect tweets using machine learning models
+W4400769056,2024,Multi-Label Learning with Missing Labels Using Scaled Model Coefficients for Feature Relevance
+W4400899044,2024,Unveiling the Hate: Generating Faithful and Plausible Explanations for Implicit and Subtle Hate Speech Detection
+W4400975714,2024,Fuzzy K-Means Clustering with ML Algorithm for Efficient Keyword Search
+W4401042104,2024,Improving aggressiveness detection using a data augmentation technique based on a Diffusion Language Model
+W4401042198,2024,HausaHate: An Expert Annotated Corpus for Hausa Hate Speech Detection
+W4401114630,2024,Cross-lingual hate speech detection using domain-specific word embeddings
+W4401179386,2024,A Review of Text Classification Based on ML & Data Mining Algorithms
+W4401247680,2024,Enhancing Hate Speech Classification in Myanmar Language through Lexicon-Based Filtering
+W4401718527,2024,Comparative Analysis of Deep Learning Models for Multi-label Sentiment Classification of 2024 Presidential Election Comments
+W4401908042,2024,Hierarchical Sentiment Analysis Framework for Hate Speech Detection: Implementing Binary and Multiclass Classification Strategy
+W4402053228,2024,Explainable hate speech detection using LIME
+W4402074979,2024,Mental Illness Classification on Social Media Texts Using Deep Learning and Transfer Learning
+W4402502921,2024,BnSentMix: A Diverse Bengali-English Code-Mixed Dataset for Sentiment Analysis
+W4402588446,2024,Use of Natural Language Processing for the Detection of Hate Speech on Social Media
+W4402758683,2024,F-DenseCNN: feature-based dense convolutional neural networks and swift text word embeddings for enhanced hate speech prediction
+W4402981875,2024,Comparative Analysis of Resampling Techniques on Class Imbalance in Body Shaming Phrase Detection
+W4403060134,2024,Dangerous Speech in Indonesian Twitter Posts: A Literature Review
+W4403247651,2024,A comprehensive review on automatic hate speech detection in the age of the transformer
+W4403276924,2023,Exodus Bi-Directional LSTM Based Multivariate Texmoji Classification
+W4403404551,2024,Citizen profiles based on social capital in the Spanish fiscal context: Profile development and multivariate consistency analysis
+W4403510953,2024,GHA: A Gated Hierarchical Attention Mechanism for the Detection of Abusive Language in Social Media
+W4403536408,2024,Research on multimodal hate speech detection based on self-attention mechanism feature fusion
+W4403630653,2024,Deep learning for hate speech detection: a comparative study
+W4403677552,2024,Multi-Class Emotion Classification on Tamil and Tulu Code-Mixed Text
+W4403723858,2024,Coded Term Discovery for Online Hate Speech Detection
+W4403765246,2024,Trustworthy Hate Speech Detection Through Visual Augmentation
+W4403826828,2024,Improving Hate Speech Detection Using Double-Layers Hybrid CNN-RNN Model on Imbalanced Dataset
+W4404032469,2024,Comparative Evaluation of Pre-Trained Models for Hate Speech Detection on Social Media
+W4404080035,2024,Hate and Offensive Speech Detection Using Machine Learning
+W4404088153,2024,Class-RAG: Real-Time Content Moderation with Retrieval Augmented Generation
+W4404312969,2024,Implementation of the Correction Mechanism Based on Detection and Visualization of Uncivil Language Expressions in the Metaverse
+W4404343421,2024,Are LLMs capable of understanding sarcastic conversations? MuKX: architecture for understanding sarcasm
+W4404387543,2024,Automated Detection of Online Harassment Using Machine Learning Techniques
+W4404396527,2024,A Multilingual Sentiment Lexicon for Low-Resource Language Translation using Large Languages Models and Explainable AI
+W4404521424,2024,An Ensemble Based Approach to Detect Hate Speech
+W4404783704,2020,Proceedings of the 1st Conference of the Asia-Pacific Chapter of the Association for Computational Linguistics and the 10th International Joint Conference on Natural Language Processing: Student Research Workshop
+W4404851037,2024,Dataset Characteristics in Sexism Detection: Insights for In-Domain and Out-of-Domain Effectiveness
+W4404893088,2024,Addressing Multi-Label Learning with Missing Labels via Feature Relevance guided Scaled Model Coefficients
+W4404903664,2024,A Multi-Architecture Approach for Offensive Language Identification Combining Classical Natural Language Processing and BERT-Variant Models
+W4404931402,2024,An Aspect-Based Sentiment Analysis Model to Classify the Sentiment of Twitter Data Using Long-Short Term Memory Classifier
+W4405029929,2024,A Survey on Automatic Online Hate Speech Detection in Low-Resource Languages
+W4405124769,2024,MACHINE LEARNING ALGORITHMS FOR TELEGRAM SPAM FILTERING
+W4405376955,2024,Leveraging deep learning for toxic comment detection in cursive languages
+W4405633005,2024,SCNet: Hate Speech Detection Leveraging Syntactic Information and Conversational Contexts
+W4405807531,2024,Analyzing the Performance of Deep Learning Models for Detecting Hate Speech on Social Media Platforms
+W4405938124,2024,A Comparative Analysis on AI-Driven Speech Protection Approaches
+W4406028254,2025,Source Code Error Understanding Using BERT for Multi-Label Classification
+W4406151158,2024,Socially responsible and explainable automated fact-checking and hate speech detection
+W4406202058,2025,Leveraging Multilingual Transformer for Multiclass Sentiment Analysis in Code-Mixed Data of Low-Resource Languages
+W4406240708,2025,A comprehensive review on detection of hate speech for multi-lingual data
+W4406417349,2024,Hate Speech Detection using MLP and Random Forest
+W4406424729,2025,Multiclass hate speech detection with an aggregated dataset
+W4406459743,2024,Exploring Textual Hate Speech Detection Methods and Datasets: A Comprehensive Literature Review
+W4406535068,2025,Decoding Fake News and Hate Speech: A Survey of Explainable AI Techniques
+W4406611985,2024,ShieldSMS Sentinel: Guardian of Your Digital Communication Bastion
+W4406621100,2024,Mapping Morphological Patterns: A Framework for Rinconada Bikol Language Morphological Analysis and Stemming
+W4406658696,2024,English Offensive Text Detection Using CNN Based Bi-GRU Model
+W4406678260,2025,Text Classification Using Graph Convolutional Networks: A Comprehensive Survey
+W4406828100,2025,Unlocking Potential Score Insights of Sentimental Analysis with a Deep Learning Revolutionizes
+W4406856939,2025,Understanding Inciting Speech as New Malice
+W4406890734,2025,Urdu Toxic Comment Classification With PURUTT Corpus Development
+W4407038944,2025,VocalTweets: Investigating social media offensive language among Nigerian musicians
+W4407110230,2025,Hate Speech Detection Using LSTM and Machine Learning Models
+W4407270229,2025,Hate Speech Detection Using Recurrent Neural Networks (RNN)
+W4407345619,2025,Leveraging Deep Learning for Comprehensive Multilingual Hate Speech Detection
+W4407409161,2025,NLP For Inclusive Discourse: Detecting And Mitigating Hate Speech
+W4407593804,2025,Data-Efficient Approaches for Hate Speech Detection Tasks in Under-Resourced Languages
+W4407745644,2025,Ngalawan Ujaran Sengit: hate speech detection in indonesian code-mixed social media data
+W4407767817,2024,Advancements in Offensive Language Detection: A Comprehensive Review and Experimental Analysis
+W4408091834,2025,Hate speech identification and avoiding it using GoogleNet classifier over ensemble decision tree for improved accuracy
+W4408143843,2025,Detecting Hate Speech and Offensive Language: Evaluating Multiple Machine Learning Approaches on a Common Dataset
+W4408166520,2025,Deep learning and transfer learning to understand emotions: a PoliEMO dataset and multi-label classification in Indian elections
+W4408329154,2025,Ai-Enabled User-Specific Cyberbullying Severity Detection with Explainability
+W4408331964,2025,Finding Pareto trade-offs in fair and accurate detection of toxic speech
+W4408403591,2024,Silent LLMs: Using LoRA to Enable LLMs to Identify Hate Speech
+W4408648019,2023,Bengali News Headline Categorization: A Comprehensive Analysis of Machine Learning and Deep Learning Approach
+W4408694715,2025,Automated Cyber Harassment Surveillance: Enhancing Social Media Safety
+W4409061020,2024,Distilled Bidirectional Encoder Representations from Transformers for Multi-Class Multi-Label Sentiment Analysis in Product Review
+W4409475101,2024,A Machine Learning Model to Classify Social Media Content
+W4409580922,2025,Multi-Dimensional Information Representation for Offensive Language Detection
+W4409742421,2025,Stylometric characteristics of code-switched offensive language in social media
+W4409894639,2025,Comparison of Machine Learning and Deep Learning Techniques for Identifying Hate Speech on Various Social Media Platforms Using Diverse Data Sets
+W4410019241,2025,Correction: Cross-lingual hate speech detection using domain-specific word embeddings
+W4410052046,2025,Detecting hate in diversity: a survey of multilingual code-mixed image and video analysis
+W4410105954,2025,Amharic Language Hate Speech Detection on Social Media
+W4410130861,2025,Systematic Literature Review Kekerasan dan Ujaran Kebencian di Media Online dan Televisi
+W4410138263,2025,Hate Speech Detection in Roman Urdu English Tweets Through Data Pre-processing
+W4410169315,2025,Detection of Negative Emotions in Short Texts Using Deep Neural Networks
+W4410228370,2025,Sentiment Analysis in English-Punjabi Mixed Social Media Posts
+W4410250035,2025,Multi-Label Emotion Classification Using Multi-Attribute Bidirectional Encoder Representations from Transformers-based Constructive Loss Function
+W4410282617,2025,A Hybrid Semantic Enrichment Approach for Multi-Label Toxic Speech Detection
+W4410571713,2025,CBDS-ConvNet: A Cyber-Bullying Detection Model using Convolutional Neural Network
+W4410768331,2025,Dynamic Sparse LoRA: Adaptive Low-Rank Finetuning for Nuanced Offensive Language Detection
+W4410797407,2025,Amharic Language Hate Speech Detection on Social Media
+W4410853587,2025,Enhancing Online Transaction Security Through Comprehensive Fraud Detection Using Machine Learning
+W4410901465,2025,Reconhecimento de padrões na detecção do discurso de ódio: uma abordagem de redes neurais e ensembles
+W4411119041,2025,Subasa - Adapting Language Models for Low-resourced Offensive Language Detection in Sinhala
+W4411120416,2025,AfriHate: A Multilingual Collection of Hate Speech and Abusive Language Datasets for African Languages
+W4411173389,2024,Emotion Classification in Bengali-English Code-Mixed Data using Transformers
+W4411236087,2025,"""They Only Offer the Illusion of Choice"": Exploring User Perceptions of Control and Agency on YouTube"
+W4411255391,2025,Detection
+W4411612581,2025,Cyberbullying Detection in Low Resource Code-Mixed Languages Using ML and NLP Techniques
+W4411949295,2024,A Comprehensive Review on Emotion Detection in Code-Mixed Social Media Posts
+W4411950203,2024,Mutual Attention Network for Multi-label Emotion Recognition with Graph-Structured Label Representations
+W4412093858,2025,Leveraging Asymmetric Adaptation with Dynamic Sparse LoRA for Enhanced Nuance in LLM-Based Offensive Language Detection
+W4412219292,2024,Interactive Narratives Propose Pluralist Speech: Results of a project aimed at researching and countering online hate speech in video games
+W4412876947,2025,Unified Game Moderation: Soft-Prompting and LLM-Assisted Label Transfer for Resource-Efficient Toxicity Detection
+W4413034548,2025,Smart Bot Detection for Twitter/X: A Systematic Analysis of Machine and Deep Learning based Methods
+W4413066712,2025,"The Language of Influence: Sentiment, Emotion, and Hate Speech in State Sponsored Influence Operations"
+W4413155608,2025,An Efficient Approach for Code-Mixed Emotion Classification Applying Machine Learning
+W4413396294,2025,Urdu Toxicity Detection: A Multi-Stage and Multi-Label Classification Approach
+W4413400272,2025,Multi-label document classification for Urdu: corpus and methods
+W4413409087,2025,DISCURSOS DE ÓDIO EM REDES SOCIAIS: UMA ANÁLISE COM PROCESSAMENTO DE LINGUAGEM NATURAL
+W4413462445,2025,Multi-label Aspect Dangerous Speech Classification Using Keyword-Driven Ensemble Classifier on Imbalanced Data
+W4413478174,2025,Hate Speech Detection on Online News Platforms: A Deep-Learning Approach Based on Agenda-Setting Theory
+W4413943741,2025,Interpretable Deep Learning for Enhanced AI Trust and Clarity
+W4413980307,2025,Comparative Study of Deep Learning Models for Sentiment Classification in YouTube Comments
+W4413993933,2025,"Insights into the Emotion Classification of Artificial Intelligence: Evolution, Application, and Obstacles of Emotion Classification"
+W4414170481,2025,Detecting Abusive Comments in Mizo: A Machine Learning Approach for a Low-Resource Language
+W4414184371,2025,Enhancing text classification using hybrid embeddings and advanced machine learning techniques
+W4414406036,2025,SMS Spam Detection with NLP and Ensemble Learning for Enhanced Classification
+W4414462736,2025,Beyond Words: Advancing AI-Based Cyberbullying Detection - A Comprehensive and Practical Approach
+W4414634129,2025,Few-shot Hate Speech Detection Based on the MindSpore Framework
+W4414722058,2025,Improving Hindi Hate Speech Detection: Optimized LSTM with Sparrow Search and G-BERT Model
+W4414730582,2025,Türkçe Sosyal Medya Paylaşımlarında Doğal Dil İşleme ve Makine Öğrenmesi ile Kadına Yönelik Şiddet Tespiti
+W4414828538,2025,BOISHOMMO: Holistic Approach for Bangla Hate Speech
+W4414880631,2025,Divided by discipline? A systematic literature review on the quantification of online sexism and misogyny using a semi-automated approach
+W4415125580,2025,"Textual, Non-Textual, and Hybrid Feature Engineering for SMS Spam Classification"
+W4415238582,2026,Comparing energy consumption and accuracy in text classification inference
+W4415267123,2025,Beyond words: a hybrid transformer-ensemble approach for detecting hate speech and offensive language on social media
+W4415284618,2025,BERT-CNN Enhanced Offensive Language Detection with Research Gap in Real-Time Blog
+W4415397364,2025,Harnessing Uncleaned Data for Stress Detection in Tamil and Telugu Code-Mixed Texts
+W4415535165,2025,Political Speech Analysis Using Machine Learning and Deep Learning: A Comprehensive Literature Review
+W4415545976,2025,Revealing Temporal Label Noise in Multimodal Hateful Video Classification
+W4415710218,2025,Multi-label Emotion Classification from Text Data Based on AI Techniques
+W4415821099,2025,Dangerous Speech Classification on Twitter Using Multilabel Aspects and Structural Features
+W4415975197,2025,Subasa - Adapting Language Models for Low-resourced Offensive Language Detection in Sinhala
+W4416038797,2025,Implicit Hate Speech Detection via Soft Prompt-Tuning
+W4416089390,2025,Systematic literature review on hate speech detection in Indian low-resource languages
+W4416108422,2023,Tarımsal Araştırmalarda İstatistiksel Analizler
+W4416183274,2025,Anti-Semitic Content on Social Media Analyses Using a Hybrid Model
+W4416249530,2025,Large Language Models for Toxic Language Detection in Low-Resource Balkan Languages
+W4416259520,2025,Multimodal Hate Detection Using Dual-Stream Graph Neural Networks
+W4416450265,2025,"All You Need is ""Leet"": Evading Hate-speech Detection AI"
+W4416524129,2025,Leveraging the Potential of Prompt Engineering for Hate Speech Detection in Low-Resource Languages
+W4416754606,2025,"“Detectors Lead, LLMs Follow”: Integrating LLMs and traditional models on implicit hate speech detection to generate faithful and plausible explanations"
+W4416799388,2025,Detecting Emotional Sentiments in Textual Data Using Various Machine Learning and Deep Learning Techniques
+W4416924504,2025,MAGADH: Misclassification-Aware Gated Approach for Detection of Hate Speech in Hindi Political Discourse
+W4417016304,2025,The engagement behaviors and treatment barriers for depressed patients in an online health community: a pre-/post-treatment comparison
+W4417019431,2025,HRegBERT ‐ CNN: Multi‐Class Regret Detection in Hindi Devanagari Script
+W4417148174,2025,Emotion classification using advanced neural networks on sentence-level data
+W622170380,2012,Improving Topic Classification for Highly Inflective Languages
+W66588809,2004,Discriminative Methods for Multi-labeled Classification
+W7106492342,2025,A SEMI-SUPERVISED FRAMEWORK NAMED AUGSBERT-UZ FOR HIGH-PERFORMANCE SEMANTIC TEXTUAL SIMILARITY IN UZBEK
+W7112267960,2018,Analysis of sexist language in Twitter
+W7115587380,2021,Explainable Deep Reinforcement Learning for Autonomous Transportation Systems
+W7115595990,2025,Mapping the Landscape of Abusive Content Detection in Social Networks: A Comprehensive and Scientometric Analysis
+W7117129342,2024,Multilingual hate speech detection
+W7117234521,2025,Deep Learning Approach for Multi-Class Classification of Textual Data via Bi-LSTM
+W7117676692,2025,NepEMO: A Multi-Label Emotion and Sentiment Analysis on Nepali Reddit with Linguistic Insights and Temporal Trends
+W7118159508,2025,HOW CAN MULTIMODAL DEEP LEARNING DETECT VIOLENCE IN LOW-RESOURCE SINHALA SOCIAL MEDIA POSTS?
+W7119981090,2026,Enhancing Logistic Regression Performance Through Hyperparameter Tuning: A Comparative Evaluation Across Datasets
+W7124231576,2025,From Hidden to Harmful: Connecting Implicit and Explicit Hate Through Implied Statements
+W7124420867,2025,Multilinguality and inclusive language technologies for low-resource languages
+W7124426731,2025,A Comparative Analysis of Deep Learning and Machine Learning Approaches for Spam Identification on Telegram
+W7125484041,2026,Deep active learning for identifying hate and offensive content in multilingual social media posts
+W7125811694,2026,Transformer-Based Hate Speech Detection in Online Content
+W7125915460,2025,Violence-Provoking Speech Detection Technology for Asian Hate
+W7126461883,2024,Harmonizing Code-mixed Conversations: Personality-assisted Code-mixed Response Generation in Dialogues
+W7127039701,2026,Hate Speech Detection in Social Media Using Deep Ensemble Algorithm
+W7127075494,2026,Combining Bidirectional and Sequential Neural Networks for Assamese Toxic Comment Detection
+W7127201957,2025,From Sample Generation to Efficacy Transfer: Optimization of Privacy-Preserving LLMs for Content Moderation
+W7127205269,2021,Detecting Hate Speech using Machine Learning and Sampling Techniques
+W7127915894,2026,Memory recall-driven multi-view semantic inference for offensive language detection
+W7128215869,2024,Detection and Analysis of Offensive Online Content in Hausa Language
+W7128360212,2026,Machines Do See Color: Using LLMs to Classify Overt and Covert Racism in Text
+W7128373624,2026,Beyond keywords: modeling the semantic complexity of deceptive communication on instant messaging platforms
+W7128449786,2026,DAHM: A Dual-Stream Attention Fusion Model for Hate Content Detection
+W7128521363,2026,Old wine in old glasses: Comparing computational and qualitative methods in identifying incivility on Persian Twitter during the #MahsaAmini movement
+W7128539749,2026,An ELECTRA-Based Advanced Deep Learning Approach for Hate Speech Detection in Turkish Social Media
+W7128587799,2025,Star ratings as a predictor for sentiment polarity in online reviews - a case study
+W7131782648,2024,A Federated Learning Approach to Privacy Preserving Offensive Language Identification
+W7131796452,2024,EmoMix-3L: A Code-Mixed Dataset for Bangla-English-Hindi for Emotion Detection
+W7133689360,2026,Malicious creativity in Telegram’s (software) anti-vaccination ecosystem: profiling actors and early misinformation dynamics
+W7134036841,2026,Privacy-Aware Code-Mixed Cyberbullying Dataset for Session-Based Analysis
+W7134250289,2026,TRI-EMBEDDINGS: A NOVEL APPROACH FOR DETECTING ABUSIVE LANGUAGE ON SOCIAL MEDIA
+W7134926024,2025,Emergent Racist Terminology Discovery
+W7143407569,2026,Dual-channel feature fusion network for sheep diseases question classification
+W7143531796,2026,Deep neural modeling of emotion recognition and subjective well-being assessment for college students based on social media text streams
+W7146975415,2026,AUTOMATIC IDENTIFICATION OF HATE SPEECH IN ONLINE COMMENTS: A TOOL-BASED LINGUISTIC ANALYSIS OF ROMAN URDU
+W7147132416,2026,Examination on emotion and hate text detection for dysthymia using NLP
+W7147456849,2026,Spam Detection in Text Messages and Emails: A Natural Language Processing Approach
+W7147547093,2026,Capsule Network-Based Dynamic Routing to Detect Hate Speech on Twitter
+W7148560973,2026,LLM-based text plus emoji multiclass hate speech language detection for resource constrained devices
+W7148795176,2026,Hate Speech Detection on Multiple Social Networks Using Deep Learning and Optimization Techniques: A Hybrid Approach
+W7149423959,2021,Hate speech and offensive language detection using transfer learning approaches
+W7150802973,2021,La prédiction judiciaire par les algorithmes
+W7151062885,2021,Automatic Hate Speech Detection on Social Media
+W7151231510,2022,Analysis and control of online interactions through neural natural language processing
+W7151276367,2022,Expanding the training data for neural network based hate speech classification
+W7151390182,2023,Transfer learning for abusive language detection
+W7151964220,2023,Détection des discours haineux dans les réseaux sociaux : apport des expressions polylexicales
+W7152542737,2026,When to Invoke: Refining LLM Fairness with Toxicity Assessment
+W7152680769,2025,Unmasking implicit and subtle hate speech : NLP approaches for detecting and countering online harm
+W7152694882,2024,The impact of corporate interest groups on country risk : a multidisciplinary analysis
+W7153293691,2026,FNB-T5 Linguistically Informed Neural Translation of Code-Mixed Text
+W7153817965,2026,Advanced success-driven lightweight deep learning network with data augmentation for detecting offensive text on unstructured social media data
+W7154731303,2026,ANALISIS KOMPARATIF ALGORITMA NAIVE BAYES DAN SUPPORT VECTOR MACHINE DALAM KLASIFIKASI UJARAN KEBENCIAN DAN TEKS ABUSIF BERBAHASA INDONESIA
+W7155410298,2026,Toxic Content and Hate Speech Detection on Social Media
+W7155459161,2023,Classification of a superficial defect in hot rolled steel with assistance of a neural network
+W7156286445,2026,Mapping Multiclass-Targeted Hate Speech in Online Discourse: An Open Dataset
+W7160238673,2026,A Security Analysis of Tf-Idf and Deep Learning Model for Hate Speech Detection in YouTube
+W7160953018,2026,Improving Hate Speech Detection via Robust Knowledge Distillation
+W7161007013,2026,Generative AI for Mental Well-Being and Insights From High and Low Resource Languages
+W7161788643,2026,Comparison of Modern Multilingual Text Embedding Techniques for Hate Speech Detection Task
+W7161961837,2026,A Hybrid Deberta–Charcnn Multi-Task Framework for Robust Hate Speech Detection
+W7162292108,2026,"SMS spam detection via a systematic machine learning pipeline: Feature engineering, hyperparameter optimizing, scaling, and ensemble learning"
+W7162394485,2026,"A Comparative Analysis of Machine Learning, Deep Learning and Transformer Models for Emotion Detection in Code-Mixed Hinglish Text"
+W7162472192,2026,Artificial Intelligence Approaches for Toxic Comment Classification: A Systematic Review
+W7162839365,,Reconciling Theory and Practice in Explainable Artificial Intelligence
+W7163565288,2026,Breaking the classification bubble: Rethinking cyberbullying detection and detoxification as knowledge-guided reasoning systems
+W7163887078,2026,NLP For Inclusive Discourse: Detecting and Mitigating Hate Speech
+W7163984460,2026,A CEFR-Graded Lexicon and Morphology-Aware Benchmarks for Kazakh Lexical Complexity Prediction
+W7164405691,2026,A Comprehensive Overview of NLP Techniques for Hate Speech Detection in Bangla Texts
+W7165640960,2025,BES-SVM: ENHANCED MACHINE LEARNING ALGORITHM FOR TELEGRAM SPAM CLASSIFICATION
+W7166778880,2026,Spam and phishing detection with adversarial attack robustness analysis using machine learning models
+W7166796783,2026,BanHADEX: Towards Explainable HAte Speech Detection in Bangla Using Human Annotated EXplanation
+W7166831876,2026,"Towards reliable multi-modal hate detection: a framework of granularity, robustness, transferability, and interpretability"
+W7166864227,2026,TAMILGOODBADTXT@DravidianLangTech 2026:A Multilingual Transformer-Based Approach for Abusive Language Identification in Tamil Social Media
+W7167159819,2026,Evaluating Datasets and Models For Offensive Language Identification
+W7167666177,2026,Challenges and Key Factors Affecting Cyberbullying Detection in Code-Mixed Hinglish Text
+W7167698857,2026,HateAnxITT: Anxiety and Threat Influenced Hate Speech Detection Using a Fuzzy Rough Nearest Neighbor and an OWA Operator
+W7167702875,2026,Linguistic Challenges in Cyberbullying Detection for Code- Mixed Languages: A Review
+W7168024471,2026,Impact of AI Models on Digital Harassment Prevention
+W7168291629,2026,Beyond Benchmarks: Exposing the Hidden Crisis in Bangla Hate Speech Detection
+W7168379093,2026,Artificial Intelligence Approaches to Hate Speech Detection: A Bibliometric Analysis of Scholarly Development and Governance-Oriented Research Structures
+W7197330012,2022,Detecting and reducing politeness norm violations in online software engineering communities
+W7203473849,2026,SleepStageNet: A Lightweight and Explainable Deep Learning Architecture for Multi-Channel Sleep Staging
+W7204888165,2026,Seeing the Unspoken: Unpaired Visual Augmentation for Robust Hate Speech Detection
+W7207132300,2023,CONTEXT-AWARE SEMANTIC TEXT MINING AND REPRESENTATION LEARNING FOR TEXT DISAMBIGUATION AND ONLINE HARASSMENT CLASSIFICATION
+W7211882347,2026,Leakage-Controlled Classification of Dataset-Derived Ordinal p53-Signature Size Categories in Fallopian-Tube Immunohistochemistry
+W7214171302,2026,Evaluating Data Augmentation and Half-Precision Efficiency in Transformer-based Hate Speech Classification
+W7214622145,2026,Fine-tuning large language models for binary and multiclass target-specific hate speech detection
+W7214655454,2026,"Beyond Words and Borders: DigniFy for Multi-Modal, Multilingual Hate Speech Detection with Large Language Models"
+W7214853814,2023,Cross-Lingual model for hate speech detection on Twitter: a case of Swahili and Swahili-English slang
+W7215117954,2026,Handcrafted features and ensemble learning for religious aggression detection in Bangla social media
+W7216669006,2024,A Deep Learning Model for Detecting Bullying Comments on Online Social Media
+W7216775264,2026,NLP DRIVEN CYBERBULLYING DETECTION SYSTEM FOR SOCIAL MEDIA USING TRANSFORMED BASED SENTIMENTAL ANALYSIS
+W7216778531,2025,CSAD-CYBER SECURITY HYBRID LEARNING MODELS FOR DETECTING AGGRESSION IN SOCIAL MEDIA
+W7216784413,2022,Hate and Sarcasm Classification Using Machine Learning and Deep Learning Techniques: A Survey
+W7217067768,2020,Data Classification Approach For Text Analysis and Its Ambiguity
+W7217508454,2026,Multilingual Hate Speech Detection in Code Mixed Social Media Text
+W7217666881,2022,Change My Mind: how Syntax-based Hate Speech Recognizer can Uncover Hidden Motivations based on Different Viewpoints
+W7217689674,2024,A Comparative Analysis of Machine Learning Models Used for Hate Speech (Hs) Detection of Odia Language
+W7218119506,2024,"Hate Speech Classification Using Rfdt, Bilstm, and Bilstm"
+W7220418848,2026,The linguistic features of isiZulu cyberbullying: A pilot study
+W7220576147,2024,A Hybrid Machine Learning Model to Predict Sentiment Analysis on X
+W7220850454,2026,Evasion-hate: targeted augmentation for hate speech detection under prompt-induced surface-form shifts
+W7221189483,2026,An Adversarial Dual-Component Framework for Toxic Speech Detection with LLM-GAN Augmentation and Toxicity-Conditioned Cross-Layer Attention
+W7221320780,2026,Unified Graph Convolutional Neural Network with PPMI-Informed Graphs and MuRIL Embeddings for Hate Speech Detection in Indian Code-Mix Text
+W7221510425,2026,Detecting and Classifying Abusive Content on Social Media Data Using Multi-Classifier Models Based on Ensemble Strategies
+W7221810952,2026,Sentiment-Aware Semantic Graph Construction for Harmful Tweet Classification Using Graph Neural Networks
+W7222968851,2026,Enhancing Hate Speech Detection Through TF-IDF and Optimized Gradient Boosting
+W7223899198,2026,CABIL: LIGHTWEIGHT IMBALANCE-AWARE MULTILINGUAL HATE SPEECH DETECTION
+W7224639398,2026,Exploring LLM Performance for sexist hate speech detection on French social media
+W7225206485,2026,A machine learning approach to modelling social media sentiment for stock market trading in South Africa
+W7225701538,2026,Socially Responsible and Explainable Automated Fact-Checking and Hate Speech Detection
+W7225723618,2026,Case as Judge: A Policy-Decoupled Framework for Training-Free Content Moderation
+W7236119458,2026,A Comparative Study of Metadata and Text-Based Features Using Stacked SVMs for Telegram Spam Detection
+W7236539668,2022,Classifying toxicity in adolescent conversations : applications in paediatrics
+W7236544863,2020,OSACT4 shared tasks : ensembled stacked classification for offensive and hate speech in Arabic tweets
+W7237127664,2026,A corpus-based approach to identifying stopwords in multiple languages
+W7238573325,2025,Learning Compact Semantic Information for Incomplete Multi-View Missing Multi-Label Classification
+W7238722404,2026,ToxiSight: Leveraging Moderator Expertise Through Behavioral Measurement in Gaming Toxicity Annotation
+W7239345020,2026,PENGUJIAN THRESHOLD KLASIFIKASI EMOSI MULTI-LABEL PADA INDOBERT DALAM PERSPEKTIF FALSIFIKASIONISME
+W7239457627,2023,sCambiaMenti at ACTI: Ensemble model with majority voting for Automatic Conspiracy Detection
+W7239463912,2022,Frustration Level Analysis in Customer Support Tweets for Different Languages
+W7239510860,2022,Detecting Hate Speech Across Arabic Dialects
+W7239514249,2022,Little Flower at Memotion 2.0 2022 : Ensemble of Multi-Modal Model using Attention Mechanism in MEMOTION Analysis
+W7239521439,2022,Detection of Aggressive and Violent Incidents from Social Media in Spanish using Pre-trained Language Model
+W7239531921,2023,Overview of EmoThreat: Emotions and Threat Detection in Urdu at FIRE 2022
+W7239540082,2023,Learning Models for Emotion Analysis and Threatening Language Detection in Urdu Tweets
+W7239540581,2022,Hate Speech Detection using LIME guided Ensemble Method and DistilBERT
+W7239546063,2023,BUAA’s team in Rest-Mex 2023 - Sentiment Analysis: A Basic and Efficient Stylistic and Thematic Features Approach
+W7239547157,2023,Mixture Models based on BERT for Hate Speech Detection
+W7239581011,2022,"Detection and Classification of Sexism on Social Media Using Multiple Languages, Transformers, and Ensemble Models"
+W7239597684,2022,Classification of Hate Offensive and Profane content from Tweets using an Ensemble of Deep Contextualized and Domain Specific Representations
+W7239607935,2023,Coarse and Fine-Grained Conversational Hate Speech and Offensive Content Identification in Code-Mixed Languages using Fine-Tuned Multilingual Embedding
+W7239693885,2022,Attention Based BERT-FastText Model for Hate Speech and Offensive Content Identification in English and Hindi Languages
+W7239696590,2023,FoSIL at PAN’23: Trigger Detection with a Two Stage Topic Classifier
+W7240260048,2026,"Accuracy, CPU Time and Estimated Energy of Lightweight Models for Arabic Dialectal Text Classification: A Single-Core Benchmark"
+W7240326960,2022,Hate speech detection in turkish news using a transformer-based model enhanced with linguistic features
+W7241608916,2026,Parameter-Efficient and Explainable Multi-Label Detection of Depression and Anxiety using ANGST Dataset
+W7241629577,2026,A Comprehensive Review of Sentiment Analysis Techniques for Cyberbullying and Hate Speech Detection
+W7241819873,2022,"Türkçe için nöral semantik ayrıştırma, etiketleme ve değerlendirme"
+W7241930835,2023,Detecting multilingual offensive language in social media using deep neural networks
+W7242333867,2026,"Detecting, understanding, and mitigating online toxicity: a sociotechnical approach to artificial intelligence moderation"
+W7242587594,2026,Multi-Label Classification of Depressive Emotions in Indonesian Social Media Using XLM-RoBERTa-based Classifier Chains
+W7248404921,2025,The Multidimensionality of Cybersecurity. Hate Speech in the Cyberworld
+W7250257781,2026,Code-Mixed Sentiment and Stance Analysis of AI Discourse in India: A Structured Review and Transfer-Learning Framework
+W7252696101,2026,MCMED-8L: Multilingual Code-Mixed Emotion Dataset
+W7252815761,2026,Toxic Language Detection in Online Comments: A Comparative Evaluation of Classical and Transformer Models Under Different Class Distributions
+W7253822607,2026,A Lightweight FastText–BiLSTM Framework With Bahdanau Attention for Efficient Multilabel Toxic Comment Classification
+W7254224187,2026,Comparing Feature Extraction and Machine Learning Classifiers for Hate Speech Detection in Multilingual Nigerian Tweets
+W7254920363,2023,A Comparative Study of Natural Language Processing Techniques for Text Classification with Fused Word and Character N-Gram Features for Small and Noisy Corpora
+W80056832,2013,Locate the Hate: Detecting Tweets against Blacks
+W963147473,2013,N-gram based Language Identification of Individual Words

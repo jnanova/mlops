@@ -1,0 +1,10 @@
+case: a run
+in:
+  5 24.5
+out:
+  Distance in km and time in minutes: 12.24 km/h, 3.40 m/s
+case: a bus
+in:
+  18 36
+out:
+  Distance in km and time in minutes: 30.00 km/h, 8.33 m/s

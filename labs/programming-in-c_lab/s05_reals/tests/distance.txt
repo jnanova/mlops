@@ -1,0 +1,10 @@
+case: a triangle with sides 3, 4 and 5
+in:
+  1 1 4 5
+out:
+  x and y of the two points: Distance: 5.0000
+case: with decimals
+in:
+  -1.5 2 2.5 -0.5
+out:
+  x and y of the two points: Distance: 4.7170

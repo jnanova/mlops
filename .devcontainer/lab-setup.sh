@@ -7,9 +7,9 @@ export DEBIAN_FRONTEND=noninteractive
 manual=
 case " ${LAB_APT:-} " in *" man-db "*) manual=1 ;; esac
 if [ -n "$manual" ]; then
-    # The image leaves out the manual pages. Computing Tools for AI needs them.
+    # The image leaves out the manual pages. Computing Tools for AI and Programming in C need them.
     sudo rm -f /etc/dpkg/dpkg.cfg.d/excludes
-    if [ -e /usr/bin/man.REAL ]; then
+    if [ "$(dpkg-divert --truename /usr/bin/man)" = /usr/bin/man.REAL ]; then
         sudo rm -f /usr/bin/man
         sudo dpkg-divert --quiet --remove --rename /usr/bin/man
     fi

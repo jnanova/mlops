@@ -1,0 +1,10 @@
+case: forty-two
+in:
+  42
+out:
+  A number of two digits: Twice 42 is 84.
+case: with a zero in front
+in:
+  07
+out:
+  A number of two digits: Twice 7 is 14.

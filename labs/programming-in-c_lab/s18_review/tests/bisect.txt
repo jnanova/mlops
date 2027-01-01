@@ -1,0 +1,3 @@
+case: x = cos x
+out:
+  Solution of x = cos x: 0.73908513

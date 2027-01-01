@@ -1,0 +1,5 @@
+case: radius 2.5
+out:
+  Radius:           2.500
+  Circumference:   15.708
+  Area:            19.635

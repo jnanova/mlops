@@ -1,0 +1,16 @@
+case: up to 20
+in:
+  20
+out:
+  Longest side up to: 3 4 5
+  5 12 13
+  6 8 10
+  8 15 17
+  9 12 15
+  12 16 20
+  Triangles: 6
+case: up to 4
+in:
+  4
+out:
+  Longest side up to: Triangles: 0

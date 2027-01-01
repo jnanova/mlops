@@ -1,0 +1,25 @@
+case: the first is the largest
+in:
+  9 4 7
+out:
+  Three whole numbers: The largest is 9
+case: the second
+in:
+  4 9 7
+out:
+  Three whole numbers: The largest is 9
+case: the third
+in:
+  4 7 9
+out:
+  Three whole numbers: The largest is 9
+case: all negative
+in:
+  -8 -3 -5
+out:
+  Three whole numbers: The largest is -3
+case: all equal
+in:
+  6 6 6
+out:
+  Three whole numbers: The largest is 6

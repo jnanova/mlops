@@ -1,0 +1,11 @@
+case: five players, two teams
+in:
+  Asha 1 12
+  Ravi 3 7
+  Meera 1 15
+  Arjun 3 9
+  Divya 1 11
+out:
+  team 1: Meera, 15 points
+  team 2: no player
+  team 3: Arjun, 9 points

@@ -1,0 +1,8 @@
+query,text,hits
+Q1,"""character n-grams"" AND ""text classification""",51
+Q2,"""short text classification"" AND (misspellings OR ""spelling errors"" OR noisy OR typos)",27
+Q3,"(""character-level"" OR subword) AND ""short text classification""",18
+Q4,"""character n-grams"" AND ""word n-grams"" AND (tweets OR ""short texts"" OR comments) AND classification",13
+Q5,"""character n-grams"" AND (misspelled OR misspellings OR ""spelling errors"")",26
+Q6,"""product classification"" AND (""product titles"" OR ""product names"")",27
+Q7,"(food OR grocery) AND (classification OR categorization) AND (""product names"" OR ""product descriptions"") AND text",9

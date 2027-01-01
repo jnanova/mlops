@@ -1,0 +1,12 @@
+case: the pears are fewer
+in:
+  5 3
+out:
+  Apples and pears: apples 15, pears 3
+  apples 15, pears 6
+case: the apples are fewer
+in:
+  1 40
+out:
+  Apples and pears: apples 11, pears 40
+  apples 22, pears 40

@@ -1,0 +1,26 @@
+case: good answers
+in:
+  8
+  15
+out:
+  Month (1 to 12): Day (1 to 31):
+  day 15 of month 8
+case: bad answers first
+in:
+  August
+  13
+  8
+  15th
+  15
+out:
+  Month (1 to 12): Please type a whole number from 1 to 12.
+  Month (1 to 12): Please type a whole number from 1 to 12.
+  Month (1 to 12): Day (1 to 31): Please type a whole number from 1 to 31.
+  Day (1 to 31):
+  day 15 of month 8
+case: the input ends
+in:
+  8
+out:
+  Month (1 to 12): Day (1 to 31):
+  The input ended too early.

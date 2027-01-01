@@ -1,0 +1,30 @@
+case: two solutions
+in:
+  1 -5 6
+out:
+  a, b and c: two solutions: 2.0000 and 3.0000
+case: one solution
+in:
+  1 -4 4
+out:
+  a, b and c: one solution: 2.0000
+case: no real solution
+in:
+  1 0 1
+out:
+  a, b and c: no real solution
+case: a is 0
+in:
+  0 2 -5
+out:
+  a, b and c: one solution: 2.5000
+case: only c, and it is not 0
+in:
+  0 0 3
+out:
+  a, b and c: no solution
+case: everything is 0
+in:
+  0 0 0
+out:
+  a, b and c: every x is a solution

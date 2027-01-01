@@ -1,0 +1,6 @@
+case: 6, 25 and 29
+in:
+  6 25 29
+out:
+  All tests passed
+  Three sides: Area: 60.0000

@@ -1,0 +1,12 @@
+case: two lines of a table
+in:
+  day,tmax,rain
+  1,34.2,-3
+out:
+  [day] [tmax] [rain]
+  [1: 1 and one more is 2] [34.2] [-3: -3 and one more is -2]
+case: an empty field
+in:
+  a,,7
+out:
+  [a] [] [7: 7 and one more is 8]

@@ -1,0 +1,11 @@
+build: report.c stats.c Makefile plain.mk
+make: -f plain.mk report
+make: report
+touch: stats.h = report.c stats.c
+touch: stats.c = stats.c
+touch: report.c = report.c
+case: the temperatures
+args: ../data/temperatures.txt
+out:
+  30 values, mean 36.73, standard deviation 1.95
+  largest value 40.1 at place 30

@@ -1,0 +1,10 @@
+case: monthly incomes with one very large value
+in:
+  20000 25000 22000 24000 900000
+out:
+  mean 198200.00, median 24000.00
+case: an even number of values
+in:
+  1 2 3 10
+out:
+  mean 4.00, median 2.50

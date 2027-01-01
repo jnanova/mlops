@@ -1,0 +1,10 @@
+case: a coarse value
+in:
+  0.1
+out:
+  Stop when a term is smaller than: 3.0916238067 after 20 terms
+case: a better value
+in:
+  0.00001
+out:
+  Stop when a term is smaller than: 3.1415876536 after 200000 terms

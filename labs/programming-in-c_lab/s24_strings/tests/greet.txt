@@ -1,0 +1,16 @@
+case: a name with a space
+in:
+  Sunita Devi
+out:
+  Your full name: Good morning, Sunita Devi!
+  Your name has 11 characters.
+case: no input at all
+in:
+out:
+  Your full name:
+case: a very long name
+in:
+  Abcdefghijabcdefghijabcdefghijabcdefghijabcdefghij
+out:
+  Your full name: Good morning, Abcdefghijabcdefghijabcdefghijabcdefghi!
+  Your name has 39 characters.

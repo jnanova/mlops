@@ -1,0 +1,15 @@
+case: inside the alphabet
+in:
+  e 3
+out:
+  A small letter and a number from 0 to 25: e moved by 3 is h
+case: past z
+in:
+  y 5
+out:
+  A small letter and a number from 0 to 25: y moved by 5 is d
+case: not at all
+in:
+  m 0
+out:
+  A small letter and a number from 0 to 25: m moved by 0 is m

@@ -1,0 +1,15 @@
+case: below 10: 3 + 5 + 6 + 9
+in:
+  10
+out:
+  Limit: Sum: 23
+case: below 1000
+in:
+  1000
+out:
+  Limit: Sum: 233168
+case: below 1
+in:
+  1
+out:
+  Limit: Sum: 0

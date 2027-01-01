@@ -1,0 +1,10 @@
+case: a valid number
+in:
+  9780131103627
+out:
+  ISBN without hyphens: valid
+case: one digit is wrong
+in:
+  9780131103527
+out:
+  ISBN without hyphens: not valid

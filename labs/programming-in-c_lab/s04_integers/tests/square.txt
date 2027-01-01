@@ -1,0 +1,15 @@
+case: a small number
+in:
+  12
+out:
+  A whole number: 12 squared is 144
+case: the square needs more than 32 bits
+in:
+  100000
+out:
+  A whole number: 100000 squared is 10000000000
+case: a large negative number
+in:
+  -2000000000
+out:
+  A whole number: -2000000000 squared is 4000000000000000000

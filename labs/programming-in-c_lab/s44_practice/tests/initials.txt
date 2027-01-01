@@ -1,0 +1,5 @@
+case: two names
+args: "meera nair" "a p j abdul kalam"
+out:
+  M. N.
+  A. P. J. A. K.

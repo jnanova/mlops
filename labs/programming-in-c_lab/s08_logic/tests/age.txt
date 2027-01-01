@@ -1,0 +1,31 @@
+case: a good answer
+in:
+  18
+out:
+  Your age in years: In ten years you will be 28.
+case: a word
+in:
+  eighteen
+out:
+  Your age in years: That is not a number.
+err:
+status: 1
+case: too old
+in:
+  180
+out:
+  Your age in years: 180 is not a possible age.
+err:
+status: 1
+case: zero
+in:
+  0
+out:
+  Your age in years: 0 is not a possible age.
+err:
+status: 1
+case: no input at all
+out:
+  Your age in years: That is not a number.
+err:
+status: 1

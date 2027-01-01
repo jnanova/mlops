@@ -1,0 +1,19 @@
+{
+ "command": "experiments/confirm.py",
+ "time": "2026-12-30 06:30 +0000",
+ "commit": null,
+ "python": "3.13.18",
+ "machine": "Linux x86_64",
+ "packages": {
+  "numpy": "2.5.3",
+  "scipy": "1.18.1",
+  "pandas": "3.0.5",
+  "scikit-learn": "1.10.0"
+ },
+ "inputs": {
+  "names.csv": "bb4f3d039ee77cffe70b3f09051bb655b2d211c9a474208f59296f0adae1dfa3"
+ },
+ "settings": {
+  "seed": 702
+ }
+}

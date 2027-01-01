@@ -1,0 +1,7 @@
+case: five temperatures
+in:
+  31.5 33.0 36.5 35.0 34.0
+out:
+  5 values, mean 34.00
+  Largest value: 36.5 on day 3
+  Day 3 is 2.50 above the mean

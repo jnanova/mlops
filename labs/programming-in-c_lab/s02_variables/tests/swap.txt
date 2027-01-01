@@ -1,0 +1,4 @@
+case: 5 and 9
+out:
+  before: a = 5, b = 9
+  after:  a = 9, b = 5

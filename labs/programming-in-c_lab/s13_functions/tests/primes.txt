@@ -1,0 +1,5 @@
+case: up to 1000
+in:
+  1000
+out:
+  Limit: Prime numbers up to 1000: 168

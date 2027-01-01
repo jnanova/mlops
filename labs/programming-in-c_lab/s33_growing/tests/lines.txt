@@ -1,0 +1,33 @@
+case: three lines
+in:
+  water for all
+  a well in the village
+  rain
+out:
+  a well in the village
+  rain
+  water for all
+case: an empty line, and a line longer than 16 characters
+in:
+  this line has more than sixteen characters, and it must come back without a change
+  
+  short
+out:
+
+  short
+  this line has more than sixteen characters, and it must come back without a change
+case: six lines
+in:
+  f
+  e
+  d
+  c
+  b
+  a
+out:
+  a
+  b
+  c
+  d
+  e
+  f

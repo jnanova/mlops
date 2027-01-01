@@ -37,6 +37,8 @@ jobs:
           - ai-security-and-privacy-lab-02
           - computing-tools-for-ai-session-09
           - computing-tools-for-ai-session-13
+          - programming-in-python-session-09
+          - programming-in-c-session-02
           - mlops-lab-01
           - mlops-lab-03
           - mlops-lab-05
@@ -64,6 +66,7 @@ jobs:
           - database-systems
           - operating-systems
           - computer-networks
+          - research-methods-in-ai
     steps:
       - uses: actions/checkout@v5
       - name: Build the workspace

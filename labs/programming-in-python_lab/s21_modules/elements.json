@@ -1,0 +1,12 @@
+[
+  {"front": "Fe", "back": "iron", "asked": 0, "right": 0},
+  {"front": "Na", "back": "sodium", "asked": 0, "right": 0},
+  {"front": "K", "back": "potassium", "asked": 0, "right": 0},
+  {"front": "Au", "back": "gold", "asked": 0, "right": 0},
+  {"front": "Ag", "back": "silver", "asked": 0, "right": 0},
+  {"front": "Pb", "back": "lead", "asked": 0, "right": 0},
+  {"front": "Sn", "back": "tin", "asked": 0, "right": 0},
+  {"front": "Cu", "back": "copper", "asked": 0, "right": 0},
+  {"front": "Hg", "back": "mercury", "asked": 0, "right": 0},
+  {"front": "W", "back": "tungsten", "asked": 0, "right": 0}
+]

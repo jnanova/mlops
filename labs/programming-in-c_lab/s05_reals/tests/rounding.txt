@@ -1,0 +1,27 @@
+case: a positive number
+in:
+  3.7162
+out:
+  A real number: (int)x    3
+  floor(x)  3
+  ceil(x)   4
+  round(x)  4
+  2 decimals: 3.7200
+case: a negative number
+in:
+  -3.7162
+out:
+  A real number: (int)x    -3
+  floor(x)  -4
+  ceil(x)   -3
+  round(x)  -4
+  2 decimals: -3.7200
+case: a half
+in:
+  2.5
+out:
+  A real number: (int)x    2
+  floor(x)  2
+  ceil(x)   3
+  round(x)  3
+  2 decimals: 2.5000

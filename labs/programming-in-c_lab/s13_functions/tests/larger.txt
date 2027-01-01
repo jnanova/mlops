@@ -1,0 +1,6 @@
+case: the largest in the middle
+in:
+  12 40 7
+out:
+  Three whole numbers: Larger of the first two: 40
+  Largest of all three: 40

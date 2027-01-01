@@ -1,0 +1,10 @@
+case: write the records
+args: ../data/weather.csv days.bin
+out:
+  30 records of 32 bytes written
+case: a file that does not exist
+args: nothing.bin 3
+out:
+err:
+  days: no record for day 3
+status: 1

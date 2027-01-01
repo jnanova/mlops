@@ -1,0 +1,5 @@
+case: three types
+out:
+  int:           -2147483648 to 2147483647
+  unsigned int:  0 to 4294967295
+  long long:     -9223372036854775808 to 9223372036854775807

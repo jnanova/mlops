@@ -1,0 +1,7 @@
+case: five sums
+out:
+  100 = 10 + 90, at the indexes 0 and 7
+  101: no pair
+  102: no pair
+  103: no pair
+  104: no pair

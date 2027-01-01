@@ -1,0 +1,15 @@
+build: numbers.c list.c list.h
+case: four numbers
+in:
+  3 7 1 8
+out:
+  pushed in front: 8 -> 1 -> 7 -> 3
+  appended:        3 -> 7 -> 1 -> 8
+  4 nodes; the number 7 is in the list
+  reversed:        8 -> 1 -> 7 -> 3
+case: no number
+out:
+  pushed in front:
+  appended:
+  0 nodes; the number 7 is not in the list
+  reversed:

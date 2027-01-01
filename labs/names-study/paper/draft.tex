@@ -1,0 +1,80 @@
+\documentclass[10pt,twocolumn,a4paper]{article}
+\usepackage[hmargin=16mm,top=16mm,bottom=19mm,columnsep=7mm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{mathptmx,booktabs,graphicx,microtype,xcolor}
+\usepackage[numbers]{natbib}
+\usepackage[hidelinks]{hyperref}
+\setlength{\bibsep}{2pt plus 1pt}
+\title{\textbf{CharFood: Characters Are All You Need\\ for Understanding Product Names}}
+\author{Sample paper of the course Research Methods in AI\\[2pt]
+\textcolor{red}{\textbf{DRAFT WITH FAULTS PUT IN ON PURPOSE: do not copy, do not cite}}}
+\date{December 2026}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+\noindent In recent years, artificial intelligence has revolutionized many areas of life. Product
+understanding is a very important problem. In this paper, we propose CharFood, a novel framework that leverages
+the power of character n-grams. Extensive experiments show that CharFood significantly outperforms existing approaches and
+achieves state-of-the-art performance of 85.5072\%. Our method can be used in any
+online shop in the world.
+\end{abstract}
+
+\section{Introduction}
+Artificial intelligence is a rapidly growing field. In the modern world, online shops are becoming
+more and more important, and they have a huge number of products. It is therefore very important to
+understand products. Understanding products is a challenging task.
+
+Traditional word features are not able to understand product names. No one has ever studied
+characters for product names before. A large-scale study of product names \cite{grocery} proved that characters
+are always better than words.
+
+As we hypothesized, characters capture the morphology of brand names, and this is why CharFood works. Our contributions are:
+(1)~we propose CharFood; (2)~we perform extensive experiments; (3)~we achieve state-of-the-art results.
+
+\section{Related work}
+Joachims \cite{joachims} used support vector machines. Sebastiani \cite{sebastiani} wrote a
+survey. Mikolov et al.\ \cite{subword} used subword information. Janani and Vijayarani
+\cite{janani} used optimization algorithms. Joulin et al.\ \cite{fasttext} proposed fastText. Zhang
+et al.\ \cite{zhang} used convolutional networks.
+
+\section{Method}
+We collected product names. The data were split at random into 80\% for training and
+20\% for testing. The names were cleaned.
+
+CharFood uses character n-grams with tf-idf weights and a linear support vector machine. The hyperparameters were
+optimized carefully to obtain the best performance. We compare with naive Bayes and with a model of
+words, for which the default settings of the library were used.
+
+\section{Results}
+\begin{table}[t]
+\centering
+\begin{tabular}{|l|c|}
+\hline
+\textbf{Method} & \textbf{Performance}\\ \hline
+Naive Bayes & 81.0277\\ \hline
+Words & 83.2675\\ \hline
+\textbf{CharFood (ours)} & \textbf{85.5072}\\ \hline
+\end{tabular}
+\caption{Results.}\label{tab:r}
+\end{table}
+
+\begin{figure}[t]
+\centering\includegraphics[width=0.9\columnwidth]{figure_draft.pdf}
+\caption{Results of the methods.}\label{fig:r}
+\end{figure}
+
+The results are in Table~\ref{tab:r} and Figure~\ref{fig:r}. As can clearly be seen, CharFood dramatically
+outperforms all of the baselines. The improvement of 2.24\% is highly significant. This proves
+that characters understand product names better than words. We also tried names with typing errors, where CharFood is
+better too.
+
+\section{Conclusion}
+In this paper, we proposed CharFood, a novel framework for product understanding. Extensive
+experiments proved that it significantly outperforms existing approaches. In the future, we will
+apply CharFood to other tasks.
+
+\bibliographystyle{unsrtnat}
+{\small\bibliography{draft}}
+\end{document}

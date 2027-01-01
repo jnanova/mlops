@@ -1,0 +1,7 @@
+case: twenty decimals
+out:
+  0.1       is stored as 0.10000000000000000555
+  0.2       is stored as 0.20000000000000001110
+  0.1 + 0.2 is stored as 0.30000000000000004441
+  0.3       is stored as 0.29999999999999998890
+  x + y == 0.3 gives 0
